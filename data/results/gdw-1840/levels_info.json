@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530651953,
+   "points": 35
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "SALANADI",
+   "points": 568,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 82.3
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 568
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.253,
+   "agreement_m": 0.061,
+   "common_days": 12,
+   "points": 35
+  }
+ ],
+ "updated": "2026-12-23T08:26:36"
+}

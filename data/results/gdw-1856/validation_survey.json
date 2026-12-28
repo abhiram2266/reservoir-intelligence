@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Girna Girna",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1969,
+   "year_survey": 2010,
+   "initial_mcm": 608.45,
+   "loss_mcm": 42.88,
+   "loss_pct": 7.05
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    386.53,
+    396.82
+   ],
+   "area_diff_pct": -7.6,
+   "area_rmse_km2": 2.97,
+   "best_shift_m": 1.2,
+   "rmse_at_best_shift_km2": 0.66
+  }
+ }
+}

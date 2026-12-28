@@ -1,0 +1,21 @@
+{
+ "usable": true,
+ "passes": 15,
+ "points": 6949,
+ "datum": {
+  "offset_m": 0.54,
+  "passes": 4,
+  "points": 301,
+  "spread_m": 0.07,
+  "note": "ICESat-2 water surface (EGM2008) minus the gauge reading the same day, median over passes"
+ },
+ "bias_m": -0.84,
+ "median_abs_error_m": 0.85,
+ "share_within_1m": 0.553,
+ "levels_m": [
+  116.56,
+  121.92
+ ],
+ "range_m": 7.23,
+ "note": "laser bed height minus the height the area-level curve predicts, exposed bed only (positive = curve puts the bed too low)"
+}

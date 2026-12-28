@@ -1,0 +1,66 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       73.8271916,
+       23.3068722
+      ],
+      [
+       73.8272155,
+       23.3076106
+      ],
+      [
+       73.8226079,
+       23.3036741
+      ],
+      [
+       73.8233185,
+       23.3036354
+      ],
+      [
+       73.825905,
+       23.3051512
+      ],
+      [
+       73.8271916,
+       23.3068722
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Kadana Dam",
+     "length_m": 1340,
+     "dist_m": 200
+    }
+   },
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       73.8094032,
+       23.3082763
+      ],
+      [
+       73.8080513,
+       23.3085325
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Dam",
+     "length_m": 141,
+     "dist_m": 1626
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

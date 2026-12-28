@@ -1,0 +1,62 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       81.2000525,
+       20.7034119
+      ],
+      [
+       81.1899466,
+       20.7164884
+      ],
+      [
+       81.1898404,
+       20.7169584
+      ],
+      [
+       81.1900457,
+       20.7175278
+      ],
+      [
+       81.1902453,
+       20.7179568
+      ]
+     ]
+    },
+    "properties": {
+     "name": "tandula Dam Road",
+     "length_m": 1959,
+     "dist_m": 272
+    }
+   },
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       81.2306011,
+       20.7015497
+      ],
+      [
+       81.2057957,
+       20.7037666
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Dam",
+     "length_m": 2595,
+     "dist_m": 846
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

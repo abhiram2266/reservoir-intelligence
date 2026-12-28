@@ -1,0 +1,45 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       86.2955399,
+       21.2874404
+      ],
+      [
+       86.2956762,
+       21.2878973
+      ],
+      [
+       86.2959713,
+       21.2887621
+      ],
+      [
+       86.2968059,
+       21.2909743
+      ],
+      [
+       86.2977125,
+       21.2933384
+      ],
+      [
+       86.2980504,
+       21.2941581
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Hadgarh Dam",
+     "length_m": 787,
+     "dist_m": 67
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

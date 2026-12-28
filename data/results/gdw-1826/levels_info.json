@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530659113,
+   "points": 102
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "MANDIRA DAM",
+   "points": 281,
+   "first": "2021-02-11",
+   "last": "2026-12-10",
+   "frl_m": 210.31
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 281
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": 1.999,
+   "agreement_m": 0.064,
+   "common_days": 36,
+   "points": 102
+  }
+ ],
+ "updated": "2026-12-23T08:24:38"
+}

@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Totladoh Pench",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1982,
+   "year_survey": 2009,
+   "initial_mcm": 1241.11,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1982,
+   "year_survey": 2009,
+   "initial_mcm": 1091.53,
+   "loss_mcm": 72.95,
+   "loss_pct": 6.68
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    486.43,
+    489.29
+   ],
+   "area_diff_pct": -1.5,
+   "area_rmse_km2": 1.21,
+   "best_shift_m": 0.3,
+   "rmse_at_best_shift_km2": 0.46
+  }
+ }
+}

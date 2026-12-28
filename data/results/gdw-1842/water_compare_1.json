@@ -1,0 +1,18 @@
+{
+ "available": true,
+ "months": 1,
+ "target_date": "2026-11-14",
+ "from_date": "2026-11-15",
+ "to_date": "2026-12-14",
+ "from_sensor": "L9",
+ "to_sensor": "S2",
+ "days": 29,
+ "from_km2": 8.1,
+ "to_km2": 8.3,
+ "change_km2": 0.2,
+ "change_pct": 2.5,
+ "exposed_km2": 0.0,
+ "flooded_km2": 0.0,
+ "exposed": null,
+ "flooded": null
+}

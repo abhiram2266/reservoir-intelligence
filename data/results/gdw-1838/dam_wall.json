@@ -1,0 +1,49 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       79.2351258,
+       21.658196
+      ],
+      [
+       79.2341763,
+       21.6585799
+      ],
+      [
+       79.233098,
+       21.6589738
+      ],
+      [
+       79.2307913,
+       21.659253
+      ],
+      [
+       79.2296326,
+       21.6590635
+      ],
+      [
+       79.229064,
+       21.6588342
+      ],
+      [
+       79.2351258,
+       21.658196
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Totladoh Dam",
+     "length_m": 1284,
+     "dist_m": 620
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Tandula Tandula and Sukha",
+  "state": "Chhattisgarh",
+  "gross": {
+   "year_built": 1923,
+   "year_survey": 2021,
+   "initial_mcm": 312.25,
+   "loss_mcm": 23.32,
+   "loss_pct": 7.47
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    326.86,
+    331.36
+   ],
+   "area_diff_pct": -36.3,
+   "area_rmse_km2": 12.3,
+   "best_shift_m": 3.9,
+   "rmse_at_best_shift_km2": 7.79
+  }
+ }
+}

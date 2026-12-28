@@ -1,0 +1,144 @@
+{
+ "reservoir_id": "gdw-1801",
+ "name": "Panchet Hill (Panchet Hill Reservoir)",
+ "updated": "2026-12-23T08:17:46",
+ "steps": {
+  "water": {
+   "status": "ok",
+   "info": {
+    "usable_dates": 1102,
+    "all_dates": 2889,
+    "first_year": 1987,
+    "last_year": 2026
+   },
+   "seconds": 2096.5
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 1230,
+    "pairs": 574,
+    "sources": {
+     "SWOT": {
+      "status": "ok",
+      "lake_id": 4530662383,
+      "points": 57
+     },
+     "DAHITI": {
+      "status": "ok",
+      "dahiti_id": 13066,
+      "target": "Panchet Dam, Reservoir",
+      "points": 664
+     },
+     "CEA official": {
+      "status": "not in CEA daily hydro reports"
+     },
+     "CWC weekly bulletin": {
+      "status": "ok",
+      "name": "PANCHET HILL",
+      "points": 580,
+      "first": "2015-04-16",
+      "last": "2026-12-10",
+      "frl_m": 124.97
+     }
+    }
+   },
+   "seconds": 8.5
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "2002-2006",
+     "2007-2016",
+     "2017-2026"
+    ],
+    "comparisons": 2
+   },
+   "seconds": 15.9
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 11346,
+    "inlets": 3,
+    "upstream_dams": 16
+   },
+   "seconds": 16.2
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": [
+     "satellite"
+    ]
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "available",
+    "detail": "1102 usable dates, 1987-2026"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "574 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "missing",
+    "detail": "0 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "11,346 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "1500.0 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 1,
+  "level_name": "Level 1 - Satellite monitoring"
+ },
+ "recommendations": [
+  {
+   "text": "Storage is being lost in the satellite-observed level range; confirm with the next official capacity survey.",
+   "evidence": "Satellite trend: about 3.0 MCM per year lost (lower bound)."
+  },
+  {
+   "text": "Account for upstream dams when estimating sediment inflow.",
+   "evidence": "16 dams lie upstream and trap part of the sediment before it arrives."
+  },
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

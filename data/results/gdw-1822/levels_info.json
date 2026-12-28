@@ -1,0 +1,37 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530487643,
+   "points": 109
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 41626,
+   "target": "Bhimgarh, Reservoir",
+   "points": 138
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "not in CWC weekly bulletins"
+  }
+ },
+ "alignment": [
+  {
+   "source": "DAHITI",
+   "role": "reference datum",
+   "points": 138
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.118,
+   "agreement_m": 0.11,
+   "common_days": 8,
+   "points": 109
+  }
+ ],
+ "updated": "2026-12-18T21:15:01"
+}

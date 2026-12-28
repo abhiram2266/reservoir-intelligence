@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530682113,
+   "points": 98
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "GETALSUD",
+   "points": 302,
+   "first": "2020-10-12",
+   "last": "2026-12-10",
+   "frl_m": 590.06
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 302
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.674,
+   "agreement_m": 0.057,
+   "common_days": 43,
+   "points": 98
+  }
+ ],
+ "updated": "2026-12-18T21:03:33"
+}

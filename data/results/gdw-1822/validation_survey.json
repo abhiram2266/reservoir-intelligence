@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Upper Wainganga Wainganga",
+  "state": "Madhya Pradesh",
+  "gross": {
+   "year_built": 1995,
+   "year_survey": 2003,
+   "initial_mcm": 506.66,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1995,
+   "year_survey": 2003,
+   "initial_mcm": 409.66,
+   "loss_mcm": 15.83,
+   "loss_pct": 3.86
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    514.24,
+    519.75
+   ],
+   "area_diff_pct": -0.9,
+   "area_rmse_km2": 0.51,
+   "best_shift_m": 0.1,
+   "rmse_at_best_shift_km2": 0.41
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       80.0643364,
+       22.5893184
+      ],
+      [
+       80.0635663,
+       22.5900573
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Thanwar Dam",
+     "length_m": 114,
+     "dist_m": 1639
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

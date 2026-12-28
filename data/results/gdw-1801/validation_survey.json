@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Panchet Hill Dam Damodar",
+  "state": "Jharkhand",
+  "gross": {
+   "year_built": 1956,
+   "year_survey": 2020,
+   "initial_mcm": 488.5,
+   "loss_mcm": 210.28,
+   "loss_pct": 43.05
+  },
+  "live": {
+   "year_built": 1956,
+   "year_survey": 2020,
+   "initial_mcm": 252.3,
+   "loss_mcm": 80.64,
+   "loss_pct": 31.96
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    125.33,
+    129.83
+   ],
+   "area_diff_pct": -7.5,
+   "area_rmse_km2": 6.82,
+   "best_shift_m": 1.2,
+   "rmse_at_best_shift_km2": 4.88
+  }
+ }
+}

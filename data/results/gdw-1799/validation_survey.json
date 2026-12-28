@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Tenughat Damodar",
+  "state": "Jharkhand",
+  "gross": {
+   "year_built": 1978,
+   "year_survey": 2022,
+   "initial_mcm": 1013.92,
+   "loss_mcm": 44.24,
+   "loss_pct": 4.36
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    258.96,
+    260.91
+   ],
+   "area_diff_pct": -4.5,
+   "area_rmse_km2": 1.82,
+   "best_shift_m": 0.4,
+   "rmse_at_best_shift_km2": 1.47
+  }
+ }
+}

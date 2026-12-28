@@ -1,0 +1,15 @@
+{
+ "survey": null,
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    179.69,
+    182.38
+   ],
+   "area_diff_pct": -31.1,
+   "area_rmse_km2": 21.07,
+   "best_shift_m": 2.7,
+   "rmse_at_best_shift_km2": 11.9
+  }
+ }
+}

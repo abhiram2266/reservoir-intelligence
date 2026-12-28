@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Bhadar - 1 Bhadar",
+  "state": "Gujarat",
+  "gross": {
+   "year_built": 1964,
+   "year_survey": 2021,
+   "initial_mcm": 237.86,
+   "loss_mcm": 24.69,
+   "loss_pct": 10.38
+  },
+  "live": {
+   "year_built": 1964,
+   "year_survey": 2021,
+   "initial_mcm": 223.7,
+   "loss_mcm": 10.77,
+   "loss_pct": 4.81
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    104.13,
+    107.46
+   ],
+   "area_diff_pct": -15.6,
+   "area_rmse_km2": 5.69,
+   "best_shift_m": 0.8,
+   "rmse_at_best_shift_km2": 2.26
+  }
+ }
+}

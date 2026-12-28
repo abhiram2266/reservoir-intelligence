@@ -1,0 +1,37 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4520075483,
+   "points": 134
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 13073,
+   "target": "Halali, Reservoir",
+   "points": 134
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "not in CWC weekly bulletins"
+  }
+ },
+ "alignment": [
+  {
+   "source": "SWOT",
+   "role": "reference datum",
+   "points": 134
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": 0.158,
+   "agreement_m": 0.067,
+   "common_days": 13,
+   "points": 134
+  }
+ ],
+ "updated": "2026-12-16T02:27:13"
+}

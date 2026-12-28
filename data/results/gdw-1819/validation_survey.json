@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Thanwar Thanwe",
+  "state": "Madhya Pradesh",
+  "gross": {
+   "year_built": 1983,
+   "year_survey": 2005,
+   "initial_mcm": 149.89,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1983,
+   "year_survey": 2005,
+   "initial_mcm": 138.1,
+   "loss_mcm": 8.46,
+   "loss_pct": 6.13
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    479.1,
+    482.91
+   ],
+   "area_diff_pct": 1.1,
+   "area_rmse_km2": 0.49,
+   "best_shift_m": -0.2,
+   "rmse_at_best_shift_km2": 0.45
+  }
+ }
+}

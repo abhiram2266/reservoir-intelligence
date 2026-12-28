@@ -1,0 +1,21 @@
+{
+ "survey": {
+  "name": "Maniyari Maniyari",
+  "state": "Chhattisgarh",
+  "gross": {
+   "year_built": 1930,
+   "year_survey": 2021,
+   "initial_mcm": 151.26,
+   "loss_mcm": 40.96,
+   "loss_pct": 27.08
+  },
+  "live": {
+   "year_built": 1930,
+   "year_survey": 2021,
+   "initial_mcm": 147.7,
+   "loss_mcm": 37.68,
+   "loss_pct": 25.51
+  }
+ },
+ "deep": null
+}

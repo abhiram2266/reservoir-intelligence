@@ -1,0 +1,46 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       77.3372849,
+       22.9646135
+      ],
+      [
+       77.3379854,
+       22.9638856
+      ],
+      [
+       77.3446125,
+       22.9605018
+      ],
+      [
+       77.3457849,
+       22.9597119
+      ],
+      [
+       77.3468711,
+       22.9589844
+      ],
+      [
+       77.3472668,
+       22.9587165
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Dam",
+     "length_m": 1219,
+     "dist_m": 69
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)",
+ "trimmed": "1 line(s) away from the lake dropped (scene.wall_on_lake)"
+}

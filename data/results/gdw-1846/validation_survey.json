@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Hatnur Tapi",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1982,
+   "year_survey": 2017,
+   "initial_mcm": 388.0,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1982,
+   "year_survey": 2017,
+   "initial_mcm": 255.0,
+   "loss_mcm": 151.5,
+   "loss_pct": 59.41
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    209.93,
+    214.13
+   ],
+   "area_diff_pct": -59.2,
+   "area_rmse_km2": 15.38,
+   "best_shift_m": 4.3,
+   "rmse_at_best_shift_km2": 13.6
+  }
+ }
+}

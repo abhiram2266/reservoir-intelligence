@@ -1,0 +1,23 @@
+{
+ "survey": {
+  "name": "Ramial Ramial",
+  "state": "Odisha",
+  "gross": {
+   "year_built": 1985,
+   "year_survey": 2007,
+   "initial_mcm": 86.0,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1985,
+   "year_survey": 2007,
+   "initial_mcm": 75.83,
+   "loss_mcm": 4.46,
+   "loss_pct": 5.88
+  }
+ },
+ "deep": {
+  "check_L1": null
+ }
+}

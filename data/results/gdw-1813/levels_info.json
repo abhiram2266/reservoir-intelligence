@@ -1,0 +1,38 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 7031,
+   "target": "Barna, Reservoir",
+   "points": 85
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "BARNA DAM",
+   "points": 494,
+   "first": "2015-04-16",
+   "last": "2025-05-08",
+   "frl_m": 348.55
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 494
+  },
+  {
+   "source": "DAHITI",
+   "role": "not used (too few common days to align datums)",
+   "common_days": 0,
+   "points": 85
+  }
+ ],
+ "updated": "2026-12-13T06:28:43"
+}

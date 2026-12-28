@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Salandi Salandi",
+  "state": "Odisha",
+  "gross": {
+   "year_built": 1982,
+   "year_survey": 2009,
+   "initial_mcm": 565.0,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1982,
+   "year_survey": 2009,
+   "initial_mcm": 556.5,
+   "loss_mcm": 37.89,
+   "loss_pct": 6.81
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    74.94,
+    76.92
+   ],
+   "area_diff_pct": -3.6,
+   "area_rmse_km2": 1.07,
+   "best_shift_m": 0.4,
+   "rmse_at_best_shift_km2": 0.73
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "checked": "2026-12-26T21:43:38",
+ "status": "ok",
+ "latest_scene": "2026-12-19",
+ "new_images": 0,
+ "message": "No new image since the last check",
+ "new_usable": 0,
+ "levels": {
+  "levels": "ok",
+  "storage": "ok"
+ },
+ "updated": "2026-12-15T10:08:20"
+}

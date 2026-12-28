@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Kolar Kolar",
+  "state": "Madhya Pradesh",
+  "gross": {
+   "year_built": 1988,
+   "year_survey": 2006,
+   "initial_mcm": 270.0,
+   "loss_mcm": null,
+   "loss_pct": null
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    448.7,
+    461.88
+   ],
+   "area_diff_pct": -2.5,
+   "area_rmse_km2": 0.77,
+   "best_shift_m": 0.7,
+   "rmse_at_best_shift_km2": 0.69
+  }
+ }
+}

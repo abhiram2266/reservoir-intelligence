@@ -1,0 +1,41 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       81.6653208,
+       20.5419136
+      ],
+      [
+       81.6661514,
+       20.5422243
+      ],
+      [
+       81.6663867,
+       20.541863
+      ],
+      [
+       81.6654902,
+       20.541506
+      ],
+      [
+       81.6653208,
+       20.5419136
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Madamsilli dam",
+     "length_m": 290,
+     "dist_m": 303
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

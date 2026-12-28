@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Upper Wardha Wardha",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1993,
+   "year_survey": 2023,
+   "initial_mcm": 802.98,
+   "loss_mcm": 88.13,
+   "loss_pct": 10.98
+  },
+  "live": {
+   "year_built": 1993,
+   "year_survey": 2023,
+   "initial_mcm": 612.51,
+   "loss_mcm": 53.3,
+   "loss_pct": 8.7
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    338.53,
+    341.72
+   ],
+   "area_diff_pct": -5.6,
+   "area_rmse_km2": 4.15,
+   "best_shift_m": 0.8,
+   "rmse_at_best_shift_km2": 2.09
+  }
+ }
+}

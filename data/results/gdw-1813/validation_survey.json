@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Barna Barna",
+  "state": "Madhya Pradesh",
+  "gross": {
+   "year_built": 1975,
+   "year_survey": 2023,
+   "initial_mcm": 539.1,
+   "loss_mcm": 86.24,
+   "loss_pct": 16.0
+  },
+  "live": {
+   "year_built": 1975,
+   "year_survey": 2023,
+   "initial_mcm": 455.9,
+   "loss_mcm": 62.46,
+   "loss_pct": 13.7
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    338.73,
+    348.35
+   ],
+   "area_diff_pct": 4.7,
+   "area_rmse_km2": 3.04,
+   "best_shift_m": -0.2,
+   "rmse_at_best_shift_km2": 2.87
+  }
+ }
+}

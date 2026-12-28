@@ -1,0 +1,23 @@
+{
+ "survey": {
+  "name": "Kharung Kharung",
+  "state": "Chhattisgarh",
+  "gross": {
+   "year_built": 1930,
+   "year_survey": 2021,
+   "initial_mcm": 195.13,
+   "loss_mcm": 18.5,
+   "loss_pct": 9.48
+  },
+  "live": {
+   "year_built": 1930,
+   "year_survey": 2021,
+   "initial_mcm": 192.3,
+   "loss_mcm": 16.15,
+   "loss_pct": 8.4
+  }
+ },
+ "deep": {
+  "check_L1": null
+ }
+}

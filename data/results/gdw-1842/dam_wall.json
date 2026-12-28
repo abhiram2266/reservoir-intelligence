@@ -1,0 +1,53 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       73.3657368,
+       21.2716354
+      ],
+      [
+       73.365438,
+       21.2716593
+      ],
+      [
+       73.3651948,
+       21.2716141
+      ],
+      [
+       73.3647036,
+       21.2689797
+      ],
+      [
+       73.3642892,
+       21.2661237
+      ],
+      [
+       73.3642549,
+       21.266008
+      ],
+      [
+       73.3643193,
+       21.2658835
+      ],
+      [
+       73.3643986,
+       21.2657301
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Kakrapar Dam",
+     "length_m": 718,
+     "dist_m": 158
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

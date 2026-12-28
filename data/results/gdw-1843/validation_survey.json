@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Kodar Mahanadi",
+  "state": "Chhattisgarh",
+  "gross": {
+   "year_built": 1984,
+   "year_survey": 2021,
+   "initial_mcm": 160.35,
+   "loss_mcm": 21.32,
+   "loss_pct": 13.3
+  },
+  "live": {
+   "year_built": 1984,
+   "year_survey": 2021,
+   "initial_mcm": 149.02,
+   "loss_mcm": 20.61,
+   "loss_pct": 13.83
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    292.89,
+    296.91
+   ],
+   "area_diff_pct": -14.4,
+   "area_rmse_km2": 2.99,
+   "best_shift_m": 1.2,
+   "rmse_at_best_shift_km2": 1.5
+  }
+ }
+}

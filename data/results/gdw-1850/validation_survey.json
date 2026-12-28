@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Kharkhara Kharkhara",
+  "state": "Chhattisgarh",
+  "gross": {
+   "year_built": 1967,
+   "year_survey": 2021,
+   "initial_mcm": 169.9,
+   "loss_mcm": 1.49,
+   "loss_pct": 0.88
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    330.36,
+    333.71
+   ],
+   "area_diff_pct": 7.2,
+   "area_rmse_km2": 1.38,
+   "best_shift_m": -0.8,
+   "rmse_at_best_shift_km2": 0.87
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530441633,
+   "points": 77
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 39439,
+   "target": "Ganrel, Reservoir",
+   "points": 210
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "not in CWC weekly bulletins"
+  }
+ },
+ "alignment": [
+  {
+   "source": "DAHITI",
+   "role": "reference datum",
+   "points": 210
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": 0.684,
+   "agreement_m": 0.505,
+   "common_days": 12,
+   "points": 77
+  }
+ ],
+ "updated": "2026-12-26T08:15:35"
+}
