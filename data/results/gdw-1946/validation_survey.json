@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Krishnaraja Sagar Cauvery",
+  "state": "Karnataka",
+  "gross": {
+   "year_built": 1932,
+   "year_survey": 2009,
+   "initial_mcm": 1400.31,
+   "loss_mcm": 93.91,
+   "loss_pct": 6.71
+  },
+  "live": {
+   "year_built": 1932,
+   "year_survey": 2009,
+   "initial_mcm": 1275.69,
+   "loss_mcm": 58.41,
+   "loss_pct": 4.58
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    740.37,
+    751.46
+   ],
+   "area_diff_pct": -7.5,
+   "area_rmse_km2": 6.82,
+   "best_shift_m": 1.1,
+   "rmse_at_best_shift_km2": 2.89
+  }
+ }
+}

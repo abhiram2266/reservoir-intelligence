@@ -1,0 +1,17 @@
+{
+ "mean_soil_loss_t_ha_yr": 28.852612406415755,
+ "gross_erosion_t_yr": 1734968.303888358,
+ "delivery_ratio": 0.21151853622538264,
+ "sediment_yield_t_yr": 366977.95603590034,
+ "mean_inflow_mcm_yr": 343.15734240000006,
+ "trap_efficiency": 0.9772123819020435,
+ "trapped_t_yr": 358615.4025233856,
+ "storage_loss_mcm_yr": {
+  "low": 0.2561538589452754,
+  "mid": 0.298846168769488,
+  "high": 0.3586154025233856
+ },
+ "scale_m": 100,
+ "note": "Ignores sediment trapped by upstream dams, so it is an upper-bound style estimate.",
+ "subbasin_level": 12
+}

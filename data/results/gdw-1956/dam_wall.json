@@ -1,0 +1,58 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       76.7698996,
+       10.3883961
+      ],
+      [
+       76.7687127,
+       10.387265
+      ],
+      [
+       76.7684556,
+       10.3870032
+      ],
+      [
+       76.7681038,
+       10.3866128
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Dam",
+     "length_m": 279,
+     "dist_m": 705
+    }
+   },
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       76.7681666,
+       10.3865889
+      ],
+      [
+       76.7699471,
+       10.3883537
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Parambikulam Dam",
+     "length_m": 276,
+     "dist_m": 706
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

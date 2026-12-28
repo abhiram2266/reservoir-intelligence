@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Mani Varahi",
+  "state": "Karnataka",
+  "gross": {
+   "year_built": 1989,
+   "year_survey": 2021,
+   "initial_mcm": 961.75,
+   "loss_mcm": 71.48,
+   "loss_pct": 7.43
+  },
+  "live": {
+   "year_built": 1989,
+   "year_survey": 2021,
+   "initial_mcm": 883.8,
+   "loss_mcm": 61.35,
+   "loss_pct": 6.94
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    579.81,
+    590.28
+   ],
+   "area_diff_pct": -17.4,
+   "area_rmse_km2": 6.58,
+   "best_shift_m": 4.3,
+   "rmse_at_best_shift_km2": 1.61
+  }
+ }
+}

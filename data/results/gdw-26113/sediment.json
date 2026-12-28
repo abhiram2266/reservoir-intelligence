@@ -1,0 +1,23 @@
+{
+ "year_built": 1956.0,
+ "rate_mcm_yr": 0.9822727272727273,
+ "original_mcm": 105.76,
+ "anchor": {
+  "year": 1978.0,
+  "loss_mcm": 21.61
+ },
+ "source": "CWC survey 1978: 22 MCM lost since 1956",
+ "kind": "observed",
+ "type": "II",
+ "shape_factor_m": 3.13,
+ "px_m2": 866.9113212183142,
+ "placement": "even (no river inlet found)",
+ "now_year": 2026,
+ "loss_now_mcm": 22.9,
+ "loss_now_lo_mcm": null,
+ "loss_now_hi_mcm": null,
+ "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the CWC survey rate",
+ "loss_max_mcm": 22.9,
+ "loss_model_mcm": 68.8,
+ "loss_capped": "the yearly rate carried forward gives 69 MCM, but satellites measure at least 83 MCM of space still there today, so at most 23 MCM is lost"
+}

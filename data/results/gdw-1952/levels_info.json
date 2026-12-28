@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530088623,
+   "points": 39
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "LOWER BHAWANI",
+   "points": 580,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 278.89
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 580
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.386,
+   "agreement_m": 0.176,
+   "common_days": 16,
+   "points": 39
+  }
+ ],
+ "updated": "2026-12-24T04:11:38"
+}

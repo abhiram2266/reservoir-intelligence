@@ -1,0 +1,16 @@
+{
+ "full_level_m": 359.58869999999996,
+ "deep_source": "tangent of our area-level curve",
+ "max_depth_m": 5.9,
+ "mean_depth_m": 3.1,
+ "measured_share": 0.553,
+ "volume_mcm": 44.9,
+ "lowest_seen_m": 356.23611999999997,
+ "highest_seen_m": 359.58869999999996,
+ "curve_volume_above_lowest_mcm": 35.0,
+ "laser_fix": {
+  "applied": false,
+  "points": 0,
+  "reason": "too few dry laser points on the modelled bed"
+ }
+}

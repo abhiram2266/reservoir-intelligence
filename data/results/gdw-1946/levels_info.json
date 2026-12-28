@@ -1,0 +1,29 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "KRISHNARAJA SAGARA",
+   "points": 580,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 752.5
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 580
+  }
+ ],
+ "updated": "2026-12-13T19:11:08"
+}

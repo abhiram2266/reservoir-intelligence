@@ -1,0 +1,32 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "ICESat-2 laser + water frequency": {
+   "status": "ok",
+   "passes": 83,
+   "laser_points": 2649,
+   "bands": 19,
+   "levels_m": [
+    -4.57,
+    -0.53
+   ],
+   "areas_km2": [
+    9346.4,
+    9819.8
+   ],
+   "images_outside_range": 24,
+   "points": 196
+  }
+ },
+ "alignment": [],
+ "updated": "2026-12-12T04:50:12",
+ "terrain_only": true
+}

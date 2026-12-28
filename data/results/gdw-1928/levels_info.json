@@ -1,0 +1,40 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 19858,
+   "target": "Somasila, Reservoir",
+   "points": 101
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "SOMASILA",
+   "points": 576,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 100.58
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 576
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.416,
+   "agreement_m": 0.154,
+   "common_days": 45,
+   "points": 101
+  }
+ ],
+ "updated": "2026-12-13T09:42:15"
+}

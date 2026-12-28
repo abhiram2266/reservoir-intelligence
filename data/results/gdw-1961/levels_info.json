@@ -1,0 +1,53 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4540007093,
+   "points": 45
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "PERIYAR",
+   "points": 3532,
+   "first": "2016-10-01",
+   "last": "2026-12-22",
+   "frl_m": 46.33,
+   "mddl_m": 33.53
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "PERIYAR",
+   "points": 580,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 867.41
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3532
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": -825.57,
+   "agreement_m": 0.0,
+   "common_days": 493,
+   "points": 580
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -828.062,
+   "agreement_m": 0.061,
+   "common_days": 45,
+   "points": 45
+  }
+ ],
+ "updated": "2026-12-24T04:15:07"
+}

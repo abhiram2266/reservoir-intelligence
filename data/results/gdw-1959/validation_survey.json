@@ -1,0 +1,71 @@
+{
+ "survey": {
+  "name": "Idukki Periyar",
+  "state": "Kerala",
+  "gross": {
+   "year_built": 1976,
+   "year_survey": 2023,
+   "initial_mcm": 1998.57,
+   "loss_mcm": 106.88,
+   "loss_pct": 5.35
+  },
+  "live": {
+   "year_built": 1976,
+   "year_survey": 2023,
+   "initial_mcm": 1461.6,
+   "loss_mcm": 61.13,
+   "loss_pct": 4.18
+  }
+ },
+ "satellite": {
+  "level_lo_m": 694.94,
+  "level_hi_m": 732.35,
+  "live_mcm": 1292.1,
+  "live_p05_mcm": 1198.6,
+  "live_p95_mcm": 1390.9,
+  "measured_mcm": 933.0,
+  "extended_mcm": 359.1,
+  "measured_share": 0.722,
+  "observed_levels_m": [
+   707.26,
+   731.18
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 278
+ },
+ "comparison": {
+  "survey_live_now_mcm": 1400.5,
+  "survey_year": 2023,
+  "satellite_live_mcm": 1292.1,
+  "difference_pct": -7.7,
+  "satellite_loss_since_built_mcm": 169.5,
+  "survey_loss_mcm": 61.13,
+  "satellite_loss_rate_mcm_yr": 3.39
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    718.08,
+    729.0
+   ],
+   "area_diff_pct": -4.6,
+   "area_rmse_km2": 2.02,
+   "best_shift_m": 3.4,
+   "rmse_at_best_shift_km2": 0.86
+  },
+  "source": "power-law shape to the riverbed (exponent 4.1)",
+  "bottom_level_m": 566.35,
+  "dead_mcm": 517.6,
+  "live_below_seen_mcm": 310.8,
+  "satellite_gross_mcm": 1809.7,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 1891.7,
+   "survey_year": 2023,
+   "difference_pct": -4.3
+  },
+  "lakes3d_live_difference_pct": -9.1
+ }
+}

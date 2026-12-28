@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530096673,
+   "points": 156
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "HEMAVATHY",
+   "points": 580,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 890.63
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 580
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.91,
+   "agreement_m": 0.088,
+   "common_days": 71,
+   "points": 156
+  }
+ ],
+ "updated": "2026-12-23T09:22:44"
+}

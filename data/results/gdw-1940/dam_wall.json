@@ -1,0 +1,45 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       76.0521195,
+       12.8091531
+      ],
+      [
+       76.0515771,
+       12.8127836
+      ],
+      [
+       76.0540181,
+       12.8207175
+      ],
+      [
+       76.0569275,
+       12.8321611
+      ],
+      [
+       76.0597384,
+       12.8355508
+      ],
+      [
+       76.0611684,
+       12.8358633
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Goruru Hemavati dam",
+     "length_m": 3268,
+     "dist_m": 423
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

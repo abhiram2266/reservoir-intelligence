@@ -1,0 +1,24 @@
+{
+ "full_level_m": 100.57568,
+ "deep_source": "3D-LAKES L2 (shift +5.4 m)",
+ "max_depth_m": 26.1,
+ "mean_depth_m": 9.6,
+ "measured_share": 0.855,
+ "volume_mcm": 1976.6,
+ "lowest_seen_m": 82.80328,
+ "highest_seen_m": 100.57568,
+ "curve_volume_above_lowest_mcm": 1971.7,
+ "laser_fix": {
+  "applied": true,
+  "points": 22,
+  "passes": 2,
+  "median_gap_m": 21.77,
+  "cells_changed_share": 0.3505,
+  "volume_moved_mcm": 142.5,
+  "volume_put_back_mcm": 142.5,
+  "volume_dropped_mcm": 0.0,
+  "deep_scaled_by": 1.462,
+  "note": "modelled deep bed shaped by the dry-ground heights ICESat-2 measured near its tracks, then scaled to keep the volume the area-level curve gives (no cell deeper than the model's deepest)"
+ },
+ "max_depth_before_laser_m": 26.1
+}

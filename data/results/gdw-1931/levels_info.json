@@ -1,0 +1,50 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530093813,
+   "points": 157
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 10479,
+   "target": "Vani Vilasa Sagara, Reservoir",
+   "points": 345
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "VANI VILAS SAGAR",
+   "points": 565,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 652.28
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 565
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -1.189,
+   "agreement_m": 0.521,
+   "common_days": 83,
+   "points": 345
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.665,
+   "agreement_m": 0.083,
+   "common_days": 63,
+   "points": 157
+  }
+ ],
+ "updated": "2026-12-23T09:17:30"
+}

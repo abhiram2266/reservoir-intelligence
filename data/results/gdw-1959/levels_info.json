@@ -1,0 +1,53 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4540004813,
+   "points": 68
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "IDUKKI",
+   "points": 3542,
+   "first": "2016-10-01",
+   "last": "2026-12-22",
+   "frl_m": 732.35,
+   "mddl_m": 694.94
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "IDUKKI",
+   "points": 580,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 732.43
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3542
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.0,
+   "common_days": 494,
+   "points": 580
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": 0.536,
+   "agreement_m": 0.166,
+   "common_days": 68,
+   "points": 68
+  }
+ ],
+ "updated": "2026-12-24T04:13:59"
+}

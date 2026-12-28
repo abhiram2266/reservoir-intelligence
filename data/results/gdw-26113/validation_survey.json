@@ -1,0 +1,14 @@
+{
+ "survey": {
+  "name": "Cumbum Tank Gundukarmma",
+  "state": "Andhra Pradesh",
+  "gross": {
+   "year_built": 1956,
+   "year_survey": 1978,
+   "initial_mcm": 105.76,
+   "loss_mcm": 21.61,
+   "loss_pct": 20.43
+  }
+ },
+ "deep": null
+}

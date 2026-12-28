@@ -1,0 +1,30 @@
+{
+ "year_built": 2005.0,
+ "rate_mcm_yr": 1.4153701060703154,
+ "original_mcm": 188.3,
+ "anchor": null,
+ "kind": "modelled",
+ "rate_lo_mcm_yr": 0.1705486227412794,
+ "rate_hi_mcm_yr": 4.462741404074244,
+ "range_kind": "90% range of the model's tested errors",
+ "held_out": false,
+ "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); typical error about 48%",
+ "survey_check": null,
+ "type": "III",
+ "shape_factor_m": 2.04,
+ "px_m2": 871.2336060125026,
+ "placement": "full",
+ "contrast": 0.813,
+ "main_inlet": [
+  77.91875,
+  14.4823
+ ],
+ "now_year": 2026,
+ "loss_now_mcm": 24.7,
+ "loss_now_lo_mcm": 3.6,
+ "loss_now_hi_mcm": 24.7,
+ "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the survey-free silt model (the dam's own survey is only a check)",
+ "loss_max_mcm": 24.7,
+ "loss_model_mcm": 29.7,
+ "loss_capped": "the yearly rate carried forward gives 30 MCM, but satellites measure at least 164 MCM of space still there today, so at most 25 MCM is lost"
+}

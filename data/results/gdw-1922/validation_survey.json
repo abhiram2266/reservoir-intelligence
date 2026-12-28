@@ -1,0 +1,16 @@
+{
+ "survey": {
+  "name": "Salaulim Selaulim River/ Zurai",
+  "state": "Goa",
+  "gross": {
+   "year_built": 1990,
+   "year_survey": 2021,
+   "initial_mcm": 234.0,
+   "loss_mcm": 25.18,
+   "loss_pct": 10.76
+  }
+ },
+ "deep": {
+  "check_L1": null
+ }
+}

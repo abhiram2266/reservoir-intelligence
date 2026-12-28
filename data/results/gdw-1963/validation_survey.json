@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Kallada Dam Kallada",
+  "state": "Kerala",
+  "gross": {
+   "year_built": 1986,
+   "year_survey": 2018,
+   "initial_mcm": 577.25,
+   "loss_mcm": 169.86,
+   "loss_pct": 29.43
+  },
+  "live": {
+   "year_built": 1986,
+   "year_survey": 2018,
+   "initial_mcm": 507.0,
+   "loss_mcm": 99.7,
+   "loss_pct": 19.66
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    100.02,
+    113.77
+   ],
+   "area_diff_pct": 7.3,
+   "area_rmse_km2": 1.17,
+   "best_shift_m": -2.8,
+   "rmse_at_best_shift_km2": 0.77
+  }
+ }
+}

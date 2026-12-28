@@ -1,0 +1,274 @@
+date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
+2019-08-12,11.648,S2,0.968,314.42,CWC weekly bulletin,2
+2019-08-21,10.392,L8,0.913,314.86,CWC weekly bulletin,0
+2019-08-27,11.468,S2,0.991,315.13,CWC weekly bulletin,1
+2019-08-29,10.933,L7,0.969,315.13,CWC weekly bulletin,1
+2019-09-06,11.694,S2,0.971,315.78,CWC weekly bulletin,1
+2019-09-21,12.445,S2,0.999,319.2,CWC weekly bulletin,2
+2019-10-16,12.818,S2,1.0,319.9,CWC weekly bulletin,1
+2019-10-31,11.927,S2,0.958,323.75,CWC weekly bulletin,0
+2019-11-01,13.658,L7,0.955,323.75,CWC weekly bulletin,1
+2019-11-05,13.957,S2,0.999,322.6,CWC weekly bulletin,2
+2019-11-15,13.497,S2,1.0,321.55,CWC weekly bulletin,1
+2019-11-20,12.531,S2,0.969,321.37,CWC weekly bulletin,0
+2019-11-30,13.399,S2,1.0,321.1,CWC weekly bulletin,2
+2019-12-05,13.462,S2,1.0,320.93,CWC weekly bulletin,0
+2019-12-10,13.229,S2,1.0,320.21,CWC weekly bulletin,2
+2019-12-20,12.823,S2,1.0,319.6,CWC weekly bulletin,1
+2019-12-25,12.708,S2,1.0,318.5,CWC weekly bulletin,1
+2020-01-14,11.961,S2,1.0,315.76,CWC weekly bulletin,2
+2020-01-28,11.603,L8,1.0,314.65,CWC weekly bulletin,2
+2020-01-29,11.618,S2,1.0,314.65,CWC weekly bulletin,1
+2020-02-05,10.95,L7,0.956,313.7,CWC weekly bulletin,1
+2020-02-08,10.869,S2,0.999,313.7,CWC weekly bulletin,2
+2020-02-13,10.935,S2,0.986,312.97,CWC weekly bulletin,0
+2020-02-21,10.27,L7,0.939,312.0,CWC weekly bulletin,1
+2020-02-28,10.011,S2,1.0,311.2,CWC weekly bulletin,1
+2020-02-29,9.851,L8,0.992,311.2,CWC weekly bulletin,2
+2020-03-14,9.355,S2,1.0,309.55,CWC weekly bulletin,2
+2020-03-19,8.938,S2,1.0,308.75,CWC weekly bulletin,0
+2020-03-24,8.918,S2,1.0,307.9,CWC weekly bulletin,2
+2020-04-01,8.463,L8,1.0,307.3,CWC weekly bulletin,1
+2020-04-03,8.793,S2,1.0,307.3,CWC weekly bulletin,1
+2020-04-08,8.547,S2,1.0,306.95,CWC weekly bulletin,1
+2020-04-09,8.365,L7,0.94,306.95,CWC weekly bulletin,0
+2020-05-08,9.676,S2,0.884,306.25,CWC weekly bulletin,2
+2020-08-06,12.693,S2,1.0,320.9,CWC weekly bulletin,1
+2020-08-26,13.546,S2,1.0,323.3,CWC weekly bulletin,1
+2020-09-08,13.099,L8,0.994,320.5,CWC weekly bulletin,2
+2020-09-30,12.568,S2,1.0,318.1,CWC weekly bulletin,1
+2020-10-02,11.554,L7,0.944,318.1,CWC weekly bulletin,1
+2020-10-10,13.209,S2,1.0,319.3,CWC weekly bulletin,2
+2020-10-15,13.228,S2,0.997,320.3,CWC weekly bulletin,0
+2020-10-20,13.193,S2,0.944,320.85,CWC weekly bulletin,2
+2020-10-30,13.84,S2,1.0,322.9,CWC weekly bulletin,1
+2020-11-04,13.6,S2,0.969,323.4,CWC weekly bulletin,1
+2020-11-14,14.061,S2,1.0,323.25,CWC weekly bulletin,2
+2020-11-24,14.2,S2,1.0,323.75,CWC weekly bulletin,2
+2020-12-04,14.136,S2,1.0,323.8,CWC weekly bulletin,1
+2020-12-19,14.279,S2,1.0,323.6,CWC weekly bulletin,2
+2020-12-21,13.664,L7,0.944,323.5,CWC weekly bulletin,2
+2020-12-24,13.834,S2,1.0,323.5,CWC weekly bulletin,1
+2020-12-29,13.957,L8,1.0,323.25,CWC weekly bulletin,2
+2021-01-06,13.333,L7,0.912,323.05,CWC weekly bulletin,1
+2021-01-08,14.164,S2,1.0,323.05,CWC weekly bulletin,1
+2021-01-18,14.017,S2,1.0,322.6,CWC weekly bulletin,2
+2021-01-28,13.947,S2,1.0,322.2,CWC weekly bulletin,0
+2021-01-30,13.927,L8,1.0,322.2,CWC weekly bulletin,2
+2021-02-02,13.911,S2,1.0,321.85,CWC weekly bulletin,2
+2021-02-12,13.821,S2,1.0,321.5,CWC weekly bulletin,1
+2021-02-17,13.984,S2,0.986,321.2,CWC weekly bulletin,1
+2021-02-22,13.647,S2,1.0,320.6,CWC weekly bulletin,2
+2021-02-23,13.172,L7,0.914,320.6,CWC weekly bulletin,1
+2021-03-19,11.976,S2,1.0,315.65,CWC weekly bulletin,1
+2021-03-24,11.049,S2,1.0,312.85,CWC weekly bulletin,1
+2021-03-29,10.687,S2,1.0,312.3,CWC weekly bulletin,1
+2021-04-12,9.423,L7,0.902,310.5,CWC weekly bulletin,0
+2021-04-13,10.069,S2,1.0,310.5,CWC weekly bulletin,1
+2021-04-23,9.631,S2,1.0,309.3,CWC weekly bulletin,2
+2021-04-28,10.403,S2,0.972,308.5,CWC weekly bulletin,1
+2021-05-22,8.286,L8,0.851,306.5,CWC weekly bulletin,2
+2021-07-22,8.908,S2,0.997,308.7,CWC weekly bulletin,0
+2021-09-10,12.149,S2,1.0,316.65,CWC weekly bulletin,2
+2021-09-15,12.349,S2,1.0,318.2,CWC weekly bulletin,1
+2021-09-30,12.365,S2,0.999,318.9,CWC weekly bulletin,0
+2021-10-13,12.417,L8,1.0,319.1,CWC weekly bulletin,0
+2021-10-15,12.491,S2,1.0,319.1,CWC weekly bulletin,2
+2021-10-29,12.36,L8,1.0,319.25,CWC weekly bulletin,1
+2021-11-04,12.461,S2,1.0,319.05,CWC weekly bulletin,1
+2021-11-09,12.216,S2,1.0,318.65,CWC weekly bulletin,2
+2021-11-19,12.301,S2,1.0,318.2,CWC weekly bulletin,1
+2021-11-24,12.418,S2,1.0,317.6,CWC weekly bulletin,1
+2021-11-29,12.212,S2,1.0,317.2,CWC weekly bulletin,2
+2021-11-30,12.137,L8,1.0,317.2,CWC weekly bulletin,1
+2021-12-16,11.686,L8,1.0,315.9,CWC weekly bulletin,1
+2021-12-24,11.581,S2,1.0,315.25,CWC weekly bulletin,2
+2021-12-29,11.149,S2,0.971,314.75,CWC weekly bulletin,1
+2022-01-01,11.291,L8,1.0,314.75,CWC weekly bulletin,2
+2022-01-08,11.073,S2,1.0,314.35,CWC weekly bulletin,2
+2022-01-09,10.934,L9,1.0,314.1,CWC weekly bulletin,1
+2022-01-18,11.498,S2,0.853,313.55,CWC weekly bulletin,2
+2022-01-28,11.001,S2,0.993,313.15,CWC weekly bulletin,1
+2022-02-07,10.471,S2,1.0,312.45,CWC weekly bulletin,0
+2022-02-17,10.139,S2,1.0,311.75,CWC weekly bulletin,0
+2022-02-18,10.119,L8,1.0,311.75,CWC weekly bulletin,1
+2022-02-22,10.082,S2,1.0,311.35,CWC weekly bulletin,1
+2022-03-19,9.184,S2,1.0,309.55,CWC weekly bulletin,2
+2022-03-22,8.975,L8,0.999,308.95,CWC weekly bulletin,2
+2022-07-12,11.028,S2,1.0,313.45,CWC weekly bulletin,2
+2022-08-11,10.284,S2,1.0,311.95,CWC weekly bulletin,1
+2022-08-31,11.194,S2,0.886,315.4,CWC weekly bulletin,1
+2022-09-20,12.508,S2,0.974,318.3,CWC weekly bulletin,2
+2022-09-30,12.774,S2,0.999,318.95,CWC weekly bulletin,1
+2022-10-15,12.82,S2,0.999,319.6,CWC weekly bulletin,2
+2022-10-20,12.669,S2,1.0,319.82,CWC weekly bulletin,0
+2022-11-04,12.57,S2,1.0,318.68,CWC weekly bulletin,2
+2022-11-09,12.619,S2,1.0,318.91,CWC weekly bulletin,1
+2022-11-17,12.55,L8,1.0,318.72,CWC weekly bulletin,0
+2022-11-19,13.017,S2,1.0,318.72,CWC weekly bulletin,2
+2022-11-24,12.524,S2,1.0,318.47,CWC weekly bulletin,1
+2022-11-25,12.275,L9,1.0,318.47,CWC weekly bulletin,2
+2022-11-29,12.444,S2,1.0,318.17,CWC weekly bulletin,2
+2022-12-03,12.236,L8,1.0,318.17,CWC weekly bulletin,2
+2022-12-09,12.297,S2,1.0,317.76,CWC weekly bulletin,1
+2022-12-14,12.212,S2,1.0,317.38,CWC weekly bulletin,0
+2022-12-16,10.928,L7,0.88,317.38,CWC weekly bulletin,2
+2022-12-19,11.81,S2,0.991,316.87,CWC weekly bulletin,1
+2022-12-29,12.092,S2,1.0,316.2,CWC weekly bulletin,0
+2023-01-03,11.73,S2,1.0,315.57,CWC weekly bulletin,2
+2023-01-04,11.657,L8,1.0,315.57,CWC weekly bulletin,1
+2023-01-13,11.621,S2,1.0,315.1,CWC weekly bulletin,1
+2023-01-18,11.705,S2,1.0,314.75,CWC weekly bulletin,1
+2023-01-20,11.313,L8,0.999,314.75,CWC weekly bulletin,1
+2023-01-23,11.355,S2,1.0,314.25,CWC weekly bulletin,2
+2023-02-02,10.854,S2,1.0,313.6,CWC weekly bulletin,0
+2023-02-07,10.793,S2,0.999,312.9,CWC weekly bulletin,2
+2023-02-17,10.387,S2,1.0,312.25,CWC weekly bulletin,1
+2023-02-22,10.338,S2,0.997,311.55,CWC weekly bulletin,1
+2023-03-01,9.759,L9,1.0,310.6,CWC weekly bulletin,1
+2023-03-04,9.73,S2,0.994,310.6,CWC weekly bulletin,2
+2023-03-09,9.185,S2,0.98,309.6,CWC weekly bulletin,0
+2023-03-25,8.484,L8,0.997,308.4,CWC weekly bulletin,2
+2023-04-08,8.335,S2,1.0,307.95,CWC weekly bulletin,2
+2023-04-10,8.403,L8,1.0,308.0,CWC weekly bulletin,2
+2023-04-13,8.306,S2,1.0,308.0,CWC weekly bulletin,1
+2023-04-26,8.298,L8,0.98,307.3,CWC weekly bulletin,1
+2023-05-20,8.074,L9,1.0,306.4,CWC weekly bulletin,2
+2023-06-07,8.168,S2,1.0,306.1,CWC weekly bulletin,1
+2023-07-22,11.224,S2,0.998,315.4,CWC weekly bulletin,2
+2023-08-31,13.915,S2,1.0,321.75,CWC weekly bulletin,0
+2023-09-01,12.011,L8,0.932,321.75,CWC weekly bulletin,1
+2023-09-05,13.64,S2,1.0,321.3,CWC weekly bulletin,1
+2023-09-10,13.812,S2,1.0,315.313,SWOT,2
+2023-09-17,13.238,L8,1.0,319.31999999999994,SWOT,1
+2023-10-03,12.239,L8,0.971,319.25,CWC weekly bulletin,2
+2023-10-19,12.495,L8,1.0,316.631,SWOT,0
+2023-10-20,12.507,S2,1.0,316.631,SWOT,1
+2023-10-27,12.005,L9,1.0,317.1,CWC weekly bulletin,1
+2023-11-09,12.195,S2,1.0,317.0,CWC weekly bulletin,0
+2023-11-14,12.085,S2,1.0,316.6,CWC weekly bulletin,2
+2023-11-19,12.082,S2,1.0,315.837,SWOT,1
+2023-11-20,10.656,L8,1.0,315.837,SWOT,2
+2023-11-24,11.999,S2,1.0,316.3,CWC weekly bulletin,1
+2023-11-29,11.779,S2,1.0,316.25,CWC weekly bulletin,1
+2023-12-06,11.445,L8,1.0,315.3,CWC weekly bulletin,1
+2023-12-14,11.904,S2,0.993,315.2,CWC weekly bulletin,0
+2023-12-19,11.313,S2,1.0,314.95,CWC weekly bulletin,0
+2023-12-29,10.992,S2,1.0,316.66099999999994,SWOT,0
+2023-12-30,10.812,L9,1.0,316.66099999999994,SWOT,1
+2024-01-18,10.395,S2,1.0,312.116,SWOT,1
+2024-01-23,10.151,S2,1.0,311.8,CWC weekly bulletin,2
+2024-01-31,9.782,L9,1.0,311.1,CWC weekly bulletin,1
+2024-02-08,9.954,L8,0.853,310.65,CWC weekly bulletin,0
+2024-02-16,8.939,L9,1.0,309.9,CWC weekly bulletin,1
+2024-02-17,9.046,S2,1.0,309.9,CWC weekly bulletin,2
+2024-02-24,8.975,L8,0.985,309.5,CWC weekly bulletin,2
+2024-03-08,8.557,S2,1.0,309.05,CWC weekly bulletin,1
+2024-03-11,8.579,L8,0.999,309.28,SWOT,2
+2024-04-02,8.819,S2,0.973,308.25,CWC weekly bulletin,2
+2024-04-17,9.013,S2,0.995,307.6,CWC weekly bulletin,1
+2024-04-22,9.708,S2,0.991,310.2,CWC weekly bulletin,2
+2024-05-22,8.241,S2,1.0,307.7,CWC weekly bulletin,2
+2024-07-31,13.429,S2,1.0,321.1,CWC weekly bulletin,1
+2024-08-30,14.11,S2,1.0,322.55,CWC weekly bulletin,1
+2024-09-03,13.234,L8,1.0,322.6,CWC weekly bulletin,2
+2024-09-04,14.084,S2,0.881,322.6,CWC weekly bulletin,1
+2024-09-19,13.577,S2,1.0,320.1,CWC weekly bulletin,0
+2024-10-09,12.967,S2,0.942,318.4,CWC weekly bulletin,1
+2024-11-03,13.143,S2,1.0,319.3,CWC weekly bulletin,2
+2024-11-08,13.151,S2,1.0,319.15,CWC weekly bulletin,1
+2024-11-13,13.012,S2,1.0,318.85,CWC weekly bulletin,1
+2024-11-14,12.711,L9,1.0,318.85,CWC weekly bulletin,0
+2024-11-18,12.987,S2,1.0,318.812,SWOT,1
+2024-11-28,13.373,S2,0.997,318.2,CWC weekly bulletin,0
+2024-11-30,11.499,L9,1.0,318.2,CWC weekly bulletin,2
+2024-12-08,12.667,S2,1.0,317.32899999999995,SWOT,2
+2024-12-13,12.546,S2,1.0,317.2,CWC weekly bulletin,1
+2024-12-16,12.068,L9,1.0,316.60299999999995,SWOT,2
+2024-12-24,11.523,L8,1.0,316.0,CWC weekly bulletin,2
+2024-12-28,11.907,S2,1.0,316.0,CWC weekly bulletin,2
+2025-01-01,11.654,L9,1.0,315.27599999999995,SWOT,1
+2025-01-02,11.704,S2,1.0,315.3,CWC weekly bulletin,0
+2025-01-09,11.434,L8,1.0,314.7,CWC weekly bulletin,0
+2025-01-17,11.261,S2,1.0,314.25,CWC weekly bulletin,1
+2025-01-22,11.152,S2,1.0,313.65,CWC weekly bulletin,1
+2025-01-25,11.062,L8,1.0,313.65,CWC weekly bulletin,2
+2025-01-27,11.152,S2,1.0,312.78999999999996,SWOT,2
+2025-02-06,11.012,S2,0.913,312.2,CWC weekly bulletin,0
+2025-02-10,10.229,L8,1.0,311.976,SWOT,0
+2025-02-11,10.37,S2,0.972,311.976,SWOT,1
+2025-02-18,10.056,L9,1.0,311.1,CWC weekly bulletin,2
+2025-02-21,9.687,S2,1.0,311.1,CWC weekly bulletin,1
+2025-02-26,9.447,S2,1.0,310.0,CWC weekly bulletin,1
+2025-03-03,9.079,S2,1.0,309.70799999999997,SWOT,0
+2025-03-08,9.095,S2,1.0,309.3,CWC weekly bulletin,2
+2025-03-23,8.692,S2,1.0,308.62699999999995,SWOT,1
+2025-03-28,9.479,S2,0.857,308.1,CWC weekly bulletin,1
+2025-03-30,8.518,L8,0.996,308.284,SWOT,2
+2025-04-19,8.503,S2,0.932,307.1,CWC weekly bulletin,2
+2025-05-02,8.768,S2,0.895,306.85,CWC weekly bulletin,1
+2025-06-10,8.161,L9,1.0,307.0,CWC weekly bulletin,2
+2025-06-11,8.669,S2,1.0,307.0,CWC weekly bulletin,1
+2025-06-26,9.283,S2,0.976,309.1,CWC weekly bulletin,0
+2025-09-04,13.324,S2,0.992,321.05,CWC weekly bulletin,1
+2025-09-09,14.065,S2,0.999,322.65,CWC weekly bulletin,2
+2025-09-26,14.406,S2,1.0,323.3,CWC weekly bulletin,1
+2025-10-06,13.906,S2,0.892,322.95,CWC weekly bulletin,1
+2025-10-14,13.956,S2,0.959,322.95,CWC weekly bulletin,2
+2025-10-19,14.028,S2,1.0,320.87800000000004,SWOT,0
+2025-10-24,13.94,S2,0.971,322.4,CWC weekly bulletin,1
+2025-11-08,13.744,S2,1.0,322.83399999999995,SWOT,1
+2025-11-09,13.289,L8,1.0,322.83399999999995,SWOT,0
+2025-11-13,13.862,S2,1.0,322.8,CWC weekly bulletin,0
+2025-11-15,13.789,S2,1.0,322.8,CWC weekly bulletin,2
+2025-11-18,13.773,S2,1.0,322.55,CWC weekly bulletin,2
+2025-11-28,13.903,S2,1.0,322.2,CWC weekly bulletin,1
+2025-12-03,13.946,S2,1.0,321.8,CWC weekly bulletin,1
+2025-12-05,13.972,S2,1.0,321.8,CWC weekly bulletin,1
+2025-12-13,13.935,S2,1.0,321.35,CWC weekly bulletin,2
+2025-12-18,13.864,S2,1.0,320.8,CWC weekly bulletin,0
+2025-12-19,13.742,L9,1.0,320.8,CWC weekly bulletin,1
+2025-12-25,13.781,S2,1.0,320.2,CWC weekly bulletin,1
+2025-12-28,13.697,S2,1.0,320.2,CWC weekly bulletin,2
+2026-01-02,13.593,S2,1.0,319.55,CWC weekly bulletin,1
+2026-01-12,13.299,S2,1.0,318.68100000000004,SWOT,2
+2026-01-17,13.129,S2,1.0,317.95500000000004,SWOT,2
+2026-01-20,12.868,L9,1.0,317.95500000000004,SWOT,1
+2026-01-22,12.923,S2,1.0,317.8,CWC weekly bulletin,0
+2026-01-27,12.686,S2,1.0,317.2,CWC weekly bulletin,2
+2026-01-28,12.579,L8,1.0,317.2,CWC weekly bulletin,1
+2026-02-01,12.383,S2,1.0,317.159,SWOT,1
+2026-02-05,12.281,L9,1.0,316.6,CWC weekly bulletin,0
+2026-02-06,12.34,S2,1.0,316.6,CWC weekly bulletin,1
+2026-02-11,12.098,S2,1.0,315.95,CWC weekly bulletin,1
+2026-02-13,11.913,L8,0.999,315.95,CWC weekly bulletin,1
+2026-03-17,10.945,L8,0.897,312.05,CWC weekly bulletin,2
+2026-03-18,11.241,S2,0.983,312.05,CWC weekly bulletin,1
+2026-04-02,9.446,L8,0.942,309.0,CWC weekly bulletin,0
+2026-04-17,8.837,S2,1.0,308.25,CWC weekly bulletin,1
+2026-04-22,10.335,S2,0.997,311.3,CWC weekly bulletin,1
+2026-05-12,8.887,S2,0.999,308.1,CWC weekly bulletin,2
+2026-05-20,8.227,L8,1.0,307.55,CWC weekly bulletin,1
+2026-05-22,8.455,S2,0.994,307.55,CWC weekly bulletin,1
+2026-05-27,8.753,S2,0.994,307.3,CWC weekly bulletin,2
+2026-05-28,8.477,L9,1.0,307.3,CWC weekly bulletin,1
+2026-06-06,8.265,S2,1.0,308.34899999999993,SWOT,1
+2026-07-01,8.936,S2,0.99,307.9,CWC weekly bulletin,1
+2026-07-06,9.319,S2,0.92,309.953,SWOT,1
+2026-07-15,9.731,L9,1.0,312.35,CWC weekly bulletin,1
+2026-08-15,13.912,S2,0.994,319.91499999999996,SWOT,0
+2026-09-09,13.783,S2,0.969,322.96,CWC weekly bulletin,1
+2026-09-17,12.883,L9,0.995,321.203,SWOT,0
+2026-09-19,13.578,S2,0.987,321.203,SWOT,2
+2026-09-24,13.208,S2,1.0,319.24,CWC weekly bulletin,0
+2026-09-29,13.05,S2,1.0,318.57,CWC weekly bulletin,2
+2026-10-14,13.386,S2,1.0,320.15,CWC weekly bulletin,1
+2026-10-19,13.325,S2,1.0,319.89599999999996,SWOT,2
+2026-10-24,13.126,S2,1.0,319.67,CWC weekly bulletin,2
+2026-10-27,12.994,L8,1.0,319.55,CWC weekly bulletin,2
+2026-11-12,12.854,L8,1.0,319.18,CWC weekly bulletin,0
+2026-11-13,12.898,S2,1.0,319.18,CWC weekly bulletin,1
+2026-11-28,13.107,S2,1.0,319.05600000000004,SWOT,0
+2026-12-03,12.946,S2,1.0,318.59,CWC weekly bulletin,0
+2026-12-10,12.916,S2,1.0,318.06,CWC weekly bulletin,0
+2026-12-18,12.525,S2,1.0,317.587,SWOT,0

@@ -1,0 +1,39 @@
+{
+ "survey": null,
+ "satellite": {
+  "level_lo_m": 513.52,
+  "level_hi_m": 563.88,
+  "live_mcm": 3589.9,
+  "live_p05_mcm": 3394.0,
+  "live_p95_mcm": 3783.1,
+  "measured_mcm": 2854.6,
+  "extended_mcm": 735.3,
+  "measured_share": 0.795,
+  "observed_levels_m": [
+   528.58,
+   562.77
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 442
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    537.71,
+    559.89
+   ],
+   "area_diff_pct": -11.0,
+   "area_rmse_km2": 10.73,
+   "best_shift_m": 5.8,
+   "rmse_at_best_shift_km2": 3.54
+  },
+  "source": "power-law shape to the riverbed (exponent 2.2)",
+  "bottom_level_m": 465.88,
+  "dead_mcm": 460.4,
+  "live_below_seen_mcm": 634.4,
+  "satellite_gross_mcm": 4050.3
+ }
+}

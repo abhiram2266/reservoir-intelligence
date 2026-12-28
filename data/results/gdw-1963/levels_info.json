@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4540005593,
+   "points": 84
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "KALLADA",
+   "points": 578,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 115.82
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 578
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.389,
+   "agreement_m": 0.075,
+   "common_days": 36,
+   "points": 84
+  }
+ ],
+ "updated": "2026-12-24T04:15:56"
+}

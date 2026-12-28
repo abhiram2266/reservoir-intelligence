@@ -1,0 +1,69 @@
+{
+ "updated": "2026-12-26",
+ "cells": [
+  {
+   "lon": 79.175,
+   "lat": 15.675,
+   "mean_flow_m3s": 0.25,
+   "share": 1.0,
+   "inlet_lon": 79.07291,
+   "inlet_lat": 15.58958,
+   "upstream_km2": 517.3
+  }
+ ],
+ "rain_points": 5,
+ "inflow_mcm_yr": 23.9,
+ "trap_efficiency": 0.974,
+ "rating_b": 1.8,
+ "rating_a": 35.447692235495495,
+ "loss_mcm_yr": 0.3271428571428571,
+ "loss_source": "CWC survey 1978: 22 MCM lost since 1956",
+ "loss_kind": "observed",
+ "events": [
+  {
+   "start": "2025-10-28",
+   "end": "2025-11-11",
+   "mud_t": 720075.1528277138,
+   "peak_flow_m3s": 181.39,
+   "rain_mm": null
+  },
+  {
+   "start": "2024-09-01",
+   "end": "2024-09-16",
+   "mud_t": 60541.811012416576,
+   "peak_flow_m3s": 40.5,
+   "rain_mm": null
+  },
+  {
+   "start": "2024-10-17",
+   "end": "2024-10-18",
+   "mud_t": 23130.063739079797,
+   "peak_flow_m3s": 28.44,
+   "rain_mm": null
+  }
+ ],
+ "years": [
+  {
+   "year": 2024,
+   "rain_mm": null,
+   "mud_t": 84627.29551467948,
+   "space_lost_m3": 68707.23101068553,
+   "days": 366.0
+  },
+  {
+   "year": 2025,
+   "rain_mm": null,
+   "mud_t": 721262.1236831186,
+   "space_lost_m3": 585578.4832750289,
+   "days": 365.0
+  },
+  {
+   "year": 2026,
+   "rain_mm": 137.38,
+   "mud_t": 300.8727677353241,
+   "space_lost_m3": 244.27266205180157,
+   "days": 359.0
+  }
+ ],
+ "last_day": "2026-12-25"
+}

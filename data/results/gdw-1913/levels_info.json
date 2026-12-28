@@ -1,0 +1,50 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530132153,
+   "points": 221
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 40381,
+   "target": "Narayanapura, Reservoir",
+   "points": 121
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "NARAYANPUR",
+   "points": 577,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 492.25
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 577
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.581,
+   "agreement_m": 0.085,
+   "common_days": 84,
+   "points": 221
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.52,
+   "agreement_m": 0.083,
+   "common_days": 47,
+   "points": 121
+  }
+ ],
+ "updated": "2026-12-23T09:05:08"
+}

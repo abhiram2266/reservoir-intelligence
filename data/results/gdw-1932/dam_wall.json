@@ -1,0 +1,74 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       75.6372364,
+       13.7004804
+      ],
+      [
+       75.637119,
+       13.7006237
+      ],
+      [
+       75.6367082,
+       13.7011168
+      ],
+      [
+       75.6363721,
+       13.7015177
+      ],
+      [
+       75.6358592,
+       13.7020808
+      ],
+      [
+       75.6358399,
+       13.7023361
+      ],
+      [
+       75.6358155,
+       13.7026943
+      ],
+      [
+       75.6356892,
+       13.703375
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Bhadra Dam",
+     "length_m": 376,
+     "dist_m": 326
+    }
+   },
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       75.6393958,
+       13.6960281
+      ],
+      [
+       75.6395186,
+       13.6953305
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Dam",
+     "length_m": 78,
+     "dist_m": 480
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Radhnagri Bhogavati",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1908,
+   "year_survey": 2011,
+   "initial_mcm": 236.79,
+   "loss_mcm": 27.97,
+   "loss_pct": 11.81
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    587.06,
+    590.83
+   ],
+   "area_diff_pct": -10.7,
+   "area_rmse_km2": 1.6,
+   "best_shift_m": 1.9,
+   "rmse_at_best_shift_km2": 0.48
+  }
+ }
+}

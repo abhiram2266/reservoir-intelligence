@@ -1,0 +1,142 @@
+{
+ "end_year": 2035,
+ "lines": {
+  "erosion": {
+   "method": "Erosion model (RUSLE x delivery ratio x trap efficiency)",
+   "rate": {
+    "rate": 0.298846168769488,
+    "rate_lo": 0.2561538589452754,
+    "rate_hi": 0.3586154025233856
+   },
+   "normal": [
+    {
+     "year": 2026,
+     "loss_mcm": 0.0,
+     "loss_lo_mcm": 0.0,
+     "loss_hi_mcm": 0.0
+    },
+    {
+     "year": 2027,
+     "loss_mcm": 0.298846168769488,
+     "loss_lo_mcm": 0.2561538589452754,
+     "loss_hi_mcm": 0.3586154025233856
+    },
+    {
+     "year": 2028,
+     "loss_mcm": 0.597692337538976,
+     "loss_lo_mcm": 0.5123077178905509,
+     "loss_hi_mcm": 0.7172308050467712
+    },
+    {
+     "year": 2029,
+     "loss_mcm": 0.896538506308464,
+     "loss_lo_mcm": 0.7684615768358263,
+     "loss_hi_mcm": 1.0758462075701567
+    },
+    {
+     "year": 2030,
+     "loss_mcm": 1.195384675077952,
+     "loss_lo_mcm": 1.0246154357811017,
+     "loss_hi_mcm": 1.4344616100935423
+    },
+    {
+     "year": 2031,
+     "loss_mcm": 1.4942308438474399,
+     "loss_lo_mcm": 1.2807692947263771,
+     "loss_hi_mcm": 1.793077012616928
+    },
+    {
+     "year": 2032,
+     "loss_mcm": 1.793077012616928,
+     "loss_lo_mcm": 1.5369231536716526,
+     "loss_hi_mcm": 2.1516924151403134
+    },
+    {
+     "year": 2033,
+     "loss_mcm": 2.091923181386416,
+     "loss_lo_mcm": 1.793077012616928,
+     "loss_hi_mcm": 2.510307817663699
+    },
+    {
+     "year": 2034,
+     "loss_mcm": 2.390769350155904,
+     "loss_lo_mcm": 2.0492308715622034,
+     "loss_hi_mcm": 2.8689232201870847
+    },
+    {
+     "year": 2035,
+     "loss_mcm": 2.689615518925392,
+     "loss_lo_mcm": 2.3053847305074786,
+     "loss_hi_mcm": 3.2275386227104703
+    }
+   ],
+   "kind_note": "Order-of-magnitude model; counts loss from today onward.",
+   "wet": [
+    {
+     "year": 2026,
+     "loss_mcm": 0.0,
+     "loss_lo_mcm": 0.0,
+     "loss_hi_mcm": 0.0
+    },
+    {
+     "year": 2027,
+     "loss_mcm": 0.4071450653844641,
+     "loss_lo_mcm": 0.3489814846152549,
+     "loss_hi_mcm": 0.48857407846135686
+    },
+    {
+     "year": 2028,
+     "loss_mcm": 0.8142901307689282,
+     "loss_lo_mcm": 0.6979629692305098,
+     "loss_hi_mcm": 0.9771481569227137
+    },
+    {
+     "year": 2029,
+     "loss_mcm": 1.2214351961533922,
+     "loss_lo_mcm": 1.0469444538457648,
+     "loss_hi_mcm": 1.4657222353840706
+    },
+    {
+     "year": 2030,
+     "loss_mcm": 1.6285802615378564,
+     "loss_lo_mcm": 1.3959259384610196,
+     "loss_hi_mcm": 1.9542963138454275
+    },
+    {
+     "year": 2031,
+     "loss_mcm": 2.0357253269223206,
+     "loss_lo_mcm": 1.7449074230762744,
+     "loss_hi_mcm": 2.4428703923067845
+    },
+    {
+     "year": 2032,
+     "loss_mcm": 2.4428703923067845,
+     "loss_lo_mcm": 2.0938889076915297,
+     "loss_hi_mcm": 2.9314444707681413
+    },
+    {
+     "year": 2033,
+     "loss_mcm": 2.850015457691249,
+     "loss_lo_mcm": 2.4428703923067845,
+     "loss_hi_mcm": 3.420018549229498
+    },
+    {
+     "year": 2034,
+     "loss_mcm": 3.257160523075713,
+     "loss_lo_mcm": 2.7918518769220393,
+     "loss_hi_mcm": 3.908592627690855
+    },
+    {
+     "year": 2035,
+     "loss_mcm": 3.6643055884601767,
+     "loss_lo_mcm": 3.140833361537294,
+     "loss_hi_mcm": 4.397166706152212
+    }
+   ]
+  }
+ },
+ "wet_multiplier": 1.3623901121466655,
+ "preferred": "erosion",
+ "original_capacity_mcm": 505.0,
+ "year_built": null
+}

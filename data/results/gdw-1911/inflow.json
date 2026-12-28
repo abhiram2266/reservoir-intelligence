@@ -1,0 +1,99 @@
+{
+ "updated": "2026-12-26",
+ "cells": [
+  {
+   "lon": 74.125,
+   "lat": 16.375,
+   "mean_flow_m3s": 1.79,
+   "share": 0.346,
+   "inlet_lon": 74.01616,
+   "inlet_lat": 16.29532,
+   "upstream_km2": 79.1
+  },
+  {
+   "lon": 74.025,
+   "lat": 16.325,
+   "mean_flow_m3s": 0.25,
+   "share": 0.048,
+   "inlet_lon": 73.92292,
+   "inlet_lat": 16.28585,
+   "upstream_km2": 10.9
+  }
+ ],
+ "rain_points": 5,
+ "inflow_mcm_yr": 766.5,
+ "trap_efficiency": 0.837,
+ "rating_b": 1.8,
+ "rating_a": 0.6579861754887737,
+ "loss_mcm_yr": 0.2292670776201122,
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); typical error about 48%",
+ "loss_kind": "modelled",
+ "events": [
+  {
+   "start": "2024-07-16",
+   "end": "2024-07-31",
+   "mud_t": 265325.77558110945,
+   "peak_flow_m3s": 395.36,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-08-19",
+   "end": "2025-08-23",
+   "mud_t": 73067.20981544774,
+   "peak_flow_m3s": 374.7,
+   "rain_mm": null
+  },
+  {
+   "start": "2026-07-06",
+   "end": "2026-07-10",
+   "mud_t": 47464.72512498426,
+   "peak_flow_m3s": 252.57,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-07-27",
+   "end": "2025-07-29",
+   "mud_t": 28116.46221250005,
+   "peak_flow_m3s": 251.01000000000002,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-06-17",
+   "end": "2025-06-19",
+   "mud_t": 25385.512043375245,
+   "peak_flow_m3s": 254.23000000000002,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-07-07",
+   "end": "2025-07-07",
+   "mud_t": 6586.51226164137,
+   "peak_flow_m3s": 182.58,
+   "rain_mm": null
+  }
+ ],
+ "years": [
+  {
+   "year": 2024,
+   "rain_mm": null,
+   "mud_t": 365744.0232633324,
+   "space_lost_m3": 255133.59104783792,
+   "days": 366.0
+  },
+  {
+   "year": 2025,
+   "rain_mm": null,
+   "mud_t": 291582.6974261748,
+   "space_lost_m3": 203400.56419238652,
+   "days": 365.0
+  },
+  {
+   "year": 2026,
+   "rain_mm": 105.12,
+   "mud_t": 89332.63385322114,
+   "space_lost_m3": 62316.13976730414,
+   "days": 359.0
+  }
+ ],
+ "last_day": "2026-12-25"
+}

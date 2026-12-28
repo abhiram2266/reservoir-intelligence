@@ -1,0 +1,31 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4540013423,
+   "points": 18
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "SALAULIM",
+   "points": 0,
+   "first": "NaT",
+   "last": "NaT",
+   "frl_m": null
+  }
+ },
+ "alignment": [
+  {
+   "source": "SWOT",
+   "role": "reference datum",
+   "points": 18
+  }
+ ],
+ "updated": "2026-12-23T09:15:57"
+}

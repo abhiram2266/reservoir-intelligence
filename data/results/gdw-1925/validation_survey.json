@@ -1,0 +1,16 @@
+{
+ "survey": {
+  "name": "Kadra Kali river",
+  "state": "Karnataka",
+  "gross": {
+   "year_built": 1997,
+   "year_survey": 2022,
+   "initial_mcm": 388.92,
+   "loss_mcm": 16.16,
+   "loss_pct": 4.16
+  }
+ },
+ "deep": {
+  "check_L1": null
+ }
+}

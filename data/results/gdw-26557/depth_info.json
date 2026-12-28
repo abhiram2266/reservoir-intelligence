@@ -1,0 +1,20 @@
+{
+ "full_level_m": 65.58706,
+ "deep_source": "tangent of our area-level curve",
+ "max_depth_m": 7.1,
+ "mean_depth_m": 3.0,
+ "measured_share": 0.867,
+ "volume_mcm": 66.5,
+ "lowest_seen_m": 58.861979999999996,
+ "highest_seen_m": 65.58706,
+ "curve_volume_above_lowest_mcm": 72.9,
+ "laser_fix": {
+  "applied": false,
+  "points": 11,
+  "passes": 1,
+  "median_gap_m": 5.47,
+  "needed_scale": 1.82,
+  "reason": "ICESat-2 dry-ground heights and the area-level curve disagree about the deep part (keeping the volume would deepen it 1.8x); the uncorrected map is kept"
+ },
+ "max_depth_before_laser_m": 7.1
+}

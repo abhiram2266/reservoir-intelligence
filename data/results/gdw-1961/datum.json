@@ -1,0 +1,8 @@
+{
+ "dem_lake_surface_m": 861.0,
+ "official_frl_m": 46.33,
+ "offset_m": 828.06,
+ "method": "SWOT heights on the same days",
+ "common_days": 45,
+ "spread_m": 0.06
+}

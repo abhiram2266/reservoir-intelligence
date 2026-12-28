@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Kabini Kabini",
+  "state": "Karnataka",
+  "gross": {
+   "year_built": 1974,
+   "year_survey": 2010,
+   "initial_mcm": 552.63,
+   "loss_mcm": 23.06,
+   "loss_pct": 4.17
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    692.73,
+    696.06
+   ],
+   "area_diff_pct": -6.0,
+   "area_rmse_km2": 3.43,
+   "best_shift_m": 1.1,
+   "rmse_at_best_shift_km2": 1.64
+  }
+ }
+}

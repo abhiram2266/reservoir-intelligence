@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Hemavathy Cauvery",
+  "state": "Karnataka",
+  "gross": {
+   "year_built": 1979,
+   "year_survey": 2009,
+   "initial_mcm": 1050.63,
+   "loss_mcm": 76.13,
+   "loss_pct": 7.25
+  },
+  "live": {
+   "year_built": 1979,
+   "year_survey": 2009,
+   "initial_mcm": 1012.6,
+   "loss_mcm": 91.79,
+   "loss_pct": 9.06
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    875.52,
+    887.13
+   ],
+   "area_diff_pct": -7.8,
+   "area_rmse_km2": 4.1,
+   "best_shift_m": 0.9,
+   "rmse_at_best_shift_km2": 2.66
+  }
+ }
+}

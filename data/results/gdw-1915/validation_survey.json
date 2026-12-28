@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Malaprabha Malaprabha",
+  "state": "Karnataka",
+  "gross": {
+   "year_built": 1981,
+   "year_survey": 1991,
+   "initial_mcm": 1239.66,
+   "loss_mcm": 78.58,
+   "loss_pct": 6.34
+  },
+  "live": {
+   "year_built": 1981,
+   "year_survey": 1991,
+   "initial_mcm": 1106.66,
+   "loss_mcm": 34.58,
+   "loss_pct": 3.12
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    624.69,
+    633.83
+   ],
+   "area_diff_pct": -33.6,
+   "area_rmse_km2": 31.23,
+   "best_shift_m": 4.8,
+   "rmse_at_best_shift_km2": 19.63
+  }
+ }
+}

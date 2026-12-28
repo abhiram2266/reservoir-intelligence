@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4540009913,
+   "points": 71
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "MANI DAM",
+   "points": 359,
+   "first": "2019-10-03",
+   "last": "2026-12-10",
+   "frl_m": 594.36
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 359
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": 1.848,
+   "agreement_m": 3.215,
+   "common_days": 26,
+   "points": 71
+  }
+ ],
+ "updated": "2026-12-23T09:20:44"
+}

@@ -1,0 +1,11 @@
+{
+ "p50": 0.27552882498329395,
+ "p90": 0.6347771048205862,
+ "weights": {
+  "water_frequency_loss": 0.5,
+  "inlet_proximity": 0.3,
+  "shallowness": 0.2
+ },
+ "inlet_scale_m": 3000.0,
+ "cell_size_m": 250
+}
