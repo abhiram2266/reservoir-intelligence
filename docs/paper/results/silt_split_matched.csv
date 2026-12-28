@@ -1,0 +1,400 @@
+kind,state,name_river,catchment_km2,year_built,year_survey,initial_mcm,loss_mcm,loss_pct,lake,part,nrld_id,reg_name,reg_year,reg_mcm,lat,lon,basin,height_m,dam_type,coord_ok,rain_mm
+gross,Andhra Pradesh,Cumbum Tank Gundukarmma,993.0,1956,1978,105.76,21.61,20.43,andhra pradesh|cumbum tank gundukarmma,EXPLORE,,,,,,,,,,,
+gross,Andhra Pradesh,Mylavaram Pennar,49720.0,1969,2021,198.58,21.68,10.92,andhra pradesh|mylavaram pennar,EXPLORE,AP01HH0025,Mid Pennar Stage-I,1968.0,147.238,14.870833333333334,77.40944444444445,Pennar,43.0,composite,True,520.0
+gross,Andhra Pradesh,Raiwada Dam Sarada,448.0,1982,2023,101.94,13.43,13.17,andhra pradesh|raiwada dam sarada,EXPLORE,AP01MH0053,Raiwada Reservoir,1982.0,101.9,18.008333333333333,82.98333333333333,EFR between Mahanadi and Pennar,28.0,masonry,True,1376.0
+gross,Andhra Pradesh,Srisailam Reservoir Krishna,60350.0,1976,2021,8723.09,2891.38,33.15,andhra pradesh|srisailam reservoir krishna,CONFIRM,,,,,,,,,,,
+gross,Andhra Pradesh,Thandava Dam Thandava,448.0,1975,2023,140.5,16.11,11.47,andhra pradesh|thandava dam thandava,EXPLORE,AP01HH0043,Thandava,1977.0,140.1,17.62138888888889,82.46166666666667,EFR between Mahanadi and Pennar,33.0,masonry,True,1234.0
+gross,Andhra Pradesh,Yeleswaram Reservoir Yeleru,2232.0,1991,2021,682.77,25.38,3.72,andhra pradesh|yeleswaram reservoir yeleru,EXPLORE,AP01HH0149,Yeleru Reservoir,1991.0,682.719,17.311666666666667,82.06777777777778,EFR between Mahanadi and Pennar,43.0,concrete,True,1159.0
+gross,Bihar,Anjan Anjan,82.0,1989,2022,26.68,1.26,4.72,bihar|anjan anjan,EXPLORE,BR02HH0020,Anjan,1989.0,26.683,25.03111111111111,86.29636944444444,Ganga,29.15,earthen,True,1056.0
+gross,Bihar,Badua Badua,480.7,1965,2006,129.25,15.81,12.23,bihar|badua badua,EXPLORE,BR02HH0005,Badua,1965.0,128.28,24.885277777777777,86.63916666666667,Ganga,56.64,earthen,True,1061.0
+gross,Bihar,Bilashi Bilashi,56.46,2001,2022,32.57,1.5,4.61,bihar|bilashi bilashi,CONFIRM,BR02MH0023,Bilashi,2001.0,20.06,24.963055555555556,86.82890277777777,Ganga,31.4,earthen,True,1073.0
+gross,Bihar,Kharagpur Lake Mani,178.94,1876,2021,16.51,1.16,7.03,bihar|kharagpur lake mani,EXPLORE,BR02MH0001,Kharagpur Lake,1876.0,16.51,25.139166666666664,86.525,Ganga,26.53,earthen,True,1050.0
+gross,Bihar,Orhni Orhni,146.5,2000,2022,51.56,17.44,33.82,bihar|orhni orhni,EXPLORE,BR02HH0022,Orhni,2000.0,51.56,24.871808333333334,86.82795277777777,Ganga,32.0,earthen,True,1073.0
+gross,Chhattisgarh,Baherakhar Kukurbahra,36.24,1981,2021,14.76,3.29,22.29,chhattisgarh|baherakhar kukurbahra,EXPLORE,CG59HH0315,Baherakhar Tank,1981.0,14.76,21.886944444444445,80.86861111111111,Narmada,21.8,earthen,True,1280.0
+gross,Chhattisgarh,Balar Balar Nallah,81.52,1982,2021,39.67,1.52,3.83,chhattisgarh|balar balar nallah,EXPLORE,,,,,,,,,,,
+gross,Chhattisgarh,Banki Banki,37.12,1994,2021,18.42,1.71,9.3,chhattisgarh|banki banki,EXPLORE,CG03HH0104,Banki Tank,1994.0,18.42,23.120555555555555,83.26388888888889,Ganga,32.4,earthen,True,1466.0
+gross,Chhattisgarh,Chhirpani Phonk,163.3,1992,2021,51.92,11.04,21.27,chhattisgarh|chhirpani phonk,EXPLORE,CG03HH0194,Chhirpani Tank,1993.0,51.92,22.20138888888889,81.19916666666667,Mahanadi,31.64,earthen,True,1170.0
+gross,Chhattisgarh,Dudhawa Mahanadi,625.27,1963,2021,288.6,34.48,11.95,chhattisgarh|dudhawa mahanadi,EXPLORE,CG03HH0017,Dudhawa Dam,1963.0,288.65,20.300833333333333,81.75444444444445,Mahanadi,24.53,earthen,True,1260.0
+gross,Chhattisgarh,Gej Gej,57.02,2002,2021,25.5,0.46,1.79,chhattisgarh|gej gej,EXPLORE,,,,,,,,,,,
+gross,Chhattisgarh,Ghongha Ghongha,111.37,1981,2021,33.97,3.27,9.63,chhattisgarh|ghongha ghongha,EXPLORE,,,,,,,,,,,
+gross,Chhattisgarh,Ghunghutta (Shyam) Ghunghutta,492.0,2000,2021,82.0,23.14,28.22,chhattisgarh|ghunghutta (shyam) ghunghutta,EXPLORE,,,,,,,,,,,
+gross,Chhattisgarh,Gondali Juar,194.25,1956,2021,101.55,5.34,5.26,chhattisgarh|gondali juar,CONFIRM,,,,,,,,,,,
+gross,Chhattisgarh,Jhumka Jhumka Nalla,69.15,1993,2021,25.31,1.66,6.55,chhattisgarh|jhumka jhumka nalla,EXPLORE,CG03MH0081,Jhumka Tank,1994.0,25.31,23.262722222222223,82.53125,Mahanadi,29.8,earthen,True,1310.0
+gross,Chhattisgarh,Khamhar Pakut Khamhar Pakut,50.58,1991,2021,21.87,3.71,16.95,chhattisgarh|khamhar pakut khamhar pakut,EXPLORE,,,,,,,,,,,
+gross,Chhattisgarh,Kharkhara Kharkhara,371.66,1967,2021,169.9,1.49,0.88,chhattisgarh|kharkhara kharkhara,CONFIRM,CG03HH0026,Kharkhara Tank,1967.0,169.9,20.83361111111111,80.98777777777778,Mahanadi,27.74,earthen,True,1411.0
+gross,Chhattisgarh,Kharung Kharung,614.0,1930,2021,195.13,18.5,9.48,chhattisgarh|kharung kharung,EXPLORE,,,,,,,,,,,
+gross,Chhattisgarh,Kinkari Kinkari Nalla,42.91,1982,2021,16.79,2.19,13.07,chhattisgarh|kinkari kinkari nalla,EXPLORE,CG03MH0093,Kinkari Nala Tank,1982.0,16.794,21.45611111111111,83.2961111111111,Mahanadi,17.66,earthen,True,1334.0
+gross,Chhattisgarh,Kodar Mahanadi,317.17,1984,2021,160.35,21.32,13.3,chhattisgarh|kodar mahanadi,CONFIRM,CG03MH0082,Kodar Tank,1981.0,160.35,21.1975,82.18,Mahanadi,23.32,earthen,True,1353.0
+gross,Chhattisgarh,Maniyari Maniyari,854.2,1930,2021,151.26,40.96,27.08,chhattisgarh|maniyari maniyari,EXPLORE,CG03HH0010,Maniyari Dam,1930.0,151.26,22.39,81.59527777777777,Mahanadi,28.96,earthen,True,1217.0
+gross,Chhattisgarh,Matiyamoti Moti Nalla,82.875,1988,2021,29.46,5.22,17.73,chhattisgarh|matiyamoti moti nalla,EXPLORE,CG03HH0136,Pipriya Nalla Tank,1986.0,45.7,21.54277777777778,80.92916666666667,Mahanadi,34.65,earthen,True,1230.0
+gross,Chhattisgarh,Minimata Bango Hasdeo,6730.0,1990,2021,3416.0,196.18,5.74,chhattisgarh|minimata bango hasdeo,CONFIRM,CG03HH0173,Minimata (Hsdeo) Bango,1992.0,3264.33,22.604722222222225,82.59805555555555,Mahanadi,87.66,composite,True,1392.0
+gross,Chhattisgarh,Moorumsilli Siliyari,484.33,1923,2021,158.51,9.89,6.24,chhattisgarh|moorumsilli siliyari,CONFIRM,CG03HH0008,Moorumsilli Dam,1923.0,165.34,20.540833333333335,81.68166666666667,Mahanadi,25.35,earthen,True,1256.0
+gross,Chhattisgarh,Saroda Utani,94.25,1963,2021,31.15,3.27,10.49,chhattisgarh|saroda utani,CONFIRM,CG03HH0018,Saroda Tank,1962.0,31.157,21.977777777777778,81.1413888888889,Mahanadi,30.48,earthen,True,1171.0
+gross,Chhattisgarh,Sikaser Pairy,497.0,1977,2021,216.5,23.32,10.77,chhattisgarh|sikaser pairy,EXPLORE,,,,,,,,,,,
+gross,Chhattisgarh,Sondur Sondur,512.0,1988,2021,198.1,53.08,26.79,chhattisgarh|sondur sondur,EXPLORE,CG03HH0171,Sondur Dam,1989.0,198.1,20.233333333333334,82.1,Mahanadi,38.2,earthen,True,1293.0
+gross,Chhattisgarh,Tandula Tandula and Sukha,827.09,1923,2021,312.25,23.32,7.47,chhattisgarh|tandula tandula and sukha,CONFIRM,CG03MH0007,Tandula Tank,1921.0,312.25,20.7025,81.21944444444445,Mahanadi,25.15,earthen,True,1294.0
+gross,Goa,Anjunem Costi nadi,17.18,1989,2021,44.83,9.34,20.83,goa|anjunem costi nadi,CONFIRM,GA18HH0002,Anjunem,1989.0,44.83,15.616666666666667,74.08888888888889,WFR from Tapi to Tadri,42.8,masonry,True,3290.0
+gross,Goa,Salaulim Selaulim River/ Zurai,209.04,1990,2021,234.0,25.18,10.76,goa|salaulim selaulim river/ zurai,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Aji-II Tributory of Aji,450.66,1986,2022,22.09,3.44,15.58,gujarat|aji-ii tributory of aji,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Aji-III Tributory of Aji,1378.53,1989,2022,61.95,8.18,13.2,gujarat|aji-iii tributory of aji,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Ajwa Surya Rivulet,177.3,1891,1987,62.7,7.71,12.3,gujarat|ajwa surya rivulet,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Berachiya Tributory of Naira,160.06,1987,2022,6.87,1.01,14.66,gujarat|berachiya tributory of naira,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Bhadar - 1 Bhadar,2406.0,1964,2021,237.86,24.69,10.38,gujarat|bhadar - 1 bhadar,CONFIRM,GJ04MH0152,Bhadar,1964.0,188.13,21.833333333333332,70.76666666666667,WFR of Kutch and Saurashtra including Luni,29.26,composite,True,580.0
+gross,Gujarat,Bhadar - 2 Bhadar,612.78,2000,2021,49.0,7.21,14.72,gujarat|bhadar - 2 bhadar,CONFIRM,GJ04LH0578,Bhadar II,2003.0,49.0,21.762777777777778,70.42186111111111,WFR of Kutch and Saurashtra including Luni,20.74,composite,True,688.0
+gross,Gujarat,Bhadar(P) Bhadar,407.0,1983,2009,46.72,15.77,33.76,gujarat|bhadar(p) bhadar,EXPLORE,GJ04HH0440,Bhadar (P),1985.0,30.95,23.324916666666667,73.69169444444445,Mahi,45.78,composite,True,861.0
+gross,Gujarat,Bhalot Tributory of Local,7.51,1976,2022,0.43,0.25,57.44,gujarat|bhalot tributory of local,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Bhimdad Madhu,109.82,1953,1986,11.19,4.5,40.21,gujarat|bhimdad madhu,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Bhukhi Tributory of Bhukhi,156.9,1983,2022,15.58,3.09,19.84,gujarat|bhukhi tributory of bhukhi,CONFIRM,GJ04HH0398,Bhukhi,1983.0,15.58,23.428333333333335,69.35888888888888,WFR of Kutch and Saurashtra including Luni,23.14,earthen,True,365.0
+gross,Gujarat,Bhuvad Tributory of Local,14.76,1965,2022,0.89,0.04,4.72,gujarat|bhuvad tributory of local,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Brahmani-1 Brahmani,699.3,1953,2021,74.95,1.37,1.83,gujarat|brahmani-1 brahmani,CONFIRM,GJ04MH0073,Brahmani,1953.0,58.33,22.883333333333333,71.16666666666667,WFR of Kutch and Saurashtra including Luni,18.9,composite,True,521.0
+gross,Gujarat,Chopadvav Doman,27.84,1985,2020,10.15,4.53,44.63,gujarat|chopadvav doman,CONFIRM,GJ04HH0441,Chopadvav,1985.0,12.1,21.535833333333336,73.75166666666667,Tapi,31.3,earthen,True,1168.0
+gross,Gujarat,Chunadi Tributory of Nag,6.73,1985,2022,0.4,0.22,54.09,gujarat|chunadi tributory of nag,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Dantiwada Banas,2862.0,1965,2020,464.39,75.32,16.22,gujarat|dantiwada banas,CONFIRM,GJ04HH0161,Dantiwada,1965.0,399.0,24.333888888888886,72.36027777777777,WFR of Kutch and Saurashtra including Luni,61.0,composite,True,626.0
+gross,Gujarat,Darsadi Tributory of Local,8.29,1971,2022,0.7,0.25,35.0,gujarat|darsadi tributory of local,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Demi - I Tributory of Demi,170.65,1959,2022,22.17,0.15,0.65,gujarat|demi - i tributory of demi,EXPLORE,GJ04MH0124,Demi I,1958.0,22.17,22.558055555555555,70.75555555555556,WFR of Kutch and Saurashtra including Luni,17.0,composite,True,552.0
+gross,Gujarat,Dev Deo,259.0,1986,2021,84.09,22.65,26.94,gujarat|dev deo,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Dhaneti Tributory of Local,36.03,1953,2022,2.68,0.7,26.04,gujarat|dhaneti tributory of local,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Dharoi Sabarmati,5540.0,1976,2020,907.88,88.37,9.73,gujarat|dharoi sabarmati,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Dhatarwadi Dhatarwadi,429.94,1975,1986,32.73,5.93,18.12,gujarat|dhatarwadi dhatarwadi,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Don Tributory of Khrod,140.29,1987,2022,2.28,0.33,14.37,gujarat|don tributory of khrod,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Dondi Tributory of Dondi,52.0,2001,2022,3.8,0.87,22.87,gujarat|dondi tributory of dondi,CONFIRM,GJ04MH0579,Dondi,2003.0,3.8,22.28827777777778,70.60305555555556,WFR of Kutch and Saurashtra including Luni,15.74,composite,True,632.0
+gross,Gujarat,Doswada Mindhola,62.16,1913,2021,5.0,1.57,31.4,gujarat|doswada mindhola,EXPLORE,GJ04MH0023,Doswada,1912.0,3.8,21.122222222222224,73.51777777777778,WFR from Tapi to Tadri,15.24,earthen,True,1610.0
+gross,Gujarat,Fachariya Tributory of Local,5.18,1961,2022,0.47,0.06,12.98,gujarat|fachariya tributory of local,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Faddangbeti Tributory of Beti,106.0,1992,2022,5.89,0.11,1.95,gujarat|faddangbeti tributory of beti,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Faradi Tributory of Faradi,53.61,1964,2022,6.18,1.66,26.78,gujarat|faradi tributory of faradi,CONFIRM,GJ04MH0142,Faradi,1963.0,6.17,22.955,69.51972222222223,WFR of Kutch and Saurashtra including Luni,13.26,earthen,True,439.0
+gross,Gujarat,Fatehgadh Malan,103.6,1987,2021,7.45,3.41,45.74,gujarat|fatehgadh malan,EXPLORE,GJ04LH0218,Fatehgadh (M),1990.0,7.45,23.689722222222223,70.80166666666666,WFR of Kutch and Saurashtra including Luni,17.13,earthen,True,430.0
+gross,Gujarat,Fulzar-I Und,142.45,1957,1986,14.9,2.67,17.92,gujarat|fulzar-i und,EXPLORE,GJ04MH0126,Fulzar I,1957.0,12.234,22.240485,70.28628388888889,WFR of Kutch and Saurashtra including Luni,25.41,composite,True,649.0
+gross,Gujarat,Gajansar Tributory of Naira,165.7,1967,2022,5.99,2.08,34.62,gujarat|gajansar tributory of naira,EXPLORE,GJ04MH0120,Gajansar,1967.0,5.98,23.58611111111111,69.12388888888889,WFR of Kutch and Saurashtra including Luni,19.13,earthen,True,449.0
+gross,Gujarat,Gajod Tributory of Nagmati,167.25,1955,2022,10.67,3.36,31.52,gujarat|gajod tributory of nagmati,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Ghee Ghee,129.49,1953,1986,13.84,1.23,8.89,gujarat|ghee ghee,CONFIRM,GJ04MH0074,Ghee,1953.0,11.0,22.189166666666665,69.65527777777778,WFR of Kutch and Saurashtra including Luni,19.0,composite,True,455.0
+gross,Gujarat,Ghelo-I Ghelo,103.6,1963,1986,13.35,3.35,25.09,gujarat|ghelo-i ghelo,EXPLORE,GJ04MH0143,Ghelo(S),1963.0,6.11,22.051111111111112,71.39694444444446,WFR of Kutch and Saurashtra including Luni,19.41,earthen,True,578.0
+gross,Gujarat,Goma Goma,155.4,1972,1986,18.26,2.35,12.87,gujarat|goma goma,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Guhai Guhai River,422.17,1990,2021,68.75,1.15,1.68,gujarat|guhai guhai river,CONFIRM,GJ208MH0802,Guhai,1990.0,68.75,23.700277777777778,73.05166666666666,Sabarmati,29.7,earthen,True,746.0
+gross,Gujarat,Hadaf Hadaf,507.64,1986,2021,32.26,4.83,14.97,gujarat|hadaf hadaf,EXPLORE,GJ04MH0456,Hadaf,1986.0,22.08,22.890555555555554,73.87777777777777,Mahi,29.5,concrete,True,901.0
+gross,Gujarat,Harnav Harnav,116.0,1990,2021,21.67,1.01,4.68,gujarat|harnav harnav,EXPLORE,GJ208MH0804,Harnav-2,1988.0,21.67,23.985,73.29916666666666,Sabarmati,32.35,earthen,True,809.0
+gross,Gujarat,Hathmati Hathmati,595.0,1971,2020,161.31,12.56,7.78,gujarat|hathmati hathmati,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Hiran-I Hiran,80.91,1966,1987,21.65,1.43,6.61,gujarat|hiran-i hiran,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Hiran-II Hiran,168.0,1981,1998,38.58,3.43,8.89,gujarat|hiran-ii hiran,CONFIRM,GJ04MH0383,Hiran-II,1982.0,38.6,21.02361111111111,70.47111111111111,WFR of Kutch and Saurashtra including Luni,29.27,earthen,True,849.0
+gross,Gujarat,Ishwariya Tributory of Saran,54.8,1983,2022,5.25,0.54,10.32,gujarat|ishwariya tributory of saran,EXPLORE,GJ04MH0404,Ishwariya,1983.0,5.28,21.984675,71.013797,WFR of Kutch and Saurashtra including Luni,13.2,composite,True,532.0
+gross,Gujarat,Jamara Mis Tributory of Local,7.25,1950,2022,1.1,0.05,4.46,gujarat|jamara mis tributory of local,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Jangadiya Tributory of Khari,147.63,1985,2022,9.05,1.96,21.71,gujarat|jangadiya tributory of khari,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Jinkadi-2 Tributory of Local,2.59,1953,2022,0.39,0.18,46.67,gujarat|jinkadi-2 tributory of local,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Kadana Mahi,25486.0,1977,2000,1543.0,293.74,19.04,gujarat|kadana mahi,CONFIRM,GJ04HH0332,Kadana,1979.0,1249.3,23.305833333333332,73.82555555555555,Mahi,66.0,concrete,True,861.0
+gross,Gujarat,Kaila Tributory of Kaila,178.0,1955,2022,13.98,5.44,38.89,gujarat|kaila tributory of kaila,EXPLORE,GJ04MH0091,Kaila,1955.0,8.95,23.371405555555555,69.60164444444443,WFR of Kutch and Saurashtra including Luni,27.43,earthen,True,305.0
+gross,Gujarat,Kakdiamba Wagti,24.22,1985,2020,7.87,1.92,24.42,gujarat|kakdiamba wagti,EXPLORE,GJ217HH0732,Kakdiamba,1985.0,9.37,21.515555555555554,73.73166666666667,Tapi,31.21,earthen,True,1168.0
+gross,Gujarat,Kalaghogha Tributory of Phot,170.94,1987,2022,4.96,1.73,34.89,gujarat|kalaghogha tributory of phot,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Karjan Karjan,1403.78,1984,2021,630.0,48.6,7.71,gujarat|karjan karjan,CONFIRM,GJ04VH0470,Karjan,1987.0,633.0,21.81511111111111,73.53666666666666,Narmada,100.0,concrete,True,1181.0
+gross,Gujarat,Karmal Tributory of Karmal,167.57,1984,2022,12.7,0.22,1.76,gujarat|karmal tributory of karmal,EXPLORE,GJ04MH0427,Karmal,1984.0,12.7,22.02861111111111,70.99080555555555,WFR of Kutch and Saurashtra including Luni,11.35,composite,True,582.0
+gross,Gujarat,Karnuki Tributory of Karnuki,103.6,2004,2022,8.54,0.07,0.83,gujarat|karnuki tributory of karnuki,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Kaswati Tributory of Kaswati,66.56,1987,2022,8.2,0.94,11.51,gujarat|kaswati tributory of kaswati,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Khedoi Tributory of Local,56.46,2003,2022,2.75,0.1,3.56,gujarat|khedoi tributory of local,CONFIRM,GJ04LH0649,Khedoi,2001.0,2.376,23.051861111111112,69.908,WFR of Kutch and Saurashtra including Luni,12.1,earthen,True,417.0
+gross,Gujarat,Khengar Sagar Tributory of Bhukhi,151.51,1944,2022,9.6,2.57,26.72,gujarat|khengar sagar tributory of bhukhi,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Khodiyar Shetrunji,383.0,1962,2021,40.36,9.55,23.65,gujarat|khodiyar shetrunji,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Lakhigam Dhakani Khadi,13.34,1982,2021,4.9,0.64,12.97,gujarat|lakhigam dhakani khadi,EXPLORE,GJ04MH0409,Lakhigam,1982.0,4.26,21.32752,73.35222222222221,Tapi,17.9,earthen,True,1456.0
+gross,Gujarat,Ler Tributory of Pat,14.5,1939,2022,2.21,1.27,57.24,gujarat|ler tributory of pat,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Limbdi-Bhogavo Limbdi-Bhogavo,331.5,1960,1986,30.15,7.66,25.41,gujarat|limbdi-bhogavo limbdi-bhogavo,EXPLORE,GJ04HH0138,Limdi Bhogavo I,1963.0,22.43,22.47,71.45583333333333,Sabarmati,20.11,composite,True,512.0
+gross,Gujarat,Machhannala Machhan,244.91,1982,2021,37.91,4.8,12.66,gujarat|machhannala machhan,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Machhu-1 Machhu,730.0,1959,2021,83.13,1.35,1.63,gujarat|machhu-1 machhu,CONFIRM,GJ04HH0121,Machhu I,1958.0,68.95,22.467499999999998,70.97111111111111,WFR of Kutch and Saurashtra including Luni,27.43,composite,True,565.0
+gross,Gujarat,Machhu-2 Machhu,1193.47,1972,2021,100.75,8.74,8.67,gujarat|machhu-2 machhu,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Machhu-3 Tributory of Machhu,2088.05,2015,2022,7.99,0.03,0.35,gujarat|machhu-3 tributory of machhu,EXPLORE,GJ04LH0653,Machhu III,2015.0,7.99,22.870833333333334,70.81305555555555,WFR of Kutch and Saurashtra including Luni,14.01,composite,True,497.0
+gross,Gujarat,Madhuvanti Madhuvanti,45.32,1973,1986,12.14,0.49,4.04,gujarat|madhuvanti madhuvanti,EXPLORE,GJ04HH0292,Madhuvanti,1973.0,11.655,21.259611111111113,70.49161111111111,WFR of Kutch and Saurashtra including Luni,34.48,composite,True,859.0
+gross,Gujarat,Malgadh Tributory of Ghelo,32.24,1985,2022,2.65,0.25,9.45,gujarat|malgadh tributory of ghelo,EXPLORE,GJ04MH0450,Malgadh,1985.0,2.64,22.015555555555554,71.41972222222223,WFR of Kutch and Saurashtra including Luni,15.0,earthen,True,578.0
+gross,Gujarat,Mamuara Tributory of Local,7.68,1943,2022,0.74,0.37,50.34,gujarat|mamuara tributory of local,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Mathal Tributory of Dhadodh,114.0,1985,2022,12.29,1.43,11.64,gujarat|mathal tributory of dhadodh,EXPLORE,GJ04MH0387,Mathal,1987.0,12.29,23.434722222222224,69.17222222222223,WFR of Kutch and Saurashtra including Luni,21.35,earthen,True,436.0
+gross,Gujarat,Mazam Mazam,407.8,1984,2021,43.86,4.12,9.39,gujarat|mazam mazam,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Meshwo Meshwo,259.0,1968,2021,82.12,9.75,11.88,gujarat|meshwo meshwo,CONFIRM,GJ04LH0056,Meshwo Weir,1971.0,53.13,23.68277777777778,73.39055555555557,Sabarmati,14.32,other,True,785.0
+gross,Gujarat,Mitti Mitti,260.295,1983,2021,20.24,4.23,20.92,gujarat|mitti mitti,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Moj Tributory of Moj,440.3,1995,2022,36.69,0.25,0.7,gujarat|moj tributory of moj,CONFIRM,,,,,,,,,,,
+gross,Gujarat,Motisar Tributory of Motisar,34.32,1992,2022,2.58,0.05,2.09,gujarat|motisar tributory of motisar,EXPLORE,GJ04LH0516,Motisar,1991.0,2.57,22.070605,70.66916666666667,WFR of Kutch and Saurashtra including Luni,11.39,composite,True,616.0
+gross,Gujarat,Mukteshwar Saraswati,305.62,1990,2021,41.0,9.82,23.94,gujarat|mukteshwar saraswati,EXPLORE,GJ04HH0583,Mukteshwar,1990.0,31.5,24.040000000000003,72.62777777777777,WFR of Kutch and Saurashtra including Luni,35.94,concrete,True,687.0
+gross,Gujarat,Nirona Tributory of Bharud,388.35,1958,2022,27.17,3.06,11.25,gujarat|nirona tributory of bharud,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Nyari-II Tributory of Nyari,314.0,1986,2022,13.0,1.19,9.12,gujarat|nyari-ii tributory of nyari,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Panam Panam,2314.0,1977,2021,735.8,75.0,10.19,gujarat|panam panam,EXPLORE,GJ04LH0315,Panam,1978.0,578.185,23.054166666666667,73.71666666666667,Mahi,56.36,concrete,True,894.0
+gross,Gujarat,Patadungri Khan,249.0,1954,2021,41.06,8.03,19.55,gujarat|patadungri khan,EXPLORE,GJ04MH0253,Patadungri,1953.0,41.0,22.725666666666665,74.28477777777778,Mahi,25.3,concrete,True,804.0
+gross,Gujarat,Phophal-I Tributory of Phophal,525.77,1974,2022,59.61,10.4,17.45,gujarat|phophal-i tributory of phophal,EXPLORE,GJ04MH0336,Phophal I,1974.0,51.823,21.84786111111111,70.51630555555556,WFR of Kutch and Saurashtra including Luni,27.43,composite,True,621.0
+gross,Gujarat,Phot Tributory of Phot,18.13,1961,2022,2.3,0.18,7.9,gujarat|phot tributory of phot,EXPLORE,GJ04LH0130,Phot,1959.0,2.29,23.011111111111113,69.61305555555555,WFR of Kutch and Saurashtra including Luni,12.31,earthen,True,465.0
+gross,Gujarat,Puna Sasoi,137.27,1954,1986,13.99,4.15,29.66,gujarat|puna sasoi,EXPLORE,GJ04MH0084,Puna,1954.0,7.834,22.340277777777775,69.915,WFR of Kutch and Saurashtra including Luni,18.8,composite,True,482.0
+gross,Gujarat,Punadi Tributory of Local,5.7,1959,2022,0.6,0.09,14.33,gujarat|punadi tributory of local,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Rajki Malan,88.06,1964,1986,12.02,2.79,23.21,gujarat|rajki malan,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Rami Narmada,25.0,1983,1999,7.08,2.53,35.73,gujarat|rami narmada,EXPLORE,GJ04MH0353,Rami,1981.0,7.08,22.078611111111112,74.00416666666666,Narmada,26.52,earthen,True,1009.0
+gross,Gujarat,Ranghola Rangholi,370.37,1952,1986,44.52,7.84,17.61,gujarat|ranghola rangholi,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Rudramata Khari,383.17,1970,2021,64.74,4.82,7.44,gujarat|rudramata khari,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Sanandro Tributory of Kail,147.57,1955,2022,10.34,0.48,4.63,gujarat|sanandro tributory of kail,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Sani Sani,506.0,1984,2010,55.08,16.06,29.16,gujarat|sani sani,EXPLORE,GJ04MH0523,Sani,1987.0,39.0,21.976666666666667,69.49194444444444,WFR of Kutch and Saurashtra including Luni,18.65,composite,True,469.0
+gross,Gujarat,Sardar Sarovar Narmada,26358.0,1995,2024,9460.0,1210.99,12.8,gujarat|sardar sarovar narmada,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Sasoi Sasoi,562.03,1954,2009,51.0,13.03,25.55,gujarat|sasoi sasoi,EXPLORE,GJ04MH0086,Sasoi,1954.0,37.97,22.345555555555553,69.96694444444445,WFR of Kutch and Saurashtra including Luni,20.0,earthen,True,482.0
+gross,Gujarat,Satapar Rata Tributory of Local,56.98,1950,2022,3.07,0.25,8.08,gujarat|satapar rata tributory of local,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Serai Mis Tributory of Serai,56.32,1981,2022,3.82,0.25,6.44,gujarat|serai mis tributory of serai,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Shetrunji Shetrunji,4317.0,1959,2008,415.41,81.22,19.55,gujarat|shetrunji shetrunji,CONFIRM,GJ208MH0772,Shetrunji,1959.0,346.48,21.474444444444444,71.88,WFR of Kutch and Saurashtra including Luni,22.56,earthen,True,643.0
+gross,Gujarat,Sipu Banas,122.0,1992,2007,177.8,16.37,9.21,gujarat|sipu banas,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Sukhi Sukhi,411.81,1987,2021,178.47,3.23,1.81,gujarat|sukhi sukhi,CONFIRM,GJ04HH0463,Sukhi,1987.0,173.0,22.439722222222223,73.8825,Narmada,38.0,composite,True,1054.0
+gross,Gujarat,Surkhan Tributory of Surkhan,58.27,1966,2022,4.02,0.57,14.18,gujarat|surkhan tributory of surkhan,EXPLORE,GJ04MH0171,Surkhan,1966.0,4.02,23.035,69.84138888888889,WFR of Kutch and Saurashtra including Luni,20.0,earthen,True,417.0
+gross,Gujarat,Survo Tributory of Survo,238.11,2000,2022,13.9,0.58,4.17,gujarat|survo tributory of survo,CONFIRM,GJ610MH0845,Survo,1997.0,13.9,21.71361111111111,70.72825,WFR of Kutch and Saurashtra including Luni,15.96,composite,True,580.0
+gross,Gujarat,Suvi Tributory of Suvi,160.52,1969,2022,14.28,5.43,38.04,gujarat|suvi tributory of suvi,EXPLORE,GJ04MH0198,Suvi,1969.0,10.46,23.608055555555556,70.49194444444444,WFR of Kutch and Saurashtra including Luni,20.42,earthen,True,365.0
+gross,Gujarat,Tappar Sakara,283.6,1967,2021,48.81,1.92,3.93,gujarat|tappar sakara,EXPLORE,GJ04HH0539,Tappar,1965.0,49.03,23.251922222222223,70.15472222222223,WFR of Kutch and Saurashtra including Luni,15.85,earthen,True,359.0
+gross,Gujarat,Ukai Tapi,62225.0,1972,2003,8510.0,1095.71,12.88,gujarat|ukai tapi,EXPLORE,GJ04HH0222,Ukai Dam,1972.0,7414.29,21.24824166666667,73.58940833333332,Tapi,80.77,composite,True,1387.0
+gross,Gujarat,Vadzar Tributory of Local,6.34,1984,2022,0.83,0.74,88.92,gujarat|vadzar tributory of local,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Varshamedi Tributory of Local,12.95,1942,2022,1.78,0.1,5.84,gujarat|varshamedi tributory of local,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Vartu Vartu,170.94,1964,1986,13.3,1.6,12.03,gujarat|vartu vartu,EXPLORE,GJ04MH0180,Vartu-I,1961.0,11.8,22.023055555555555,69.80944444444444,WFR of Kutch and Saurashtra including Luni,28.34,composite,True,594.0
+gross,Gujarat,Venu - II Tributory of Venu,781.68,1988,2022,22.58,6.06,26.84,gujarat|venu - ii tributory of venu,EXPLORE,GJ04HH0492,Venu II,1989.0,26.36,21.783333333333335,70.18333333333334,WFR of Kutch and Saurashtra including Luni,15.0,earthen,True,719.0
+gross,Gujarat,Ver_2-Amli Ver,90.0,1984,2020,38.3,6.42,16.77,gujarat|ver_2-amli ver,EXPLORE,,,,,,,,,,,
+gross,Gujarat,Veri Tributory of Veri,178.42,1901,2022,10.88,3.14,28.86,gujarat|veri tributory of veri,EXPLORE,GJ04MH0006,Veri,1900.0,4.59,22.000688383333333,70.80416666666666,WFR of Kutch and Saurashtra including Luni,15.06,earthen,True,616.0
+gross,Gujarat,Wadhovan Bhogavo Wadhovan Bhogavo,435.1,1960,1986,18.15,2.67,14.71,gujarat|wadhovan bhogavo wadhovan bhogavo,CONFIRM,GJ04HH0138,Limdi Bhogavo I,1963.0,22.43,22.47,71.45583333333333,Sabarmati,20.11,composite,True,512.0
+gross,Gujarat,Wadhovan Bhogavo-II Wadhovan Bhogavo,569.77,1959,1986,23.36,2.97,12.71,gujarat|wadhovan bhogavo-ii wadhovan bhogavo,EXPLORE,GJ04HH0114,Dholidhaja( W- Bhogavo II ),1956.0,20.39,22.724166666666665,71.60416666666666,Sabarmati,39.0,composite,True,497.0
+gross,Gujarat,Watrak Watrak,1114.0,1984,2021,176.2,7.71,4.38,gujarat|watrak watrak,EXPLORE,GJ208MH0805,Watrak,1984.0,158.2,23.31833333333333,73.40583333333333,Sabarmati,29.73,earthen,True,827.0
+gross,Gujarat,Zuran Tributory of Zuran,14.77,1946,2022,0.93,0.49,52.37,gujarat|zuran tributory of zuran,EXPLORE,,,,,,,,,,,
+gross,Himachal Pradesh,Baira Baira,669.0,1980,2017,3.75,3.05,81.33,himachal pradesh|baira baira,EXPLORE,HP30HH0004,Baira Siul (NHPC),1981.0,3.75,32.80694444444444,76.1413888888889,Indus (Up to border),53.0,other,True,1628.0
+gross,Himachal Pradesh,Bhakra Sutlej,56880.0,1963,2022,9867.84,2509.27,25.43,himachal pradesh|bhakra sutlej,CONFIRM,HP27VH0001,Bhakra (BBMB),1963.0,9868.0,31.41111111111111,76.43333333333334,Indus (Up to border),225.55,concrete,True,1133.0
+gross,Himachal Pradesh,Chamera-I Ravi,4725.0,1994,2018,391.3,196.2,50.14,himachal pradesh|chamera-i ravi,EXPLORE,HP30VH0005,Chamera I (NHPC),1994.0,391.3,32.6,75.94166666666668,Indus (Up to border),140.0,concrete,True,1837.0
+gross,Himachal Pradesh,Chamera-II Ravi,2593.0,2003,2018,2.25,0.57,25.33,himachal pradesh|chamera-ii ravi,EXPLORE,HP30HH0008,Chamera -II (NHPC),2004.0,2.2,32.483333333333334,76.18333333333334,Indus (Up to border),43.0,concrete,True,1755.0
+gross,Himachal Pradesh,Chamera-III Ravi,2203.0,2012,2018,5.48,2.51,45.8,himachal pradesh|chamera-iii ravi,EXPLORE,HP30HH0012,Chamera III (NHPC),2012.0,5.5,32.47277777777778,76.43833333333333,Indus (Up to border),64.0,concrete,True,1735.0
+gross,Himachal Pradesh,Parbati-III Sainj,650.0,2014,2018,1.67,0.46,27.54,himachal pradesh|parbati-iii sainj,EXPLORE,HP30HH0017,Parbati III (NHPC),2014.0,1.7,31.778055555555554,77.32666666666667,Indus (Up to border),43.0,other,True,1336.0
+gross,Himachal Pradesh,Pong Indus,12562.0,1974,2018,8579.0,1068.88,12.46,himachal pradesh|pong indus,EXPLORE,HP19VH0002,Pong(Beas Dam),1974.0,8570.0,31.97111111111111,75.94666666666667,Indus (Up to border),132.59,earthen,True,1336.0
+gross,Himachal Pradesh,Kol Sutlej,7361.0,2015,2021,576.0,111.0,19.27,himachal pradesh|kol sutlej,EXPLORE,,,,,,,,,,,
+gross,Jharkhand,Getalsud Subarnrekha,717.0,1971,2022,291.73,31.86,10.92,jharkhand|getalsud subarnrekha,EXPLORE,JH05HH0016,Getalsud,1971.0,289.0,23.433333333333334,85.55,Subernarekha,40.24,earthen,True,1354.0
+gross,Jharkhand,Konar Damodar,842.0,1955,2020,281.35,94.15,33.46,jharkhand|konar damodar,EXPLORE,JH05HH0005,Konar,1955.0,221.47,23.929166666666667,85.76138888888889,Ganga,57.6,concrete,True,1220.0
+gross,Jharkhand,Maithon Barakar,6293.0,1955,2019,813.8,294.35,36.17,jharkhand|maithon barakar,EXPLORE,JH05HH0008,Maithon,1957.0,845.03,23.78527777777778,86.81194444444444,Ganga,56.08,earthen,True,1194.0
+gross,Jharkhand,Panchet Hill Dam Damodar,10878.0,1956,2020,488.5,210.28,43.05,jharkhand|panchet hill dam damodar,EXPLORE,JH05HH0009,Panchet Hill,1959.0,870.02,23.680833333333336,86.74722222222222,Ganga,45.0,earthen,True,1194.0
+gross,Jharkhand,Tenughat Damodar,4480.67,1978,2022,1013.92,44.24,4.36,jharkhand|tenughat damodar,EXPLORE,JH05HH0022,Tenughat,1978.0,1020.0,23.725277777777777,85.83611111111111,Ganga,50.61,concrete,True,1202.0
+gross,Jharkhand,Tilaiya Barakar,984.0,1953,2019,335.52,184.57,55.01,jharkhand|tilaiya barakar,EXPLORE,JH05MH0001,Tilaiya,1953.0,376.95,24.324444444444445,85.5213888888889,Ganga,30.18,earthen,True,1086.0
+gross,Karnataka,Almatti Krishna,35925.0,2001,2007,3486.0,150.34,4.31,karnataka|almatti krishna,EXPLORE,KA06HH0200,Almatti Dam,2000.0,3485.0,16.33111111111111,75.88694444444445,Krishna,49.29,composite,True,661.0
+gross,Karnataka,Basavasagara Reservoir Krishna,47850.0,1982,2022,1071.55,298.73,27.88,karnataka|basavasagara reservoir krishna,EXPLORE,,,,,,,,,,,
+gross,Karnataka,Gerusuppa Sharavathi,151.5,2001,2021,130.74,4.77,3.65,karnataka|gerusuppa sharavathi,CONFIRM,,,,,,,,,,,
+gross,Karnataka,Ghataprabha (Hidkal) Ghatraprabha,1411.55,1974,2000,1434.14,115.52,8.06,karnataka|ghataprabha (hidkal) ghatraprabha,CONFIRM,KA06HH0107,Hidkal Dam,1977.0,1444.32,16.143055555555556,74.64277777777778,Krishna,76.2,composite,True,1419.0
+gross,Karnataka,Harangi Cauvery,419.58,1982,2009,240.69,23.57,9.79,karnataka|harangi cauvery,EXPLORE,KA06HH0139,Harangi Dam,1982.0,240.0,12.493888888888888,75.905,Cauvery,53.0,composite,True,1829.0
+gross,Karnataka,Hemavathy Cauvery,2810.0,1979,2009,1050.63,76.13,7.25,karnataka|hemavathy cauvery,CONFIRM,KA06HH0117,Hemavathy Dam,1979.0,1050.63,12.75,76.05,Cauvery,58.52,earthen,True,881.0
+gross,Karnataka,Hippargi Krishna,22699.0,1998,2007,99.74,3.57,3.58,karnataka|hippargi krishna,EXPLORE,,,,,,,,,,,
+gross,Karnataka,Kabini Kabini,2141.9,1974,2010,552.63,23.06,4.17,karnataka|kabini kabini,EXPLORE,KA06HH0098,Kabini Dam,1974.0,552.7,11.973888888888888,76.35166666666666,Cauvery,59.43,composite,True,1244.0
+gross,Karnataka,Kadra Kali river,433.0,1997,2022,388.92,16.16,4.16,karnataka|kadra kali river,EXPLORE,KA06HH0198,Kadra Dam,1997.0,388.92,14.897777777777778,74.35472222222222,WFR from Tapi to Tadri,48.0,composite,True,3550.0
+gross,Karnataka,Krishnaraja Sagar Cauvery,10620.0,1932,2009,1400.31,93.91,6.71,karnataka|krishnaraja sagar cauvery,CONFIRM,,,,,,,,,,,
+gross,Karnataka,Linganamakki Sharavathi,1991.71,1963,2021,4435.35,475.54,10.72,karnataka|linganamakki sharavathi,EXPLORE,,,,,,,,,,,
+gross,Karnataka,Malaprabha Malaprabha,2176.0,1981,1991,1239.66,78.58,6.34,karnataka|malaprabha malaprabha,EXPLORE,,,,,,,,,,,
+gross,Karnataka,Mani Varahi,163.16,1989,2021,961.75,71.48,7.43,karnataka|mani varahi,EXPLORE,KA06HH0174,Mani,1988.0,961.75,13.676388888888889,75.04583333333333,WFR from Tadri to Kanyakumari,59.0,composite,True,5124.0
+gross,Karnataka,Savehaklu Savehaklu,48.11,1980,2022,124.97,6.87,5.5,karnataka|savehaklu savehaklu,CONFIRM,,,,,,,,,,,
+gross,Karnataka,Supa Kali river,1057.0,1987,2022,4178.0,123.79,2.96,karnataka|supa kali river,EXPLORE,KA06VH0168,Supa Dam,1987.0,4178.04,15.276111111111112,74.52666666666667,WFR from Tapi to Tadri,101.0,concrete,True,2233.0
+gross,Karnataka,Talakalale Sharavathi,46.62,1964,2021,129.65,4.78,3.69,karnataka|talakalale sharavathi,EXPLORE,KA06HH0057,Talakalale Dam,1964.0,129.62,14.194722222222222,74.78166666666667,WFR from Tadri to Kanyakumari,62.48,masonry,True,4549.0
+gross,Karnataka,Tattihalla Tattihalla,1165.0,1980,2022,264.03,20.53,7.78,karnataka|tattihalla tattihalla,CONFIRM,KA06HH0125,Tattihalla Dam,1979.0,264.03,15.116944444444444,74.785,WFR from Tapi to Tadri,44.0,concrete,True,1921.0
+gross,Karnataka,Tungabhadra Tungabhadra,28180.0,1953,2008,3751.17,895.28,23.87,karnataka|tungabhadra tungabhadra,EXPLORE,KA06HH0036,Tungabhadra Dam,1953.0,2856.74,15.255277777777778,76.33333333333333,Krishna,49.39,earthen,True,671.0
+gross,Kerala,Anayirankal Panniar,65.68,1964,1997,49.84,15.41,30.92,kerala|anayirankal panniar,EXPLORE,,,,,,,,,,,
+gross,Kerala,Chulliar Bharatpuzha,27.8,1966,2009,13.7,0.48,3.47,kerala|chulliar bharatpuzha,CONFIRM,,,,,,,,,,,
+gross,Kerala,Idamalayar Idamalayar,375.0,1986,2023,1176.19,31.29,2.66,kerala|idamalayar idamalayar,CONFIRM,KL29VH0036,Idamalayar( EB),1987.0,1090.0,10.221666666666668,76.70583333333333,WFR from Tadri to Kanyakumari,102.0,concrete,True,2790.0
+gross,Kerala,Idukki Periyar,668.83,1976,2023,1998.57,106.88,5.35,kerala|idukki periyar,CONFIRM,KL29VH0027,Idukki,1974.0,1997.0,9.843611111111112,76.97627777777778,WFR from Tadri to Kanyakumari,168.911,concrete,True,2570.0
+gross,Kerala,Kakki Kakki,214.5,1966,2023,454.14,35.34,7.78,kerala|kakki kakki,CONFIRM,KL29VH0019,Kakki,1966.0,454.0,9.325277777777778,77.14194444444445,WFR from Tadri to Kanyakumari,116.13,concrete,True,2019.0
+gross,Kerala,Kallada Dam Kallada,549.0,1986,2018,577.25,169.86,29.43,kerala|kallada dam kallada,CONFIRM,KL07HH0037,Kallada (Parappar),1986.0,504.92,8.954722222222221,77.06972222222223,WFR from Tadri to Kanyakumari,85.35,earthen,True,1870.0
+gross,Kerala,Kallarkutty Mudhirapuzzha,759.85,1962,1992,6.8,0.75,11.0,kerala|kallarkutty mudhirapuzzha,CONFIRM,KL29HH0011,Kallarkutty,1962.0,6.8,9.98,77.00138888888888,WFR from Tadri to Kanyakumari,42.97,concrete,True,2018.0
+gross,Kerala,Kanjirapuzha Kanjirapuzha,70.0,1980,2017,70.87,21.71,30.64,kerala|kanjirapuzha kanjirapuzha,EXPLORE,,,,,,,,,,,
+gross,Kerala,Karapuzha Dam Karapuzha,62.0,2005,2016,76.5,41.79,54.63,kerala|karapuzha dam karapuzha,EXPLORE,,,,,,,,,,,
+gross,Kerala,Kundala Palar,37.55,1948,1994,7.79,1.26,16.2,kerala|kundala palar,EXPLORE,KL29HH0001,Kundala,1947.0,7.78,10.1435,77.1988,WFR from Tadri to Kanyakumari,36.94,earthen,True,1695.0
+gross,Kerala,Kuttiyadi Kuttiyadi,108.78,1973,2010,120.52,28.65,23.77,kerala|kuttiyadi kuttiyadi,EXPLORE,,,,,,,,,,,
+gross,Kerala,Madupetty Palar,104.9,1967,1995,55.22,6.43,11.65,kerala|madupetty palar,EXPLORE,,,,,,,,,,,
+gross,Kerala,Malampuzha Bharathapuzha,147.64,1955,2006,226.0,30.67,13.57,kerala|malampuzha bharathapuzha,EXPLORE,,,,,,,,,,,
+gross,Kerala,Mangalam Cherrukunapuzha,48.85,1966,2015,25.49,5.61,21.99,kerala|mangalam cherrukunapuzha,CONFIRM,KL07MH0020,Mangalam,1966.0,25.494,10.515277777777778,76.53333333333333,WFR from Tadri to Kanyakumari,16.92,masonry,True,2500.0
+gross,Kerala,Meenkara Meenkara,90.65,1960,2009,11.33,1.48,13.1,kerala|meenkara meenkara,EXPLORE,,,,,,,,,,,
+gross,Kerala,Neyyar Neyyar,139.86,1964,2015,106.25,8.91,8.38,kerala|neyyar neyyar,EXPLORE,,,,,,,,,,,
+gross,Kerala,Parambikulam Parambikulam,230.5,1967,2013,504.66,62.36,12.36,kerala|parambikulam parambikulam,CONFIRM,,,,,,,,,,,
+gross,Kerala,Pazhassy Dam Pazhassi,640.0,1979,2016,97.5,48.53,49.77,kerala|pazhassy dam pazhassi,EXPLORE,KL07MH0031,Kulur Barrage (Pazhassi),1979.0,49.08,11.979444444444445,75.60916666666667,WFR from Tadri to Kanyakumari,20.85,other,True,4240.0
+gross,Kerala,Peechi Manali,107.1,1957,2013,110.43,15.48,14.02,kerala|peechi manali,CONFIRM,,,,,,,,,,,
+gross,Kerala,Ponmudi Panniyar,220.52,1962,1992,51.54,11.08,21.5,kerala|ponmudi panniyar,EXPLORE,,,,,,,,,,,
+gross,Kerala,Poomala Poomala,1.17,1968,2010,0.58,0.01,1.9,kerala|poomala poomala,EXPLORE,,,,,,,,,,,
+gross,Kerala,Porinngalkuthu Chalakudi,512.0,1957,1993,31.99,8.16,25.5,kerala|porinngalkuthu chalakudi,CONFIRM,,,,,,,,,,,
+gross,Kerala,Pothundi Bharatpuzha,31.0,1971,2009,50.91,1.81,3.55,kerala|pothundi bharatpuzha,EXPLORE,,,,,,,,,,,
+gross,Kerala,Siruvani Dam Siruvani,22.47,1984,2012,25.5,2.94,11.53,kerala|siruvani dam siruvani,EXPLORE,KL07HH0035,Siruvani,1984.0,25.6,10.976666666666667,76.64166666666668,Cauvery,57.0,masonry,True,2370.0
+gross,Kerala,Vazhani Wadakkanchery,20.48,1959,2009,18.12,1.0,5.54,kerala|vazhani wadakkanchery,EXPLORE,KL07MH0007,Vazhani,1959.0,18.121,10.635833333333332,76.30749999999999,WFR from Tadri to Kanyakumari,36.58,earthen,True,3063.0
+gross,Kerala,Walayar Dam Bharathapuzha,106.36,1956,2009,18.4,2.37,12.89,kerala|walayar dam bharathapuzha,EXPLORE,KL07HH0004,Walayar,1956.0,18.4,10.838333333333335,76.85333333333332,WFR from Tadri to Kanyakumari,30.48,composite,True,1085.0
+gross,Madhya Pradesh,Bahoriband Bhuta Nalla,108.76,1927,2022,36.98,3.61,9.76,madhya pradesh|bahoriband bhuta nalla,EXPLORE,,,,,,,,,,,
+gross,Madhya Pradesh,Barna Barna,1176.0,1975,2023,539.1,86.24,16.0,madhya pradesh|barna barna,EXPLORE,,,,,,,,,,,
+gross,Madhya Pradesh,Chandrakeshar Chandrakeshar,111.37,1976,2022,30.08,3.81,12.66,madhya pradesh|chandrakeshar chandrakeshar,EXPLORE,MP08MH0270,Chandrakeshar,1976.0,30.07,22.621111111111112,76.52916666666667,Narmada,21.1,earthen,True,993.0
+gross,Madhya Pradesh,Dejla Dewada Kunda,335.4,1988,2022,56.35,5.01,8.88,madhya pradesh|dejla dewada kunda,EXPLORE,,,,,,,,,,,
+gross,Madhya Pradesh,Gandhi Sagar Dam Chambal,23025.0,1960,2024,7746.0,846.2,10.92,madhya pradesh|gandhi sagar dam chambal,EXPLORE,MP08HH0124,Gandhi Sagar,1960.0,7164.96,24.690255555555556,75.56696944444444,Ganga,62.17,masonry,True,856.0
+gross,Madhya Pradesh,Harsi Dam Parwati,828.0,1935,2023,206.3,27.78,13.47,madhya pradesh|harsi dam parwati,EXPLORE,MP08MH0052,Harsi,1935.0,206.3,25.758252777777777,77.25495555555555,Ganga,29.26,earthen,True,783.0
+gross,Madhya Pradesh,Man man,690.0,2007,2022,147.64,24.73,16.75,madhya pradesh|man man,EXPLORE,,,,,,,,,,,
+gross,Madhya Pradesh,Mohini Pick Up Weir Sind,469.95,1989,2023,108.81,9.81,9.02,madhya pradesh|mohini pick up weir sind,EXPLORE,MP08HH0688,Mohini Pick-Up Weir,1989.0,108.81,25.670833333333334,77.88611111111112,Ganga,36.0,other,True,876.0
+gross,Madhya Pradesh,Pagara Asan,540.5,1927,2023,120.4,21.53,17.88,madhya pradesh|pagara asan,EXPLORE,MP08MH0074,Pagara,1927.0,120.485,24.073055555555555,79.08363888888888,Ganga,27.0,earthen,True,1195.0
+gross,Madhya Pradesh,Sarthi Vartu,197.57,1974,1986,10.69,3.38,31.62,madhya pradesh|sarthi vartu,CONFIRM,,,,,,,,,,,
+gross,Madhya Pradesh,Sukta Sukta,468.79,1984,2022,89.38,12.91,14.44,madhya pradesh|sukta sukta,EXPLORE,MP371LH1798,Bhagwant Sagar Sukta Dam,1985.0,89.39,21.586388888888887,76.26666666666667,Narmada,32.0,earthen,True,919.0
+gross,Madhya Pradesh,Tawa Tawa,5396.0,1975,2023,2311.54,546.22,23.63,madhya pradesh|tawa tawa,EXPLORE,MP08HH0326,Tawa Dam,1978.0,2311.0,22.561666666666667,77.97694444444444,Narmada,57.92,earthen,True,1264.0
+gross,Madhya Pradesh,Upper Beda Narmada/Beda,523.0,2010,2022,91.82,22.31,24.3,madhya pradesh|upper beda narmada/beda,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Ashti Ashti Nalla,238.28,1882,2023,41.54,22.42,53.97,maharashtra|ashti ashti nalla,EXPLORE,MH09MH0014,Ashti,1883.0,23.01,18.79743888888889,75.16694444444445,Krishna,17.61,earthen,True,665.0
+gross,Maharashtra,Asolamendha Pathari,246.0,1918,1994,92.96,29.97,32.24,maharashtra|asolamendha pathari,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Bendsura Bendsura,188.42,1955,1995,13.12,5.24,39.95,maharashtra|bendsura bendsura,EXPLORE,MH292LH3705,Bendsura MI Project,1955.0,7.9,18.91472222222222,75.73722222222223,Godavari,21.95,composite,True,738.0
+gross,Maharashtra,Bhatghar Yelwandi,331.5,1927,2007,672.65,108.59,16.14,maharashtra|bhatghar yelwandi,EXPLORE,MH09HH0048,Bhatghar,1928.0,672.65,18.175,73.86666666666666,Krishna,57.92,masonry,True,843.0
+gross,Maharashtra,Bhima (Ujjani) Bhima,9201.4,1977,2023,3320.0,545.05,16.42,maharashtra|bhima (ujjani) bhima,CONFIRM,MH09HH0843,Ujjani,1980.0,3320.008,18.073333333333334,75.12083333333332,Krishna,56.4,composite,True,561.0
+gross,Maharashtra,Chankapur Girna,269.0,1913,2009,79.94,17.52,21.92,maharashtra|chankapur girna,EXPLORE,MH09HH0028,Chankapur,1911.0,79.96,20.49888888888889,73.89361111111111,Tapi,39.01,earthen,True,950.0
+gross,Maharashtra,Chaskaman Dam Bhima,305.56,1991,2023,241.69,18.73,7.75,maharashtra|chaskaman dam bhima,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Dimbhe Ghod,298.0,1988,2023,420.67,8.17,1.94,maharashtra|dimbhe ghod,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Ekrukh Adhella Nalla,411.81,1871,2023,94.3,31.78,33.7,maharashtra|ekrukh adhella nalla,EXPLORE,MH09MH0007,Ekrukh,1871.0,61.16,17.738333333333333,75.90916666666668,Krishna,21.45,earthen,True,708.0
+gross,Maharashtra,Gangapur Godavari,357.4,1965,1997,212.51,48.89,23.01,maharashtra|gangapur godavari,CONFIRM,MH09HH0113,Gangapur,1965.0,160.103,20.03666666666667,73.67888888888889,Godavari,37.64,earthen,True,1187.0
+gross,Maharashtra,Ghod Ghod,2541.3,1965,2023,216.31,42.57,19.68,maharashtra|ghod ghod,EXPLORE,MH09MH0117,Ghod,1965.0,169.3,18.68,74.49694444444445,Krishna,24.38,earthen,True,481.0
+gross,Maharashtra,Girna Girna,4727.3,1969,2010,608.45,42.88,7.05,maharashtra|girna girna,EXPLORE,MH09HH0196,Girna,1969.0,608.45,20.466666666666665,74.71666666666667,Tapi,54.56,earthen,True,624.0
+gross,Maharashtra,Gosi Khurd Dam Wainganga,5902.0,2010,2023,1146.08,80.22,7.0,maharashtra|gosi khurd dam wainganga,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Jayakwadi Godavari,21774.0,1976,1999,2909.04,249.8,8.59,maharashtra|jayakwadi godavari,CONFIRM,MH09HH0597,Jayakwadi,1976.0,2909.041,19.48575,75.36888888888888,Godavari,41.3,earthen,True,714.0
+gross,Maharashtra,Karanjvan Kadwa,248.0,1974,2008,175.57,16.96,9.66,maharashtra|karanjvan kadwa,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Kasari Kasari,32.28,1989,2023,78.56,2.63,3.35,maharashtra|kasari kasari,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Khairy Kar nadi,207.8,1990,2023,15.11,2.7,17.87,maharashtra|khairy kar nadi,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Khaspur Sina,554.2,1954,1996,19.82,6.34,31.97,maharashtra|khaspur sina,CONFIRM,,,,,,,,,,,
+gross,Maharashtra,Khelna Khelna,161.6,1964,1985,12.61,0.7,5.57,maharashtra|khelna khelna,EXPLORE,MH292LH3642,Khelna,1966.0,12.6,20.662777777777777,76.08888888888889,Tapi,21.22,earthen,True,768.0
+gross,Maharashtra,Kolgaon Hanga,55.74,1956,1988,2.87,1.37,47.87,maharashtra|kolgaon hanga,EXPLORE,MH09LH0075,Kolgaon,1953.0,1.364,18.704444444444444,74.6613888888889,Krishna,13.04,earthen,True,494.0
+gross,Maharashtra,Koyna Koyna,891.78,1962,2012,2980.68,173.79,5.83,maharashtra|koyna koyna,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Lower Terna Terna,1373.0,1989,2023,160.49,48.76,30.38,maharashtra|lower terna terna,CONFIRM,MH09MH1228,Lower Terna (Makni),1989.0,121.188,18.02836111111111,76.43022222222223,Godavari,25.6,composite,True,877.0
+gross,Maharashtra,Majalgaon Sindfana,3840.0,1987,2010,454.0,45.92,10.11,maharashtra|majalgaon sindfana,EXPLORE,MH09HH1174,Majalgaon,1986.0,453.64,19.16113888888889,76.19022222222223,Godavari,31.0,earthen,True,810.0
+gross,Maharashtra,Manar Manar,1585.08,1969,1999,138.35,18.73,13.54,maharashtra|manar manar,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Mangi Kanola,304.0,1955,1995,33.84,3.44,10.15,maharashtra|mangi kanola,CONFIRM,,,,,,,,,,,
+gross,Maharashtra,Manikdoh Dam Kukadi,110.0,1984,2023,308.0,30.0,9.74,maharashtra|manikdoh dam kukadi,CONFIRM,MH09HH1060,Manikdoh,1984.0,308.067,19.23490277777778,73.814125,Krishna,53.0,masonry,True,1641.0
+gross,Maharashtra,Manjara Manjara,2061.88,1980,2023,270.28,38.12,14.1,maharashtra|manjara manjara,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Mhaswad Man,1243.2,1888,1990,86.94,45.24,52.04,maharashtra|mhaswad man,CONFIRM,MH09MH0017,Mhaswad,1887.0,47.88,17.583333333333332,74.58472222222221,Krishna,24.0,earthen,True,554.0
+gross,Maharashtra,Mukti Motinala,88.6,1893,1991,9.68,2.81,29.03,maharashtra|mukti motinala,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Mula Mula,2275.86,1972,2008,738.02,41.57,5.63,maharashtra|mula mula,EXPLORE,MH09HH0316,Mula,1972.0,736.23,20.583333333333332,74.62083333333332,Tapi,46.63,earthen,True,563.0
+gross,Maharashtra,Nalganga Nalganga,315.98,1963,1985,76.2,4.34,5.69,maharashtra|nalganga nalganga,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Nazare Karha,397.82,1975,1986,22.32,7.68,34.43,maharashtra|nazare karha,EXPLORE,MH09MH0453,Nazare,1974.0,22.316,18.29663888888889,74.19183333333334,Krishna,22.545,earthen,True,459.0
+gross,Maharashtra,Panshet Ambi,120.3,1968,2007,310.62,28.43,9.15,maharashtra|panshet ambi,EXPLORE,MH287LH2645,Panshet,1968.0,310.61,18.379444444444445,73.61138888888888,Krishna,63.56,composite,True,2590.0
+gross,Maharashtra,Pimpalgaon Joge Pushpavati-Aar,100.0,2000,2023,235.53,2.04,0.87,maharashtra|pimpalgaon joge pushpavati-aar,CONFIRM,MH09MH1520,Pimpalgaon Joge,2000.0,235.52,19.310277777777777,73.88111111111111,Krishna,28.6,earthen,True,884.0
+gross,Maharashtra,Powai Local nala,6.61,1890,1996,5.45,1.06,19.45,maharashtra|powai local nala,CONFIRM,,,,,,,,,,,
+gross,Maharashtra,Radhnagri Bhogavati,108.8,1908,2011,236.79,27.97,11.81,maharashtra|radhnagri bhogavati,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Ramsagar Sur,212.35,1914,1987,117.18,14.78,12.61,maharashtra|ramsagar sur,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Sina Sina,1266.52,1985,2023,67.95,29.04,42.74,maharashtra|sina sina,EXPLORE,MH09MH1142,Sina,1984.0,67.95979,18.828388888888888,74.94680555555556,Krishna,22.9,earthen,True,563.0
+gross,Maharashtra,Sina Kolegaon Sina,3841.23,2007,2023,150.49,17.13,11.38,maharashtra|sina kolegaon sina,EXPLORE,MH09HH1673,Sina Kolegaon,2007.0,150.49,18.31638888888889,75.39861111111112,Krishna,36.0,composite,True,669.0
+gross,Maharashtra,Tulshi Tulshi,34.92,1978,2023,98.29,3.47,3.53,maharashtra|tulshi tulshi,EXPLORE,MH293MH3114,Tulshi,1978.0,98.29,18.35,73.21666666666667,WFR from Tapi to Tadri,20.3,earthen,True,4169.0
+gross,Maharashtra,Upper Wardha Wardha,4196.19,1993,2023,802.98,88.13,10.98,maharashtra|upper wardha wardha,CONFIRM,MH09HH1319,Upper Wardha,1993.0,678.27,21.27461111111111,78.06055555555555,Godavari,53.5,earthen,True,859.0
+gross,Maharashtra,Varasgaon Musa,130.0,1986,2007,375.36,2.12,0.57,maharashtra|varasgaon musa,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Vir Nira,1756.0,1965,2008,278.5,39.36,14.13,maharashtra|vir nira,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Visapur Hanga,328.0,1927,2023,37.63,4.94,13.13,maharashtra|visapur hanga,EXPLORE,MH09MH0054,Visapur,1927.0,25.61,18.80527777777778,74.59055555555555,Krishna,25.6,earthen,True,494.0
+gross,Maharashtra,Wadaj Meena,155.0,1983,2023,35.9,4.66,12.98,maharashtra|wadaj meena,EXPLORE,MH09HH1006,Wadaj,1983.0,35.94,19.15138888888889,73.86666666666666,Krishna,28.0,earthen,True,751.0
+gross,Maharashtra,Waghad Kolvan,119.0,1978,2011,75.1,7.38,9.83,maharashtra|waghad kolvan,CONFIRM,MH09HH0797,Waghad,1979.0,67.73,20.23222222222222,73.72833333333334,Godavari,46.92,earthen,True,1258.0
+gross,Maharashtra,Warna Warna,301.0,1984,2003,974.19,49.15,5.05,maharashtra|warna warna,EXPLORE,,,,,,,,,,,
+gross,Maharashtra,Yedgaon Dam Kukadi,408.3,1977,2023,93.43,27.07,28.97,maharashtra|yedgaon dam kukadi,EXPLORE,MH09MH0658,Yedgaon,1977.0,69.2,19.16861111111111,74.02361111111111,Krishna,24.6,earthen,True,607.0
+gross,Maharashtra,Yeldari Puma,7329.7,1968,2011,934.44,134.34,14.38,maharashtra|yeldari puma,CONFIRM,,,,,,,,,,,
+gross,Manipur,Khoupum Manchen Diu,18.88,1995,2020,2.78,0.05,1.98,manipur|khoupum manchen diu,EXPLORE,,,,,,,,,,,
+gross,Manipur,Singda Singda,25.3,1995,2020,9.71,3.28,33.78,manipur|singda singda,CONFIRM,MN21MH0002,Singda,1995.0,9.71,24.88205277777778,93.80538333333332,Minor rivers draining into Myanmar and Bangladesh,60.0,earthen,True,2708.0
+gross,Meghalaya,Umiam Umiam,220.0,1965,2004,179.76,20.55,11.43,meghalaya|umiam umiam,CONFIRM,ML22HH0002,"Umiam Concrete Dam (Stage-I), Umiam",1965.0,181.2,25.659166666666664,91.9,Brahamaputra,73.2,concrete,True,3564.0
+gross,Odisha,Balimela Sileru,2953.0,1972,2023,3610.53,476.53,13.2,odisha|balimela sileru,EXPLORE,OR10HH0041,Balimela,1972.0,3610.0,18.14003611111111,82.12369722222222,Godavari,92.34,earthen,True,1369.0
+gross,Odisha,Harabhangi Dam Harabhangi,503.8,1998,2023,141.25,3.03,2.15,odisha|harabhangi dam harabhangi,CONFIRM,OR10HH0140,Harabhangi,1997.0,141.25,19.51388888888889,84.13277777777778,EFR between Mahanadi and Pennar,49.83,earthen,True,1549.0
+gross,Odisha,Hirakud Dam Mahanadi,83400.0,1957,2024,8144.14,2202.28,27.04,odisha|hirakud dam mahanadi,EXPLORE,OR10HH0003,Hirakud,1957.0,8136.0,21.53638888888889,83.87305555555555,Mahanadi,60.98,earthen,True,1578.0
+gross,Odisha,Rengali Brahmani,25250.0,1985,2023,4400.0,346.93,7.88,odisha|rengali brahmani,EXPLORE,OR10HH0096,Rengali,1985.0,5150.0,21.27722222222222,85.03083333333333,Brahmani and Baitarni,68.5,masonry,True,1368.0
+gross,Odisha,Upper Kolab Kolab,1641.1,1986,2023,1215.0,183.45,15.1,odisha|upper kolab kolab,EXPLORE,OR10HH0105,Upper Kolab,1988.0,1235.0,18.788333333333334,82.60166666666666,Godavari,54.0,composite,True,1537.0
+gross,Punjab,Dholbaha Dam Dholbaha Khad,56.14,1987,2021,11.38,1.87,16.43,punjab|dholbaha dam dholbaha khad,CONFIRM,PB26HH0003,Dholbaha,1987.0,13.321,31.73777777777778,75.88916666666667,Indus (Up to border),47.0,earthen,True,1161.0
+gross,Punjab,Jainti Dam Soonk,7.1,2003,2021,2.87,0.67,23.16,punjab|jainti dam soonk,CONFIRM,PB26MH0012,Jainti,2001.0,2.872,30.81416666666667,76.78027777777778,Indus (Up to border),19.75,earthen,True,1008.0
+gross,Punjab,Janauri Dam Janauri Khad,6.1,1986,2021,2.28,1.34,58.73,punjab|janauri dam janauri khad,EXPLORE,PB26HH0004,Janauri,1987.0,2.1,31.71333333333333,75.90305555555557,Indus (Up to border),26.0,earthen,True,1161.0
+gross,Punjab,Maili Dam Maili Choe,17.0,1986,2021,4.81,2.35,48.86,punjab|maili dam maili choe,EXPLORE,PB26MH0002,Maili,1986.0,4.811,31.426944444444445,76.10222222222221,Indus (Up to border),23.5,earthen,True,928.0
+gross,Punjab,Mirzapur Dam Budki,13.9,1996,2021,4.3,3.12,72.44,punjab|mirzapur dam budki,EXPLORE,PB26MH0009,Mirzapur,1996.0,4.3,30.901213888888886,76.71414444444444,Indus (Up to border),22.4,earthen,True,1107.0
+gross,Punjab,Patiari Dam Patiari,11.71,2002,2021,3.46,1.84,53.09,punjab|patiari dam patiari,EXPLORE,PB26HH0013,Patiari,2002.0,7.92,31.522499999999997,76.065,Indus (Up to border),37.0,earthen,True,1064.0
+gross,Punjab,Perch Dam Perch Khad,5.6,1993,2021,1.25,1.16,92.5,punjab|perch dam perch khad,CONFIRM,PB26MH0007,Perch,1993.0,1.25,30.81388888888889,76.80694444444444,Indus (Up to border),22.2,earthen,True,1008.0
+gross,Punjab,Saleran Dam Saleran,7.2,1998,2021,7.55,2.9,38.44,punjab|saleran dam saleran,EXPLORE,,,,,,,,,,,
+gross,Punjab,Siswan Dam Siswan,15.2,1996,2021,4.8,1.9,39.53,punjab|siswan dam siswan,EXPLORE,PB26MH0010,Siswan,1996.0,4.8,30.86916666666667,76.74638888888889,Indus (Up to border),24.0,earthen,True,1107.0
+gross,Rajasthan,Bisalpur Banas,27726.0,2004,2021,1095.84,65.9,6.01,rajasthan|bisalpur banas,EXPLORE,,,,,,,,,,,
+gross,Rajasthan,Chhapi Chhapi,751.53,2006,2023,82.57,9.09,11.01,rajasthan|chhapi chhapi,EXPLORE,RA11HH0167,Chhapi,2005.0,82.57,24.341944444444444,76.47194444444445,Ganga,34.4,masonry,True,919.0
+gross,Rajasthan,Gambhiri Dam Gambhiri,948.04,1957,2023,55.01,0.68,1.24,rajasthan|gambhiri dam gambhiri,EXPLORE,RA11MH0050,Gambhiri,1958.0,55.0,24.703527777777776,74.73416944444445,Ganga,30.0,earthen,True,787.0
+gross,Rajasthan,Jaisamand Gomti,1792.19,1973,2023,422.74,49.28,11.66,rajasthan|jaisamand gomti,CONFIRM,,,,,,,,,,,
+gross,Rajasthan,Jakham Jakham,1010.0,1986,2021,182.73,14.38,7.87,rajasthan|jakham jakham,EXPLORE,,,,,,,,,,,
+gross,Rajasthan,Jawahar Sagar Chambal,2331.0,1972,2023,67.11,6.08,9.06,rajasthan|jawahar sagar chambal,CONFIRM,,,,,,,,,,,
+gross,Rajasthan,Jawai Jawai,733.0,1950,2021,207.52,6.15,2.96,rajasthan|jawai jawai,EXPLORE,,,,,,,,,,,
+gross,Rajasthan,Kota Barrage Chambal,2005.0,1960,2021,112.06,11.22,10.01,rajasthan|kota barrage chambal,EXPLORE,RA11HH0057,Kota Barrage,1960.0,112.05,25.17638888888889,75.82527777777777,Ganga,37.35,other,True,742.0
+gross,Rajasthan,Ora Khari,235.52,1958,2023,22.65,2.14,9.45,rajasthan|ora khari,CONFIRM,RA11MH0037,Khari,1957.0,38.96,25.70583333333333,74.28166666666667,Ganga,17.67,earthen,True,435.0
+gross,Rajasthan,Panchana Dam Utangan/Gambhir,620.31,2006,2023,59.45,8.13,13.68,rajasthan|panchana dam utangan/gambhir,CONFIRM,,,,,,,,,,,
+gross,Rajasthan,Parbati Parbati,786.0,1963,2021,115.24,25.96,22.53,rajasthan|parbati parbati,EXPLORE,RA11MH0066,Parbati Dam,1963.0,120.9,26.628055555555555,77.44694444444445,Ganga,27.24,composite,True,749.0
+gross,Rajasthan,Ranapratap Sagar Chambal,2280.0,1970,2021,3128.11,296.91,9.49,rajasthan|ranapratap sagar chambal,EXPLORE,RA11HH0076,Ranapratap Sager,1970.0,2904.85,24.916944444444447,75.58138888888888,Ganga,53.95,masonry,True,857.0
+gross,Rajasthan,Som Kamla Amba Som,1242.5,1992,2021,188.72,13.49,7.15,rajasthan|som kamla amba som,EXPLORE,,,,,,,,,,,
+gross,Rajasthan,Sukli Selwara Sukli River,201.96,2008,2023,29.52,1.76,5.96,rajasthan|sukli selwara sukli river,EXPLORE,RA11MH0168,Sukli Selwara,2008.0,29.5,24.648333333333333,72.60666666666665,WFR of Kutch and Saurashtra including Luni,18.08,earthen,True,632.0
+gross,Rajasthan,West Banas West Banas,414.4,1962,2023,39.08,4.87,12.46,rajasthan|west banas west banas,CONFIRM,RA11MH0062,West Banas,1963.0,39.01,24.6975,72.92777777777778,WFR of Kutch and Saurashtra including Luni,17.24,earthen,True,733.0
+gross,Sikkim,Rangit-III Rangit,979.0,2000,2018,1.79,1.1,61.45,sikkim|rangit-iii rangit,EXPLORE,SK30HH0001,Rangit,1999.0,1.9,27.294444444444448,88.29222222222222,Brahamaputra,43.0,concrete,True,2601.0
+gross,Sikkim,Teesta-V Teesta,4307.0,2008,2018,13.52,4.22,31.21,sikkim|teesta-v teesta,CONFIRM,SK30HH0002,Teesta -V,2008.0,13.5,27.386944444444445,88.50361111111111,Brahamaputra,88.6,concrete,True,2245.0
+gross,Tamil Nadu,Adavinainar  Hanumannathi,15.54,2003,2010,4.93,0.09,1.79,tamil nadu|adavinainar  hanumannathi,EXPLORE,TN255HH0151,Adavinainar Koil,2003.0,4.967,9.072777777777777,77.23277777777778,EFR between Pennar and Kanyakumari,47.2,masonry,True,1477.0
+gross,Tamil Nadu,Aliyar Aliyar,195.0,1962,2004,112.75,9.34,8.28,tamil nadu|aliyar aliyar,EXPLORE,TN12HH0025,Aliyar,1962.0,109.43,10.483138888888888,76.96741666666667,WFR from Tadri to Kanyakumari,44.2,composite,True,2018.0
+gross,Tamil Nadu,Amravathy Amravathy,839.16,1958,2013,117.16,22.58,19.27,tamil nadu|amravathy amravathy,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Anaikuttam Arjuna,795.27,1990,2014,3.6,0.34,9.52,tamil nadu|anaikuttam arjuna,EXPLORE,TN12MH0111,Anaikuttam,1989.0,3.602,9.508611111111112,77.82083333333333,EFR between Pennar and Kanyakumari,16.2,composite,True,824.0
+gross,Tamil Nadu,Anaimaduvu Anaimaduvu,145.02,1993,2013,7.56,0.31,4.14,tamil nadu|anaimaduvu anaimaduvu,EXPLORE,TN12HH0093,Anaimaduvu,1993.0,7.56,11.77438888888889,78.42947222222223,EFR between Pennar and Kanyakumari,32.0,composite,True,906.0
+gross,Tamil Nadu,Barur Tank Pannaiyar,35.07,1919,1986,7.04,0.18,2.56,tamil nadu|barur tank pannaiyar,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Berijam -,7.77,1911,1987,2.2,0.39,17.81,tamil nadu|berijam -,CONFIRM,,,,,,,,,,,
+gross,Tamil Nadu,Bhavani Sagar Bhavani,4134.5,1953,2021,813.56,97.92,12.04,tamil nadu|bhavani sagar bhavani,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Chittar-I Chittar,22.01,1970,1997,17.28,2.85,16.49,tamil nadu|chittar-i chittar,EXPLORE,TN12MH0047,Chittar-I,1970.0,17.283,8.435833333333333,77.2863888888889,WFR from Tadri to Kanyakumari,25.3,composite,True,1415.0
+gross,Tamil Nadu,Chittar-II Chittar,26.16,1972,2010,28.59,5.93,20.74,tamil nadu|chittar-ii chittar,EXPLORE,TN12MH0048,Chittar-II,1970.0,28.57,8.434166666666666,77.25694444444444,WFR from Tadri to Kanyakumari,25.3,composite,True,1415.0
+gross,Tamil Nadu,Emeraldavalanchi Kundah,58.53,1961,2000,156.75,7.18,4.58,tamil nadu|emeraldavalanchi kundah,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Gadana Gadana,46.46,1971,2003,9.97,1.84,18.49,tamil nadu|gadana gadana,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Gomukhinathi Gomukhi (Vellar),292.67,1965,2002,15.86,2.91,18.37,tamil nadu|gomukhinathi gomukhi (vellar),CONFIRM,TN246LH0133,Gomukhi Nadhi,1965.0,15.88,11.778611111111111,78.83055555555555,EFR between Pennar and Kanyakumari,24.0,earthen,True,1004.0
+gross,Tamil Nadu,Gunderipallam Gunderipallam,72.23,1979,2010,3.06,0.3,9.8,tamil nadu|gunderipallam gunderipallam,CONFIRM,TN12MH0069,Gunderipallam,1978.0,3.064,11.562777777777779,77.36916666666666,Cauvery,17.7,composite,True,674.0
+gross,Tamil Nadu,Kamraj Sagar Kundah,44.04,1963,2002,26.62,6.83,25.66,tamil nadu|kamraj sagar kundah,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Kaveripakkam Palar,157.99,1902,1996,41.73,4.8,11.5,tamil nadu|kaveripakkam palar,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Kodaganar Kodaganar,1670.0,1977,2007,12.29,2.16,17.53,tamil nadu|kodaganar kodaganar,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Krishnagiri Ponnaiyar,5428.0,1957,2006,68.2,28.5,41.79,tamil nadu|krishnagiri ponnaiyar,EXPLORE,TN12MH0016,Krishnagiri,1957.0,47.184,12.477638888888889,78.18769444444445,EFR between Pennar and Kanyakumari,28.05,composite,True,804.0
+gross,Tamil Nadu,Kundah Kundah,113.96,1960,1982,1.76,1.11,63.07,tamil nadu|kundah kundah,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Kuthiraiyar Kuthiraiyar,71.4,1990,2002,7.36,0.05,0.68,tamil nadu|kuthiraiyar kuthiraiyar,EXPLORE,TN12MH0049,Kuthiraiyar,1990.0,7.164,10.389,77.37522222222222,Cauvery,34.88,composite,True,739.0
+gross,Tamil Nadu,Madhuranthagam Killivaru,34.82,1798,2005,17.25,1.17,6.78,tamil nadu|madhuranthagam killivaru,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Manimukthanadi Manimuktha,478.72,1970,2012,20.88,2.6,12.47,tamil nadu|manimukthanadi manimuktha,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Manimuthar Thamirabarani,161.62,1958,2006,159.73,10.29,6.44,tamil nadu|manimuthar thamirabarani,EXPLORE,TN12HH0017,Manimuthar,1958.0,156.05,8.653333333333334,77.41375000000001,EFR between Pennar and Kanyakumari,45.72,composite,True,1685.0
+gross,Tamil Nadu,Manjalar Manjalar,119.14,1967,2009,13.76,4.31,31.34,tamil nadu|manjalar manjalar,EXPLORE,TN12MH0041,Manjalar,1968.0,13.8,10.1975,77.63472222222222,EFR between Pennar and Kanyakumari,28.07,composite,True,996.0
+gross,Tamil Nadu,Manodai Cauvery,21.42,1962,1986,2.47,0.16,6.57,tamil nadu|manodai cauvery,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Maravakandy Pykara,20.72,1947,2004,0.96,0.35,36.6,tamil nadu|maravakandy pykara,CONFIRM,TN262MH0154,Maravakandy,1947.0,0.822,11.574166666666667,76.6538888888889,Cauvery,21.8,composite,True,1639.0
+gross,Tamil Nadu,Marudhanadhi Marudhanathi,53.32,1979,2010,5.34,0.41,7.7,tamil nadu|marudhanadhi marudhanathi,EXPLORE,TN12MH0077,Marudhanadhi,1979.0,5.338,10.26,77.69361111111111,EFR between Pennar and Kanyakumari,34.44,composite,True,795.0
+gross,Tamil Nadu,Mettur Cauvery,30569.6,1934,2021,2708.76,484.47,17.89,tamil nadu|mettur cauvery,EXPLORE,TN12HH0005,Mettur,1934.0,2708.79,11.803055555555556,77.80666666666666,Cauvery,65.53,concrete,True,793.0
+gross,Tamil Nadu,Mukurthy Pykara,25.25,1938,2006,50.98,18.99,37.25,tamil nadu|mukurthy pykara,EXPLORE,TN12HH0006,Pykara,1935.0,56.63,11.462222222222222,76.60305555555556,Cauvery,56.0,concrete,True,1578.0
+gross,Tamil Nadu,Nagavathy Nagavathy,105.36,1985,2012,4.65,0.48,10.25,tamil nadu|nagavathy nagavathy,EXPLORE,TN246LH0132,Nagavathy,1987.0,4.652,12.060555555555556,78.02694444444444,Cauvery,21.0,earthen,True,862.0
+gross,Tamil Nadu,Pambar Pambar,1736.0,1983,2013,7.93,0.39,4.92,tamil nadu|pambar pambar,CONFIRM,TN12MH0079,Pambar,1983.0,7.93,12.26361111111111,78.56763888888888,EFR between Pennar and Kanyakumari,22.5,composite,True,910.0
+gross,Tamil Nadu,Parappalar Nangangi,72.88,1974,2003,5.61,1.59,28.27,tamil nadu|parappalar nangangi,CONFIRM,TN12HH0057,Parappalar,1974.0,5.61,10.433333333333334,77.68388888888889,Cauvery,17.0,masonry,True,761.0
+gross,Tamil Nadu,Parson' Valley Kundah,14.5,1966,1995,19.25,8.25,42.86,tamil nadu|parson' valley kundah,EXPLORE,TN12HH0034,Parson Valley,1966.0,19.25,11.394444444444444,76.59305555555555,Cauvery,43.0,concrete,True,1578.0
+gross,Tamil Nadu,Pechipparai Kodayar,172.0,1971,2013,150.27,43.5,28.94,tamil nadu|pechipparai kodayar,EXPLORE,TN12HH0053,Kodayar-I,1972.0,98.69,8.521944444444445,77.35972222222222,WFR from Tadri to Kanyakumari,87.78,concrete,True,1685.0
+gross,Tamil Nadu,Pegumbahalla Kundah,41.44,1966,1982,1.07,0.44,41.12,tamil nadu|pegumbahalla kundah,CONFIRM,,,,,,,,,,,
+gross,Tamil Nadu,Perumal Tank Paravahar,504.59,1961,1998,17.77,2.78,15.65,tamil nadu|perumal tank paravahar,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Perumpallam Perumpallam Odai,44.53,1990,2012,3.28,0.13,4.09,tamil nadu|perumpallam perumpallam odai,CONFIRM,TN12MH0090,Perumpallam,1989.0,3.28,11.560833333333335,77.30833333333334,Cauvery,17.09,composite,True,670.0
+gross,Tamil Nadu,Pillavukkal Periyar Periyar,36.0,1976,2013,5.44,0.26,4.86,tamil nadu|pillavukkal periyar periyar,EXPLORE,TN255LH0163,Pilavukkal Project Periyar,1976.0,5.437,9.640833333333333,77.52666666666667,EFR between Pennar and Kanyakumari,27.43,composite,True,923.0
+gross,Tamil Nadu,Pillur Bhavani,1191.4,1967,2013,44.4,18.49,41.64,tamil nadu|pillur bhavani,CONFIRM,TN12HH0043,Pillur,1967.0,44.4,11.25965,76.80623888888888,Cauvery,87.78,concrete,True,1360.0
+gross,Tamil Nadu,Ponnaniyar Ponnaniyar,87.02,1974,1995,3.39,1.08,31.9,tamil nadu|ponnaniyar ponnaniyar,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Porthimund Kundah,10.55,1966,1996,60.0,12.11,20.18,tamil nadu|porthimund kundah,EXPLORE,TN12HH0036,Porthimund,1966.0,60.0,11.3767,76.57166666666666,Cauvery,56.39,concrete,True,1578.0
+gross,Tamil Nadu,Pykara Pykara,38.1,1954,2010,56.7,21.53,37.97,tamil nadu|pykara pykara,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Sathanur Ponnaniyar,10826.1,1957,1982,234.83,27.53,11.72,tamil nadu|sathanur ponnaniyar,CONFIRM,TN12HH0019,Sathanur,1958.0,207.31,12.183361111111111,78.8503611111111,EFR between Pennar and Kanyakumari,44.81,composite,True,983.0
+gross,Tamil Nadu,Sathiyarar Sathiyarar,95.71,1965,2010,1.59,0.46,28.81,tamil nadu|sathiyarar sathiyarar,CONFIRM,,,,,,,,,,,
+gross,Tamil Nadu,Thirumurthy Palar,80.29,1967,2009,54.8,7.0,12.77,tamil nadu|thirumurthy palar,EXPLORE,TN251LH0138,Thirumurthy,1967.0,54.8,10.475277777777778,77.14861111111112,WFR from Tadri to Kanyakumari,19.0,earthen,True,1623.0
+gross,Tamil Nadu,Thoppiyar Thoppiyar,276.9,1987,2012,8.46,0.5,5.92,tamil nadu|thoppiyar thoppiyar,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Thunakadavu Thunakadavu,43.36,1965,2013,15.76,2.61,16.56,tamil nadu|thunakadavu thunakadavu,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Uppar Dam Uppar,903.56,1968,1995,16.2,6.91,42.63,tamil nadu|uppar dam uppar,CONFIRM,TN251LH0135,Uppar (Tiruppur),1968.0,16.2,10.78138888888889,77.42222222222223,Cauvery,19.81,composite,True,558.0
+gross,Tamil Nadu,Upper Bhawani Bhavani,33.57,1965,1985,101.2,3.72,3.68,tamil nadu|upper bhawani bhavani,CONFIRM,TN12HH0032,Upper Bhavani,1965.0,101.2,11.229444444444445,76.52361111111111,Cauvery,80.0,concrete,True,1886.0
+gross,Tamil Nadu,Vaigai Vaigai,2255.13,1958,2012,194.79,32.07,16.46,tamil nadu|vaigai vaigai,EXPLORE,TN12HH0020,Vaigai,1958.0,172.476,10.053611111111111,77.58972222222222,EFR between Pennar and Kanyakumari,33.83,composite,True,716.0
+gross,Tamil Nadu,Vaniyar Vaniyar,107.76,1983,2010,11.84,0.69,5.79,tamil nadu|vaniyar vaniyar,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Varattupallam Varattupallam,66.82,1980,2010,3.94,0.28,7.11,tamil nadu|varattupallam varattupallam,EXPLORE,TN12MH0074,Varattupallam,1980.0,3.953,11.675805555555556,77.56088888888888,Cauvery,17.75,composite,True,691.0
+gross,Tamil Nadu,Veeranam Coleroon,427.35,1923,1991,40.81,13.06,32.01,tamil nadu|veeranam coleroon,CONFIRM,,,,,,,,,,,
+gross,Tamil Nadu,Vembakottai Vaippar,1593.55,1989,2013,11.29,1.12,9.94,tamil nadu|vembakottai vaippar,EXPLORE,TN12LH0110,Vembakottai,1986.0,11.29,9.334777777777779,77.75038888888889,EFR between Pennar and Kanyakumari,12.0,composite,True,833.0
+gross,Tamil Nadu,Vidur Varahanadi,1298.0,1959,2009,17.73,3.09,17.44,tamil nadu|vidur varahanadi,EXPLORE,TN12MH0021,Vidur,1959.0,17.132,12.072222222222223,79.58611111111111,EFR between Pennar and Kanyakumari,22.55,composite,True,1055.0
+gross,Tamil Nadu,Wallajah Vellar,191.58,1923,1997,2.57,0.9,34.93,tamil nadu|wallajah vellar,EXPLORE,,,,,,,,,,,
+gross,Tamil Nadu,Wellingdon Vellar,2849.5,1924,1991,71.46,19.43,27.19,tamil nadu|wellingdon vellar,CONFIRM,,,,,,,,,,,
+gross,Telangana,Dindi Project Dindi,3920.0,1943,2022,73.83,6.07,8.22,telangana|dindi project dindi,EXPLORE,TL47MH0033,Dindi Project,1943.0,69.125,16.533333333333335,78.66666666666667,Krishna,28.5,composite,True,664.0
+gross,Telangana,Himayatsagar Easa,1307.94,1927,1976,107.79,28.63,26.56,telangana|himayatsagar easa,EXPLORE,TL47HH0023,Himayatsagar,1927.0,83.0,17.355555555555558,78.36138888888888,Krishna,33.83,composite,True,788.0
+gross,Telangana,Kaddam Kaddam,2656.25,1958,1977,124.43,46.25,37.17,telangana|kaddam kaddam,EXPLORE,,,,,,,,,,,
+gross,Telangana,Lakhamvaram Lake Lakhamvaram,268.06,1909,1975,60.42,18.84,31.18,telangana|lakhamvaram lake lakhamvaram,CONFIRM,,,,,,,,,,,
+gross,Telangana,Large Tank Bayyaram Munneru,576.0,1962,2023,11.62,1.09,9.38,telangana|large tank bayyaram munneru,EXPLORE,,,,,,,,,,,
+gross,Telangana,Manjira Manjira,16770.25,1966,1977,50.94,18.74,36.79,telangana|manjira manjira,CONFIRM,,,,,,,,,,,
+gross,Telangana,Mathadivagu Project Mathadivagu,236.0,2008,2022,16.17,2.88,17.79,telangana|mathadivagu project mathadivagu,EXPLORE,TL169MH0195,Mathadivagu Medium Irrigation Project,2008.0,16.174,19.68305555555556,78.44722222222222,Godavari,20.5,composite,True,1109.0
+gross,Telangana,Nagarjuna Sagar Krishna,215185.0,1967,2009,11553.0,2716.96,23.52,telangana|nagarjuna sagar krishna,EXPLORE,,,,,,,,,,,
+gross,Telangana,Nizamsagar Manjara,21694.0,1930,1992,841.18,508.66,60.47,telangana|nizamsagar manjara,CONFIRM,,,,,,,,,,,
+gross,Telangana,Palair Palair,1686.71,1928,1977,56.56,1.21,2.14,telangana|palair palair,EXPLORE,TL47MH0025,Palair,1928.0,72.453,17.203333333333333,79.90277777777779,Krishna,20.58,earthen,True,990.0
+gross,Telangana,Pocharam Aliaru,673.4,1922,1978,16.85,3.78,22.45,telangana|pocharam aliaru,EXPLORE,,,,,,,,,,,
+gross,Telangana,Ralivagu Project Ralivagu,131.36,2016,2022,11.57,5.01,43.3,telangana|ralivagu project ralivagu,EXPLORE,TL169MH0197,"Ralivagu , Medium Irrigation Project",2016.0,11.65,18.891388888888887,79.375,Godavari,17.9,earthen,True,1054.0
+gross,Telangana,Ramadugu Project Pedda Vagu,185.187,1964,2022,27.35,8.09,29.58,telangana|ramadugu project pedda vagu,CONFIRM,TL47MH0045,Ramadugu,1964.0,27.35,18.623333333333335,78.28999999999999,Godavari,15.4,earthen,True,1071.0
+gross,Telangana,Shanigram Tank Siddipet,321.0,1891,1972,29.08,2.95,10.14,telangana|shanigram tank siddipet,EXPLORE,TL47MH0001,Shanigram,1891.0,30.92,18.183333333333334,79.01527777777778,Godavari,18.28,earthen,True,872.0
+gross,Telangana,Sri Ram Sagar Project Godavari,51212.0,1970,2022,3171.94,892.44,28.14,telangana|sri ram sagar project godavari,EXPLORE,,,,,,,,,,,
+gross,Telangana,Swarna Reservoir Swarna,290.0,1978,2022,42.05,12.66,30.11,telangana|swarna reservoir swarna,EXPLORE,TL47MH0061,Swarna Project,1978.0,42.038,19.24888888888889,78.18444444444445,Godavari,22.41,earthen,True,1041.0
+gross,Telangana,Upper Manair Reservoir Upper Manair,2166.0,1950,2022,84.97,25.79,30.35,telangana|upper manair reservoir upper manair,EXPLORE,TL47HH0034,Upper Manair,1950.0,56.87,18.27027777777778,78.5436111111111,Godavari,20.27,composite,True,927.0
+gross,Telangana,Wyra Wyra,709.66,1929,1977,24.66,9.78,39.66,telangana|wyra wyra,EXPLORE,TL47MH0027,Wyra Project,1930.0,71.358,17.204444444444444,80.38111111111111,Krishna,24.955,masonry,True,1046.0
+gross,,UT of Laddakh Chutak Suru,3488.0,2012,2018,0.59,0.17,28.23,|ut of laddakh chutak suru,CONFIRM,,,,,,,,,,,
+gross,,UT of Laddakh Nimoo Bazgo Indus,58880.0,2013,2016,52.82,19.12,36.2,|ut of laddakh nimoo bazgo indus,EXPLORE,,,,,,,,,,,
+gross,Uttar Pradesh,Matatila Betwa,4403.0,1956,2023,985.65,306.94,31.14,uttar pradesh|matatila betwa,EXPLORE,,,,,,,,,,,
+gross,Uttar Pradesh,Rihand Rihand,13333.0,1962,2003,10608.32,1588.33,14.97,uttar pradesh|rihand rihand,CONFIRM,UP13HH0053,Rihand,1962.0,10600.0,24.2025,83.00805555555556,Ganga,91.46,concrete,True,1101.0
+gross,Uttar Pradesh,Dhukwan Betwa,21340.0,1907,1980,106.45,47.42,44.55,uttar pradesh|dhukwan betwa,CONFIRM,UP377MH0202,Dhukwan Weir,1909.0,57.8,25.191666666666666,78.54166666666667,Ganga,18.97,other,True,869.0
+gross,Uttar Pradesh,Pili Pili,162.0,1962,2011,55.27,16.07,29.07,uttar pradesh|pili pili,EXPLORE,,,,,,,,,,,
+gross,Uttarakhand,Baur Baur & Kakrala,307.2,1967,2023,103.36,15.74,15.23,uttarakhand|baur baur & kakrala,EXPLORE,UA25MH0003,Baur Dam,1967.0,103.368,29.133333333333333,79.3,Ganga,17.96,earthen,True,1438.0
+gross,Uttrakhand,Baigul Baigul,302.0,1968,2005,86.68,21.26,24.53,uttrakhand|baigul baigul,EXPLORE,,,,,,,,,,,
+gross,Uttrakhand,Dhauliganga Dhauliganga,1360.0,2005,2018,6.2,2.8,45.16,uttrakhand|dhauliganga dhauliganga,EXPLORE,,,,,,,,,,,
+gross,Uttrakhand,Dhora Dhora,134.68,1962,2005,54.81,11.2,20.43,uttrakhand|dhora dhora,CONFIRM,,,,,,,,,,,
+gross,Uttrakhand,Ichari Tons,4913.0,1966,2003,11.55,5.46,47.27,uttrakhand|ichari tons,EXPLORE,,,,,,,,,,,
+gross,Uttrakhand,Nanaksagar Deoha,570.0,1962,2008,209.8,29.3,13.97,uttrakhand|nanaksagar deoha,EXPLORE,,,,,,,,,,,
+gross,Uttrakhand,Ramganga Ramganga,3134.0,1974,2023,2448.16,145.67,5.95,uttrakhand|ramganga ramganga,EXPLORE,,,,,,,,,,,
+gross,Uttrakhand,Sarda Sagar Sarda,127.0,1962,2009,493.16,116.03,23.53,uttrakhand|sarda sagar sarda,EXPLORE,,,,,,,,,,,
+gross,Uttrakhand,Tanakpur Sharda,15100.0,1992,2018,5.96,1.91,32.05,uttrakhand|tanakpur sharda,EXPLORE,,,,,,,,,,,
+gross,Uttrakhand,Tehri Dam Bhagirathi,7511.0,2005,2008,3548.51,21.01,0.59,uttrakhand|tehri dam bhagirathi,CONFIRM,,,,,,,,,,,
+gross,West Bengal,Buridumur Dam Buridumur,3.23,1977,2021,0.19,0.01,5.15,west bengal|buridumur dam buridumur,CONFIRM,,,,,,,,,,,
+gross,West Bengal,Fuljore Dam Fuljore,3.885,1976,2021,0.2,0.17,82.5,west bengal|fuljore dam fuljore,EXPLORE,,,,,,,,,,,
+gross,West Bengal,Kestobazar Dam Kestobazar Nala,16.64,1969,2021,0.71,0.1,14.57,west bengal|kestobazar dam kestobazar nala,CONFIRM,,,,,,,,,,,
+gross,West Bengal,Kulbera Dam Kulberia,20.48,1982,2021,0.8,0.77,96.36,west bengal|kulbera dam kulberia,EXPLORE,,,,,,,,,,,
+gross,West Bengal,Kumari Dam Kumari,2020.0,1976,2022,544.63,49.34,9.06,west bengal|kumari dam kumari,CONFIRM,,,,,,,,,,,
+gross,West Bengal,Majra Dam Majrajore,21.963,1982,2021,0.36,0.13,36.06,west bengal|majra dam majrajore,EXPLORE,,,,,,,,,,,
+gross,West Bengal,Tara Dam Tara,27.52,1975,2021,0.95,0.19,19.47,west bengal|tara dam tara,EXPLORE,,,,,,,,,,,
+gross,West Bengal,TLDP-III Teesta,7755.0,2013,2016,18.36,7.19,39.16,west bengal|tldp-iii teesta,CONFIRM,WB30HH0029,Teesta Low Dam-III Barrage,2013.0,18.36,27.00206111111111,88.44292777777778,Brahamaputra,32.0,other,True,3417.0
+gross,West Bengal,TLDP-IV Teesta,8021.0,2016,2018,36.63,15.41,42.07,west bengal|tldp-iv teesta,EXPLORE,WB30HH0030,Teesta Low Dam-IV,2016.0,36.63,26.92796388888889,88.45566666666667,Brahamaputra,45.0,concrete,True,3706.0
+gross,West Bengal,Durgapur Barrage Damodar,2295.0,1955,2011,11.85,5.41,45.68,west bengal|durgapur barrage damodar,EXPLORE,,,,,,,,,,,

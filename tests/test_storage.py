@@ -1,0 +1,41 @@
+"""Synthetic check: build a reservoir whose area at every level shrinks by a known amount between
+eras and verify the computed storage loss matches the exact answer."""
+import numpy as np
+import pandas as pd
+
+from ris import storage
+
+
+def _pairs(years, shrink_km2, rng):
+    rows = []
+    for y in years:
+        for _ in range(12):
+            z = rng.uniform(220, 240)
+            area = 20 + 4.0 * (z - 220) + 0.05 * (z - 220) ** 2 - shrink_km2
+            rows.append({"date": pd.Timestamp(f"{y}-{rng.integers(1, 13):02d}-15"), "level_m": z,
+                         "area_km2": area + rng.normal(0, 0.3)})
+    return rows
+
+
+def test_capacity_loss_matches_truth():
+    rng = np.random.default_rng(1)
+    rows = _pairs(range(2005, 2015), 0.0, rng) + _pairs(range(2015, 2025), 3.0, rng)
+    pairs = pd.DataFrame(rows)
+    res = storage.bootstrap_change(pairs, n_boot=100)
+    assert len(res) == 1
+    r = res.iloc[0]
+    true_loss = 3.0 * (r.level_hi_m - r.level_lo_m)    # 3 km² less area over the whole range
+    assert abs(r.loss_mcm - true_loss) / true_loss < 0.08
+    assert r.loss_p05_mcm < r.loss_mcm < r.loss_p95_mcm
+
+
+def test_curve_volume_units():
+    # constant 10 km² over 5 m = 50 MCM
+    z = np.linspace(100, 110, 20)
+    c = storage.fit_curve(z, np.full_like(z, 10.0))
+    assert abs(c.volume(100, 105) - 50) < 1e-6
+
+
+def test_insufficient_data_returns_none():
+    assert storage.fit_curve([1, 2, 3], [1, 2, 3]) is None
+    assert storage.bootstrap_change(pd.DataFrame(_pairs([2020], 0, np.random.default_rng(0)))).empty

@@ -1,0 +1,322 @@
+# Gap 1 — Silt below the lowest usable level (dead zone), and total silt, without a boat
+
+Written 2026-12-19, end of the overnight Gap 1 session. Truth everywhere = CWC hydrographic (sonar/echo-sounder)
+surveys from the CWC Compendium 2024 Vol I (Appendices I-IV). Satellite (SRS) surveys are never used as truth.
+Every model was chosen on EXPLORE lakes only; locked CONFIRM lakes were opened once per pre-registered claim.
+
+## 1. What we can deliver now (tested numbers)
+
+| Output (no boat, free data) | Typical error | Within 25% | How it was tested |
+|---|---|---|---|
+| Silt in the dead zone (below MDDL) | **29.7%** (baseline 41.4%) | 42.5% | locked, 87 lakes, Wilcoxon p = 0.0012 |
+| … when the model says the dead zone is ≥ 70% full | **12.4%** | 71% | pre-registered rule, locked, 17 lakes, p = 0.0023 |
+| … when it says < 70% full | 34.2% | — | same run, 70 lakes |
+| Total silt (whole lake) | about **45-48%** (national average 82%) | ~28% | earlier locked test (M4, 120 lakes, p = 4.8e-7); tonight's tree model 48% by cross-validation |
+| Remaining dead-zone capacity (locked, 87 lakes) | **15.1 points** of original dead capacity (baseline 27.4) | within 10 pts: 33% (baseline 18%); within 20 pts: 66% (38%) | same locked run |
+| Total silt as share of capacity | about **7-8 percentage points** of capacity | — | cross-validation, 321 lakes |
+
+The app now uses these models for every unsurveyed reservoir (93 refreshed), with a 90% range taken from the
+models' tested errors, and shows the dead-zone part with its reliability level.
+
+
+## 1b. Against standard engineering practice (scripts/gap1/ear_baseline.py; nothing tuned on CONFIRM)
+Standard practice for dead-zone silt = national median yield x catchment x age, spread by depth with the
+Empirical Area-Reduction curves (type chosen on EXPLORE). Locked CONFIRM, 87 lakes:
+
+| Method | Median error | Within 25% | Within 50% | 90th pct error |
+|---|---|---|---|---|
+| Ours (no survey) | **29.7%** | 42.5% | **71.3%** | 341% |
+| Standard practice (no survey) | 56.7% | 40.2% | 48.3% | 165% |
+| Area-reduction given the sonar survey's own total (not possible without a boat) | 27.5% | — | — | — |
+
+Ours is better on 51/87 lakes, but the paired Wilcoxon test is NOT significant (p = 0.35): ours over-predicts a few
+lakes whose dead zone holds almost no silt. Honest claim: without any survey our model is about as good as the
+classic method that is handed the sonar total, and better than standard practice in typical cases; not proven
+better overall. Weak spot to fix next: dead zones that stay nearly empty (likely flushing/sluicing or outlet
+position).
+
+Close prior work (must cite): Chaudhuri (2006, empirical sediment distribution, 57 USA/India reservoirs);
+ANN storage-loss model on 220 Indian reservoirs (Water 2022, 14:3098); Indian data-driven rate models
+(Natl Acad Sci Lett 2026); Vegad et al. 2026 WRR (live storage reconstruction, India).
+
+## 2. What was tried tonight and did NOT help (all on EXPLORE lakes)
+
+| Idea | Result | Why it failed |
+|---|---|---|
+| Catchment physics: HydroATLAS soil erosion, slope, rain, forest, cropland, runoff (Linke et al. 2019) | 48% → 48% | Global erosion maps show no link to Indian silting speed (Spearman 0.03) |
+| Brune trap share (capacity / yearly inflow), upstream dams that catch mud first (GDW v1.0, by build year) | no gain for total; dead 27 → 26% (inside noise) | already implied by capacity / catchment |
+| Neighbour correction (errors of nearby surveyed dams) | 49 → 51% (worse) | silting speed is not shared between neighbours |
+| State / river basin as regional factors, extra training rows, physics constraints, ridge blends | 48-54% | plateau |
+| Satellite live-zone measurement vs gauge table (seen band only) | ~2 pp of capacity where ≥ 90% of the zone is seen (8 dams); 5-8 pp elsewhere | operators' level-storage tables are internally inconsistent; silt sits low where the satellite cannot see |
+| Extending the seen band with the area-reduction curves (Borland & Miller 1958) | worse | dividing a noisy band by a small share magnifies noise |
+| Satellite vs itself over time (2002-11 altimetry levels vs 2016-26 gauges) | NO-GO | 0.2 m datum offsets between altimetry missions = more than the silt on big lakes |
+| Hybrid: satellite live + model dead, vs model alone | 43% vs 54% on 25 clean dams, better on 15/25, p = 0.21 | not proven |
+| Learned combiner of model + satellite | 61% vs model 57% | satellite reading adds no information yet |
+| Lake muddiness (NDTI), full-lake area shrinking since the 1990s | no link (rho 0.04) | — |
+| Measured river sediment loads | not available | CWC site refuses automated access (not bypassed); global station set has only grab samples for India |
+| Measuring the dead zone from drought photos | 1 of 26 dams ever seen below MDDL since 2015 | dams are run to stay above MDDL; Indian water is too muddy to see the bed |
+
+## 3. Why total silt cannot get much better with free data (the error budget)
+
+Silt = original capacity − today's capacity: a small difference of two large numbers. A lake that has lost 8%
+with a 3% error in either capacity already carries ~35% error in its silt. Three findings support this:
+1. The model's error in capacity terms is only 7-8 points, but most lakes have lost only 8-15%.
+2. The satellite's capacity error (~5 points) is similar, and the gauge tables it is compared with are themselves
+   inconsistent.
+3. The dead zone is easier (30%, and 12% in the reliable tier) because it fills up and stops: old, nearly full
+   dead zones leave little to guess.
+
+## 4. Honest claims for the paper
+
+- Claim: a survey-free model of dead-zone silt for Indian reservoirs, tested on locked sonar surveys (29.7% vs 41.4%),
+  with a self-identifying reliable tier (12.4%, p = 0.002). No paper found that estimates the dead-zone part
+  separately against sonar surveys (searched; still to be re-checked in Scopus before claiming "first").
+- Claim: total silt model beats the national-average method used in practice (45% vs 82%, p = 4.8e-7).
+- Not claimed: replacing the boat for total silt at high accuracy. The error budget above explains why.
+- Useful practical framing: the model tells which reservoirs are likely silting fastest and which dead zones are
+  nearly full, so boat surveys can be sent where they matter.
+
+## 5. Tools and data cited (not ours)
+HydroBASINS / HydroRIVERS / HydroATLAS (Lehner & Grill 2013; Linke et al. 2019), Global Dam Watch v1.0,
+NRSD-2025 (CWC/NDSA), CWC Compendium 2024, Planetary Computer Sentinel-2 / Landsat, DAHITI, Brune (1953) trap
+efficiency, Borland & Miller (1958) / Strand & Pemberton (1982) area-reduction curves, scikit-learn.
+
+## 6. Files
+scripts/gap1/*.py (each experiment), data/benchmark/gap1_*.csv (results), data/models/silt_models.joblib (product
+models), ris/siltmodel.py (used by the app), docs/paper/night_log.md (time-stamped log with pre-registrations).
+
+## Where the silt sits on the map (2026-12-19)
+
+**Goal:** draw the silt on the lake map with our own method instead of the USBR area-reduction curves (Borland & Miller 1958), and check it against measurements.
+
+**Truth:** ICESat-2 laser ground heights (2018-26) on exposed lake bed minus SRTM (Feb 2000) = bed rise at each spot. 71 lakes built before 2000, 3,782 cells of 1 km (SRTM errors are correlated over about that distance). Lakes split once: 50 EXPLORE, 21 CONFIRM. Score = per-lake Spearman rank correlation between the predicted and measured silt pattern.
+
+| Placement | EXPLORE median rho | CONFIRM median rho | Better than USBR on CONFIRM |
+|---|---|---|---|
+| USBR area-reduction curves + inlet weight (the old map) | +0.12 | +0.16 | – |
+| Learned, with USBR as a clue (pre-registered) | +0.24 | +0.20 | 11/21, p = 0.95: NOT MET |
+| Learned, no USBR, any-dam clues (product) | +0.19 | +0.15 | 9/21, p = 0.25 |
+
+- **Placement across the lake can only be weakly measured with free data:** per-lake rho is about 0.15 for any method, because the laser minus SRTM bed rise is noisy (about ±4 m per spot against 1-2 m of silt).
+- **Two circular clues were caught and removed:** the laser height (bed rise = laser − SRTM) and the depth map after the laser fix.
+- **Product:** the learned placement is used, as the user asked for our own method. It is claimed only as "as good as the standard curves". The across-lake contrast (top 30 % of cells hold 0.81 × the lake mean more than the bottom 30 %) is measured from the laser data. Weights are smoothed to the 1 km training scale.
+- **Up and down:** the share of silt below the lowest usable level comes from the survey (gross minus live loss) or the locked-tested dead-zone model (29.7 % median error; 12.4 % in the reliable tier). This replaces the USBR curves completely.
+- **Survey-style sheet** (`/view/<dam>/sheet`, `ris/survey_sheet.py`) has:
+  - today's bed: depth tints, contours, spot depths and the lowest usable level line;
+  - silt thickness: tints, equal-thickness lines and spot values;
+  - a level-capacity table, original vs today;
+  - a title block with the stated errors and a "model estimate, no boat survey" stamp.
+- **Related work, cited and not copied:** a TU Delft MSc thesis on Lake Alajuela (machine learning on repeated bathymetric surveys of one lake) and Ragettli et al. 2022 (shoreline elevation anomalies at one lake). We found no study that learns placement across many lakes from satellite laser bed rise.
+- **Scripts:** scripts/silt_map/ (pattern_check, place_model, train_place, refresh_all). Logged in night_log.md.
+
+## Correction (2026-12-19): no dam's own survey is used anywhere
+The user pointed out that the app was showing surveyed dams' CWC totals (and survey dead/live splits) as the answer.
+**Fixed:** every dam now gets the survey-free model's answer. For dams whose survey was in the training data, the
+answer comes from a model trained without that lake (5 held-out folds by lake, scripts/gap1/train_final.py). The
+survey is shown only as a check ("survey_check"). The total-silt model is also made non-decreasing with age.
+
+**App-level check** (all surveyed dams in the app, own survey never used; inputs from the dam register / GDW, not from
+the survey compendium):
+
+| | n | median error | within 25 % | survey inside our 90 % range |
+|---|---|---|---|---|
+| Whole-dam silt | 68 | 44.7 % | 34 % | 90 % |
+| Bottom-part silt | 33 | 45.2 % | 30 % | – |
+
+- **Whole dam:** matches the locked test (45 %).
+- **Bottom part:** worse than the locked test (29.7 %). The app feeds it register capacities (GDW, NRSD-2025) instead
+  of the survey compendium's own original capacities, so input mismatch costs accuracy.
+- **Reliable tier:** has only 1 dam here, and it is badly over-predicted (+983 %). That is the known weak spot: the
+  dead zone stays nearly empty.
+
+## Error diagnosis (2026-12-19, surveys used only as truth)
+Swapping the app's inputs for the survey book's own dam facts, one at a time:
+- **Whole dam:** same error with either set of inputs (44.7 % vs 45.3 %). The limit is the model, not the inputs.
+  Error is concentrated in dams whose survey found little silt (truth ≤ 3 % of capacity: median error over 1,000 %).
+- **Bottom part:** book inputs 26 % vs app inputs 45 %. Almost all of the gap comes from the register's live capacity
+  (book live alone: 31 %). The median register/book ratio is 1.00; a few dams are far off (Tungabhadra: dead storage
+  34× the book's; Vaigai 15×), and 11 of the 44 have no register live figure.
+- **Tried, no gain:**
+  - gross and live both from NRSD (46.1 %);
+  - wider match confidence (45.2 %);
+  - a plausibility rule on the dead share (training range 0.8-54 % is too wide to catch the bad dams; 44.8 % on the
+    same dams).
+
+## The quantity a boat survey delivers: capacity today (2026-12-19)
+A sonar survey's main output is the reservoir's present capacity. Scored on the 68 surveyed dams in the app (own
+survey never used; held-out models; the survey's original capacity used for every method, so only the silt estimate
+differs):
+
+| Method (no boat) | Median error in today's capacity | Within 5 % | Within 10 % |
+|---|---|---|---|
+| Assume no silt | 15.3 % | 12 % | 29 % |
+| National average yield (standard practice) | 11.9 % | 25 % | 40 % |
+| **Our survey-free model** | **6.5 %** | **37 %** | **62 %** |
+
+- **Ours vs the national average:** better on 50 of 68 dams, Wilcoxon p < 0.0001.
+- **Tail:** the 90th-percentile error is 26 %.
+- **Silt alone:** the error stays at about 45 %, because silt is a small difference between two large numbers.
+
+Also tried and NOT confirmed: model + laser fusion. It gained with SRTM (38.9 %) but not with NASADEM (45.6 %).
+
+## More dam parameters (2026-12-19, EXPLORE only, grouped CV by lake)
+- **New clues tested:**
+  - lake shape from the GDW reservoir polygons: length, elongation, shoreline development, mean depth;
+  - Churchill (1948) sedimentation index and capacity/inflow;
+  - register facts: dam height, crest length, spillway capacity per km² of catchment, dam type, main uses.
+- **Results:**
+
+| Set | Silt median error | Capacity-today median error |
+|---|---|---|
+| Base | 48.5 % | 8.5 % |
+| + shape | 50.1 % | 8.3 % |
+| + trap | 48.0 % | 8.2 % |
+| + dam | 52.5 % | 8.5 % |
+| + all | 49.1 % | 8.5 % |
+
+- **Reading:** a gain appears only on the 152 lakes with a polygon (41.3 % vs 47.4 %), not overall. It is within CV
+  noise, so it was not taken to the locked test.
+- **Capacity input choices (GDW vs register vs depth-map arbiter):** 7.3-7.6 %, no real gain
+  (scripts/gap1/cap_input_test.py).
+
+## Dead-zone weak spot: lake-shape clues (2026-12-19, EXPLORE only, grouped CV 5x5)
+`scripts/gap1/dead_weakspot.py`. 17 of 209 surveys are over-predicted 3x or more. These are lakes where the dead
+zone stayed nearly empty (true fill 8 % vs 55 %). They are deeper (33 m vs 16 m mean depth) and more elongated
+(9.2 vs 5.8).
+
+Adding the shape clues did not help:
+
+| Clues added | Median error (base 26.1 %) | Over-predicted 3x or more |
+|---|---|---|
+| Length | 27.9 % | 8 % |
+| Elongation | 27.2 % | 8 % |
+| Length + elongation + shoreline + depth | 27.9 % | 8 % |
+| Churchill index | 27.7 % | 8 % |
+
+Only the 108 lakes that have shape data, base 28.5 %:
+
+| Clues added | Median error |
+|---|---|
+| Depth | 27.7 % |
+| Elongation + depth | 28.0 % |
+| All four | 29.6 % |
+
+Not adopted. The bigger app-side cause is still the register live capacity (book inputs 26 % vs app inputs 45 %).
+The next fix is to take the dead capacity from our own depth map instead.
+
+## Deep learning vs our tree model (2026-12-19, EXPLORE lakes, lake-grouped CV 5x5)
+`scripts/gap1/nn_vs_trees.py`. Same inputs for every model.
+
+| Model | Whole lake | Bottom part |
+|---|---|---|
+| Our tree model | **50.4 %** | **31.6 %** |
+| Small network | 54.9 % | 36.9 % |
+| Deep network (64-32-16) | 53.6 % | 37.1 % |
+| 5 networks averaged | 53.5 % | 35.8 % |
+| Tree + network average | 53.5 % | 35.0 % |
+
+Networks lose. With about 350 surveys and 5–7 numbers per dam, trees fit better. Not adopted.
+
+## Bottom-part weak spot: the cause and the fix (2026-12-19)
+- `dead_input_swap.py` (diagnosis only): swapping in the book gross and live drops the bottom-part silt error from
+  45 % to 26 %. The cause is gross (GDW) minus live (register). These come from two different sources, so small
+  mismatches become large errors in the small bottom part.
+- `live_source_test.py`: CWC weekly and CEA live figures are no better.
+- `dead_guard_test.py`: capping the bottom part's share of all silt only trims the tail. Not adopted.
+- `dead_share_source.py`: ADOPTED the register's own live share × our gross (`scene._design_live`).
+
+  | Dams | Old | New | More than 3x off |
+  |---|---|---|---|
+  | EXPLORE | 41 % | **29 %** | 14 % → 5 % |
+  | CONFIRM | 146 % | **98 %** | 30 % → 20 % |
+  | All 32 | 45 % | **38 %** | 19 % → 9 % |
+
+- Capacity at the lowest usable level, same 31 dams:
+
+  | Rule | Design | Standard | Ours | Ours better |
+  |---|---|---|---|---|
+  | Old | 60.6 % | 52.2 % | 25.7 % | 22/31 |
+  | New | 33.9 % | 30.8 % | 27.7 % | 16/31 |
+
+  The old "ours" result partly came from two errors cancelling: a bottom part that was too big, and too much silt
+  in it. The new numbers are the honest ones. The remaining error is mostly the bottom-part size itself (design
+  alone is 34 % off). Next step: measure that size directly.
+
+## Bottom part: further clues tested (2026-12-19, EXPLORE, lake-grouped CV 5x3)
+| Test | Script | Result |
+|---|---|---|
+| Dam height, hydropower flag, rainfall | `dead_full_fix.py` | no gain (clean 29–30 % vs 30.0 %) |
+| Predict the bottom part's share of all silt, or blend | `dead_full_fix.py` | worse (33–35 %) |
+| Train on noisy inputs | `dead_noise_train.py` | small gain under noise (57 % → 50 %), no gain on clean inputs |
+| Bottom size from depth map + bulletin levels | `dead_size_depthmap.py` | worse than register share (size error 55 % vs 11 %) |
+| Our whole-lake silt estimate as a clue | `dead_stack_test.py` | no gain (clean 31.7 % vs 30.8 %) |
+| Location, neighbouring dams | `dead_stack_test.py` | no gain (31.0 % and 31.1 %) |
+
+Conclusion: with clean inputs the bottom-part model sits at about 30 % whatever free clue is added. This is the
+information limit of the available data. The app-side input fix (register share) is kept.
+- How the dam is run (`dead_operation_test.py`, CWC weekly levels): dams kept fuller tend to be over-predicted.
+  - Median level position: Spearman +0.26 (p = 0.19).
+  - Dry-year low (10th percentile): +0.31 (p = 0.11).
+  - Only 27 EXPLORE dams have a weekly record, so the direction is right but not proven. It can't train a model
+    yet. It needs longer level records for more training dams.
+- Satellite "how full is the lake kept" (JRC GSW occurrence 1984–2021, Pekel et al. 2016, via Planetary Computer).
+  - Built for 242 of 296 training lakes:
+    - GDW outline (`fullness_clue.py`);
+    - register-placed outline (`lake_gdw_extra.py`);
+    - water patch at the register dam point (`fullness_patch.py`).
+  - No link to the bottom-part misses: Spearman −0.06 (p = 0.47).
+  - Adding it to the model is slightly worse (27–30 % vs 26.1 %, p > 0.2). Not adopted.
+  - Closed: neither satellite fullness nor gauge fullness (n = 27, p = 0.11) gives a usable signal.
+
+## Starting capacity: global database vs Indian register (2026-12-19)
+Diagnosis on EXPLORE lakes (`scripts/gap1/start_capacity_test.py`): the largest error in today's capacity is the
+starting (design) capacity, not the silt estimate. GDW's figure is more than 10 % off the survey's original capacity
+for 36 % of lakes. Causes: flood storage counted, or a later dam raise (Almatti 6,430 vs 3,486 MCM; Panchet 1,500 vs 488).
+The register (NRLD) has some entries in BCM instead of MCM (Barna 0.539, Chaskaman 0.242); these are fixed when
+×1000 lands within ×3 of GDW.
+
+| Starting capacity (EXPLORE, 103 lakes) | Median error, today's capacity | Within 10 % | 90th percentile |
+|---|---|---|---|
+| GDW (current app) | 11.9 % | 41 % | 101 % |
+| Register when matched (units fixed) | 11.6 % | 39 % | 47 % |
+
+**Pre-registered locked check (written before running CONFIRM):**
+- **Rule:** register gross storage when the dam is matched (units fixed), else GDW. Same held-out silt model.
+- **Pass:** on CONFIRM lakes the 90th-percentile error is lower than with GDW, and the median is not worse by more
+  than 0.5 points.
+- **Run:** once.
+- **Locked result: NOT MET.** CONFIRM (43 lakes): 90th percentile 31.8 → 27.0 % (better), but median 5.6 → 8.2 %
+  (worse by 2.6 points). Neither source is reliably better; the app keeps GDW. Not retried on CONFIRM.
+
+## Whole-lake silt model: training target (2026-12-19, EXPLORE, lake-grouped CV 5x5, `total_target_test.py`)
+Error in today's capacity, latest survey per lake (n = 321), book inputs:
+
+| Trained to fit | Median | Within 10 % | 90th percentile |
+|---|---|---|---|
+| Log silt share, absolute loss (current) | 8.6 % | 55 % | 41.1 % |
+| Silt share, absolute loss | 8.8 % | 54 % | 38.3 % |
+| Log capacity left, absolute loss | 9.4 % | 52 % | 36.6 % |
+| Silt share, squared loss | 11.3 % | 46 % | 38.8 % |
+| Square root of silt share | 8.9 % | 54 % | 39.7 % |
+| Blend of current and silt share | 8.7 % | 55 % | 39.8 % |
+
+No gain; the current model stays. EXPLORE has one survey per lake, so the model is limited by the number of Indian
+surveys (SRS rows give live loss only and cannot train the whole-lake model).
+
+## US surveys as extra training rows (2026-12-19, `ressed_parse.py`, `ressed_transfer_test.py`)
+USGS RESSED JSON export (2013-04-04, public domain): 2,590 resurveys from 1,549 US reservoirs with original capacity,
+year storage began and drainage area (1,096 surveys on lakes >= 1 MCM). Added to the TRAINING side only; Indian
+EXPLORE lakes tested by lake-grouped CV 5x5 (latest survey per lake, n = 321).
+
+| Training rows | Today's capacity median | 90th percentile | Silt median |
+|---|---|---|---|
+| India only (current) | 8.4 % | 41.3 % | 49.9 % |
+| + all US | 8.7 % | 53.3 % | 54.5 % |
+| + US >= 1 MCM | 8.7 % | 51.9 % | 53.2 % |
+| + US >= 1 MCM, weight 0.3 | 8.9 % | 49.0 % | 53.9 % |
+| + US >= 1 MCM, with a US flag | 8.6 % | 50.7 % | 54.4 % |
+| + US India-like (>= 1 MCM, >= 10 yr, >= 20 km²) | 8.9 % | 48.7 % | 54.7 % |
+| + US India-like, weight 0.3 | 8.2 % | 47.6 % | 54.4 % |
+
+**Result: no gain.** Every mix makes the silt estimate and the worst cases worse. US lakes are younger and much
+smaller, and silt up at different rates, so they teach the model the wrong pattern for India. Not taken further.
