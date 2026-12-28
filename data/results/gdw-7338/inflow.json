@@ -1,0 +1,97 @@
+{
+ "updated": "2026-12-26",
+ "cells": [
+  {
+   "lon": 74.875,
+   "lat": 16.625,
+   "mean_flow_m3s": 21.94,
+   "share": 0.876,
+   "inlet_lon": 74.97392,
+   "inlet_lat": 16.66042,
+   "upstream_km2": 19013.7
+  }
+ ],
+ "rain_points": 5,
+ "inflow_mcm_yr": 13311.2,
+ "trap_efficiency": 0.456,
+ "rating_b": 1.8,
+ "rating_a": 0.037404900401941985,
+ "loss_mcm_yr": 1.506124520621348,
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); typical error about 48%",
+ "loss_kind": "modelled",
+ "events": [
+  {
+   "start": "2024-07-17",
+   "end": "2024-07-31",
+   "mud_t": 2607766.910782557,
+   "peak_flow_m3s": 6222.0,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-08-20",
+   "end": "2025-08-25",
+   "mud_t": 1104950.1310043696,
+   "peak_flow_m3s": 6885.52,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-05-27",
+   "end": "2025-05-31",
+   "mud_t": 830640.9669600958,
+   "peak_flow_m3s": 6094.37,
+   "rain_mm": null
+  },
+  {
+   "start": "2026-07-08",
+   "end": "2026-07-10",
+   "mud_t": 270485.5151244384,
+   "peak_flow_m3s": 3688.78,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-07-28",
+   "end": "2025-07-29",
+   "mud_t": 172844.0305874793,
+   "peak_flow_m3s": 3450.44,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-06-18",
+   "end": "2025-06-18",
+   "mud_t": 87680.22242452379,
+   "peak_flow_m3s": 3458.39,
+   "rain_mm": null
+  },
+  {
+   "start": "2024-08-28",
+   "end": "2024-08-28",
+   "mud_t": 80037.15248031402,
+   "peak_flow_m3s": 3287.52,
+   "rain_mm": null
+  }
+ ],
+ "years": [
+  {
+   "year": 2024,
+   "rain_mm": null,
+   "mud_t": 3837944.3105201703,
+   "space_lost_m3": 1458803.8563329808,
+   "days": 366.0
+  },
+  {
+   "year": 2025,
+   "rain_mm": null,
+   "mud_t": 4086934.7056129016,
+   "space_lost_m3": 1553445.184909715,
+   "days": 365.0
+  },
+  {
+   "year": 2026,
+   "rain_mm": 71.42,
+   "mud_t": 846659.2323295181,
+   "space_lost_m3": 321815.4442045103,
+   "days": 359.0
+  }
+ ],
+ "last_day": "2026-12-25"
+}

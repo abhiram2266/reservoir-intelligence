@@ -1,0 +1,53 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4540042373,
+   "points": 174
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "INDIRA SAGAR",
+   "points": 3553,
+   "first": "2016-10-01",
+   "last": "2026-12-23",
+   "frl_m": 262.14,
+   "mddl_m": 243.24
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "INDIRA SAGAR",
+   "points": 571,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 262.13
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3553
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.0,
+   "common_days": 485,
+   "points": 571
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -3.1,
+   "agreement_m": 2.669,
+   "common_days": 174,
+   "points": 174
+  }
+ ],
+ "updated": "2026-12-24T14:32:58"
+}

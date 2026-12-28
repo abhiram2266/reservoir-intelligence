@@ -1,0 +1,64 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530347283,
+   "points": 133
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 17805,
+   "target": "Nagarjuna Sagar, Reservoir",
+   "points": 199
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "NAGARJUN SAGAR",
+   "points": 3365,
+   "first": "2017-05-07",
+   "last": "2026-12-22",
+   "frl_m": 179.83,
+   "mddl_m": 150.88
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "NAGARJUNA SAGAR",
+   "points": 579,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 179.83
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3365
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.0,
+   "common_days": 463,
+   "points": 579
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -1.107,
+   "agreement_m": 0.094,
+   "common_days": 186,
+   "points": 199
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -1.037,
+   "agreement_m": 0.163,
+   "common_days": 133,
+   "points": 133
+  }
+ ],
+ "updated": "2026-12-23T13:04:01"
+}

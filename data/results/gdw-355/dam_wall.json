@@ -1,0 +1,57 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       78.898317,
+       16.0849138
+      ],
+      [
+       78.8953932,
+       16.0880502
+      ],
+      [
+       78.8955751,
+       16.0880707
+      ],
+      [
+       78.8958075,
+       16.0880964
+      ],
+      [
+       78.8958961,
+       16.0881015
+      ],
+      [
+       78.8962991,
+       16.0881444
+      ],
+      [
+       78.8986373,
+       16.0855475
+      ],
+      [
+       78.8983639,
+       16.0849769
+      ],
+      [
+       78.898317,
+       16.0849138
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Srisailam Dam",
+     "length_m": 1023,
+     "dist_m": 32
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

@@ -1,0 +1,68 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530106713,
+   "points": 128
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "METTUR",
+   "points": 3513,
+   "first": "2016-10-01",
+   "last": "2026-12-22",
+   "frl_m": 240.79,
+   "mddl_m": 211.23
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "METTUR",
+   "points": 580,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 240.79
+  },
+  "Satellite shoreline": {
+   "status": "ok",
+   "points": 1466,
+   "first": "1988-01-19",
+   "median_abs_error_m": 0.28,
+   "rmse_m": 0.7
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3513
+  },
+  {
+   "source": "Satellite shoreline",
+   "role": "aligned",
+   "offset_m": 0.01,
+   "agreement_m": 0.275,
+   "common_days": 897,
+   "points": 1466
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": -0.01,
+   "agreement_m": 0.01,
+   "common_days": 493,
+   "points": 580
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.575,
+   "agreement_m": 0.173,
+   "common_days": 128,
+   "points": 128
+  }
+ ],
+ "updated": "2026-12-24T04:30:44"
+}

@@ -1,0 +1,23 @@
+{
+ "survey": null,
+ "satellite": {
+  "level_lo_m": 243.24,
+  "level_hi_m": 262.14,
+  "live_mcm": 9853.0,
+  "live_p05_mcm": 9358.9,
+  "live_p95_mcm": 10374.3,
+  "measured_mcm": 8005.7,
+  "extended_mcm": 1847.3,
+  "measured_share": 0.813,
+  "observed_levels_m": [
+   249.09,
+   262.12
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 684
+ },
+ "deep": null
+}

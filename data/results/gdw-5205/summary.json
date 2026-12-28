@@ -1,0 +1,195 @@
+{
+ "reservoir_id": "gdw-5205",
+ "name": "Vaigai",
+ "updated": "2026-12-14T14:12:15",
+ "steps": {
+  "water": {
+   "status": "ok",
+   "info": {
+    "usable_dates": 588,
+    "all_dates": 1611,
+    "first_year": 1987,
+    "last_year": 2026
+   },
+   "seconds": 530.8
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 1094,
+    "pairs": 455,
+    "sources": {
+     "SWOT": {
+      "status": "no SWOT prior lake found for this reservoir"
+     },
+     "DAHITI": {
+      "status": "no DAHITI target for this reservoir"
+     },
+     "CEA official": {
+      "status": "not in CEA daily hydro reports"
+     },
+     "CWC weekly bulletin": {
+      "status": "ok",
+      "name": "VAIGAI",
+      "points": 580,
+      "first": "2015-04-16",
+      "last": "2026-12-10",
+      "frl_m": 279.2
+     },
+     "Satellite shoreline": {
+      "status": "ok",
+      "points": 617,
+      "first": "1987-12-11",
+      "median_abs_error_m": 0.45,
+      "rmse_m": 0.79
+     }
+    }
+   },
+   "seconds": 69.5
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "1992-2006",
+     "2007-2016",
+     "2017-2026"
+    ],
+    "comparisons": 2
+   },
+   "seconds": 3.5
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 2413,
+    "inlets": 3,
+    "upstream_dams": 7
+   },
+   "seconds": 34.6
+  },
+  "history": {
+   "status": "ok",
+   "info": {
+    "usable": true,
+    "matched_days": 452,
+    "median_abs_error_m": 0.45,
+    "rmse_m": 0.79,
+    "share_within_1m": 0.74,
+    "stable_points": 4099,
+    "reason": null,
+    "levels_before_official": 0
+   },
+   "seconds": 871.7
+  },
+  "erosion": {
+   "status": "ok",
+   "info": {
+    "gross_erosion_t_yr": 7060245,
+    "subbasins": 18
+   },
+   "seconds": 37.4
+  },
+  "rainfall": {
+   "status": "ok",
+   "info": {
+    "days": 15279,
+    "events": 196,
+    "source": "UCSB-CHG/CHIRPS/DAILY"
+   },
+   "seconds": 106.9
+  },
+  "turbidity": {
+   "status": "ok",
+   "info": {
+    "observations": 1721,
+    "zone": "inlet 1",
+    "events_with_images": 24
+   },
+   "seconds": 94.4
+  },
+  "bedmap": {
+   "status": "ok",
+   "info": {
+    "potential_cells": 479,
+    "measured": "not enough level-matched images in two eras"
+   },
+   "seconds": 1.8
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": [
+     "satellite",
+     "erosion"
+    ]
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "available",
+    "detail": "588 usable dates, 1987-2026"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok, Satellite shoreline: ok"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "455 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "available",
+    "detail": "15279 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "2,413 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "194.8 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 2,
+  "level_name": "Level 2 - Hydrological assessment"
+ },
+ "recommendations": [
+  {
+   "text": "Investigate soil conservation in the highest-eroding sub-basin (rank 1 on the sources page).",
+   "evidence": "It produces about 26% of modelled soil loss in the catchment (RUSLE model)."
+  },
+  {
+   "text": "Account for upstream dams when estimating sediment inflow.",
+   "evidence": "7 dams lie upstream and trap part of the sediment before it arrives."
+  },
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

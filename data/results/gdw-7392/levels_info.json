@@ -1,0 +1,29 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "TUIRIAL",
+   "points": 85,
+   "first": "2025-03-27",
+   "last": "2026-12-10",
+   "frl_m": 90.5
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 85
+  }
+ ],
+ "updated": "2026-12-25T00:10:06"
+}

@@ -1,0 +1,44 @@
+{
+ "available": true,
+ "months": 1,
+ "target_date": "2026-11-07",
+ "from_date": "2026-11-05",
+ "to_date": "2026-12-07",
+ "from_sensor": "S2",
+ "to_sensor": "L9",
+ "days": 32,
+ "from_km2": 18.1,
+ "to_km2": 18.0,
+ "change_km2": -0.1,
+ "change_pct": -0.6,
+ "exposed_km2": 0.0,
+ "flooded_km2": 0.0,
+ "exposed": null,
+ "flooded": null,
+ "from_hidden": null,
+ "to_hidden": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     82.43344028335713,
+     24.845585777883112
+    ],
+    [
+     82.4340370697629,
+     24.84585093419852
+    ],
+    [
+     82.43403394748223,
+     24.845580081068913
+    ],
+    [
+     82.43344028335713,
+     24.845585777883112
+    ]
+   ]
+  ]
+ },
+ "from_hidden_km2": 0.0,
+ "to_hidden_km2": 0.0
+}

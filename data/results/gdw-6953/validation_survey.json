@@ -1,0 +1,21 @@
+{
+ "survey": {
+  "name": "Niradeoghar Godavari",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 2002,
+   "year_survey": 2010,
+   "initial_mcm": 337.39,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 2002,
+   "year_survey": 2010,
+   "initial_mcm": 332.14,
+   "loss_mcm": 35.87,
+   "loss_pct": 10.8
+  }
+ },
+ "deep": null
+}

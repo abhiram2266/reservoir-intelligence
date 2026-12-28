@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530184763,
+   "points": 114
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "URMODI",
+   "points": 369,
+   "first": "2019-07-25",
+   "last": "2026-12-10",
+   "frl_m": 696.0
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 369
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.316,
+   "agreement_m": 0.076,
+   "common_days": 50,
+   "points": 114
+  }
+ ],
+ "updated": "2026-12-23T10:33:22"
+}

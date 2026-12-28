@@ -1,0 +1,192 @@
+{
+ "reservoir_id": "gdw-7337",
+ "name": "North Koel",
+ "updated": "2026-12-19T02:06:06",
+ "steps": {
+  "water": {
+   "status": "ok",
+   "info": {
+    "usable_dates": 669,
+    "all_dates": 2675,
+    "first_year": 1988,
+    "last_year": 2026
+   },
+   "seconds": 4213.3
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 534,
+    "pairs": 534,
+    "sources": {
+     "SWOT": {
+      "status": "no SWOT prior lake found for this reservoir"
+     },
+     "DAHITI": {
+      "status": "no DAHITI target for this reservoir"
+     },
+     "CEA official": {
+      "status": "not in CEA daily hydro reports"
+     },
+     "CWC weekly bulletin": {
+      "status": "not in CWC weekly bulletins"
+     },
+     "Terrain shoreline (Copernicus DEM + NASADEM)": {
+      "rule": "dem-hypso-v2",
+      "h0_m": 121,
+      "a0_km2": 52.621,
+      "dem_error_m": 2.0,
+      "status": "ok",
+      "images": 534,
+      "range_m": [
+       121.25,
+       162.06
+      ],
+      "measured_above_m": 121,
+      "points": 534
+     }
+    }
+   },
+   "seconds": 0.2
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "1988-1996",
+     "1997-2006",
+     "2007-2016",
+     "2017-2026"
+    ],
+    "comparisons": 3
+   },
+   "seconds": 1.3
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 11216,
+    "inlets": 3,
+    "upstream_dams": 10
+   },
+   "seconds": 145.3
+  },
+  "history": {
+   "status": "error",
+   "reason": "AttributeError: 'NoneType' object has no attribute 'buffer'",
+   "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\pipeline.py\", line 358, in run\n    info = getattr(self, f\"step_{name}\")()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\pipeline.py\", line 227, in step_history\n    check, cal, split = waterline.reconstruct(self.res, pairs, inlets, truth, cache)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\waterline.py\", line 362, in reconstruct\n    grid = reference_grid(res, reference_image(res, recent, inlets, None))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\waterline.py\", line 189, in reference_grid\n    minx, miny, maxx, maxy = res.polygon.buffer(0.01).bounds\n                             ^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'buffer'\n",
+   "seconds": 0.1
+  },
+  "erosion": {
+   "status": "ok",
+   "info": {
+    "gross_erosion_t_yr": 5682046,
+    "subbasins": 45
+   },
+   "seconds": 77.3
+  },
+  "rainfall": {
+   "status": "ok",
+   "info": {
+    "days": 15279,
+    "events": 133,
+    "source": "UCSB-CHG/CHIRPS/DAILY"
+   },
+   "seconds": 102.0
+  },
+  "turbidity": {
+   "status": "ok",
+   "info": {
+    "observations": 3492,
+    "zone": "inlet 1",
+    "events_with_images": 21
+   },
+   "seconds": 632.1
+  },
+  "bedmap": {
+   "status": "error",
+   "reason": "EEException: Collection query aborted after accumulating over 5000 elements.",
+   "trace": "^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\ee\\collection.py\", line 590, in getInfo\n    return super().getInfo()\n           ^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\gee.py\", line 80, in getInfo\n    return call_retry(lambda: _ORIGINAL_GETINFO(self, *a, **k))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\gee.py\", line 129, in call_retry\n    return fn()\n           ^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\gee.py\", line 80, in <lambda>\n    return call_retry(lambda: _ORIGINAL_GETINFO(self, *a, **k))\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\ee\\computedobject.py\", line 108, in getInfo\n    return data.computeValue(self)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\ee\\data.py\", line 1082, in computeValue\n    return _execute_cloud_call(\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\ee\\data.py\", line 363, in _execute_cloud_call\n    raise _translate_cloud_exception(e)  # pylint: disable=raise-missing-from\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nee.ee_exception.EEException: Collection query aborted after accumulating over 5000 elements.\n",
+   "seconds": 8.2
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": [
+     "satellite",
+     "erosion"
+    ]
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "available",
+    "detail": "669 usable dates, 1988-2026"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, Terrain shoreline (Copernicus DEM + NASADEM): ok"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "534 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "available",
+    "detail": "15279 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "65,832 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "1170.0 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 2,
+  "level_name": "Level 2 - Hydrological assessment"
+ },
+ "recommendations": [
+  {
+   "text": "Storage is being lost in the satellite-observed level range; confirm with the next official capacity survey.",
+   "evidence": "Satellite trend: about 0.2 MCM per year lost (lower bound)."
+  },
+  {
+   "text": "Monitor the main inlet after heavy rain; muddy inflow follows storms.",
+   "evidence": "After 21 heavy-rain events the muddiness indicator rose by a median of 0.063, more than its usual change between images (0.031). Indicator only, not calibrated."
+  },
+  {
+   "text": "Account for upstream dams when estimating sediment inflow.",
+   "evidence": "106 dams lie upstream and trap part of the sediment before it arrives."
+  },
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

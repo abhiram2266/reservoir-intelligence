@@ -1,0 +1,103 @@
+{
+ "reservoir_id": "gdw-38907",
+ "name": "Dam near Obra",
+ "updated": "2026-12-23T09:10:11",
+ "steps": {
+  "water": {
+   "status": "error",
+   "reason": "EEException: Computation timed out.",
+   "trace": "sult = self.fn(*self.args, **self.kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\gee.py\", line 143, in <lambda>\n    return list(pool.map(lambda it: getinfo_retry(fn(it)), items))\n                                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\gee.py\", line 121, in getinfo_retry\n    return call_retry(lambda: raw(obj), tries)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\gee.py\", line 129, in call_retry\n    return fn()\n           ^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\gee.py\", line 121, in <lambda>\n    return call_retry(lambda: raw(obj), tries)\n                              ^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\ee\\computedobject.py\", line 108, in getInfo\n    return data.computeValue(self)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\ee\\data.py\", line 1082, in computeValue\n    return _execute_cloud_call(\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\ee\\data.py\", line 363, in _execute_cloud_call\n    raise _translate_cloud_exception(e)  # pylint: disable=raise-missing-from\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nee.ee_exception.EEException: Computation timed out.\n",
+   "seconds": 5697.7
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 130,
+    "pairs": 0,
+    "sources": {
+     "SWOT": {
+      "status": "ok",
+      "lake_id": 4520174273,
+      "points": 130
+     },
+     "DAHITI": {
+      "status": "no DAHITI target for this reservoir"
+     },
+     "CEA official": {
+      "status": "not in CEA daily hydro reports"
+     },
+     "CWC weekly bulletin": {
+      "status": "not in CWC weekly bulletins"
+     }
+    }
+   },
+   "seconds": 7.6
+  },
+  "storage": {
+   "status": "skipped",
+   "reason": "only 0 image/level pairs (need 8+)",
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "missing",
+    "detail": "0 usable dates, ---"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "missing",
+    "detail": "0 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "missing",
+    "detail": "0 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "13,439 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "259.8 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 1,
+  "level_name": "Level 1 - Satellite monitoring"
+ },
+ "recommendations": [
+  {
+   "text": "Account for upstream dams when estimating sediment inflow.",
+   "evidence": "85 dams lie upstream and trap part of the sediment before it arrives."
+  },
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

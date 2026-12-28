@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Vaigai Vaigai",
+  "state": "Tamil Nadu",
+  "gross": {
+   "year_built": 1958,
+   "year_survey": 2012,
+   "initial_mcm": 194.79,
+   "loss_mcm": 32.07,
+   "loss_pct": 16.46
+  },
+  "live": {
+   "year_built": 1958,
+   "year_survey": 2012,
+   "initial_mcm": 193.33,
+   "loss_mcm": 30.61,
+   "loss_pct": 15.83
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    270.13,
+    275.73
+   ],
+   "area_diff_pct": -31.4,
+   "area_rmse_km2": 5.91,
+   "best_shift_m": 4.3,
+   "rmse_at_best_shift_km2": 5.02
+  }
+ }
+}

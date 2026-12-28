@@ -1,0 +1,50 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530143033,
+   "points": 146
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 41062,
+   "target": "Tungabhadra, Reservoir",
+   "points": 180
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "TUNGABHADRA",
+   "points": 580,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 497.74
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 580
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.69,
+   "agreement_m": 0.227,
+   "common_days": 77,
+   "points": 180
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -1.79,
+   "agreement_m": 0.819,
+   "common_days": 55,
+   "points": 146
+  }
+ ],
+ "updated": "2026-12-23T10:25:25"
+}

@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Manar Manar",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1969,
+   "year_survey": 1999,
+   "initial_mcm": 138.35,
+   "loss_mcm": 18.73,
+   "loss_pct": 13.54
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    391.95,
+    393.36
+   ],
+   "area_diff_pct": -16.6,
+   "area_rmse_km2": 3.62,
+   "best_shift_m": 1.5,
+   "rmse_at_best_shift_km2": 1.68
+  }
+ }
+}

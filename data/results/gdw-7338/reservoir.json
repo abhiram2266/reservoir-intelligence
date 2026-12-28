@@ -1,0 +1,29 @@
+{
+ "id": "gdw-7338",
+ "name": "Hipparagi Barrage",
+ "lon": 75.160417,
+ "lat": 16.564583,
+ "country": "India",
+ "river": "Krishna",
+ "source": "Global Dam Watch v1.0",
+ "attrs": {
+  "dam_name": "Hipparagi Barrage",
+  "res_name": null,
+  "alt_name": null,
+  "admin_unit": "Karnataka",
+  "near_city": "Bijapur",
+  "year_dam": 2004.0,
+  "area_skm": 30.0,
+  "cap_mcm": 170.0,
+  "catch_skm": 21634.0,
+  "elev_masl": 523.0,
+  "depth_m": 5.7,
+  "dam_hgt_m": 26.0,
+  "main_use": "Irrigation",
+  "dis_avg_ls": 534479.0,
+  "grand_id": 6857,
+  "hylak_id": 0,
+  "hybas_l12": 4121576330
+ },
+ "polygon": null
+}

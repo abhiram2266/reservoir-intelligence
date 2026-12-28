@@ -1,0 +1,41 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       79.3095864,
+       16.5694821
+      ],
+      [
+       79.3096984,
+       16.5698164
+      ],
+      [
+       79.3109166,
+       16.5734503
+      ],
+      [
+       79.3116161,
+       16.575537
+      ],
+      [
+       79.3133569,
+       16.5810836
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Nagarjun Sagar Dam",
+     "length_m": 1344,
+     "dist_m": 153
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

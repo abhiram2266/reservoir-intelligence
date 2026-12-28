@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4520000133,
+   "points": 122
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "ATAL SAGAR",
+   "points": 225,
+   "first": "2022-06-09",
+   "last": "2026-12-10",
+   "frl_m": 346.25
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 225
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.617,
+   "agreement_m": 0.053,
+   "common_days": 43,
+   "points": 122
+  }
+ ],
+ "updated": "2026-12-23T10:42:18"
+}

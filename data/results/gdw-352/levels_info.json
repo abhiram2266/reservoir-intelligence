@@ -1,0 +1,64 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530154953,
+   "points": 203
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 14940,
+   "target": "Almatti, Reservoir",
+   "points": 87
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "ALMATTI",
+   "points": 3470,
+   "first": "2016-10-01",
+   "last": "2026-12-21",
+   "frl_m": 519.62,
+   "mddl_m": 505.97
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "ALMATTI",
+   "points": 577,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 519.6
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3470
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.0,
+   "common_days": 489,
+   "points": 577
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.801,
+   "agreement_m": 0.076,
+   "common_days": 203,
+   "points": 203
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.736,
+   "agreement_m": 0.126,
+   "common_days": 85,
+   "points": 87
+  }
+ ],
+ "updated": "2026-12-23T10:20:43"
+}

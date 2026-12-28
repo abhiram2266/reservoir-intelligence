@@ -1,0 +1,29 @@
+{
+ "year_built": 1969.0,
+ "rate_mcm_yr": 0.6243333333333333,
+ "original_mcm": 138.35,
+ "anchor": {
+  "year": 1999.0,
+  "loss_mcm": 18.73
+ },
+ "source": "CWC survey 1999: 19 MCM lost since 1969",
+ "kind": "observed",
+ "type": "III",
+ "shape_factor_m": 2.02,
+ "px_m2": 851.7510700980199,
+ "placement": "full",
+ "contrast": 0.813,
+ "main_inlet": [
+  77.25376,
+  18.85625
+ ],
+ "dead_share": 1.0,
+ "dead_share_source": "dead-zone model",
+ "mddl_depth_m": 0.0,
+ "now_year": 2026,
+ "loss_now_mcm": 35.6,
+ "loss_now_lo_mcm": null,
+ "loss_now_hi_mcm": null,
+ "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the CWC survey rate",
+ "loss_max_mcm": 64.8
+}

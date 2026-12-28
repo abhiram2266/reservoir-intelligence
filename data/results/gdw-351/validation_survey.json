@@ -1,0 +1,71 @@
+{
+ "survey": {
+  "name": "Nagarjuna Sagar Krishna",
+  "state": "Telangana",
+  "gross": {
+   "year_built": 1967,
+   "year_survey": 2009,
+   "initial_mcm": 11553.0,
+   "loss_mcm": 2716.96,
+   "loss_pct": 23.52
+  },
+  "live": {
+   "year_built": 1967,
+   "year_survey": 2009,
+   "initial_mcm": 6840.0,
+   "loss_mcm": 797.51,
+   "loss_pct": 11.66
+  }
+ },
+ "satellite": {
+  "level_lo_m": 150.88,
+  "level_hi_m": 179.83,
+  "live_mcm": 6436.3,
+  "live_p05_mcm": 6301.0,
+  "live_p95_mcm": 6582.4,
+  "measured_mcm": 5917.4,
+  "extended_mcm": 518.9,
+  "measured_share": 0.919,
+  "observed_levels_m": [
+   153.86,
+   179.8
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 416
+ },
+ "comparison": {
+  "survey_live_now_mcm": 6042.5,
+  "survey_year": 2009,
+  "satellite_live_mcm": 6436.3,
+  "difference_pct": 6.5,
+  "satellite_loss_since_built_mcm": 403.7,
+  "survey_loss_mcm": 797.51,
+  "satellite_loss_rate_mcm_yr": 6.84
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    171.23,
+    176.99
+   ],
+   "area_diff_pct": -8.6,
+   "area_rmse_km2": 22.73,
+   "best_shift_m": 4.6,
+   "rmse_at_best_shift_km2": 9.71
+  },
+  "source": "power-law shape to the riverbed (exponent 2.1)",
+  "bottom_level_m": 57.83,
+  "dead_mcm": 4973.1,
+  "live_below_seen_mcm": 510.7,
+  "satellite_gross_mcm": 11409.4,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 8836.0,
+   "survey_year": 2009,
+   "difference_pct": 29.1
+  },
+  "lakes3d_live_difference_pct": -32.5
+ }
+}

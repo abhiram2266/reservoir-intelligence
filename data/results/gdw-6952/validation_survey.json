@@ -1,0 +1,21 @@
+{
+ "survey": {
+  "name": "Mahi Bajaj Sagar Mahi",
+  "state": "Rajasthan",
+  "gross": {
+   "year_built": 1983,
+   "year_survey": 2005,
+   "initial_mcm": 2180.0,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1983,
+   "year_survey": 2005,
+   "initial_mcm": 1833.5,
+   "loss_mcm": 141.21,
+   "loss_pct": 7.7
+  }
+ },
+ "deep": null
+}

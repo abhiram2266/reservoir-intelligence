@@ -1,0 +1,54 @@
+{
+ "survey": {
+  "name": "Srisailam Reservoir Krishna",
+  "state": "Andhra Pradesh",
+  "gross": {
+   "year_built": 1976,
+   "year_survey": 2021,
+   "initial_mcm": 8723.09,
+   "loss_mcm": 2891.38,
+   "loss_pct": 33.15
+  }
+ },
+ "satellite": {
+  "level_lo_m": 243.84,
+  "level_hi_m": 269.75,
+  "live_mcm": 5687.9,
+  "live_p05_mcm": 5575.4,
+  "live_p95_mcm": 5801.1,
+  "measured_mcm": 5660.9,
+  "extended_mcm": 27.0,
+  "measured_share": 0.995,
+  "observed_levels_m": [
+   244.65,
+   269.69
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 400
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    254.46,
+    268.66
+   ],
+   "area_diff_pct": -10.6,
+   "area_rmse_km2": 65.91,
+   "best_shift_m": 1.1,
+   "rmse_at_best_shift_km2": 59.27
+  },
+  "source": "power-law shape to the riverbed (exponent 702.3)",
+  "bottom_level_m": 127.75,
+  "dead_mcm": 0.5,
+  "live_below_seen_mcm": 1.7,
+  "satellite_gross_mcm": 5688.4,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 5831.7,
+   "survey_year": 2021,
+   "difference_pct": -2.5
+  }
+ }
+}

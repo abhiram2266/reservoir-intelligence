@@ -1,0 +1,142 @@
+{
+ "reservoir_id": "gdw-352",
+ "name": "Almatti",
+ "updated": "2026-12-23T10:21:06",
+ "steps": {
+  "water": {
+   "status": "ok",
+   "info": {
+    "usable_dates": 611,
+    "all_dates": 2614,
+    "first_year": 1990,
+    "last_year": 2026
+   },
+   "seconds": 2937.0
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 3582,
+    "pairs": 352,
+    "sources": {
+     "SWOT": {
+      "status": "ok",
+      "lake_id": 4530154953,
+      "points": 203
+     },
+     "DAHITI": {
+      "status": "ok",
+      "dahiti_id": 14940,
+      "target": "Almatti, Reservoir",
+      "points": 87
+     },
+     "CEA official": {
+      "status": "ok",
+      "name": "ALMATTI",
+      "points": 3470,
+      "first": "2016-10-01",
+      "last": "2026-12-21",
+      "frl_m": 519.62,
+      "mddl_m": 505.97
+     },
+     "CWC weekly bulletin": {
+      "status": "ok",
+      "name": "ALMATTI",
+      "points": 577,
+      "first": "2015-04-16",
+      "last": "2026-12-10",
+      "frl_m": 519.6
+     }
+    }
+   },
+   "seconds": 26.7
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "2017-2026"
+    ],
+    "comparisons": 0
+   },
+   "seconds": 23.2
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 33864,
+    "inlets": 3,
+    "upstream_dams": 156
+   },
+   "seconds": 13.1
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": []
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "available",
+    "detail": "611 usable dates, 1990-2026"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: ok, CWC weekly bulletin: ok"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "352 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "missing",
+    "detail": "0 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "33,864 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "6430.0 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 1,
+  "level_name": "Level 1 - Satellite monitoring"
+ },
+ "recommendations": [
+  {
+   "text": "Account for upstream dams when estimating sediment inflow.",
+   "evidence": "155 dams lie upstream and trap part of the sediment before it arrives."
+  },
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

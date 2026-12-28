@@ -1,0 +1,44 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "VAIGAI",
+   "points": 580,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 279.2
+  },
+  "Satellite shoreline": {
+   "status": "ok",
+   "points": 617,
+   "first": "1987-12-11",
+   "median_abs_error_m": 0.45,
+   "rmse_m": 0.79
+  }
+ },
+ "alignment": [
+  {
+   "source": "Satellite shoreline",
+   "role": "reference datum",
+   "points": 617
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": -2.591,
+   "agreement_m": 0.545,
+   "common_days": 163,
+   "points": 580
+  }
+ ],
+ "updated": "2026-12-14T14:12:11"
+}

@@ -1,0 +1,11 @@
+{
+ "full_level_m": 527.9378383477938,
+ "deep_source": "not measured (no altimeter or gauge levels; terrain levels stop at the lowest seen level)",
+ "max_depth_m": 9.0,
+ "mean_depth_m": 4.2,
+ "measured_share": 1.0,
+ "volume_mcm": 112.5,
+ "lowest_seen_m": 518.8560076281125,
+ "highest_seen_m": 527.9378383477938,
+ "curve_volume_above_lowest_mcm": 272.3
+}

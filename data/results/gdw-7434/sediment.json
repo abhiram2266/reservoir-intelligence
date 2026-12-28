@@ -1,0 +1,29 @@
+{
+ "year_built": 1985.0,
+ "rate_mcm_yr": 9.129736842105263,
+ "original_mcm": 4400.0,
+ "anchor": {
+  "year": 2023.0,
+  "loss_mcm": 346.93
+ },
+ "source": "CWC survey 2023: 347 MCM lost since 1985",
+ "kind": "observed",
+ "type": "II",
+ "shape_factor_m": 3.42,
+ "px_m2": 837.4486611461977,
+ "placement": "full",
+ "contrast": 0.813,
+ "main_inlet": [
+  85.01042,
+  21.56409
+ ],
+ "dead_share": 0.6,
+ "dead_share_source": "survey",
+ "mddl_depth_m": 14.1,
+ "now_year": 2026,
+ "loss_now_mcm": 374.3,
+ "loss_now_lo_mcm": null,
+ "loss_now_hi_mcm": null,
+ "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the survey; volume from the CWC survey rate",
+ "loss_max_mcm": 1645.2
+}

@@ -1,0 +1,33 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       76.6220434,
+       10.5391202
+      ],
+      [
+       76.6252534,
+       10.5452285
+      ],
+      [
+       76.6286078,
+       10.5516115
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Pothundy Dam",
+     "length_m": 1557,
+     "dist_m": 353
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

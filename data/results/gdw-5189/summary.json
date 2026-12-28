@@ -1,0 +1,173 @@
+{
+ "reservoir_id": "gdw-5189",
+ "name": "Pothundy",
+ "updated": "2026-12-24T04:32:35",
+ "steps": {
+  "water": {
+   "status": "error",
+   "reason": "ValueError: window must be an integer 0 or greater",
+   "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\pipeline.py\", line 331, in run\n    store.write_json(self.rid, \"reservoir\", self.res.to_dict())\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\pipeline.py\", line 59, in step_water\n    if first > water.START_YEAR + 1:        # back-fill early years (e.g. after a quick recent-only run)\n            ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\water.py\", line 401, in clean_series\n    d[\"pref\"] = d.sensor.map(pref)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\pandas\\core\\generic.py\", line 12441, in rolling\n    return Rolling(\n           ^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\pandas\\core\\window\\rolling.py\", line 161, in __init__\n    self._validate()\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\pandas\\core\\window\\rolling.py\", line 2022, in _validate\n    raise ValueError(\"window must be an integer 0 or greater\")\nValueError: window must be an integer 0 or greater\n",
+   "seconds": 11.0
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 63,
+    "pairs": 34,
+    "sources": {
+     "SWOT": {
+      "status": "ok",
+      "lake_id": 4540003813,
+      "points": 63
+     },
+     "DAHITI": {
+      "status": "no DAHITI target for this reservoir"
+     },
+     "CEA official": {
+      "status": "not in CEA daily hydro reports"
+     },
+     "CWC weekly bulletin": {
+      "status": "not in CWC weekly bulletins"
+     }
+    }
+   },
+   "seconds": 7.2
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "2023-2026"
+    ],
+    "comparisons": 0
+   },
+   "seconds": 10.7
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 183,
+    "inlets": 2,
+    "upstream_dams": 0
+   },
+   "seconds": 7.1
+  },
+  "history": {
+   "status": "ok",
+   "info": {
+    "usable": false,
+    "matched_days": 0,
+    "median_abs_error_m": null,
+    "rmse_m": null,
+    "share_within_1m": null,
+    "stable_points": 370,
+    "reason": null
+   },
+   "seconds": 125.8
+  },
+  "erosion": {
+   "status": "ok",
+   "info": {
+    "gross_erosion_t_yr": 735531,
+    "subbasins": 1
+   },
+   "seconds": 4.4
+  },
+  "rainfall": {
+   "status": "ok",
+   "info": {
+    "days": 15279,
+    "events": 160,
+    "source": "UCSB-CHG/CHIRPS/DAILY"
+   },
+   "seconds": 2.3
+  },
+  "turbidity": {
+   "status": "ok",
+   "info": {
+    "observations": 1659,
+    "zone": "inlet 1",
+    "events_with_images": 17
+   },
+   "seconds": 4.6
+  },
+  "bedmap": {
+   "status": "ok",
+   "info": {
+    "potential_cells": 78,
+    "measured": "not enough level-matched images in two eras"
+   },
+   "seconds": 0.8
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": [
+     "erosion"
+    ]
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "missing",
+    "detail": "0 usable dates, ---"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "34 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "available",
+    "detail": "15279 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "31 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "52.4 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 2,
+  "level_name": "Level 2 - Hydrological assessment"
+ },
+ "recommendations": [
+  {
+   "text": "Investigate soil conservation in the highest-eroding sub-basin (rank 1 on the sources page).",
+   "evidence": "It produces about 100% of modelled soil loss in the catchment (RUSLE model)."
+  },
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

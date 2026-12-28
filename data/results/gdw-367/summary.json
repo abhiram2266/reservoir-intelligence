@@ -1,0 +1,204 @@
+{
+ "reservoir_id": "gdw-367",
+ "name": "Mettur",
+ "updated": "2026-12-24T04:31:15",
+ "steps": {
+  "water": {
+   "status": "ok",
+   "info": {
+    "usable_dates": 776,
+    "all_dates": 2181,
+    "first_year": 1990,
+    "last_year": 2026
+   },
+   "seconds": 1526.6
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 4187,
+    "pairs": 627,
+    "sources": {
+     "SWOT": {
+      "status": "ok",
+      "lake_id": 4530106713,
+      "points": 128
+     },
+     "DAHITI": {
+      "status": "no DAHITI target for this reservoir"
+     },
+     "CEA official": {
+      "status": "ok",
+      "name": "METTUR",
+      "points": 3513,
+      "first": "2016-10-01",
+      "last": "2026-12-22",
+      "frl_m": 240.79,
+      "mddl_m": 211.23
+     },
+     "CWC weekly bulletin": {
+      "status": "ok",
+      "name": "METTUR",
+      "points": 580,
+      "first": "2015-04-16",
+      "last": "2026-12-10",
+      "frl_m": 240.79
+     },
+     "Satellite shoreline": {
+      "status": "ok",
+      "points": 1466,
+      "first": "1988-01-19",
+      "median_abs_error_m": 0.28,
+      "rmse_m": 0.7
+     }
+    }
+   },
+   "seconds": 24.5
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "1990-1996",
+     "1997-2006",
+     "2007-2016",
+     "2017-2026"
+    ],
+    "comparisons": 3
+   },
+   "seconds": 30.8
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 43163,
+    "inlets": 2,
+    "upstream_dams": 433
+   },
+   "seconds": 14.4
+  },
+  "erosion": {
+   "status": "ok",
+   "info": {
+    "gross_erosion_t_yr": 33308325,
+    "subbasins": 19
+   },
+   "seconds": 103.3
+  },
+  "rainfall": {
+   "status": "ok",
+   "info": {
+    "days": 15248,
+    "events": 177,
+    "source": "UCSB-CHG/CHIRPS/DAILY"
+   },
+   "seconds": 24.6
+  },
+  "turbidity": {
+   "status": "ok",
+   "info": {
+    "observations": 2574,
+    "zone": "inlet 1",
+    "events_with_images": 38
+   },
+   "seconds": 153.6
+  },
+  "bedmap": {
+   "status": "ok",
+   "info": {
+    "potential_cells": 3068,
+    "measured_cells": 3524,
+    "old_era": "1997-2006",
+    "new_era": "2017-2026"
+   },
+   "seconds": 254.5
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": [
+     "satellite",
+     "erosion"
+    ]
+   },
+   "seconds": 0.1
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "available",
+    "detail": "776 usable dates, 1990-2026"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: ok, CWC weekly bulletin: ok, Satellite shoreline: ok"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "627 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "available",
+    "detail": "15248 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "43,163 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "2708.8 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 2,
+  "level_name": "Level 2 - Hydrological assessment"
+ },
+ "recommendations": [
+  {
+   "text": "Prioritise a bathymetric (boat) survey near the main river inlet.",
+   "evidence": "122 grid cells near an inlet show the exposed bed rising more than 2 m between 1997-2006 and 2017-2026 (satellite, measured in the drawdown zone)."
+  },
+  {
+   "text": "Storage is being lost in the satellite-observed level range; confirm with the next official capacity survey.",
+   "evidence": "Satellite trend: about 0.4 MCM per year lost (lower bound)."
+  },
+  {
+   "text": "Investigate soil conservation in the highest-eroding sub-basin (rank 1 on the sources page).",
+   "evidence": "It produces about 21% of modelled soil loss in the catchment (RUSLE model)."
+  },
+  {
+   "text": "Monitor the main inlet after heavy rain; muddy inflow follows storms.",
+   "evidence": "After 38 heavy-rain events the muddiness indicator rose by a median of 0.063, more than its usual change between images (0.051). Indicator only, not calibrated."
+  },
+  {
+   "text": "Account for upstream dams when estimating sediment inflow.",
+   "evidence": "433 dams lie upstream and trap part of the sediment before it arrives."
+  },
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

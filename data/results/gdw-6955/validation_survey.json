@@ -1,0 +1,21 @@
+{
+ "survey": {
+  "name": "Sina Kolegaon Sina",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 2007,
+   "year_survey": 2023,
+   "initial_mcm": 150.49,
+   "loss_mcm": 17.13,
+   "loss_pct": 11.38
+  },
+  "live": {
+   "year_built": 2007,
+   "year_survey": 2023,
+   "initial_mcm": 89.35,
+   "loss_mcm": 5.22,
+   "loss_pct": 5.84
+  }
+ },
+ "deep": null
+}

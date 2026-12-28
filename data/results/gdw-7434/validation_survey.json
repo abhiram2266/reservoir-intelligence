@@ -1,0 +1,71 @@
+{
+ "survey": {
+  "name": "Rengali Brahmani",
+  "state": "Odisha",
+  "gross": {
+   "year_built": 1985,
+   "year_survey": 2023,
+   "initial_mcm": 4400.0,
+   "loss_mcm": 346.93,
+   "loss_pct": 7.88
+  },
+  "live": {
+   "year_built": 1985,
+   "year_survey": 2023,
+   "initial_mcm": 3413.71,
+   "loss_mcm": 138.63,
+   "loss_pct": 4.06
+  }
+ },
+ "satellite": {
+  "level_lo_m": 109.72,
+  "level_hi_m": 123.44,
+  "live_mcm": 3226.4,
+  "live_p05_mcm": 3199.6,
+  "live_p95_mcm": 3257.9,
+  "measured_mcm": 3115.3,
+  "extended_mcm": 111.1,
+  "measured_share": 0.966,
+  "observed_levels_m": [
+   110.61,
+   123.44
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 499
+ },
+ "comparison": {
+  "survey_live_now_mcm": 3275.1,
+  "survey_year": 2023,
+  "satellite_live_mcm": 3226.4,
+  "difference_pct": -1.5,
+  "satellite_loss_since_built_mcm": 187.3,
+  "survey_loss_mcm": 138.63,
+  "satellite_loss_rate_mcm_yr": 4.57
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    119.37,
+    123.65
+   ],
+   "area_diff_pct": -1.0,
+   "area_rmse_km2": 8.33,
+   "best_shift_m": 0.2,
+   "rmse_at_best_shift_km2": 7.99
+  },
+  "source": "power-law shape to the riverbed (exponent 6.3)",
+  "bottom_level_m": 57.94,
+  "dead_mcm": 843.9,
+  "live_below_seen_mcm": 111.4,
+  "satellite_gross_mcm": 4070.3,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 4053.1,
+   "survey_year": 2023,
+   "difference_pct": 0.4
+  },
+  "lakes3d_live_difference_pct": 7.0
+ }
+}

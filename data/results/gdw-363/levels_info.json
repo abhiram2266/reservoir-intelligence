@@ -1,0 +1,53 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4540010073,
+   "points": 69
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "SHARAVATHY",
+   "points": 3525,
+   "first": "2016-10-01",
+   "last": "2026-12-21",
+   "frl_m": 554.43,
+   "mddl_m": 522.73
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "LINGANAMAKKI",
+   "points": 580,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 554.43
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3525
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.0,
+   "common_days": 493,
+   "points": 580
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -6.03,
+   "agreement_m": 0.062,
+   "common_days": 69,
+   "points": 69
+  }
+ ],
+ "updated": "2026-12-23T10:30:56"
+}

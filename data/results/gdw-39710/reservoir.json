@@ -1,0 +1,29 @@
+{
+ "id": "gdw-39710",
+ "name": "Unnamed dam",
+ "lon": 73.897419,
+ "lat": 16.776415,
+ "country": "India",
+ "river": null,
+ "source": "Global Dam Watch v1.0",
+ "attrs": {
+  "dam_name": null,
+  "res_name": null,
+  "alt_name": null,
+  "admin_unit": "Maharashtra",
+  "near_city": null,
+  "year_dam": null,
+  "area_skm": null,
+  "cap_mcm": null,
+  "catch_skm": 201.0,
+  "elev_masl": 560.0,
+  "depth_m": null,
+  "dam_hgt_m": null,
+  "main_use": null,
+  "dis_avg_ls": 16295.0,
+  "grand_id": 0,
+  "hylak_id": 0,
+  "hybas_l12": 4121575370
+ },
+ "polygon": null
+}

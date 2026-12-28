@@ -1,0 +1,21 @@
+{
+ "survey": {
+  "name": "Bhama Askhed Bhama",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 2000,
+   "year_survey": 2010,
+   "initial_mcm": 165.96,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 2000,
+   "year_survey": 2010,
+   "initial_mcm": 152.27,
+   "loss_mcm": 7.89,
+   "loss_pct": 5.18
+  }
+ },
+ "deep": null
+}

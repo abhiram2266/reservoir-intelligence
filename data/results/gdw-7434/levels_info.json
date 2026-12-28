@@ -1,0 +1,64 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530612753,
+   "points": 43
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 41433,
+   "target": "Rengali, Reservoir",
+   "points": 133
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "RENGALI",
+   "points": 3530,
+   "first": "2016-10-01",
+   "last": "2026-12-17",
+   "frl_m": 123.44,
+   "mddl_m": 109.72
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "RENGALI",
+   "points": 580,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 123.5
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3530
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.0,
+   "common_days": 494,
+   "points": 580
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.457,
+   "agreement_m": 0.094,
+   "common_days": 124,
+   "points": 133
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.172,
+   "agreement_m": 0.089,
+   "common_days": 43,
+   "points": 43
+  }
+ ],
+ "updated": "2026-12-18T22:38:21"
+}

@@ -1,0 +1,54 @@
+{
+ "survey": {
+  "name": "Almatti Krishna",
+  "state": "Karnataka",
+  "gross": {
+   "year_built": 2001,
+   "year_survey": 2007,
+   "initial_mcm": 3486.0,
+   "loss_mcm": 150.34,
+   "loss_pct": 4.31
+  }
+ },
+ "satellite": {
+  "level_lo_m": 505.97,
+  "level_hi_m": 519.62,
+  "live_mcm": 3063.8,
+  "live_p05_mcm": 3011.7,
+  "live_p95_mcm": 3117.2,
+  "measured_mcm": 2878.6,
+  "extended_mcm": 185.2,
+  "measured_share": 0.94,
+  "observed_levels_m": [
+   507.87,
+   519.61
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 352
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    508.41,
+    519.16
+   ],
+   "area_diff_pct": -29.7,
+   "area_rmse_km2": 73.99,
+   "best_shift_m": 2.7,
+   "rmse_at_best_shift_km2": 38.74
+  },
+  "source": "power-law shape to the riverbed (exponent 5.0)",
+  "bottom_level_m": 473.62,
+  "dead_mcm": 452.1,
+  "live_below_seen_mcm": 182.9,
+  "satellite_gross_mcm": 3515.9,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 3335.7,
+   "survey_year": 2007,
+   "difference_pct": 5.4
+  }
+ }
+}

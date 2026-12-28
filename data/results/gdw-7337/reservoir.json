@@ -1,0 +1,29 @@
+{
+ "id": "gdw-7337",
+ "name": "North Koel",
+ "lon": 83.85625,
+ "lat": 24.410417,
+ "country": "India",
+ "river": "North Koel",
+ "source": "Global Dam Watch v1.0",
+ "attrs": {
+  "dam_name": "North Koel",
+  "res_name": null,
+  "alt_name": null,
+  "admin_unit": "Jharkhand",
+  "near_city": "Daltonganj",
+  "year_dam": 1993.0,
+  "area_skm": null,
+  "cap_mcm": 1170.0,
+  "catch_skm": 11086.0,
+  "elev_masl": 147.0,
+  "depth_m": null,
+  "dam_hgt_m": 68.0,
+  "main_use": "Irrigation",
+  "dis_avg_ls": 188510.0,
+  "grand_id": 6856,
+  "hylak_id": 0,
+  "hybas_l12": 4120938240
+ },
+ "polygon": null
+}

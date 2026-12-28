@@ -1,0 +1,15 @@
+{
+ "old_era": "1997-2006",
+ "new_era": "2017-2026",
+ "cell_size_m": 250,
+ "mapped_area_km2": 98.21485373849134,
+ "deposition_mcm": 48.18309931402831,
+ "erosion_mcm": -48.44953339111417,
+ "net_change_mcm": -0.2664340770858675,
+ "mean_dz_m": -0.0026410740513488555,
+ "images_old": 50,
+ "images_new": 474,
+ "stable_band_m": 0.5,
+ "stable_bank_offset_m": 0.185202773306728,
+ "high_cells_near_inlet": 122
+}
