@@ -1,0 +1,16 @@
+{
+ "matched_days": 590,
+ "bias_m": 0.16,
+ "rmse_m": 1.28,
+ "median_abs_error_m": 0.54,
+ "p90_abs_error_m": 2.19,
+ "share_within_1m": 0.69,
+ "usable": true,
+ "by_sensor": {
+  "L7": 0.67,
+  "L8": 0.45,
+  "L9": 0.44,
+  "S2": 0.55
+ },
+ "stable_points": 12000
+}

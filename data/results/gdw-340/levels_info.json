@@ -1,0 +1,64 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530365123,
+   "points": 82
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 11435,
+   "target": "Indrawati, Lake",
+   "points": 299
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "INDRAVATI",
+   "points": 3524,
+   "first": "2016-10-03",
+   "last": "2026-12-21",
+   "frl_m": 641.84,
+   "mddl_m": 625.0
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "UPPER INDRAVATI",
+   "points": 573,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 642.0
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3524
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.0,
+   "common_days": 483,
+   "points": 573
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -1.024,
+   "agreement_m": 0.123,
+   "common_days": 116,
+   "points": 299
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.823,
+   "agreement_m": 0.206,
+   "common_days": 82,
+   "points": 82
+  }
+ ],
+ "updated": "2026-12-23T10:07:36"
+}

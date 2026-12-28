@@ -1,0 +1,64 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4520104473,
+   "points": 121
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 13017,
+   "target": "Govind Ballabh Pant Sagar, Lake",
+   "points": 308
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "RIHAND",
+   "points": 3506,
+   "first": "2016-10-01",
+   "last": "2026-12-21",
+   "frl_m": 268.22,
+   "mddl_m": 252.98
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "RIHAND",
+   "points": 560,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 268.22
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3506
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": -0.005,
+   "agreement_m": 0.025,
+   "common_days": 473,
+   "points": 560
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -3.826,
+   "agreement_m": 0.118,
+   "common_days": 228,
+   "points": 308
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -3.568,
+   "agreement_m": 0.163,
+   "common_days": 121,
+   "points": 121
+  }
+ ],
+ "updated": "2026-12-23T09:50:14"
+}

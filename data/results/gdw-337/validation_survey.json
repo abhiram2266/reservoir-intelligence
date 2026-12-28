@@ -1,0 +1,71 @@
+{
+ "survey": {
+  "name": "Ukai Tapi",
+  "state": "Gujarat",
+  "gross": {
+   "year_built": 1972,
+   "year_survey": 2003,
+   "initial_mcm": 8510.0,
+   "loss_mcm": 1095.71,
+   "loss_pct": 12.88
+  },
+  "live": {
+   "year_built": 1972,
+   "year_survey": 2003,
+   "initial_mcm": 7097.0,
+   "loss_mcm": 367.1,
+   "loss_pct": 5.17
+  }
+ },
+ "satellite": {
+  "level_lo_m": 82.3,
+  "level_hi_m": 105.16,
+  "live_mcm": 6173.3,
+  "live_p05_mcm": 6053.0,
+  "live_p95_mcm": 6255.1,
+  "measured_mcm": 5919.0,
+  "extended_mcm": 254.3,
+  "measured_share": 0.959,
+  "observed_levels_m": [
+   85.2,
+   105.16
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 816
+ },
+ "comparison": {
+  "survey_live_now_mcm": 6729.9,
+  "survey_year": 2003,
+  "satellite_live_mcm": 6173.3,
+  "difference_pct": -8.3,
+  "satellite_loss_since_built_mcm": 923.7,
+  "survey_loss_mcm": 367.1,
+  "satellite_loss_rate_mcm_yr": 17.11
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    93.1,
+    104.64
+   ],
+   "area_diff_pct": -10.2,
+   "area_rmse_km2": 38.97,
+   "best_shift_m": 1.8,
+   "rmse_at_best_shift_km2": 13.21
+  },
+  "source": "power-law shape to the riverbed (exponent 8.4)",
+  "bottom_level_m": 27.16,
+  "dead_mcm": 420.8,
+  "live_below_seen_mcm": 261.7,
+  "satellite_gross_mcm": 6594.1,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 7414.3,
+   "survey_year": 2003,
+   "difference_pct": -11.1
+  },
+  "lakes3d_live_difference_pct": -31.6
+ }
+}

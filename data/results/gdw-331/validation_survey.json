@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Minimata Bango Hasdeo",
+  "state": "Chhattisgarh",
+  "gross": {
+   "year_built": 1990,
+   "year_survey": 2021,
+   "initial_mcm": 3416.0,
+   "loss_mcm": 196.18,
+   "loss_pct": 5.74
+  },
+  "live": {
+   "year_built": 1990,
+   "year_survey": 2021,
+   "initial_mcm": 3046.0,
+   "loss_mcm": 157.52,
+   "loss_pct": 5.17
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    352.89,
+    358.05
+   ],
+   "area_diff_pct": -11.7,
+   "area_rmse_km2": 18.05,
+   "best_shift_m": 2.4,
+   "rmse_at_best_shift_km2": 7.98
+  }
+ }
+}

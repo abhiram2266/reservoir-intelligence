@@ -1,0 +1,54 @@
+{
+ "survey": {
+  "name": "Gandhi Sagar Dam Chambal",
+  "state": "Madhya Pradesh",
+  "gross": {
+   "year_built": 1960,
+   "year_survey": 2024,
+   "initial_mcm": 7746.0,
+   "loss_mcm": 846.2,
+   "loss_pct": 10.92
+  }
+ },
+ "satellite": {
+  "level_lo_m": 381.0,
+  "level_hi_m": 399.9,
+  "live_mcm": 6827.2,
+  "live_p05_mcm": 6805.3,
+  "live_p95_mcm": 6845.7,
+  "measured_mcm": 6826.2,
+  "extended_mcm": 1.0,
+  "measured_share": 1.0,
+  "observed_levels_m": [
+   381.01,
+   399.9
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 572
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    389.09,
+    398.92
+   ],
+   "area_diff_pct": -17.9,
+   "area_rmse_km2": 88.56,
+   "best_shift_m": 2.1,
+   "rmse_at_best_shift_km2": 31.72
+  },
+  "source": "power-law shape to the riverbed (exponent 4.6)",
+  "bottom_level_m": 340.9,
+  "dead_mcm": 996.5,
+  "live_below_seen_mcm": 1.4,
+  "satellite_gross_mcm": 7823.7,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 6899.8,
+   "survey_year": 2024,
+   "difference_pct": 13.4
+  }
+ }
+}

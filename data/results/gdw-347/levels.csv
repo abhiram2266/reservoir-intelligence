@@ -1,0 +1,411 @@
+date,level_m,level_unc_m,source,offset_m
+2019-10-03,510.1,0.01,CWC weekly bulletin,0.0
+2019-10-08,510.79,0.01,CWC weekly bulletin,0.0
+2019-10-16,510.83,0.01,CWC weekly bulletin,0.0
+2019-10-24,510.85,0.01,CWC weekly bulletin,0.0
+2019-10-31,511.45,0.01,CWC weekly bulletin,0.0
+2019-11-07,512.15,0.01,CWC weekly bulletin,0.0
+2019-11-14,512.38,0.01,CWC weekly bulletin,0.0
+2019-11-20,512.4,0.01,CWC weekly bulletin,0.0
+2019-11-28,512.36,0.01,CWC weekly bulletin,0.0
+2019-12-04,512.34,0.01,CWC weekly bulletin,0.0
+2019-12-12,512.3,0.01,CWC weekly bulletin,0.0
+2019-12-19,512.27,0.01,CWC weekly bulletin,0.0
+2019-12-25,512.27,0.01,CWC weekly bulletin,0.0
+2020-01-02,512.17,0.01,CWC weekly bulletin,0.0
+2020-01-06,512.15,0.01,CWC weekly bulletin,0.0
+2020-01-16,512.06,0.01,CWC weekly bulletin,0.0
+2020-01-23,511.97,0.01,CWC weekly bulletin,0.0
+2020-01-30,511.92,0.01,CWC weekly bulletin,0.0
+2020-02-06,511.86,0.01,CWC weekly bulletin,0.0
+2020-02-10,511.83,0.01,CWC weekly bulletin,0.0
+2020-02-19,511.73,0.01,CWC weekly bulletin,0.0
+2020-02-27,511.63,0.01,CWC weekly bulletin,0.0
+2020-03-05,511.59,0.01,CWC weekly bulletin,0.0
+2020-03-12,511.54,0.01,CWC weekly bulletin,0.0
+2020-03-19,511.41,0.01,CWC weekly bulletin,0.0
+2020-03-26,511.27,0.01,CWC weekly bulletin,0.0
+2020-03-30,511.19,0.01,CWC weekly bulletin,0.0
+2020-04-05,511.07,0.01,CWC weekly bulletin,0.0
+2020-04-16,510.84,0.01,CWC weekly bulletin,0.0
+2020-04-23,510.69,0.01,CWC weekly bulletin,0.0
+2020-04-30,510.52,0.01,CWC weekly bulletin,0.0
+2020-05-06,510.35,0.01,CWC weekly bulletin,0.0
+2020-05-14,510.1,0.01,CWC weekly bulletin,0.0
+2020-05-21,509.88,0.01,CWC weekly bulletin,0.0
+2020-05-28,509.67,0.01,CWC weekly bulletin,0.0
+2020-06-03,509.45,0.01,CWC weekly bulletin,0.0
+2020-06-11,509.31,0.01,CWC weekly bulletin,0.0
+2020-06-17,509.2,0.01,CWC weekly bulletin,0.0
+2020-06-25,509.0,0.01,CWC weekly bulletin,0.0
+2020-07-01,510.1,0.01,CWC weekly bulletin,0.0
+2020-07-09,510.03,0.01,CWC weekly bulletin,0.0
+2020-07-16,509.87,0.01,CWC weekly bulletin,0.0
+2020-07-23,509.87,0.01,CWC weekly bulletin,0.0
+2020-07-29,510.05,0.01,CWC weekly bulletin,0.0
+2020-08-03,512.76,0.01,CWC weekly bulletin,0.0
+2020-08-12,512.98,0.01,CWC weekly bulletin,0.0
+2020-08-19,513.4,0.01,CWC weekly bulletin,0.0
+2020-08-25,514.18,0.01,CWC weekly bulletin,0.0
+2020-09-03,514.28,0.01,CWC weekly bulletin,0.0
+2020-09-07,514.3,0.01,CWC weekly bulletin,0.0
+2020-09-17,517.65,0.01,CWC weekly bulletin,0.0
+2020-09-24,521.6,0.01,CWC weekly bulletin,0.0
+2020-10-01,522.57,0.01,CWC weekly bulletin,0.0
+2020-10-08,522.51,0.01,CWC weekly bulletin,0.0
+2020-10-12,523.37,0.01,CWC weekly bulletin,0.0
+2020-10-15,523.3,0.01,CWC weekly bulletin,0.0
+2020-10-22,523.57,0.01,CWC weekly bulletin,0.0
+2020-10-29,523.6,0.01,CWC weekly bulletin,0.0
+2020-11-05,523.6,0.01,CWC weekly bulletin,0.0
+2020-11-12,523.6,0.01,CWC weekly bulletin,0.0
+2020-11-26,523.49,0.01,CWC weekly bulletin,0.0
+2020-12-03,523.43,0.01,CWC weekly bulletin,0.0
+2020-12-17,523.31,0.01,CWC weekly bulletin,0.0
+2020-12-24,523.25,0.01,CWC weekly bulletin,0.0
+2020-12-31,523.19,0.01,CWC weekly bulletin,0.0
+2021-01-07,523.13,0.01,CWC weekly bulletin,0.0
+2021-01-14,523.01,0.01,CWC weekly bulletin,0.0
+2021-01-21,522.89,0.01,CWC weekly bulletin,0.0
+2021-01-28,522.76,0.01,CWC weekly bulletin,0.0
+2021-02-04,522.69,0.01,CWC weekly bulletin,0.0
+2021-02-11,522.56,0.01,CWC weekly bulletin,0.0
+2021-02-18,522.49,0.01,CWC weekly bulletin,0.0
+2021-02-25,522.35,0.01,CWC weekly bulletin,0.0
+2021-03-04,522.23,0.01,CWC weekly bulletin,0.0
+2021-03-11,522.06,0.01,CWC weekly bulletin,0.0
+2021-03-18,521.95,0.01,CWC weekly bulletin,0.0
+2021-03-25,521.68,0.01,CWC weekly bulletin,0.0
+2021-04-01,521.53,0.01,CWC weekly bulletin,0.0
+2021-04-08,521.34,0.01,CWC weekly bulletin,0.0
+2021-04-15,521.15,0.01,CWC weekly bulletin,0.0
+2021-04-22,521.05,0.01,CWC weekly bulletin,0.0
+2021-04-29,520.95,0.01,CWC weekly bulletin,0.0
+2021-05-06,520.85,0.01,CWC weekly bulletin,0.0
+2021-05-13,520.77,0.01,CWC weekly bulletin,0.0
+2021-05-20,520.69,0.01,CWC weekly bulletin,0.0
+2021-05-27,520.61,0.01,CWC weekly bulletin,0.0
+2021-06-03,520.55,0.01,CWC weekly bulletin,0.0
+2021-06-10,520.49,0.01,CWC weekly bulletin,0.0
+2021-06-17,520.81,0.01,CWC weekly bulletin,0.0
+2021-06-24,520.73,0.01,CWC weekly bulletin,0.0
+2021-07-01,520.67,0.01,CWC weekly bulletin,0.0
+2021-07-08,520.67,0.01,CWC weekly bulletin,0.0
+2021-07-15,521.04,0.01,CWC weekly bulletin,0.0
+2021-07-22,521.38,0.01,CWC weekly bulletin,0.0
+2021-07-29,521.81,0.01,CWC weekly bulletin,0.0
+2021-08-05,521.84,0.01,CWC weekly bulletin,0.0
+2021-08-12,521.72,0.01,CWC weekly bulletin,0.0
+2021-08-19,521.78,0.01,CWC weekly bulletin,0.0
+2021-08-26,521.83,0.01,CWC weekly bulletin,0.0
+2021-09-02,522.37,0.01,CWC weekly bulletin,0.0
+2021-09-09,523.26,0.01,CWC weekly bulletin,0.0
+2021-09-16,523.58,0.01,CWC weekly bulletin,0.0
+2021-09-23,523.6,0.01,CWC weekly bulletin,0.0
+2021-09-30,523.07,0.01,CWC weekly bulletin,0.0
+2021-10-07,523.59,0.01,CWC weekly bulletin,0.0
+2021-10-14,523.5,0.01,CWC weekly bulletin,0.0
+2021-10-21,523.59,0.01,CWC weekly bulletin,0.0
+2021-10-28,523.6,0.01,CWC weekly bulletin,0.0
+2021-11-02,523.6,0.01,CWC weekly bulletin,0.0
+2021-11-11,523.6,0.01,CWC weekly bulletin,0.0
+2021-11-18,523.6,0.01,CWC weekly bulletin,0.0
+2021-11-25,523.57,0.01,CWC weekly bulletin,0.0
+2021-12-02,523.53,0.01,CWC weekly bulletin,0.0
+2021-12-09,523.48,0.01,CWC weekly bulletin,0.0
+2021-12-16,523.43,0.01,CWC weekly bulletin,0.0
+2021-12-23,523.38,0.01,CWC weekly bulletin,0.0
+2021-12-30,523.34,0.01,CWC weekly bulletin,0.0
+2022-01-06,523.29,0.01,CWC weekly bulletin,0.0
+2022-01-13,523.25,0.01,CWC weekly bulletin,0.0
+2022-01-20,523.21,0.01,CWC weekly bulletin,0.0
+2022-01-27,523.16,0.01,CWC weekly bulletin,0.0
+2022-02-03,523.06,0.01,CWC weekly bulletin,0.0
+2022-02-10,523.0,0.01,CWC weekly bulletin,0.0
+2022-02-17,522.94,0.01,CWC weekly bulletin,0.0
+2022-02-24,522.78,0.01,CWC weekly bulletin,0.0
+2022-03-17,522.6,0.01,CWC weekly bulletin,0.0
+2022-03-24,522.47,0.01,CWC weekly bulletin,0.0
+2022-05-05,521.98,0.01,CWC weekly bulletin,0.0
+2022-05-12,521.88,0.01,CWC weekly bulletin,0.0
+2022-05-19,521.78,0.01,CWC weekly bulletin,0.0
+2022-05-26,521.69,0.01,CWC weekly bulletin,0.0
+2022-06-09,521.42,0.01,CWC weekly bulletin,0.0
+2022-06-23,521.25,0.01,CWC weekly bulletin,0.0
+2022-06-30,521.24,0.01,CWC weekly bulletin,0.0
+2022-07-07,521.36,0.01,CWC weekly bulletin,0.0
+2022-07-14,522.17,0.01,CWC weekly bulletin,0.0
+2022-07-21,523.03,0.01,CWC weekly bulletin,0.0
+2022-07-28,523.6,0.01,CWC weekly bulletin,0.0
+2022-08-04,523.35,0.01,CWC weekly bulletin,0.0
+2022-08-11,523.31,0.01,CWC weekly bulletin,0.0
+2022-08-18,523.41,0.01,CWC weekly bulletin,0.0
+2022-08-25,523.36,0.01,CWC weekly bulletin,0.0
+2022-09-01,523.4,0.01,CWC weekly bulletin,0.0
+2022-09-08,523.52,0.01,CWC weekly bulletin,0.0
+2022-09-15,523.5,0.01,CWC weekly bulletin,0.0
+2022-09-22,523.5,0.01,CWC weekly bulletin,0.0
+2022-09-29,523.57,0.01,CWC weekly bulletin,0.0
+2022-10-13,523.57,0.01,CWC weekly bulletin,0.0
+2022-10-20,523.57,0.01,CWC weekly bulletin,0.0
+2022-10-27,523.6,0.01,CWC weekly bulletin,0.0
+2022-11-03,523.57,0.01,CWC weekly bulletin,0.0
+2022-11-10,523.58,0.01,CWC weekly bulletin,0.0
+2022-11-17,523.58,0.01,CWC weekly bulletin,0.0
+2022-11-24,523.51,0.01,CWC weekly bulletin,0.0
+2022-12-01,523.46,0.01,CWC weekly bulletin,0.0
+2022-12-08,523.38,0.01,CWC weekly bulletin,0.0
+2022-12-15,523.32,0.01,CWC weekly bulletin,0.0
+2022-12-22,523.28,0.01,CWC weekly bulletin,0.0
+2022-12-29,523.21,0.01,CWC weekly bulletin,0.0
+2023-01-05,523.13,0.01,CWC weekly bulletin,0.0
+2023-01-12,523.04,0.01,CWC weekly bulletin,0.0
+2023-01-19,522.9,0.01,CWC weekly bulletin,0.0
+2023-01-25,522.77,0.01,CWC weekly bulletin,0.0
+2023-02-02,522.62,0.01,CWC weekly bulletin,0.0
+2023-02-09,522.5,0.01,CWC weekly bulletin,0.0
+2023-02-16,522.35,0.01,CWC weekly bulletin,0.0
+2023-02-23,522.28,0.01,CWC weekly bulletin,0.0
+2023-03-02,522.13,0.01,CWC weekly bulletin,0.0
+2023-03-09,521.93,0.01,CWC weekly bulletin,0.0
+2023-03-16,521.76,0.01,CWC weekly bulletin,0.0
+2023-03-23,521.7,0.01,CWC weekly bulletin,0.0
+2023-03-31,521.63,0.01,CWC weekly bulletin,0.0
+2023-04-06,521.52,0.01,CWC weekly bulletin,0.0
+2023-04-13,521.28,0.01,CWC weekly bulletin,0.0
+2023-04-20,521.09,0.01,CWC weekly bulletin,0.0
+2023-04-27,520.99,0.01,CWC weekly bulletin,0.0
+2023-05-04,520.93,0.01,CWC weekly bulletin,0.0
+2023-05-11,520.89,0.01,CWC weekly bulletin,0.0
+2023-05-18,520.86,0.01,CWC weekly bulletin,0.0
+2023-05-25,520.82,0.01,CWC weekly bulletin,0.0
+2023-06-01,520.79,0.01,CWC weekly bulletin,0.0
+2023-06-08,520.81,0.01,CWC weekly bulletin,0.0
+2023-06-15,520.82,0.01,CWC weekly bulletin,0.0
+2023-06-22,520.78,0.01,CWC weekly bulletin,0.0
+2023-06-29,520.69,0.01,CWC weekly bulletin,0.0
+2023-07-06,520.73,0.01,CWC weekly bulletin,0.0
+2023-07-13,521.0,0.01,CWC weekly bulletin,0.0
+2023-07-20,521.23,0.01,CWC weekly bulletin,0.0
+2023-07-27,522.11,0.01,CWC weekly bulletin,0.0
+2023-08-03,523.15,0.01,CWC weekly bulletin,0.0
+2023-08-10,523.21,0.01,CWC weekly bulletin,0.0
+2023-08-17,523.18,0.01,CWC weekly bulletin,0.0
+2023-08-24,523.16,0.01,CWC weekly bulletin,0.0
+2023-08-25,523.194,0.004,SWOT,-0.44700000000000273
+2023-08-31,523.09,0.01,CWC weekly bulletin,0.0
+2023-09-01,523.114,0.007,SWOT,-0.44700000000000273
+2023-09-06,523.26,0.01,CWC weekly bulletin,0.0
+2023-09-14,523.45,0.01,CWC weekly bulletin,0.0
+2023-09-15,524.023,0.018,SWOT,-0.44700000000000273
+2023-09-21,523.5,0.01,CWC weekly bulletin,0.0
+2023-09-27,523.51,0.01,CWC weekly bulletin,0.0
+2023-10-05,523.58,0.01,CWC weekly bulletin,0.0
+2023-10-06,523.604,0.003,SWOT,-0.44700000000000273
+2023-10-12,523.52,0.01,CWC weekly bulletin,0.0
+2023-10-19,523.49,0.01,CWC weekly bulletin,0.0
+2023-10-26,523.43,0.01,CWC weekly bulletin,0.0
+2023-11-02,523.35,0.01,CWC weekly bulletin,0.0
+2023-11-03,523.265,0.005,SWOT,-0.44700000000000273
+2023-11-09,523.17,0.01,CWC weekly bulletin,0.0
+2023-11-16,523.08,0.01,CWC weekly bulletin,0.0
+2023-11-23,523.01,0.01,CWC weekly bulletin,0.0
+2023-11-24,522.96,0.002,SWOT,-0.44700000000000273
+2023-11-29,522.95,0.01,CWC weekly bulletin,0.0
+2023-12-07,522.89,0.01,CWC weekly bulletin,0.0
+2023-12-14,522.84,0.01,CWC weekly bulletin,0.0
+2023-12-21,522.79,0.01,CWC weekly bulletin,0.0
+2023-12-28,522.75,0.01,CWC weekly bulletin,0.0
+2024-01-04,522.7,0.01,CWC weekly bulletin,0.0
+2024-01-11,522.65,0.01,CWC weekly bulletin,0.0
+2024-01-18,522.51,0.01,CWC weekly bulletin,0.0
+2024-01-25,522.43,0.01,CWC weekly bulletin,0.0
+2024-02-01,522.33,0.01,CWC weekly bulletin,0.0
+2024-02-08,522.21,0.01,CWC weekly bulletin,0.0
+2024-02-15,522.1,0.01,CWC weekly bulletin,0.0
+2024-02-22,521.98,0.01,CWC weekly bulletin,0.0
+2024-02-29,521.81,0.01,CWC weekly bulletin,0.0
+2024-03-07,521.61,0.01,CWC weekly bulletin,0.0
+2024-03-14,521.43,0.01,CWC weekly bulletin,0.0
+2024-03-20,521.283,0.006,SWOT,-0.44700000000000273
+2024-03-21,521.23,0.01,CWC weekly bulletin,0.0
+2024-03-28,521.11,0.01,CWC weekly bulletin,0.0
+2024-04-04,520.92,0.01,CWC weekly bulletin,0.0
+2024-04-10,520.7,0.01,CWC weekly bulletin,0.0
+2024-04-18,520.54,0.01,CWC weekly bulletin,0.0
+2024-04-25,520.41,0.01,CWC weekly bulletin,0.0
+2024-05-01,520.074,0.001,SWOT,-0.44700000000000273
+2024-05-02,520.24,0.01,CWC weekly bulletin,0.0
+2024-05-09,520.16,0.01,CWC weekly bulletin,0.0
+2024-05-16,520.08,0.01,CWC weekly bulletin,0.0
+2024-05-22,519.843,0.001,SWOT,-0.44700000000000273
+2024-05-24,520.03,0.01,CWC weekly bulletin,0.0
+2024-05-30,519.89,0.01,CWC weekly bulletin,0.0
+2024-06-06,519.72,0.01,CWC weekly bulletin,0.0
+2024-06-12,519.5649999999999,0.002,SWOT,-0.44700000000000273
+2024-06-13,519.62,0.01,CWC weekly bulletin,0.0
+2024-06-20,519.53,0.01,CWC weekly bulletin,0.0
+2024-06-27,519.54,0.01,CWC weekly bulletin,0.0
+2024-07-03,519.805,0.002,SWOT,-0.44700000000000273
+2024-07-04,519.54,0.01,CWC weekly bulletin,0.0
+2024-07-11,519.55,0.01,CWC weekly bulletin,0.0
+2024-07-18,519.55,0.01,CWC weekly bulletin,0.0
+2024-07-25,519.66,0.01,CWC weekly bulletin,0.0
+2024-08-01,519.92,0.01,CWC weekly bulletin,0.0
+2024-08-08,519.96,0.01,CWC weekly bulletin,0.0
+2024-08-14,519.99,0.01,CWC weekly bulletin,0.0
+2024-08-21,520.559,0.009,SWOT,-0.44700000000000273
+2024-08-22,520.09,0.01,CWC weekly bulletin,0.0
+2024-08-29,520.36,0.01,CWC weekly bulletin,0.0
+2024-09-05,523.23,0.01,CWC weekly bulletin,0.0
+2024-09-12,523.57,0.01,CWC weekly bulletin,0.0
+2024-09-19,523.54,0.01,CWC weekly bulletin,0.0
+2024-09-24,523.535,0.003,SWOT,-0.44700000000000273
+2024-09-26,523.59,0.01,CWC weekly bulletin,0.0
+2024-10-03,523.6,0.01,CWC weekly bulletin,0.0
+2024-10-10,523.6,0.01,CWC weekly bulletin,0.0
+2024-10-15,523.593,0.003,SWOT,-0.44700000000000273
+2024-10-17,523.6,0.01,CWC weekly bulletin,0.0
+2024-10-24,523.57,0.01,CWC weekly bulletin,0.0
+2024-10-30,523.6,0.01,CWC weekly bulletin,0.0
+2024-11-05,523.7,0.003,SWOT,-0.44700000000000273
+2024-11-07,523.6,0.01,CWC weekly bulletin,0.0
+2024-11-14,523.58,0.01,CWC weekly bulletin,0.0
+2024-11-21,523.54,0.01,CWC weekly bulletin,0.0
+2024-11-26,523.406,0.003,SWOT,-0.44700000000000273
+2024-11-28,523.47,0.01,CWC weekly bulletin,0.0
+2024-12-05,523.36,0.01,CWC weekly bulletin,0.0
+2024-12-12,523.28,0.01,CWC weekly bulletin,0.0
+2024-12-17,523.368,0.007,SWOT,-0.44700000000000273
+2024-12-19,523.22,0.01,CWC weekly bulletin,0.0
+2024-12-26,523.15,0.01,CWC weekly bulletin,0.0
+2025-01-02,523.09,0.01,CWC weekly bulletin,0.0
+2025-01-09,523.02,0.01,CWC weekly bulletin,0.0
+2025-01-16,522.89,0.01,CWC weekly bulletin,0.0
+2025-01-23,522.79,0.01,CWC weekly bulletin,0.0
+2025-01-30,522.67,0.01,CWC weekly bulletin,0.0
+2025-02-06,522.6,0.01,CWC weekly bulletin,0.0
+2025-02-13,522.46,0.01,CWC weekly bulletin,0.0
+2025-02-17,522.318,0.003,SWOT,-0.44700000000000273
+2025-02-20,522.38,0.01,CWC weekly bulletin,0.0
+2025-02-27,522.23,0.01,CWC weekly bulletin,0.0
+2025-03-06,522.17,0.01,CWC weekly bulletin,0.0
+2025-03-10,522.062,0.004,SWOT,-0.44700000000000273
+2025-03-13,522.04,0.01,CWC weekly bulletin,0.0
+2025-03-20,521.93,0.01,CWC weekly bulletin,0.0
+2025-03-27,521.78,0.01,CWC weekly bulletin,0.0
+2025-03-31,521.585,0.002,SWOT,-0.44700000000000273
+2025-04-03,521.62,0.01,CWC weekly bulletin,0.0
+2025-04-17,521.28,0.01,CWC weekly bulletin,0.0
+2025-04-21,521.266,0.006,SWOT,-0.44700000000000273
+2025-04-24,521.19,0.01,CWC weekly bulletin,0.0
+2025-04-28,521.112,0.001,SWOT,-0.44700000000000273
+2025-05-01,521.1,0.01,CWC weekly bulletin,0.0
+2025-05-08,521.01,0.01,CWC weekly bulletin,0.0
+2025-05-12,520.869,0.002,SWOT,-0.44700000000000273
+2025-05-15,520.88,0.01,CWC weekly bulletin,0.0
+2025-05-19,520.843,0.001,SWOT,-0.44700000000000273
+2025-05-22,520.72,0.01,CWC weekly bulletin,0.0
+2025-05-29,520.6,0.01,CWC weekly bulletin,0.0
+2025-06-02,521.161,0.001,SWOT,-0.44700000000000273
+2025-06-05,521.1,0.01,CWC weekly bulletin,0.0
+2025-06-09,521.157,0.001,SWOT,-0.44700000000000273
+2025-06-12,521.24,0.01,CWC weekly bulletin,0.0
+2025-06-19,521.36,0.01,CWC weekly bulletin,0.0
+2025-06-22,521.39,0.001,SWOT,-0.44700000000000273
+2025-06-26,521.3,0.01,CWC weekly bulletin,0.0
+2025-06-30,521.349,0.001,SWOT,-0.44700000000000273
+2025-07-03,521.26,0.01,CWC weekly bulletin,0.0
+2025-07-11,521.11,0.01,CWC weekly bulletin,0.0
+2025-07-17,521.08,0.01,CWC weekly bulletin,0.0
+2025-07-24,521.32,0.01,CWC weekly bulletin,0.0
+2025-07-31,521.61,0.01,CWC weekly bulletin,0.0
+2025-08-07,521.78,0.01,CWC weekly bulletin,0.0
+2025-08-14,522.07,0.01,CWC weekly bulletin,0.0
+2025-08-26,521.05,0.01,CWC weekly bulletin,0.0
+2025-08-28,520.93,0.01,CWC weekly bulletin,0.0
+2025-09-05,520.65,0.01,CWC weekly bulletin,0.0
+2025-09-11,520.6,0.01,CWC weekly bulletin,0.0
+2025-09-14,521.001,0.005,SWOT,-0.44700000000000273
+2025-09-18,520.65,0.01,CWC weekly bulletin,0.0
+2025-09-25,520.61,0.01,CWC weekly bulletin,0.0
+2025-10-05,521.295,0.004,SWOT,-0.44700000000000273
+2025-10-07,521.24,0.01,CWC weekly bulletin,0.0
+2025-10-09,520.76,0.01,CWC weekly bulletin,0.0
+2025-10-16,520.51,0.01,CWC weekly bulletin,0.0
+2025-10-23,520.52,0.01,CWC weekly bulletin,0.0
+2025-10-26,521.084,0.002,SWOT,-0.44700000000000273
+2025-10-30,520.52,0.01,CWC weekly bulletin,0.0
+2025-11-06,520.455,0.01,CWC weekly bulletin,0.0
+2025-11-13,520.5,0.01,CWC weekly bulletin,0.0
+2025-11-16,520.627,0.004,SWOT,-0.44700000000000273
+2025-11-20,520.425,0.01,CWC weekly bulletin,0.0
+2025-11-27,520.57,0.01,CWC weekly bulletin,0.0
+2025-12-04,520.565,0.01,CWC weekly bulletin,0.0
+2025-12-06,520.782,0.006,SWOT,-0.44700000000000273
+2025-12-11,520.5,0.01,CWC weekly bulletin,0.0
+2025-12-14,520.761,0.007,SWOT,-0.44700000000000273
+2025-12-18,520.537,0.01,CWC weekly bulletin,0.0
+2025-12-26,520.535,0.01,CWC weekly bulletin,0.0
+2025-12-27,520.553,0.001,SWOT,-0.44700000000000273
+2026-01-01,520.508,0.01,CWC weekly bulletin,0.0
+2026-01-22,519.43,0.01,CWC weekly bulletin,0.0
+2026-01-29,518.64,0.01,CWC weekly bulletin,0.0
+2026-02-05,518.46,0.01,CWC weekly bulletin,0.0
+2026-02-12,517.9,0.01,CWC weekly bulletin,0.0
+2026-02-14,518.068,0.011,SWOT,-0.44700000000000273
+2026-02-19,517.52,0.01,CWC weekly bulletin,0.0
+2026-03-12,517.28,0.01,CWC weekly bulletin,0.0
+2026-03-19,517.225,0.01,CWC weekly bulletin,0.0
+2026-03-21,517.548,0.003,SWOT,-0.44700000000000273
+2026-03-27,517.185,0.01,CWC weekly bulletin,0.0
+2026-04-02,517.15,0.01,CWC weekly bulletin,0.0
+2026-04-09,517.095,0.01,CWC weekly bulletin,0.0
+2026-04-11,516.965,0.002,SWOT,-0.44700000000000273
+2026-04-16,516.8,0.01,CWC weekly bulletin,0.0
+2026-04-18,516.835,0.004,SWOT,-0.44700000000000273
+2026-04-23,516.675,0.01,CWC weekly bulletin,0.0
+2026-04-30,516.555,0.01,CWC weekly bulletin,0.0
+2026-05-01,516.555,0.003,SWOT,-0.44700000000000273
+2026-05-07,516.47,0.01,CWC weekly bulletin,0.0
+2026-05-09,516.855,0.022,SWOT,-0.44700000000000273
+2026-05-14,516.405,0.01,CWC weekly bulletin,0.0
+2026-05-21,516.27,0.01,CWC weekly bulletin,0.0
+2026-05-22,516.216,0.003,SWOT,-0.44700000000000273
+2026-05-29,516.125,0.01,CWC weekly bulletin,0.0
+2026-05-30,516.1,0.004,SWOT,-0.44700000000000273
+2026-06-04,515.945,0.01,CWC weekly bulletin,0.0
+2026-06-11,515.59,0.01,CWC weekly bulletin,0.0
+2026-06-12,515.569,0.002,SWOT,-0.44700000000000273
+2026-06-18,515.45,0.01,CWC weekly bulletin,0.0
+2026-06-20,515.672,0.004,SWOT,-0.44700000000000273
+2026-06-25,515.415,0.01,CWC weekly bulletin,0.0
+2026-07-02,515.455,0.01,CWC weekly bulletin,0.0
+2026-07-03,515.466,0.004,SWOT,-0.44700000000000273
+2026-07-09,515.425,0.01,CWC weekly bulletin,0.0
+2026-07-16,515.41,0.01,CWC weekly bulletin,0.0
+2026-07-23,515.305,0.01,CWC weekly bulletin,0.0
+2026-07-30,515.225,0.01,CWC weekly bulletin,0.0
+2026-08-06,515.17,0.01,CWC weekly bulletin,0.0
+2026-08-13,515.26,0.01,CWC weekly bulletin,0.0
+2026-08-20,515.38,0.01,CWC weekly bulletin,0.0
+2026-08-27,515.48,0.01,CWC weekly bulletin,0.0
+2026-09-03,515.435,0.01,CWC weekly bulletin,0.0
+2026-09-04,515.357,0.006,SWOT,-0.44700000000000273
+2026-09-10,515.37,0.01,CWC weekly bulletin,0.0
+2026-09-24,515.12,0.01,CWC weekly bulletin,0.0
+2026-10-01,515.04,0.01,CWC weekly bulletin,0.0
+2026-10-02,515.58,0.034,SWOT,-0.44700000000000273
+2026-10-08,514.98,0.01,CWC weekly bulletin,0.0
+2026-10-15,514.57,0.01,CWC weekly bulletin,0.0
+2026-10-22,514.335,0.01,CWC weekly bulletin,0.0
+2026-10-23,515.061,0.038,SWOT,-0.44700000000000273
+2026-10-29,514.085,0.01,CWC weekly bulletin,0.0
+2026-11-05,513.66,0.01,CWC weekly bulletin,0.0
+2026-11-12,513.32,0.01,CWC weekly bulletin,0.0
+2026-11-13,514.429,0.043,SWOT,-0.44700000000000273
+2026-11-19,512.815,0.01,CWC weekly bulletin,0.0
+2026-11-26,512.65,0.01,CWC weekly bulletin,0.0
+2026-12-03,512.46,0.01,CWC weekly bulletin,0.0
+2026-12-10,511.9,0.01,CWC weekly bulletin,0.0
+2026-12-17,512.273,0.009,SWOT,-0.44700000000000273

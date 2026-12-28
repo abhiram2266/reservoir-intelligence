@@ -1,0 +1,40 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 41625,
+   "target": "Bargi, Reservoir",
+   "points": 105
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "BARGI",
+   "points": 573,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 422.76
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 573
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.838,
+   "agreement_m": 0.066,
+   "common_days": 35,
+   "points": 105
+  }
+ ],
+ "updated": "2026-12-13T09:47:26"
+}

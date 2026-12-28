@@ -1,0 +1,19 @@
+{
+ "full_level_m": 428.24304,
+ "deep_source": "power-law shape to the riverbed (exponent 17.8)",
+ "max_depth_m": 25.4,
+ "mean_depth_m": 4.4,
+ "measured_share": 0.77,
+ "volume_mcm": 601.4,
+ "lowest_seen_m": 419.7192,
+ "highest_seen_m": 428.24304,
+ "curve_volume_above_lowest_mcm": 583.4,
+ "laser_fix": {
+  "applied": false,
+  "points": 294,
+  "passes": 5,
+  "median_gap_m": 6.66,
+  "needed_scale": 1.58,
+  "reason": "ICESat-2 dry-ground heights and the area-level curve disagree about the deep part (keeping the volume would deepen it 1.6x); the uncorrected map is kept"
+ }
+}

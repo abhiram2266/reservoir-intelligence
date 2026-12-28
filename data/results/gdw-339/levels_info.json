@@ -1,0 +1,37 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530185723,
+   "points": 161
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 38450,
+   "target": "Nath Sargar, Reservoir",
+   "points": 123
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "not in CWC weekly bulletins"
+  }
+ },
+ "alignment": [
+  {
+   "source": "SWOT",
+   "role": "reference datum",
+   "points": 161
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": 0.046,
+   "agreement_m": 0.042,
+   "common_days": 17,
+   "points": 123
+  }
+ ],
+ "updated": "2026-12-23T10:04:40"
+}

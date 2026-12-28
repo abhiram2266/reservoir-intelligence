@@ -1,0 +1,45 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       75.5874002,
+       24.9198434
+      ],
+      [
+       75.5859596,
+       24.9184963
+      ],
+      [
+       75.584074,
+       24.9177502
+      ],
+      [
+       75.5816575,
+       24.9175966
+      ],
+      [
+       75.5775854,
+       24.9174117
+      ],
+      [
+       75.5774259,
+       24.917412
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Rana Pratap Sagar Dam",
+     "length_m": 1088,
+     "dist_m": 211
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

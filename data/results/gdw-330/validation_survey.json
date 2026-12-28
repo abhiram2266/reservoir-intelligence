@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Bargi Narmada",
+  "state": "Madhya Pradesh",
+  "gross": {
+   "year_built": 1990,
+   "year_survey": 2008,
+   "initial_mcm": 4059.69,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1990,
+   "year_survey": 2008,
+   "initial_mcm": 3238.44,
+   "loss_mcm": 109.33,
+   "loss_pct": 3.38
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    419.94,
+    423.17
+   ],
+   "area_diff_pct": -18.5,
+   "area_rmse_km2": 48.28,
+   "best_shift_m": 3.3,
+   "rmse_at_best_shift_km2": 29.52
+  }
+ }
+}

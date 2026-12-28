@@ -1,0 +1,71 @@
+{
+ "survey": {
+  "name": "Balimela Sileru",
+  "state": "Odisha",
+  "gross": {
+   "year_built": 1972,
+   "year_survey": 2023,
+   "initial_mcm": 3610.53,
+   "loss_mcm": 476.53,
+   "loss_pct": 13.2
+  },
+  "live": {
+   "year_built": 1972,
+   "year_survey": 2023,
+   "initial_mcm": 2676.04,
+   "loss_mcm": 246.69,
+   "loss_pct": 9.22
+  }
+ },
+ "satellite": {
+  "level_lo_m": 438.91,
+  "level_hi_m": 462.08,
+  "live_mcm": 2642.6,
+  "live_p05_mcm": 2551.0,
+  "live_p95_mcm": 2738.0,
+  "measured_mcm": 2296.0,
+  "extended_mcm": 346.6,
+  "measured_share": 0.869,
+  "observed_levels_m": [
+   442.68,
+   461.69
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 528
+ },
+ "comparison": {
+  "survey_live_now_mcm": 2429.3,
+  "survey_year": 2023,
+  "satellite_live_mcm": 2642.6,
+  "difference_pct": 8.8,
+  "satellite_loss_since_built_mcm": 33.4,
+  "survey_loss_mcm": 246.69,
+  "satellite_loss_rate_mcm_yr": 0.62
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    445.02,
+    460.8
+   ],
+   "area_diff_pct": -15.1,
+   "area_rmse_km2": 19.0,
+   "best_shift_m": 4.9,
+   "rmse_at_best_shift_km2": 4.55
+  },
+  "source": "power-law shape to the riverbed (exponent 2.4)",
+  "bottom_level_m": 395.08,
+  "dead_mcm": 902.3,
+  "live_below_seen_mcm": 287.9,
+  "satellite_gross_mcm": 3544.9,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 3134.0,
+   "survey_year": 2023,
+   "difference_pct": 13.1
+  },
+  "lakes3d_live_difference_pct": -10.3
+ }
+}

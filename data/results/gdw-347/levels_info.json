@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530241183,
+   "points": 61
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "SINGUR",
+   "points": 359,
+   "first": "2019-10-03",
+   "last": "2026-12-10",
+   "frl_m": 523.6
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 359
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.447,
+   "agreement_m": 0.058,
+   "common_days": 31,
+   "points": 61
+  }
+ ],
+ "updated": "2026-12-24T04:26:02"
+}

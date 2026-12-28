@@ -1,0 +1,79 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530612523,
+   "points": 147
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 9929,
+   "target": "Hirakud, Reservoir",
+   "points": 296
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "HIRAKUD",
+   "points": 3426,
+   "first": "2016-10-08",
+   "last": "2026-12-17",
+   "frl_m": 192.02,
+   "mddl_m": 179.83
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "HIRAKUD",
+   "points": 578,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 192.02
+  },
+  "Satellite shoreline": {
+   "status": "ok",
+   "points": 897,
+   "first": "1988-03-18",
+   "median_abs_error_m": 0.54,
+   "rmse_m": 1.28
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3426
+  },
+  {
+   "source": "Satellite shoreline",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.537,
+   "common_days": 590,
+   "points": 897
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.02,
+   "common_days": 482,
+   "points": 578
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.337,
+   "agreement_m": 0.126,
+   "common_days": 204,
+   "points": 296
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.237,
+   "agreement_m": 0.091,
+   "common_days": 146,
+   "points": 147
+  }
+ ],
+ "updated": "2026-12-19T01:51:14"
+}

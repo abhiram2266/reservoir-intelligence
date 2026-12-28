@@ -1,0 +1,22 @@
+{
+ "dahiti_id": 13028,
+ "target_name": "Gandhi Sagar, Reservoir",
+ "location": null,
+ "continent": "Asia",
+ "country": "India",
+ "longitude": 75.5335,
+ "latitude": 24.4783,
+ "type": "Reservoir",
+ "data_access": {
+  "water_level_altimetry": "public",
+  "surface_area": null,
+  "water_occurrence_mask": null,
+  "land_water_mask": null,
+  "volume_variation": "public",
+  "hypsometry": null,
+  "bathymetry": null,
+  "water_level_hypsometry": null,
+  "discharge": null,
+  "water_surface_slope": null
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "survey": {
+  "name": "Rihand Rihand",
+  "state": "Uttar Pradesh",
+  "gross": {
+   "year_built": 1962,
+   "year_survey": 2003,
+   "initial_mcm": 10608.32,
+   "loss_mcm": 1588.33,
+   "loss_pct": 14.97
+  },
+  "live": {
+   "year_built": 1962,
+   "year_survey": 2003,
+   "initial_mcm": 8979.94,
+   "loss_mcm": 1346.35,
+   "loss_pct": 14.99
+  }
+ },
+ "satellite": {
+  "level_lo_m": 252.98,
+  "level_hi_m": 268.22,
+  "live_mcm": 5154.3,
+  "live_p05_mcm": 4645.2,
+  "live_p95_mcm": 5659.9,
+  "measured_mcm": 3290.7,
+  "extended_mcm": 1863.6,
+  "measured_share": 0.638,
+  "observed_levels_m": [
+   255.26,
+   265.06
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 575
+ },
+ "comparison": {
+  "survey_live_now_mcm": 7633.6,
+  "survey_year": 2003,
+  "satellite_live_mcm": 5154.3,
+  "difference_pct": -32.5,
+  "satellite_loss_since_built_mcm": 3825.6,
+  "survey_loss_mcm": 1346.35,
+  "satellite_loss_rate_mcm_yr": 59.78
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    259.27,
+    265.51
+   ],
+   "area_diff_pct": 1.6,
+   "area_rmse_km2": 21.29,
+   "best_shift_m": -1.5,
+   "rmse_at_best_shift_km2": 20.86
+  },
+  "source": "power-law shape to the riverbed (exponent 4.9)",
+  "bottom_level_m": 180.22,
+  "dead_mcm": 2788.4,
+  "live_below_seen_mcm": 557.0,
+  "satellite_gross_mcm": 7942.7,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 9020.0,
+   "survey_year": 2003,
+   "difference_pct": -11.9
+  },
+  "lakes3d_live_difference_pct": -26.9
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "survey": {
+  "name": "Sri Ram Sagar Project Godavari",
+  "state": "Telangana",
+  "gross": {
+   "year_built": 1970,
+   "year_survey": 2022,
+   "initial_mcm": 3171.94,
+   "loss_mcm": 892.44,
+   "loss_pct": 28.14
+  }
+ },
+ "deep": {
+  "check_L1": null
+ }
+}

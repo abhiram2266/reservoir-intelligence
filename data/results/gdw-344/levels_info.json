@@ -1,0 +1,53 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530433243,
+   "points": 60
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "BALIMELA",
+   "points": 3514,
+   "first": "2016-10-01",
+   "last": "2026-12-17",
+   "frl_m": 462.08,
+   "mddl_m": 438.91
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "BALIMELA",
+   "points": 580,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 462.08
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3514
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.0,
+   "common_days": 494,
+   "points": 580
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": 0.11,
+   "agreement_m": 0.785,
+   "common_days": 60,
+   "points": 60
+  }
+ ],
+ "updated": "2026-12-19T01:56:26"
+}

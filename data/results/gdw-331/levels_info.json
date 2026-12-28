@@ -1,0 +1,40 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 22604,
+   "target": "Hasdeo Bango, Reservoir",
+   "points": 121
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "MINIMATA BANGO",
+   "points": 580,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 359.66
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 580
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.428,
+   "agreement_m": 0.063,
+   "common_days": 51,
+   "points": 121
+  }
+ ],
+ "updated": "2026-12-13T09:48:47"
+}

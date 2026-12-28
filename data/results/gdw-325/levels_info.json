@@ -1,0 +1,64 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4520056353,
+   "points": 83
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 13028,
+   "target": "Gandhi Sagar, Reservoir",
+   "points": 784
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "GANDHI SAGAR",
+   "points": 3530,
+   "first": "2016-10-01",
+   "last": "2026-12-21",
+   "frl_m": 399.9,
+   "mddl_m": 381.0
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "GANDHI SAGAR",
+   "points": 575,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 399.9
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3530
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.842,
+   "agreement_m": 0.2,
+   "common_days": 465,
+   "points": 784
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.001,
+   "common_days": 489,
+   "points": 575
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.583,
+   "agreement_m": 0.066,
+   "common_days": 83,
+   "points": 83
+  }
+ ],
+ "updated": "2026-12-23T09:45:09"
+}

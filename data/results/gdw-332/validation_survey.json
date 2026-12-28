@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Tawa Tawa",
+  "state": "Madhya Pradesh",
+  "gross": {
+   "year_built": 1975,
+   "year_survey": 2023,
+   "initial_mcm": 2311.54,
+   "loss_mcm": 546.22,
+   "loss_pct": 23.63
+  },
+  "live": {
+   "year_built": 1975,
+   "year_survey": 2023,
+   "initial_mcm": 1943.96,
+   "loss_mcm": 318.64,
+   "loss_pct": 16.39
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    340.76,
+    355.1
+   ],
+   "area_diff_pct": -12.9,
+   "area_rmse_km2": 13.56,
+   "best_shift_m": 1.4,
+   "rmse_at_best_shift_km2": 4.47
+  }
+ }
+}

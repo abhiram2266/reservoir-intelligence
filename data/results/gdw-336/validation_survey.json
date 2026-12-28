@@ -1,0 +1,71 @@
+{
+ "survey": {
+  "name": "Hirakud Dam Mahanadi",
+  "state": "Odisha",
+  "gross": {
+   "year_built": 1957,
+   "year_survey": 2024,
+   "initial_mcm": 8144.14,
+   "loss_mcm": 2202.28,
+   "loss_pct": 27.04
+  },
+  "live": {
+   "year_built": 1957,
+   "year_survey": 2024,
+   "initial_mcm": 5825.84,
+   "loss_mcm": 1024.58,
+   "loss_pct": 17.59
+  }
+ },
+ "satellite": {
+  "level_lo_m": 179.83,
+  "level_hi_m": 192.02,
+  "live_mcm": 5216.8,
+  "live_p05_mcm": 4988.1,
+  "live_p95_mcm": 5443.5,
+  "measured_mcm": 4366.9,
+  "extended_mcm": 849.9,
+  "measured_share": 0.837,
+  "observed_levels_m": [
+   183.21,
+   192.02
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 528
+ },
+ "comparison": {
+  "survey_live_now_mcm": 4801.3,
+  "survey_year": 2024,
+  "satellite_live_mcm": 5216.8,
+  "difference_pct": 8.7,
+  "satellite_loss_since_built_mcm": 609.0,
+  "survey_loss_mcm": 1024.58,
+  "satellite_loss_rate_mcm_yr": 8.83
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    185.77,
+    191.87
+   ],
+   "area_diff_pct": -7.7,
+   "area_rmse_km2": 45.51,
+   "best_shift_m": 1.4,
+   "rmse_at_best_shift_km2": 23.6
+  },
+  "source": "power-law shape to the riverbed (exponent 6.2)",
+  "bottom_level_m": 136.02,
+  "dead_mcm": 1240.9,
+  "live_below_seen_mcm": 879.9,
+  "satellite_gross_mcm": 6457.7,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 5941.9,
+   "survey_year": 2024,
+   "difference_pct": 8.7
+  },
+  "lakes3d_live_difference_pct": 7.7
+ }
+}

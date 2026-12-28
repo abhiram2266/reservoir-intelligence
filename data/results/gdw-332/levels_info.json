@@ -1,0 +1,40 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 64187,
+   "target": "Tawa, Reservoir",
+   "points": 249
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "TAWA",
+   "points": 572,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 355.4
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 572
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.53,
+   "agreement_m": 0.095,
+   "common_days": 92,
+   "points": 249
+  }
+ ],
+ "updated": "2026-12-15T04:16:46"
+}

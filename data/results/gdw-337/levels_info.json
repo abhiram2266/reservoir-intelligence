@@ -1,0 +1,64 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4540102153,
+   "points": 82
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 238,
+   "target": "Ukai, Reservoir ",
+   "points": 201
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "UKAI",
+   "points": 3495,
+   "first": "2016-10-01",
+   "last": "2026-12-17",
+   "frl_m": 105.16,
+   "mddl_m": 82.3
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "UKAI",
+   "points": 579,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 105.16
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3495
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": -0.012,
+   "agreement_m": 0.028,
+   "common_days": 493,
+   "points": 579
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.066,
+   "agreement_m": 0.072,
+   "common_days": 119,
+   "points": 201
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.23,
+   "agreement_m": 0.088,
+   "common_days": 82,
+   "points": 82
+  }
+ ],
+ "updated": "2026-12-20T11:09:23"
+}

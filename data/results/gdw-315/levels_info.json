@@ -1,0 +1,53 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4560016263,
+   "points": 108
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "PONG",
+   "points": 3536,
+   "first": "2016-10-01",
+   "last": "2026-12-21",
+   "frl_m": 426.72,
+   "mddl_m": 384.05
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "PONG DAM",
+   "points": 581,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 423.67
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3536
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": -0.05,
+   "agreement_m": 0.06,
+   "common_days": 494,
+   "points": 581
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.584,
+   "agreement_m": 0.179,
+   "common_days": 108,
+   "points": 108
+  }
+ ],
+ "updated": "2026-12-23T09:34:20"
+}

@@ -1,0 +1,71 @@
+{
+ "survey": {
+  "name": "Pong Indus",
+  "state": "Himachal Pradesh",
+  "gross": {
+   "year_built": 1974,
+   "year_survey": 2018,
+   "initial_mcm": 8579.0,
+   "loss_mcm": 1068.88,
+   "loss_pct": 12.46
+  },
+  "live": {
+   "year_built": 1974,
+   "year_survey": 2018,
+   "initial_mcm": 7291.22,
+   "loss_mcm": 786.53,
+   "loss_pct": 10.79
+  }
+ },
+ "satellite": {
+  "level_lo_m": 384.05,
+  "level_hi_m": 426.72,
+  "live_mcm": 6571.7,
+  "live_p05_mcm": 6279.2,
+  "live_p95_mcm": 6869.2,
+  "measured_mcm": 5466.9,
+  "extended_mcm": 1104.8,
+  "measured_share": 0.832,
+  "observed_levels_m": [
+   392.16,
+   423.87
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 506
+ },
+ "comparison": {
+  "survey_live_now_mcm": 6504.7,
+  "survey_year": 2018,
+  "satellite_live_mcm": 6571.7,
+  "difference_pct": 1.0,
+  "satellite_loss_since_built_mcm": 719.5,
+  "survey_loss_mcm": 786.53,
+  "satellite_loss_rate_mcm_yr": 13.84
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    402.72,
+    421.24
+   ],
+   "area_diff_pct": -2.0,
+   "area_rmse_km2": 5.55,
+   "best_shift_m": 1.0,
+   "rmse_at_best_shift_km2": 3.31
+  },
+  "source": "power-law shape to the riverbed (exponent 8.7)",
+  "bottom_level_m": 296.72,
+  "dead_mcm": 334.4,
+  "live_below_seen_mcm": 458.0,
+  "satellite_gross_mcm": 6906.1,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 7510.1,
+   "survey_year": 2018,
+   "difference_pct": -8.0
+  },
+  "lakes3d_live_difference_pct": -16.7
+ }
+}

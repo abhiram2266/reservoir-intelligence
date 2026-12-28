@@ -1,0 +1,43 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "SARDAR SAROVAR",
+   "points": 3313,
+   "first": "2017-05-07",
+   "last": "2026-12-10",
+   "frl_m": 138.68,
+   "mddl_m": 110.84
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "SARDAR SAROVAR",
+   "points": 448,
+   "first": "2017-12-14",
+   "last": "2026-12-10",
+   "frl_m": 138.68
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3313
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.0,
+   "common_days": 432,
+   "points": 448
+  }
+ ],
+ "updated": "2026-12-14T05:42:44"
+}

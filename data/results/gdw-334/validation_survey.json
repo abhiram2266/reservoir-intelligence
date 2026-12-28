@@ -1,0 +1,62 @@
+{
+ "survey": {
+  "name": "Sardar Sarovar Narmada",
+  "state": "Gujarat",
+  "gross": {
+   "year_built": 1995,
+   "year_survey": 2024,
+   "initial_mcm": 9460.0,
+   "loss_mcm": 1210.99,
+   "loss_pct": 12.8
+  },
+  "live": {
+   "year_built": 1995,
+   "year_survey": 2024,
+   "initial_mcm": 5760.0,
+   "loss_mcm": 289.09,
+   "loss_pct": 5.02
+  }
+ },
+ "satellite": {
+  "level_lo_m": 110.84,
+  "level_hi_m": 138.68,
+  "live_mcm": 5873.8,
+  "live_p05_mcm": 5860.7,
+  "live_p95_mcm": 5893.5,
+  "measured_mcm": 5859.6,
+  "extended_mcm": 14.2,
+  "measured_share": 0.998,
+  "observed_levels_m": [
+   110.84,
+   138.63
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 460
+ },
+ "comparison": {
+  "survey_live_now_mcm": 5470.9,
+  "survey_year": 2024,
+  "satellite_live_mcm": 5873.8,
+  "difference_pct": 7.4,
+  "satellite_loss_since_built_mcm": -113.8,
+  "survey_loss_mcm": 289.09,
+  "satellite_loss_rate_mcm_yr": -3.67
+ },
+ "deep": {
+  "check_L1": null,
+  "source": "power-law shape to the riverbed (exponent 4.4)",
+  "bottom_level_m": -21.32,
+  "dead_mcm": 3460.0,
+  "live_below_seen_mcm": 0.0,
+  "satellite_gross_mcm": 9333.8,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 8249.0,
+   "survey_year": 2024,
+   "difference_pct": 13.2
+  },
+  "lakes3d_live_difference_pct": -96.0
+ }
+}

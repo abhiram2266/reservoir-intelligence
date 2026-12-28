@@ -1,0 +1,34 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530185793,
+   "points": 220
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 11255,
+   "target": "Ujani, Reservoir",
+   "points": 270
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  }
+ },
+ "alignment": [
+  {
+   "source": "DAHITI",
+   "role": "reference datum",
+   "points": 270
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.117,
+   "agreement_m": 0.071,
+   "common_days": 23,
+   "points": 220
+  }
+ ],
+ "updated": "2026-12-10T17:09:23"
+}

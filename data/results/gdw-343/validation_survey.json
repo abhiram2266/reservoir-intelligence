@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Nizamsagar Manjara",
+  "state": "Telangana",
+  "gross": {
+   "year_built": 1930,
+   "year_survey": 1992,
+   "initial_mcm": 841.18,
+   "loss_mcm": 508.66,
+   "loss_pct": 60.47
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    423.95,
+    427.44
+   ],
+   "area_diff_pct": 1.9,
+   "area_rmse_km2": 3.15,
+   "best_shift_m": -0.1,
+   "rmse_at_best_shift_km2": 2.85
+  }
+ }
+}

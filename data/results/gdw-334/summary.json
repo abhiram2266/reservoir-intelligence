@@ -1,0 +1,137 @@
+{
+ "reservoir_id": "gdw-334",
+ "name": "Sardar Sarovar",
+ "updated": "2026-12-14T05:47:30",
+ "steps": {
+  "water": {
+   "status": "ok",
+   "info": {
+    "usable_dates": 774,
+    "all_dates": 3729,
+    "first_year": 1989,
+    "last_year": 2026
+   },
+   "seconds": 13331.3
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 3341,
+    "pairs": 460,
+    "sources": {
+     "SWOT": {
+      "status": "no SWOT prior lake found for this reservoir"
+     },
+     "DAHITI": {
+      "status": "no DAHITI target for this reservoir"
+     },
+     "CEA official": {
+      "status": "ok",
+      "name": "SARDAR SAROVAR",
+      "points": 3313,
+      "first": "2017-05-07",
+      "last": "2026-12-10",
+      "frl_m": 138.68,
+      "mddl_m": 110.84
+     },
+     "CWC weekly bulletin": {
+      "status": "ok",
+      "name": "SARDAR SAROVAR",
+      "points": 448,
+      "first": "2017-12-14",
+      "last": "2026-12-10",
+      "frl_m": 138.68
+     }
+    }
+   },
+   "seconds": 54.2
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "2017-2026"
+    ],
+    "comparisons": 0
+   },
+   "seconds": 9.1
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 87466,
+    "inlets": 1,
+    "upstream_dams": 160
+   },
+   "seconds": 20.0
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": []
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "available",
+    "detail": "774 usable dates, 1989-2026"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: ok, CWC weekly bulletin: ok"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "460 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "missing",
+    "detail": "0 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "87,466 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "9500.0 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 1,
+  "level_name": "Level 1 - Satellite monitoring"
+ },
+ "recommendations": [
+  {
+   "text": "Account for upstream dams when estimating sediment inflow.",
+   "evidence": "160 dams lie upstream and trap part of the sediment before it arrives."
+  },
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}
