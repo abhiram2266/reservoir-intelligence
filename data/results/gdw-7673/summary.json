@@ -1,0 +1,152 @@
+{
+ "reservoir_id": "gdw-7673",
+ "name": "Idamalayar",
+ "updated": "2026-12-24T04:37:20",
+ "steps": {
+  "water": {
+   "status": "ok",
+   "info": {
+    "usable_dates": 593,
+    "all_dates": 1178,
+    "first_year": 1988,
+    "last_year": 2026
+   },
+   "seconds": 595.4
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 3655,
+    "pairs": 422,
+    "sources": {
+     "SWOT": {
+      "status": "ok",
+      "lake_id": 4540003332,
+      "points": 45
+     },
+     "DAHITI": {
+      "status": "no DAHITI target for this reservoir"
+     },
+     "CEA official": {
+      "status": "ok",
+      "name": "IDAMALAYAR",
+      "points": 3554,
+      "first": "2016-10-01",
+      "last": "2026-12-22",
+      "frl_m": 169.0,
+      "mddl_m": 114.99
+     },
+     "CWC weekly bulletin": {
+      "status": "ok",
+      "name": "IDAMALAYAR",
+      "points": 580,
+      "first": "2015-04-16",
+      "last": "2026-12-10",
+      "frl_m": 169.0
+     }
+    }
+   },
+   "seconds": 24.2
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "2015-2016",
+     "2017-2026"
+    ],
+    "comparisons": 1
+   },
+   "seconds": 24.9
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 532,
+    "inlets": 3,
+    "upstream_dams": 0
+   },
+   "seconds": 12.2
+  },
+  "history": {
+   "status": "ok",
+   "info": {
+    "usable": true,
+    "matched_days": 290,
+    "median_abs_error_m": 1.85,
+    "rmse_m": 3.37,
+    "share_within_1m": 0.29,
+    "stable_points": 1916,
+    "reason": null,
+    "levels_before_official": 63
+   },
+   "seconds": 321.3
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": [
+     "satellite"
+    ]
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "available",
+    "detail": "593 usable dates, 1988-2026"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: ok, CWC weekly bulletin: ok"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "422 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "missing",
+    "detail": "0 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "532 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "492.9 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 1,
+  "level_name": "Level 1 - Satellite monitoring"
+ },
+ "recommendations": [
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

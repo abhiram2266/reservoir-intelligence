@@ -1,0 +1,21 @@
+{
+ "year_built": 1957.0,
+ "rate_mcm_yr": 1.1012,
+ "original_mcm": 234.83,
+ "anchor": {
+  "year": 1982.0,
+  "loss_mcm": 27.53
+ },
+ "source": "CWC survey 1982: 28 MCM lost since 1957",
+ "kind": "observed",
+ "type": "IV",
+ "shape_factor_m": 1.38,
+ "px_m2": 879.7680629111187,
+ "placement": "even (no river inlet found)",
+ "now_year": 2026,
+ "loss_now_mcm": 76.0,
+ "loss_now_lo_mcm": null,
+ "loss_now_hi_mcm": null,
+ "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the CWC survey rate",
+ "loss_max_mcm": 78.6
+}

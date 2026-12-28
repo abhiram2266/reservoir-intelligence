@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Sathanur Ponnaniyar",
+  "state": "Tamil Nadu",
+  "gross": {
+   "year_built": 1957,
+   "year_survey": 1982,
+   "initial_mcm": 234.83,
+   "loss_mcm": 27.53,
+   "loss_pct": 11.72
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    212.01,
+    220.66
+   ],
+   "area_diff_pct": 61.7,
+   "area_rmse_km2": 6.67,
+   "best_shift_m": -8.0,
+   "rmse_at_best_shift_km2": 5.67
+  }
+ }
+}

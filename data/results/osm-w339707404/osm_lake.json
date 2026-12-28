@@ -1,0 +1,14 @@
+{
+ "rid": "osm-w339707404",
+ "osm_id": "w339707404",
+ "name": "Papermill Thadayana",
+ "kind": "dam",
+ "lon": 76.9128,
+ "lat": 9.0353,
+ "rule": "osm-lake-v2",
+ "occurrence_min_pct": 10,
+ "area_km2": 0.002,
+ "mean_width_km": 0.02,
+ "ok": false,
+ "reason": "The water here is a river channel or a small pond (0.00 km\u00b2, about 20 m wide), not a reservoir whose storage can be measured reliably from space."
+}

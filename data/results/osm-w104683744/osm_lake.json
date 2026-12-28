@@ -1,0 +1,14 @@
+{
+ "rid": "osm-w104683744",
+ "osm_id": "w104683744",
+ "name": "Kallanai",
+ "kind": "dam",
+ "lon": 78.8182,
+ "lat": 10.8304,
+ "rule": "osm-lake-v2",
+ "occurrence_min_pct": 10,
+ "area_km2": 14.178,
+ "mean_width_km": 0.214,
+ "ok": false,
+ "reason": "The water here runs on past 25 km as a continuous river channel; a weir or barrage on a river has no lake whose storage can be measured from space."
+}

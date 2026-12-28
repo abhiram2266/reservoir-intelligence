@@ -1,0 +1,23 @@
+{
+ "survey": {
+  "name": "Dharoi Sabarmati",
+  "state": "Gujarat",
+  "gross": {
+   "year_built": 1976,
+   "year_survey": 2020,
+   "initial_mcm": 907.88,
+   "loss_mcm": 88.37,
+   "loss_pct": 9.73
+  },
+  "live": {
+   "year_built": 1976,
+   "year_survey": 2020,
+   "initial_mcm": 775.89,
+   "loss_mcm": 30.4,
+   "loss_pct": 3.92
+  }
+ },
+ "deep": {
+  "check_L1": null
+ }
+}

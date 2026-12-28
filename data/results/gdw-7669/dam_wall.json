@@ -1,0 +1,107 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       78.8491852,
+       12.1830655
+      ],
+      [
+       78.849172,
+       12.1832352
+      ],
+      [
+       78.8514269,
+       12.1834007
+      ],
+      [
+       78.8514497,
+       12.1832179
+      ],
+      [
+       78.8491852,
+       12.1830655
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Sathanur Dam",
+     "length_m": 532,
+     "dist_m": 21
+    }
+   },
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       78.8424499,
+       12.1778423
+      ],
+      [
+       78.8424456,
+       12.1781042
+      ],
+      [
+       78.8443776,
+       12.1780106
+      ],
+      [
+       78.844374,
+       12.1777663
+      ],
+      [
+       78.8424499,
+       12.1778423
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Dam",
+     "length_m": 476,
+     "dist_m": 971
+    }
+   },
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       78.8399555,
+       12.1767043
+      ],
+      [
+       78.839793,
+       12.1769503
+      ],
+      [
+       78.8412135,
+       12.177727
+      ],
+      [
+       78.841365,
+       12.1775008
+      ],
+      [
+       78.8399555,
+       12.1767043
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Dam",
+     "length_m": 416,
+     "dist_m": 1278
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

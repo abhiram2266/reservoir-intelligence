@@ -1,0 +1,56 @@
+{
+ "updated": "2026-12-26",
+ "cells": [
+  {
+   "lon": 79.575,
+   "lat": 14.325,
+   "mean_flow_m3s": 0.17,
+   "share": 0.327,
+   "inlet_lon": 79.49858,
+   "inlet_lat": 14.35975,
+   "upstream_km2": 134.3
+  },
+  {
+   "lon": 79.625,
+   "lat": 14.275,
+   "mean_flow_m3s": 0.04,
+   "share": 0.08,
+   "inlet_lon": 79.52651,
+   "inlet_lat": 14.28901,
+   "upstream_km2": 32.7
+  }
+ ],
+ "rain_points": 5,
+ "inflow_mcm_yr": 61.4,
+ "trap_efficiency": 0.988,
+ "rating_b": 1.8,
+ "rating_a": null,
+ "loss_mcm_yr": null,
+ "loss_source": null,
+ "loss_kind": null,
+ "events": [],
+ "years": [
+  {
+   "year": 2024,
+   "rain_mm": null,
+   "mud_t": null,
+   "space_lost_m3": null,
+   "days": 366.0
+  },
+  {
+   "year": 2025,
+   "rain_mm": null,
+   "mud_t": null,
+   "space_lost_m3": null,
+   "days": 365.0
+  },
+  {
+   "year": 2026,
+   "rain_mm": 337.58,
+   "mud_t": null,
+   "space_lost_m3": null,
+   "days": 359.0
+  }
+ ],
+ "last_day": "2026-12-25"
+}

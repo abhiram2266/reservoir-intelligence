@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Itiadoh Garvi",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1972,
+   "year_survey": 2007,
+   "initial_mcm": 381.58,
+   "loss_mcm": null,
+   "loss_pct": null
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    251.11,
+    254.71
+   ],
+   "area_diff_pct": -8.2,
+   "area_rmse_km2": 4.11,
+   "best_shift_m": 1.0,
+   "rmse_at_best_shift_km2": 1.24
+  }
+ }
+}

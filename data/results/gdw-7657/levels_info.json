@@ -1,0 +1,29 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "DONKARAYI",
+   "points": 229,
+   "first": "2022-06-09",
+   "last": "2026-12-10",
+   "frl_m": 316.08
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 229
+  }
+ ],
+ "updated": "2026-12-15T13:43:51"
+}

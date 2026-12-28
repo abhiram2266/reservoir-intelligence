@@ -1,0 +1,28 @@
+[
+ {
+  "from_date": "2026-12-09",
+  "to_date": "2026-12-10",
+  "from_sensor": "S2",
+  "to_sensor": "L9",
+  "days": 1,
+  "from_km2": 26.1,
+  "to_km2": 26.4,
+  "change_km2": 0.3,
+  "change_pct": 1.1,
+  "exposed_km2": 0.0,
+  "flooded_km2": 0.0
+ },
+ {
+  "from_date": "2026-12-10",
+  "to_date": "2026-12-14",
+  "from_sensor": "L9",
+  "to_sensor": "S2",
+  "days": 4,
+  "from_km2": 26.4,
+  "to_km2": 26.3,
+  "change_km2": -0.1,
+  "change_pct": -0.4,
+  "exposed_km2": 0.02,
+  "flooded_km2": 0.0
+ }
+]

@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Bhatsa Bhatsa",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1979,
+   "year_survey": 2017,
+   "initial_mcm": 976.1,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1979,
+   "year_survey": 2017,
+   "initial_mcm": 942.1,
+   "loss_mcm": 415.53,
+   "loss_pct": 44.11
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    128.06,
+    138.66
+   ],
+   "area_diff_pct": -4.4,
+   "area_rmse_km2": 1.28,
+   "best_shift_m": 3.0,
+   "rmse_at_best_shift_km2": 0.66
+  }
+ }
+}

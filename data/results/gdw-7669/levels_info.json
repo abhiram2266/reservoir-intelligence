@@ -1,0 +1,50 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530335233,
+   "points": 111
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 8974,
+   "target": "Sathanur, Reservoir",
+   "points": 707
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "SATHANUR",
+   "points": 237,
+   "first": "2022-02-10",
+   "last": "2026-12-10",
+   "frl_m": 222.2
+  }
+ },
+ "alignment": [
+  {
+   "source": "DAHITI",
+   "role": "reference datum",
+   "points": 707
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 2.608,
+   "agreement_m": 0.231,
+   "common_days": 69,
+   "points": 237
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": 0.423,
+   "agreement_m": 0.122,
+   "common_days": 33,
+   "points": 111
+  }
+ ],
+ "updated": "2026-12-18T22:48:08"
+}

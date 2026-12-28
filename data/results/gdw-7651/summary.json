@@ -1,0 +1,125 @@
+{
+ "reservoir_id": "gdw-7651",
+ "name": "Satiguda Dam",
+ "updated": "2026-12-13T17:40:26",
+ "steps": {
+  "water": {
+   "status": "ok",
+   "info": {
+    "usable_dates": 643,
+    "all_dates": 969,
+    "first_year": 2015,
+    "last_year": 2026
+   },
+   "seconds": 114.7
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 96,
+    "pairs": 82,
+    "sources": {
+     "SWOT": {
+      "status": "no SWOT prior lake found for this reservoir"
+     },
+     "DAHITI": {
+      "status": "ok",
+      "dahiti_id": 17806,
+      "target": "Satiguda, Reservoir",
+      "points": 96
+     },
+     "CEA official": {
+      "status": "not in CEA daily hydro reports"
+     },
+     "CWC weekly bulletin": {
+      "status": "not in CWC weekly bulletins"
+     }
+    }
+   },
+   "seconds": 99.4
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "2019-2026"
+    ],
+    "comparisons": 0
+   },
+   "seconds": 3.5
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 213,
+    "inlets": 3,
+    "upstream_dams": 0
+   },
+   "seconds": 44.1
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": []
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "available",
+    "detail": "643 usable dates, 2015-2026"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "82 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "missing",
+    "detail": "0 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "213 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "182.7 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 1,
+  "level_name": "Level 1 - Satellite monitoring"
+ },
+ "recommendations": [
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

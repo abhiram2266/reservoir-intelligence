@@ -1,0 +1,29 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       73.4936841,
+       18.6830016
+      ],
+      [
+       73.4980123,
+       18.6721427
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Pavana Dam",
+     "length_m": 1284,
+     "dist_m": 418
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

@@ -1,0 +1,45 @@
+[
+ {
+  "from_date": "2026-11-21",
+  "to_date": "2026-12-04",
+  "from_sensor": "S2",
+  "to_sensor": "L8",
+  "days": 13,
+  "from_km2": 3.6,
+  "to_km2": 3.3,
+  "change_km2": -0.3,
+  "change_pct": -8.3,
+  "exposed_km2": 0.05,
+  "flooded_km2": 0.0
+ },
+ {
+  "from_date": "2026-12-04",
+  "to_date": "2026-12-12",
+  "from_sensor": "L8",
+  "to_sensor": "L9",
+  "days": 8,
+  "from_km2": 3.3,
+  "to_km2": 3.2,
+  "change_km2": -0.1,
+  "change_pct": -3.0,
+  "exposed_km2": 0.02,
+  "flooded_km2": 0.0
+ },
+ {
+  "from_date": "2026-12-12",
+  "to_date": "2026-12-21",
+  "from_sensor": "L9",
+  "to_sensor": "S2",
+  "days": 9,
+  "from_km2": 3.2,
+  "to_km2": 3.1,
+  "change_km2": -0.1,
+  "change_pct": -3.1,
+  "exposed_km2": 0.0,
+  "flooded_km2": 0.01,
+  "from_hidden": null,
+  "to_hidden": null,
+  "from_hidden_km2": null,
+  "to_hidden_km2": 0.0
+ }
+]

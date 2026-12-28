@@ -1,0 +1,27 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 17806,
+   "target": "Satiguda, Reservoir",
+   "points": 96
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "not in CWC weekly bulletins"
+  }
+ },
+ "alignment": [
+  {
+   "source": "DAHITI",
+   "role": "reference datum",
+   "points": 96
+  }
+ ],
+ "updated": "2026-12-13T17:40:22"
+}

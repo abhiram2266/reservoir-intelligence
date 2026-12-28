@@ -1,0 +1,2 @@
+from_era,to_era,level_lo_m,level_hi_m,volume_old_mcm,volume_new_mcm,loss_mcm,loss_pct_of_range,years_between,loss_p05_mcm,loss_p95_mcm,mid_year,base_mid_year,loss_rate_mcm_per_year
+2015-2016,2017-2026,180.4,189.39,564.6051649597612,569.8618887213808,-5.2567237616195825,-0.9310442213177812,6.0,-12.291519345349673,1.8985111409743085,2021.5,2015.5,-0.8761206269365971

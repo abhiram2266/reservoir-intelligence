@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Pagara Asan",
+  "state": "Madhya Pradesh",
+  "gross": {
+   "year_built": 1927,
+   "year_survey": 2023,
+   "initial_mcm": 120.4,
+   "loss_mcm": 21.53,
+   "loss_pct": 17.88
+  },
+  "live": {
+   "year_built": 1927,
+   "year_survey": 2023,
+   "initial_mcm": 120.4,
+   "loss_mcm": 21.53,
+   "loss_pct": 17.88
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    188.01,
+    196.23
+   ],
+   "area_diff_pct": 160.9,
+   "area_rmse_km2": 3.75,
+   "best_shift_m": -4.9,
+   "rmse_at_best_shift_km2": 2.9
+  }
+ }
+}

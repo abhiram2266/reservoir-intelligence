@@ -1,0 +1,15 @@
+[
+ {
+  "from_date": "2026-12-09",
+  "to_date": "2026-12-10",
+  "from_sensor": "S2",
+  "to_sensor": "L9",
+  "days": 1,
+  "from_km2": 20.0,
+  "to_km2": 20.7,
+  "change_km2": 0.7,
+  "change_pct": 3.5,
+  "exposed_km2": 0.0,
+  "flooded_km2": 0.07
+ }
+]

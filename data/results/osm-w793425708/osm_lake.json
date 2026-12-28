@@ -1,0 +1,13 @@
+{
+ "rid": "osm-w793425708",
+ "osm_id": "w793425708",
+ "name": "Kaplong Hydroelectric Project",
+ "kind": "dam",
+ "lon": 92.9695,
+ "lat": 13.1602,
+ "rule": "osm-lake-v2",
+ "occurrence_min_pct": 10,
+ "area_km2": 0.793,
+ "mean_width_km": 0.145,
+ "ok": true
+}

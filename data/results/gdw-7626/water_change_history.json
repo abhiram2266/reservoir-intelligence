@@ -1,0 +1,58 @@
+[
+ {
+  "from_date": "2026-12-08",
+  "to_date": "2026-12-15",
+  "from_sensor": "S2",
+  "to_sensor": "S2",
+  "days": 7,
+  "from_km2": 14.9,
+  "to_km2": 14.8,
+  "change_km2": -0.1,
+  "change_pct": -0.7,
+  "exposed_km2": 0.01,
+  "flooded_km2": 0.0
+ },
+ {
+  "from_date": "2026-12-15",
+  "to_date": "2026-12-18",
+  "from_sensor": "S2",
+  "to_sensor": "S2",
+  "days": 3,
+  "from_km2": 14.8,
+  "to_km2": 14.7,
+  "change_km2": -0.1,
+  "change_pct": -0.7,
+  "exposed_km2": 0.0,
+  "flooded_km2": 0.02,
+  "from_hidden": null,
+  "to_hidden": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      81.05421311914509,
+      23.309467485047985
+     ],
+     [
+      81.05440872494022,
+      23.309467417284775
+     ],
+     [
+      81.05440865143999,
+      23.309286755512833
+     ],
+     [
+      81.05421304590911,
+      23.309286823275457
+     ],
+     [
+      81.05421311914509,
+      23.309467485047985
+     ]
+    ]
+   ]
+  },
+  "from_hidden_km2": null,
+  "to_hidden_km2": 0.0
+ }
+]

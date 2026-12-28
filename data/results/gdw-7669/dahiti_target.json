@@ -1,0 +1,22 @@
+{
+ "dahiti_id": 8974,
+ "target_name": "Sathanur, Reservoir",
+ "location": null,
+ "continent": "Asia",
+ "country": "India",
+ "longitude": 78.8453,
+ "latitude": 12.1871,
+ "type": "Reservoir",
+ "data_access": {
+  "water_level_altimetry": "public",
+  "surface_area": null,
+  "water_occurrence_mask": null,
+  "land_water_mask": null,
+  "volume_variation": null,
+  "hypsometry": null,
+  "bathymetry": null,
+  "water_level_hypsometry": null,
+  "discharge": null,
+  "water_surface_slope": null
+ }
+}

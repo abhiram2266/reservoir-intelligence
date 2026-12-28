@@ -1,0 +1,13 @@
+{
+ "rid": "osm-w203610357",
+ "osm_id": "w203610357",
+ "name": "Kelavarapalli dam",
+ "kind": "dam",
+ "lon": 77.8752,
+ "lat": 12.7691,
+ "rule": "osm-lake-v2",
+ "occurrence_min_pct": 10,
+ "area_km2": 1.91,
+ "mean_width_km": 0.211,
+ "ok": true
+}

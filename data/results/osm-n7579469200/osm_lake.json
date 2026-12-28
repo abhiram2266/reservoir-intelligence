@@ -1,0 +1,12 @@
+{
+ "rid": "osm-n7579469200",
+ "osm_id": "n7579469200",
+ "name": "Kattayilthodu Check Dam",
+ "kind": "weir",
+ "lon": 76.7689,
+ "lat": 8.9449,
+ "rule": "osm-lake-v2",
+ "occurrence_min_pct": 10,
+ "ok": false,
+ "reason": "No water body touches this dam in 38 years of satellite records, so there is no reservoir to measure."
+}

@@ -1,0 +1,12 @@
+{
+ "rid": "osm-n9815272468",
+ "osm_id": "n9815272468",
+ "name": "Narakakkanam Dam",
+ "kind": "dam",
+ "lon": 76.9934,
+ "lat": 9.8376,
+ "rule": "osm-lake-v2",
+ "occurrence_min_pct": 10,
+ "ok": false,
+ "reason": "No water body touches this dam in 38 years of satellite records, so there is no reservoir to measure."
+}

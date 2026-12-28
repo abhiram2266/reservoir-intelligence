@@ -1,0 +1,24 @@
+{
+ "full_level_m": 201.59084,
+ "deep_source": "tangent of our area-level curve",
+ "max_depth_m": 23.2,
+ "mean_depth_m": 13.8,
+ "measured_share": 0.463,
+ "volume_mcm": 674.7,
+ "lowest_seen_m": 189.87432,
+ "highest_seen_m": 201.59084,
+ "curve_volume_above_lowest_mcm": 1042.5,
+ "laser_fix": {
+  "applied": true,
+  "points": 33,
+  "passes": 1,
+  "median_gap_m": 9.02,
+  "cells_changed_share": 0.203,
+  "volume_moved_mcm": 36.2,
+  "volume_put_back_mcm": 36.2,
+  "volume_dropped_mcm": 0.0,
+  "deep_scaled_by": 1.094,
+  "note": "modelled deep bed shaped by the dry-ground heights ICESat-2 measured near its tracks, then scaled to keep the volume the area-level curve gives (no cell deeper than the model's deepest)"
+ },
+ "max_depth_before_laser_m": 23.2
+}

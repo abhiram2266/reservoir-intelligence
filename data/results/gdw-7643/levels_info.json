@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4540028673,
+   "points": 37
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "BARVI DAM",
+   "points": 242,
+   "first": "2022-01-05",
+   "last": "2026-12-10",
+   "frl_m": 72.6
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 242
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": 0.113,
+   "agreement_m": 0.046,
+   "common_days": 14,
+   "points": 37
+  }
+ ],
+ "updated": "2026-12-23T10:52:45"
+}

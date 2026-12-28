@@ -1,0 +1,19 @@
+[
+ {
+  "index": 1,
+  "name": null,
+  "share": 0.219,
+  "upstream_km2": 8.5,
+  "inlet": [
+   73.41667,
+   18.83333
+  ],
+  "cell": [
+   73.41667,
+   18.83333
+  ],
+  "geometry": null,
+  "branches": [],
+  "line_source": "HydroRIVERS v1.0, inlets at the full-level lake edge (scripts/audit/fix_river_gaps.py)"
+ }
+]

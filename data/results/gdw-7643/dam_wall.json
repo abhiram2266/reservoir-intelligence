@@ -1,0 +1,58 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       73.3384015,
+       19.1888095
+      ],
+      [
+       73.3355969,
+       19.1907288
+      ],
+      [
+       73.3347172,
+       19.1913226
+      ],
+      [
+       73.3341386,
+       19.192153
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Baravi Dam",
+     "length_m": 587,
+     "dist_m": 148
+    }
+   },
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       73.3333043,
+       19.1930583
+      ],
+      [
+       73.3327155,
+       19.1935753
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Dam",
+     "length_m": 84,
+     "dist_m": 457
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

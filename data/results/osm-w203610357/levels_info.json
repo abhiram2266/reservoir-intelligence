@@ -1,0 +1,15 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  }
+ },
+ "alignment": [],
+ "updated": "2026-12-09T19:01:04"
+}

@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Mylavaram Pennar",
+  "state": "Andhra Pradesh",
+  "gross": {
+   "year_built": 1969,
+   "year_survey": 2021,
+   "initial_mcm": 198.58,
+   "loss_mcm": 21.68,
+   "loss_pct": 10.92
+  },
+  "live": {
+   "year_built": 1969,
+   "year_survey": 2021,
+   "initial_mcm": 181.97,
+   "loss_mcm": 15.72,
+   "loss_pct": 8.64
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    193.81,
+    199.9
+   ],
+   "area_diff_pct": -92.8,
+   "area_rmse_km2": 88.35,
+   "best_shift_m": 6.1,
+   "rmse_at_best_shift_km2": 87.52
+  }
+ }
+}

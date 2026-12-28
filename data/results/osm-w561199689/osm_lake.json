@@ -1,0 +1,13 @@
+{
+ "rid": "osm-w561199689",
+ "osm_id": "w561199689",
+ "name": "Aji 2 dam",
+ "kind": "dam",
+ "lon": 70.7656,
+ "lat": 22.3777,
+ "rule": "osm-lake-v2",
+ "occurrence_min_pct": 10,
+ "area_km2": 3.998,
+ "mean_width_km": 0.34,
+ "ok": true
+}

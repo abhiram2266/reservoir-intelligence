@@ -1,0 +1,19 @@
+{
+ "full_level_m": 332.275,
+ "deep_source": "3D-LAKES L2 (shift +6.9 m)",
+ "max_depth_m": 25.8,
+ "mean_depth_m": 10.0,
+ "measured_share": 0.598,
+ "volume_mcm": 436.0,
+ "lowest_seen_m": 320.42888,
+ "highest_seen_m": 332.275,
+ "curve_volume_above_lowest_mcm": 258.2,
+ "laser_fix": {
+  "applied": false,
+  "points": 60,
+  "passes": 1,
+  "median_gap_m": 13.47,
+  "needed_scale": 1.69,
+  "reason": "ICESat-2 dry-ground heights and the area-level curve disagree about the deep part (keeping the volume would deepen it 1.7x); the uncorrected map is kept"
+ }
+}

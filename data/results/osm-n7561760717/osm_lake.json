@@ -1,0 +1,12 @@
+{
+ "rid": "osm-n7561760717",
+ "osm_id": "n7561760717",
+ "name": "VCB at Chiravu across muliyar thodu",
+ "kind": "weir",
+ "lon": 75.1193,
+ "lat": 12.5087,
+ "rule": "osm-lake-v2",
+ "occurrence_min_pct": 10,
+ "ok": false,
+ "reason": "No water body touches this dam in 38 years of satellite records, so there is no reservoir to measure."
+}

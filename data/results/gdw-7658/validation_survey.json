@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Kanher Venna",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1987,
+   "year_survey": 2018,
+   "initial_mcm": 286.0,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1987,
+   "year_survey": 2018,
+   "initial_mcm": 271.68,
+   "loss_mcm": 3.59,
+   "loss_pct": 1.32
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    681.01,
+    690.93
+   ],
+   "area_diff_pct": -3.7,
+   "area_rmse_km2": 0.99,
+   "best_shift_m": 2.2,
+   "rmse_at_best_shift_km2": 0.55
+  }
+ }
+}

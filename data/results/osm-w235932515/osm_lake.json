@@ -1,0 +1,13 @@
+{
+ "rid": "osm-w235932515",
+ "osm_id": "w235932515",
+ "name": "Powai Dam",
+ "kind": "dam",
+ "lon": 72.8967,
+ "lat": 19.1269,
+ "rule": "osm-lake-v2",
+ "occurrence_min_pct": 10,
+ "area_km2": 1.285,
+ "mean_width_km": 0.276,
+ "ok": true
+}
