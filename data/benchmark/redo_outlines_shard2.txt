@@ -1,0 +1,51 @@
+REDONE gdw-1773 Jirgo: 2026-12-15 seen 23.6 km2, hidden 0.0 km2, 559 s
+REDONE gdw-1780 Rajghat: 2026-12-08 seen 209.22 km2, hidden 0.0 km2, 2199 s
+REDONE gdw-1788 Tilaiya: 2026-06-25 seen 18.08 km2, hidden 0.3 km2, 772 s
+REDONE gdw-1798 Maithon (Maithon Reservoir): 2026-12-17 seen 75.46 km2, hidden 0.0 km2, 1095 s
+FAIL gdw-1804 LookupError: no L9 image on 2026-12-12 in Planetary Computer
+REDONE gdw-1813 Barna: 2026-12-08 seen 47.69 km2, hidden 0.0 km2, 464 s
+REDONE gdw-1819 Thanwar: 2026-12-18 seen 18.14 km2, hidden 0.0 km2, 452 s
+REDONE gdw-1826 Mandira: 2026-12-09 seen 26.53 km2, hidden 0.0 km2, 465 s
+REDONE gdw-1839 Ramtek: 2026-12-18 seen 15.58 km2, hidden 0.0 km2, 170 s
+REDONE gdw-1843 Kodar: 2026-12-15 seen 17.84 km2, hidden 0.0 km2, 276 s
+REDONE gdw-1850 Kharkhara Tank: 2026-12-14 seen 20.28 km2, hidden 0.0 km2, 226 s
+REDONE gdw-1854 Sikasar: 2026-12-10 seen 15.51 km2, hidden 0.0 km2, 289 s
+REDONE gdw-1859 Madhuban: 2026-12-14 seen 38.47 km2, hidden 0.0 km2, 430 s
+REDONE gdw-1863 Alwandi: 2026-12-17 seen 32.99 km2, hidden 0.41 km2, 452 s
+REDONE gdw-1867 Siddheshwar: 2026-12-08 seen 28.36 km2, hidden 0.0 km2, 407 s
+REDONE gdw-1873 Majalgaon: 2026-12-08 seen 38.31 km2, hidden 0.01 km2, 463 s
+REDONE gdw-1881 Ghod: 2026-12-10 seen 23.45 km2, hidden 0.07 km2, 504 s; 6m LookupError: no S2 image on 2026-06-04 in Planetary Computer
+REDONE gdw-1886 Lower Manair: 2026-12-18 seen 61.7 km2, hidden 2.88 km2, 642 s
+REDONE gdw-1890 Dhom: 2026-12-10 seen 19.59 km2, hidden 0.0 km2, 215 s
+FAIL gdw-1894 LookupError: no L9 image on 2026-12-12 in Planetary Computer
+REDONE gdw-1902 Wyra: 2026-12-10 seen 11.84 km2, hidden 0.0 km2, 207 s
+REDONE gdw-1909 Buggavagu: 2026-11-23 seen 6.86 km2, hidden 0.01 km2, 170 s
+REDONE gdw-1913 Narayanapura: 2026-12-08 seen 60.61 km2, hidden 39.78 km2, 2272 s
+REDONE gdw-1921 Supa: 2026-12-09 seen 80.31 km2, hidden 0.18 km2, 621 s
+REDONE gdw-1931 Vani Vilasa Sagar: 2026-12-12 seen 0.54 km2, hidden 56.68 km2, 388 s
+REDONE gdw-1946 Krisharaja Sagar (Khrishnaraja): 2026-11-21 seen 70.79 km2, hidden 0.3 km2, 1737 s
+REDONE gdw-1959 Idukki: 2026-11-23 seen 41.14 km2, hidden 0.0 km2, 533 s; 3m ValueError: no water seen on 2026-09-14
+REDONE gdw-21959 Yeleru: 2026-12-10 seen 47.64 km2, hidden 0.0 km2, 334 s; 6m LookupError: no S2 image on 2026-05-29 in Planetary Computer
+REDONE gdw-26557 Madduvalasa Dam: 2026-12-17 seen 5.64 km2, hidden 12.93 km2, 163 s
+REDONE gdw-27068 Dam near Purani Arwar: 2026-12-07 seen 1.58 km2, hidden 0.0 km2, 123 s
+REDONE gdw-315 Pong Dam (Beas): 2026-12-17 seen 179.34 km2, hidden 0.03 km2, 1774 s
+REDONE gdw-327 Bansagar Dam (Bansagar Lake): 2026-12-18 seen 472.44 km2, hidden 0.0 km2, 5119 s
+REDONE gdw-334 Sardar Sarovar: 2026-12-09 seen 264.57 km2, hidden 7.94 km2, 14939 s
+REDONE gdw-340 Upper Indrawati: 2026-12-10 seen 102.95 km2, hidden 0.02 km2, 2199 s
+REDONE gdw-345 Ujani: 2026-12-04 seen 241.98 km2, hidden 2.22 km2, 6377 s; 6m LookupError: no S2 image on 2026-05-28 in Planetary Computer
+REDONE gdw-355 Srisailam (Srisailam Reservoir): 2026-11-28 seen 84.1 km2, hidden 75.36 km2, 8589 s
+FAIL gdw-38907 KeyError: 'sensor'
+FAIL gdw-39584 LookupError: no L9 image on 2026-12-12 in Planetary Computer
+REDONE gdw-40181 Machagora lake: 2026-12-08 seen 45.81 km2, hidden 0.0 km2, 349 s; 24m LookupError: no L8 image on 2024-12-07 in Planetary Computer
+REDONE gdw-6948 Bhama Asakhed: 2026-12-10 seen 12.61 km2, hidden 0.12 km2, 374 s
+REDONE gdw-6954 Omkareshwar: 2026-12-14 seen 58.68 km2, hidden 0.0 km2, 681 s
+REDONE gdw-7338 Hipparagi Barrage: 2026-12-09 seen 30.07 km2, hidden 0.97 km2, 1490 s
+REDONE gdw-7621 Ghaghar Reservoir: 2026-12-10 seen 21.38 km2, hidden 0.0 km2, 121 s
+REDONE gdw-7633 Dam near Kamthi: 2026-12-18 seen 18.06 km2, hidden 0.0 km2, 278 s
+REDONE gdw-7637 Karanjwan Dam: 2026-12-10 seen 14.9 km2, hidden 0.03 km2, 153 s
+REDONE gdw-7643 Baravi Dam: 2026-12-17 seen 20.17 km2, hidden 0.0 km2, 318 s; 6m LookupError: no S2 image on 2026-05-13 in Planetary Computer
+FAIL gdw-7656 LookupError: no L9 image on 2026-12-12 in Planetary Computer
+REDONE gdw-7660 Velugodu Balancing Reservoir: 2026-12-18 seen 15.81 km2, hidden 20.16 km2, 469 s
+FAIL gdw-7666 LookupError: no L8 image on 2026-11-20 in Planetary Computer
+REDONE gdw-7673 Idamalayar: 2026-12-13 seen 26.66 km2, hidden 0.0 km2, 309 s
+REDO-OUTLINES DONE

@@ -1,0 +1,222 @@
+rid,name,fails,lake_in_catch,catch_vs_cat,rivers,river_gap_km,inlet_gap_km,wall_gap_km,outline_area
+gdw-10346,"Dam near Dargamitta - Andhra Pradesh, India",catch_vs_cat river_gap wall_gap,1.0,1475.93,1,2.86,1.99,3.13,0.955
+gdw-10557,"Neyyar Dam - Kerala, India",,1.0,1.14,1,0.0,0.0,0.0,1.001
+gdw-1643,"Thein Dam - Ravi, Jammu and Kashmir, India",,1.0,1.03,1,0.0,0.03,0.0,0.987
+gdw-1666,"Bhakra Dam (Govind) - Sutluj, Himachal Pradesh, India",,1.0,1.0,1,0.0,2.34,0.01,0.998
+gdw-1687,"Tehri - Bhagirathi, Uttarakhand, India",,1.0,1.02,3,0.0,0.01,0.0,0.987
+gdw-1705,"Ramganga - Ramganga, Uttarakhand, India",no_wall,1.0,1.02,1,0.0,0.3,,0.993
+gdw-1706,"Tumaria - Dhela, Uttarakhand, India",catch_vs_cat no_rivers,1.0,3.1,0,,,0.01,1.002
+gdw-1712,"Haripura - Bhakra, Uttarakhand, India",catch_vs_cat,1.0,7.71,1,0.0,1.26,0.0,0.998
+gdw-1714,"Nanak Sagar - Deoha, Uttarakhand, India",no_wall,1.0,1.62,2,0.0,1.25,,0.997
+gdw-1715,"Baigul - Baigul, Uttarakhand, India",no_rivers no_wall,1.0,1.17,0,,,,0.991
+gdw-1717,"Sarda Sagar - Chauba, Uttar Pradesh, India",no_rivers no_wall,0.997,1.35,0,,0.8,,0.993
+gdw-1748,"Tigra - Sank, Madhya Pradesh, India",,1.0,1.09,1,0.0,0.0,0.0,0.994
+gdw-1753,"Bisalpur - Rajasthan, India",,1.0,1.0,3,0.0,0.03,0.0,0.999
+gdw-1756,"Harsi - Parwati, Madhya Pradesh, India",,1.0,1.06,1,0.0,0.01,0.01,0.997
+gdw-1757,"Hemawas - Bandi, Rajasthan, India",river_gap inlet_gap,1.0,1.06,2,3.32,4.35,0.02,0.985
+gdw-1759,"Maudaha - Birma, Uttar Pradesh, India",no_wall,1.0,1.02,2,0.0,0.23,,0.997
+gdw-1761,"Umrong - Umrong, Assam, India",,1.0,1.45,1,0.04,0.26,0.0,1.013
+gdw-1762,"Paricha - Betwa, Uttar Pradesh, India",no_wall,1.0,1.01,1,0.0,0.51,,0.991
+gdw-1768,"Dhekwan - Betwa, Uttar Pradesh, India",,1.0,1.0,1,0.0,1.12,0.0,0.995
+gdw-1770,"Urmil - Urmil, Madhya Pradesh, India",no_wall,1.0,1.05,1,0.0,0.01,,0.997
+gdw-1771,"Matatila - Betwa, Uttar Pradesh, India",,1.0,1.01,1,0.0,0.59,0.0,1.002
+gdw-1772,"Rajsamand - Gomti Banas, Rajasthan, India",no_wall,0.986,1.0,1,0.0,0.75,,0.994
+gdw-1773,"Jirgo - Jirgo, Uttar Pradesh, India",,1.0,1.19,1,0.73,0.73,0.0,1.003
+gdw-1775,"Shahjad - Shahjad, Uttar Pradesh, India",no_wall,1.0,1.14,1,0.0,1.37,,0.991
+gdw-1777,"Naugarh - Karmnasa, Uttar Pradesh, India",no_wall,0.999,1.0,1,0.0,0.06,,0.993
+gdw-1778,"Sirsi - Bakahar Nala, Uttar Pradesh, India",no_wall,1.0,1.07,1,0.0,0.0,,1.0
+gdw-1780,"Rajghat - Betwa, Uttar Pradesh, India",,0.999,1.0,2,0.0,0.01,0.0,0.998
+gdw-1781,"Kanheinalla - Kanheinalla, Uttar Pradesh, India",no_wall,1.0,1.09,1,1.42,1.42,,0.997
+gdw-1784,"Gangau - Ken, Madhya Pradesh, India",lake_in_catch no_wall,0.941,1.0,1,0.0,0.04,,0.952
+gdw-1786,"Sajnam - Sajnam, Uttar Pradesh, India",no_wall,1.0,1.4,1,0.01,0.29,,0.997
+gdw-1788,"Tilaiya - Barkar, Jharkhand, India",,1.0,1.01,1,0.0,0.08,0.0,1.011
+gdw-1789,"Jai Samand - Gomti, Rajasthan, India",,1.0,1.03,1,0.0,0.82,0.01,1.003
+gdw-1790,"Massanjore - Mayurakshi, Jharkhand, India",,1.0,1.02,1,0.0,0.2,0.0,0.995
+gdw-1794,"Konar - Konar, Jharkhand, India",,1.0,1.12,1,0.0,0.13,0.0,0.996
+gdw-1798,"Maithon (Maithon Reservoir) - Barakar, West Bengal, India",,1.0,1.01,1,0.0,0.02,0.0,0.996
+gdw-1799,"Tenughat - Damodar, Jharkhand, India",,1.0,1.03,1,0.0,0.09,0.0,0.992
+gdw-1801,"Panchet Hill (Panchet Hill Reservoir) - Damodar, Jharkhand, India",,1.0,1.0,2,0.0,0.03,0.0,1.002
+gdw-1802,"Mahi (Mahi Bajaj Sagar Reservoir) - Mahi, Rajasthan, India",,1.0,1.03,1,0.0,1.82,0.0,1.0
+gdw-1804,"Halali - Halali, Madhya Pradesh, India",no_wall,1.0,1.1,1,0.0,1.26,,0.998
+gdw-1805,"Gumti - Gumti, Tripura, India",no_wall,1.0,1.19,2,0.0,0.8,,1.01
+gdw-1806,"Rukka (Getalsud Reservoir) - Karo, Jharkhand, India",,1.0,1.12,1,0.0,0.04,0.0,1.0
+gdw-1808,"Kadana - Mahi, Gujarat, India",,1.0,1.0,1,0.0,0.03,0.0,0.99
+gdw-1813,"Barna - Barna, Madhya Pradesh, India",,1.0,1.1,1,0.0,1.7,0.0,0.994
+gdw-1814,"Chandil - Subernarekha, Jharkhand, India",,1.0,1.0,1,0.0,0.01,0.0,0.996
+gdw-1815,"Kolar - Kolar, Madhya Pradesh, India",,1.0,1.27,2,0.0,0.01,0.0,0.994
+gdw-1816,"Kangsabati Kumari - Kangsabati Kumari, West Bengal, India",,1.0,1.05,1,0.0,1.21,0.0,0.997
+gdw-1819,"Thanwar - Thanwar, Madhya Pradesh, India",,1.0,1.08,1,0.0,0.76,0.01,0.993
+gdw-1821,"Maniyari - Maniyari, Chhattisgarh, India",,1.0,1.12,1,0.05,0.59,0.0,0.992
+gdw-1822,"Upper Wain Ganga (Bhimgarh Reservoir) - Wainganga, Madhya Pradesh, India",,1.0,1.04,1,0.0,0.0,0.0,0.998
+gdw-1825,"Kharung - Chhattisgarh, India",no_wall,1.0,1.15,1,0.0,0.17,,0.992
+gdw-1826,"Mandira - Shank, Odisha, India",,1.0,1.0,1,0.0,0.07,0.0,0.981
+gdw-1834,"Bhadar - Bhadar, Gujarat, India",,1.0,1.06,2,0.06,1.13,0.0,0.992
+gdw-1835,"Lower Karjan - Karjan, Gujarat, India",,1.0,1.1,1,0.0,0.03,0.0,1.001
+gdw-1838,"Totladoh - Pench, Madhya Pradesh, India",,1.0,1.03,1,0.0,2.56,0.0,0.99
+gdw-1839,"Ramtek - Sur, Maharashtra, India",,1.0,1.31,1,0.0,0.09,0.0,0.997
+gdw-1840,"Salandi - Salandi, Odisha, India",,1.0,1.11,1,0.0,0.0,0.0,1.001
+gdw-1841,"Upper Wardha - Wardha, Maharashtra, India",no_wall,1.0,1.0,2,0.0,0.02,,1.0
+gdw-1842,"Kakrapar - Tapi, Gujarat, India",,1.0,1.0,1,0.0,0.29,0.0,0.993
+gdw-1843,"Kodar - Kodar Nalla, Chhattisgarh, India",,1.0,1.02,1,0.0,0.02,0.0,0.977
+gdw-1845,"Ramiala - Ramiala, Odisha, India",no_wall,1.0,1.44,1,0.0,0.0,,0.991
+gdw-1846,"Hatnur - Tapi, Maharashtra, India",outline_area,1.0,1.0,2,0.0,0.03,0.0,0.897
+gdw-1847,"Lower Wunna - Maharashtra, India",,1.0,1.09,1,0.59,2.68,0.0,0.992
+gdw-1850,"Kharkhara Tank - Kharikhara, Chhattisgarh, India",wall_gap,1.0,1.13,1,0.0,0.03,3.83,0.979
+gdw-1851,"Tandula - Tandula, Chhattisgarh, India",,1.0,1.36,1,0.0,0.04,0.0,0.986
+gdw-1852,"Ravishankar Sagar - Mahanadi, Chhattisgarh, India",,0.998,1.18,2,0.0,0.04,0.0,0.99
+gdw-1853,"Murumsilli - Silliyari, Chhattisgarh, India",,1.0,1.14,1,0.0,0.52,0.04,0.986
+gdw-1854,"Sikasar - Local Nalla, Chhattisgarh, India",,1.0,1.02,1,0.0,0.36,0.0,1.0
+gdw-1855,"Mahan - Mahan, Madhya Pradesh, India",,1.0,1.08,1,0.0,0.0,0.02,1.008
+gdw-1856,"Girna - Girna, Maharashtra, India",,1.0,1.03,2,0.0,0.0,0.0,1.001
+gdw-1858,"Sondur - Local Nalla, Chhattisgarh, India",,1.0,1.14,1,0.0,1.32,0.01,0.993
+gdw-1859,"Madhuban - Damanganga, Dadra and Nagar Haveli, India",,1.0,1.02,2,0.0,0.02,0.0,0.999
+gdw-1860,"Erai (Erai Reservoir) - Erai, Maharashtra, India",no_wall,1.0,1.05,2,0.43,0.76,,0.995
+gdw-1861,"Arunawati - Arunawati, Maharashtra, India",no_wall,1.0,1.14,1,0.0,0.68,,0.993
+gdw-1862,"Gangapur - Godavari, Maharashtra, India",,1.0,1.05,2,0.0,0.01,0.0,0.991
+gdw-1863,"Alwandi - Alwandi, Maharashtra, India",,0.983,1.69,1,0.0,0.08,0.0,1.003
+gdw-1864,"Darna - Darna, Maharashtra, India",,1.0,1.1,1,0.0,0.0,0.0,0.989
+gdw-1865,"Isapur - Penganga, Maharashtra, India",no_wall,1.0,1.03,1,0.0,0.09,,0.999
+gdw-1866,"Yeldari - Porna, Maharashtra, India",,1.0,1.01,1,0.0,0.13,0.0,0.994
+gdw-1867,"Siddheshwar - Purna, Maharashtra, India",,0.999,1.0,1,0.0,0.26,0.0,1.007
+gdw-1868,"Mula - Mula, Maharashtra, India",,1.0,1.03,1,0.0,2.56,0.0,0.999
+gdw-1870,"Pimpalgaon Joga - Pushpavati, Maharashtra, India",,1.0,1.79,1,0.0,0.01,0.02,0.998
+gdw-1871,"Manikdoh - Kukadi, Maharashtra, India",catch_vs_cat,1.0,2.39,1,0.0,0.03,0.0,1.0
+gdw-1873,"Majalgaon - Sindphana, Maharashtra, India",,1.0,1.01,2,0.0,1.18,0.0,0.999
+gdw-1874,"Kaddam - Kaddam, Telangana, India",,1.0,1.03,1,0.0,0.0,0.03,0.994
+gdw-1878,"Thokarwadi - Indrayani, Maharashtra, India",,0.999,1.79,1,0.0,0.0,0.0,1.001
+gdw-1880,"Upper Kolab - Kolab, Odisha, India",no_wall,1.0,1.05,1,0.0,0.01,,0.996
+gdw-1881,"Ghod - Ghod, Maharashtra, India",,1.0,1.01,1,0.0,0.04,0.0,0.999
+gdw-1882,"Manjara - Manjara, Maharashtra, India",no_wall,1.0,1.02,2,0.0,0.14,,0.951
+gdw-1883,"Mulshi Lake - Mula, Maharashtra, India",,1.0,1.32,2,0.0,0.02,0.0,1.0
+gdw-1885,"Jalaput - Sileru, Odisha, India",,1.0,1.05,3,0.0,0.01,0.05,1.0
+gdw-1886,"Lower Manair - Manair, Telangana, India",,0.999,1.44,1,0.0,0.64,0.0,0.989
+gdw-1887,"Ramappa - Manair, Telangana, India",,1.0,1.28,1,0.68,0.76,0.0,0.985
+gdw-1888,"Bhatghar - Yelwanti, Maharashtra, India",,1.0,1.0,1,0.0,0.02,0.0,0.998
+gdw-1889,"Vir Baji Pasalkar - Nira, Maharashtra, India",,1.0,1.11,2,1.73,0.04,0.01,0.987
+gdw-1890,"Dhom - Krishna, Maharashtra, India",,1.0,1.64,1,0.0,1.29,0.0,0.995
+gdw-1891,"Karanja - Karanja, Karnataka, India",river_gap inlet_gap,1.0,1.07,2,4.68,5.27,0.01,0.991
+gdw-1892,"Kinnersani - Kinnersani, Telangana, India",,1.0,1.05,1,0.01,0.25,0.01,1.042
+gdw-1893,"Mhaswad - Man, Maharashtra, India",inlet_gap no_wall,1.0,1.06,1,0.0,3.44,,1.002
+gdw-1894,"Bennithora - Bennithora, Karnataka, India",,1.0,1.03,1,0.0,0.13,0.0,0.989
+gdw-1895,"Koyna - Koyna, Maharashtra, India",,0.999,1.06,1,0.0,0.06,0.0,0.998
+gdw-1896,"Osman Sagar - Musi, Telangana, India",no_wall,1.0,1.13,1,0.0,1.78,,0.998
+gdw-1901,"Musi - Musi, Telangana, India",,1.0,1.01,1,0.31,0.38,0.0,0.992
+gdw-1902,"Wyra - Wyra, Telangana, India",no_wall,1.0,1.44,1,0.0,0.87,,0.994
+gdw-1903,"Palair (Paleru Reservoir) - Palair, Telangana, India",no_wall,1.0,1.1,1,0.75,0.93,,0.995
+gdw-1905,"Yerrakalva - Yerrakalva, Andhra Pradesh, India",no_wall,1.0,1.03,1,0.0,0.0,,1.002
+gdw-1908,"Dindi - Dindi, Telangana, India",no_wall,1.0,1.04,1,0.0,0.02,,0.935
+gdw-1909,"Buggavagu - Buggavagu, Andhra Pradesh, India",,1.0,1.93,1,1.13,1.13,0.27,0.995
+gdw-1910,"Radhanagari - Bhogwati, Maharashtra, India",,1.0,1.74,1,0.0,0.04,0.0,1.003
+gdw-1911,"Kalamwadi - Maharashtra, India",no_wall,1.0,1.52,2,0.0,0.06,,1.002
+gdw-1912,"Jurala - Krishna, Telangana, India",outline_area,1.0,1.0,1,0.0,1.88,0.0,0.849
+gdw-1913,"Narayanapura - Krishna, Karnataka, India",inlet_gap,1.0,1.0,2,0.0,4.18,0.0,1.006
+gdw-1914,"Hidkal - Ghataprabha, Karnataka, India",,0.997,1.03,1,0.0,0.0,0.0,0.999
+gdw-1915,"Malaprabha - Malaprabha, Karnataka, India",,1.0,1.03,3,0.0,1.26,0.0,0.995
+gdw-1918,"Gajuladinne - Handri, Andhra Pradesh, India",river_gap inlet_gap no_wall,0.999,1.03,1,3.07,3.13,,0.998
+gdw-1921,"Supa - Kalinadi, Karnataka, India",inlet_gap,1.0,1.07,3,0.0,3.25,0.03,1.001
+gdw-1922,"Saluli - Sanguem, Goa, India",,0.998,1.02,1,0.0,1.21,0.0,1.011
+gdw-1925,"Kadra - Karnataka, India",outline_area,1.0,1.0,1,0.0,0.0,0.01,0.002
+gdw-1928,"Somasila - Pennar, Andhra Pradesh, India",inlet_gap,1.0,1.0,3,0.0,9.51,0.0,0.99
+gdw-1931,"Vani Vilasa Sagar - Vedavathy, Karnataka, India",,1.0,1.01,1,0.0,0.0,0.0,1.001
+gdw-1932,"Bhadra - Bhadra, Karnataka, India",,1.0,1.01,1,0.0,0.04,0.0,0.999
+gdw-1933,"Mani - Varahi, Karnataka, India",,1.0,1.66,2,0.0,1.44,0.0,1.027
+gdw-1940,"Hemavathy - Hemavathy, Karnataka, India",,1.0,1.06,2,0.01,0.05,0.01,0.988
+gdw-1946,"Krisharaja Sagar (Khrishnaraja) - Cauvery, Karnataka, India",inlet_gap,1.0,1.01,3,0.0,4.98,0.0,0.989
+gdw-1950,"Kabini - Kabini, Karnataka, India",,1.0,1.05,1,0.0,0.09,0.0,0.994
+gdw-1952,"Bhavanisagar - Bhavani, Tamil Nadu, India",river_gap inlet_gap,1.0,1.03,2,3.27,7.01,0.0,0.993
+gdw-1956,"Parambikulam - Parambikulam, Kerala, India",,1.0,1.11,1,0.0,0.05,0.0,1.004
+gdw-1959,"Idukki - Periyar, Kerala, India",,1.0,1.22,2,0.0,0.06,0.0,1.002
+gdw-1961,"Periyar - Periyar, Kerala, India",,1.0,1.07,1,0.0,0.02,0.01,0.997
+gdw-1963,"Kallada - Kallada, Kerala, India",,1.0,1.16,1,0.0,0.0,0.0,1.046
+gdw-20845,"Gondli Tank - Chhattisgarh, India",no_rivers,1.0,1.77,0,,,0.0,0.984
+gdw-21959,"Yeleru - Andhra Pradesh, India",,1.0,1.06,1,0.0,0.62,0.0,0.999
+gdw-25748,"Poondi Lake - Tamil Nadu, India",river_gap,1.0,1.0,1,2.07,2.28,0.0,0.958
+gdw-26037,"Chitravathi Balancing Reservoir Dam - Andhra Pradesh, India",river_gap inlet_gap no_wall,1.0,1.01,1,2.86,3.75,,0.994
+gdw-26113,"Cumbhum Dam - Andhra Pradesh, India",no_rivers,1.0,1.95,0,,,0.0,0.995
+gdw-26557,"Madduvalasa Dam - Andhra Pradesh, India",,1.0,1.0,1,0.03,0.33,0.0,0.958
+gdw-26725,"Dam near Kandari - Maharashtra, India",no_wall,1.0,1.08,2,0.0,0.02,,0.995
+gdw-27059,"Dam near Baga Ka Khera - Rajasthan, India",river_gap no_wall,1.0,1.24,1,2.85,2.85,,0.986
+gdw-27062,"Dam near Bheempura - Rajasthan, India",no_wall,1.0,1.15,1,1.64,1.64,,0.918
+gdw-27068,"Dam near Purani Arwar - Rajasthan, India",no_wall,1.0,1.03,1,0.99,1.07,,0.954
+gdw-27092,"Dam near Thadoli - Rajasthan, India",no_wall,0.999,1.06,1,1.88,1.88,,0.995
+gdw-27093,"Doyang HEP Dam - Nagaland, India",,1.0,1.08,2,0.0,1.64,0.0,0.989
+gdw-29087,"Dam near Mirjapur - Telangana, India",,1.0,1.06,1,0.01,0.02,0.0,0.994
+gdw-315,"Pong Dam (Beas) - Beas, Himachal Pradesh, India",,1.0,1.0,3,0.0,2.71,0.02,0.993
+gdw-323,"Rana Pratap Sagar (Rana Pratap) - Chambol, Rajasthan, India",,1.0,1.0,2,0.0,0.09,0.0,0.997
+gdw-325,"Gandhi Sagar (Gandhi) - Local Nalla, Madhya Pradesh, India",,1.0,1.01,3,0.0,1.83,0.01,0.998
+gdw-326,"Rihand (Govind Ballabah Pant) - Rihand, Uttar Pradesh, India",,1.0,1.0,3,0.0,1.7,0.0,0.998
+gdw-327,"Bansagar Dam (Bansagar Lake) - Madhya Pradesh, India",no_wall,0.999,1.0,3,0.0,0.0,,0.991
+gdw-330,"Bargi - Narmada, Madhya Pradesh, India",,1.0,1.0,1,0.0,0.0,0.0,0.984
+gdw-331,"Bango (Bango Reservoir) - Hasdeo, Chhattisgarh, India",,0.999,1.0,2,0.0,0.04,0.0,0.999
+gdw-332,"Tawa (Tawa Reservoir) - Tawa, Madhya Pradesh, India",,1.0,1.03,2,0.0,0.01,0.0,0.995
+gdw-334,"Sardar Sarovar - Narmada, Gujarat, India",,1.0,1.0,2,0.0,0.02,0.0,1.001
+gdw-336,"Hirakud - Mahanadi, Odisha, India",lake_in_catch,0.978,1.18,1,0.0,0.05,0.0,0.997
+gdw-337,"Ukai (Ukal) - Tapi, Gujarat, India",,1.0,1.0,1,0.0,0.03,0.0,1.0
+gdw-339,"Jayakwadi Stage 1 (Jayakwadi) - Godavari, Maharashtra, India",,1.0,1.0,3,0.0,1.83,0.0,0.994
+gdw-340,"Upper Indrawati - Indrawati, Odisha, India",lake_in_catch catch_vs_cat,0.844,2.2,3,0.0,0.05,0.0,1.002
+gdw-341,"Sriram Sagar - Godavari, Telangana, India",no_wall,1.0,1.0,2,0.0,2.99,,0.978
+gdw-343,"Nizam Sagar - Manjira, Telangana, India",lake_in_catch,0.935,1.0,1,0.0,0.0,0.0,0.996
+gdw-344,"Balimela - Sileru, Odisha, India",,0.985,1.03,2,0.0,0.02,0.0,1.0
+gdw-345,"Ujani - Bhima, Maharashtra, India",,1.0,1.01,1,0.0,0.0,0.0,0.996
+gdw-347,"Singur - Manjira, Telangana, India",outline_area,1.0,1.0,1,0.0,0.28,0.0,0.778
+gdw-351,"Nagarjuna Sagar (Nagarjuna) - Krishna, Telangana, India",,1.0,1.0,1,0.0,0.05,0.0,0.998
+gdw-352,"Almatti - Krishna, Karnataka, India",,1.0,1.01,2,0.0,0.1,0.0,0.996
+gdw-355,"Srisailam (Srisailam Reservoir) - Krishna, Andhra Pradesh, India",,1.0,1.0,2,0.0,0.11,0.0,0.964
+gdw-356,"Tungabhadra - Tungabhadra, Karnataka, India",inlet_gap no_wall,1.0,1.0,3,0.0,8.17,,0.967
+gdw-363,"Linganamakki - Sharavathy, Karnataka, India",,1.0,1.1,3,0.0,0.08,0.0,1.0
+gdw-367,"Mettur - Cauvery, Tamil Nadu, India",,1.0,1.0,1,0.0,0.3,0.0,0.989
+gdw-38907,"Dam near Obra - Uttar Pradesh, India",no_outline,,,1,,,,
+gdw-38988,"Dam near Udliya Kheri - Rajasthan, India",no_rivers no_wall,1.0,1.02,0,,,,0.979
+gdw-39578,"Parvati Reservoir - Telangana, India",no_outline,,,2,,,,
+gdw-39582,"Rajiv Sagar Dam - Madhya Pradesh, India",no_wall,1.0,1.16,1,1.47,2.97,,0.993
+gdw-39584,"Manar - Maharashtra, India",,1.0,1.04,1,0.0,0.07,0.0,0.996
+gdw-39585,"Katepurna - Maharashtra, India",no_wall,1.0,1.0,1,1.29,1.39,,0.975
+gdw-40143,"Urmodi Project - Maharashtra, India",,1.0,1.23,1,0.0,0.07,0.02,0.997
+gdw-40154,"Dam near Gomewakdi - Maharashtra, India",no_wall,1.0,1.01,1,0.0,0.11,,0.998
+gdw-40181,"Machagora lake - Madhya Pradesh, India",,1.0,1.09,2,0.0,0.05,0.0,0.997
+gdw-5085,"Vir Baji Pasalkar - Mosi, Maharashtra, India",no_wall,1.0,1.0,1,0.0,0.03,,1.001
+gdw-5189,"Pothundy - Alayar, Kerala, India",catch_vs_cat,1.0,5.07,1,0.6,0.6,0.05,0.985
+gdw-5205,"Vaigai - Vaigai, Tamil Nadu, India",river_gap inlet_gap,1.0,1.01,1,2.07,4.39,0.0,0.993
+gdw-6948,"Bhama Asakhed - Bhama, Maharashtra, India",no_wall,1.0,1.38,1,0.0,0.03,,0.991
+gdw-6951,"Indirasagar - Narmada, Madhya Pradesh, India",,1.0,1.0,2,0.0,0.0,0.0,1.001
+gdw-6952,"Mahi - Mahi, Madhya Pradesh, India",,1.0,1.18,1,0.0,0.03,0.0,0.986
+gdw-6953,"Niradevghar - Niira, Maharashtra, India",,1.0,1.22,1,0.0,0.02,0.0,1.0
+gdw-6954,"Omkareshwar - Narmada, Madhya Pradesh, India",no_wall,1.0,1.0,2,0.08,1.14,,0.998
+gdw-6955,"Sina Kolegaon - Sina, Maharashtra, India",no_wall,1.0,1.0,1,0.0,0.01,,0.95
+gdw-7277,"Madikheda - Sindh, Madhya Pradesh, India",,0.989,1.02,2,0.0,0.04,0.0,0.994
+gdw-7337,"North Koel - North Koel, Jharkhand, India",outline_area lake_in_catch catch_vs_cat,0.719,5.94,3,0.0,0.74,0.0,0.666
+gdw-7338,"Hipparagi Barrage - Krishna, Karnataka, India",lake_in_catch no_wall,0.748,1.0,1,0.0,0.07,,0.987
+gdw-7392,"Tuirial - Tuirial, Mizoram, India",no_wall,1.0,1.07,1,0.0,0.04,,0.996
+gdw-7434,"Rengali - Odisha, India",,1.0,1.0,3,0.0,0.06,0.0,0.998
+gdw-7620,"Dam near Sirsi - Uttar Pradesh, India",no_wall,1.0,1.06,1,0.0,0.06,,1.023
+gdw-7621,"Ghaghar Reservoir - Uttar Pradesh, India",no_wall,1.0,1.25,1,0.46,0.53,,0.993
+gdw-7623,"Dharoi Dam - Gujarat, India",river_gap inlet_gap,1.0,1.05,3,2.45,3.44,0.0,1.0
+gdw-7626,"Dam near Pali - Madhya Pradesh, India",,1.0,1.02,1,0.0,1.46,0.0,0.995
+gdw-7628,"Unnamed dam - Gujarat, India",,1.0,1.04,1,0.0,0.02,0.0,0.998
+gdw-7633,"Dam near Kamthi - Maharashtra, India",no_wall,1.0,1.03,1,0.0,0.02,,0.999
+gdw-7634,"Dam near Kumbitola - Chhattisgarh, India",,0.998,1.49,2,0.0,0.63,0.0,0.978
+gdw-7635,"Dam near Manori - Maharashtra, India",river_gap no_wall,1.0,1.34,1,2.73,2.96,,0.991
+gdw-7636,"Dam near Balod - Chhattisgarh, India",catch_vs_cat,1.0,3.9,1,0.0,0.03,0.0,0.989
+gdw-7637,"Karanjwan Dam - Maharashtra, India",no_wall,1.0,1.27,1,0.0,0.08,,1.005
+gdw-7639,"Lake Mukni - Maharashtra, India",,0.991,1.91,1,0.0,0.05,0.0,0.998
+gdw-7640,"Tansa Dam - Maharashtra, India",,1.0,1.04,1,0.0,0.02,0.0,1.003
+gdw-7641,"Bhatsa Dam - Maharashtra, India",,1.0,1.47,2,0.0,0.76,0.0,0.997
+gdw-7643,"Baravi Dam - Maharashtra, India",,1.0,1.26,1,0.0,0.0,0.0,1.002
+gdw-7646,"Shirota  Lake - Maharashtra, India",catch_vs_cat no_rivers,0.98,3.84,0,,0.57,0.0,0.998
+gdw-7647,"Pavana Dam - Maharashtra, India",,1.0,1.17,2,0.0,0.12,0.0,1.011
+gdw-7651,"Satiguda Dam - Odisha, India",,1.0,1.6,1,1.17,1.17,0.0,1.0
+gdw-7656,"Dam near Sarni Old - Maharashtra, India",no_wall,1.0,1.12,1,0.0,0.15,,0.988
+gdw-7657,"Donkarayi Dam - Andhra Pradesh, India",,1.0,1.01,1,0.0,0.01,0.0,1.006
+gdw-7658,"KANHER - Maharashtra, India",,1.0,1.52,1,0.0,0.02,0.0,0.998
+gdw-7659,"Chandoli Dam - Maharashtra, India",,1.0,1.01,1,0.0,0.01,0.0,0.998
+gdw-7660,"Velugodu Balancing Reservoir - Andhra Pradesh, India",,1.0,1.17,1,0.92,1.49,0.0,0.999
+gdw-7663,"Mylavaram Dam - Andhra Pradesh, India",outline_area,1.0,1.0,1,0.0,0.01,0.0,0.487
+gdw-7664,"Kanigiri Reservoir - Andhra Pradesh, India",no_outline,,,1,,,,
+gdw-7665,"Bhairavanitippa - Andhra Pradesh, India",,1.0,1.0,1,1.6,2.29,0.0,0.987
+gdw-7666,"Kandaleru Balancing Reservoir - Andhra Pradesh, India",river_gap inlet_gap,1.0,1.13,2,2.33,3.19,0.0,0.997
+gdw-7667,"Sarvepalli Reservoir - Andhra Pradesh, India",no_rivers,1.0,1.38,0,,,0.03,0.965
+gdw-7669,"Sathanur Dam - Tamil Nadu, India",,1.0,1.01,1,0.0,0.12,0.0,1.004
+gdw-7671,"Veeranam Lake - Tamil Nadu, India",,0.998,1.49,2,0.0,0.04,0.45,1.004
+gdw-7673,"Idamalayar - Kerala, India",,1.0,1.11,2,0.0,0.03,0.0,1.006
+gdw-9474,"Pagara - Madhya Pradesh, India",,1.0,1.06,1,0.0,0.01,0.0,1.063
+gdw-9875,"Itiadoh - Maharashtra, India",,1.0,1.14,2,0.0,0.04,0.0,0.989

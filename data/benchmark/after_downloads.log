@@ -1,0 +1,17 @@
+2026-12-10 16:00:30 started
+2026-12-10 16:40:41 water tiles missing: 1
+2026-12-10 16:44:48 water tiles missing: 0
+2026-12-10 16:44:48 building dam labels
+water bodies 18762, places 350525, districts 735
+unnamed dams 10471: named from reservoir 880, located near a place 8963, nothing within 10 km 628
+2026-12-10 16:45:06 server restarted
+warning: in the working copy of 'data/benchmark/after_downloads.log', LF will be replaced by CRLF the next time Git touches it
+2026-12-10 16:45:09 pushed: Map: names for unnamed dams from the OSM reservoir they sit on, or the nearest village
+2026-12-11 01:51:58 night: stopping workers and saving
+warning: in the working copy of 'data/benchmark/after_downloads.log', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/benchmark/icesat2_india.log', LF will be replaced by CRLF the next time Git touches it
+2026-12-11 01:52:05 pushed before outage
+2026-12-12 01:56:34 night: stopping workers and saving
+warning: in the working copy of 'data/benchmark/after_downloads.log', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/benchmark/night_guard.log', LF will be replaced by CRLF the next time Git touches it
+2026-12-12 01:56:37 pushed before outage

@@ -1,0 +1,62 @@
+25 of 27 reservoirs to run
+[1/25] Hirakud: 988s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[2/25] Idukki: 67s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[3/25] Balimela: 447s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[4/25] Bhakra Dam (Govind): 600s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[5/25] Koyna: 321s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[6/25] Nagarjuna Sagar (Nagarjuna): 594s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[7/25] Pong Dam (Beas): 449s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[8/25] Ramganga: 413s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[9/25] Rengali: 628s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[10/25] Rihand (Govind Ballabah Pant): 541s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[11/25] Sardar Sarovar: 1085s {'water': 'error', 'levels': 'ok', 'storage': 'skipped'}
+[12/25] Tehri: 330s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[13/25] Ukai (Ukal): 1103s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[14/25] Almatti: 740s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[15/25] Gandhi Sagar (Gandhi): 838s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[16/25] Srisailam (Srisailam Reservoir): 1631s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[17/25] Jalaput: 266s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[18/25] Upper Kolab: 325s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[19/25] Mulshi Lake: 300s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[20/25] Indirasagar: 1632s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[21/25] Upper Indrawati: 270s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[22/25] Supa: 544s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[23/25] Rana Pratap Sagar (Rana Pratap): 351s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[24/25] Thein Dam: 311s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[25/25] Linganamakki: 592s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+                           name  survey_year  survey_live_now_mcm  satellite_live_mcm  measured_share  difference_pct  history_median_err_m  history_matched_days
+                        Hirakud       2024.0               4801.3              4275.6           0.947           -10.9                  0.54                 590.0
+                         Idukki       2023.0               1400.5              1247.2           0.728           -10.9                   NaN                   NaN
+                       Balimela       2023.0               2429.3              2604.6           0.876             7.2                   NaN                   NaN
+            Bhakra Dam (Govind)       2022.0               6061.3              6068.2           0.844             0.1                   NaN                   NaN
+                          Koyna       2012.0               2721.5              2471.9           0.917            -9.2                   NaN                   NaN
+                         Mettur       2021.0               2206.6              2213.1             NaN             0.3                  0.28                 871.0
+    Nagarjuna Sagar (Nagarjuna)       2009.0               6042.5              6320.9           0.923             4.6                   NaN                   NaN
+                Pong Dam (Beas)       2018.0               6504.7              6532.3           0.835             0.4                   NaN                   NaN
+                       Ramganga       2023.0               2145.1              2028.8           0.915            -5.4                   NaN                   NaN
+                        Rengali       2023.0               3275.1              3399.8           0.965             3.8                   NaN                   NaN
+  Rihand (Govind Ballabah Pant)       2003.0               7633.6              5319.0           0.639           -30.3                   NaN                   NaN
+                 Sardar Sarovar          NaN                  NaN                 NaN             NaN             NaN                   NaN                   NaN
+                          Tehri       2008.0               2616.8              2575.2           0.994            -1.6                   NaN                   NaN
+                    Ukai (Ukal)       2003.0               6729.9              6276.8           0.962            -6.7                   NaN                   NaN
+                     Idamalayar       2023.0               1107.8              1063.6           0.753            -4.0                  1.85                 290.0
+                        Almatti          NaN                  NaN              3266.8           0.941             NaN                   NaN                   NaN
+          Gandhi Sagar (Gandhi)          NaN                  NaN              9931.0           1.000             NaN                   NaN                   NaN
+Srisailam (Srisailam Reservoir)          NaN                  NaN              5852.7           0.995             NaN                   NaN                   NaN
+                        Jalaput          NaN                  NaN                 NaN             NaN             NaN                   NaN                   NaN
+                    Upper Kolab          NaN                  NaN               888.3           0.874             NaN                   NaN                   NaN
+                    Mulshi Lake          NaN                  NaN               514.7           0.916             NaN                   NaN                   NaN
+                    Indirasagar          NaN                  NaN              9695.8           0.835             NaN                   NaN                   NaN
+                Upper Indrawati          NaN                  NaN              1446.4           0.814             NaN                   NaN                   NaN
+                           Supa          NaN                  NaN              3429.9           0.821             NaN                   NaN                   NaN
+Rana Pratap Sagar (Rana Pratap)          NaN                  NaN              1572.3           0.780             NaN                   NaN                   NaN
+                      Thein Dam          NaN                  NaN              2049.3           0.823             NaN                   NaN                   NaN
+                   Linganamakki          NaN                  NaN              3521.4           0.912             NaN                   NaN                   NaN
+3 of 3 reservoirs to run
+[1/3] Mettur: 345s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[2/3] Idamalayar: 143s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+[3/3] Sardar Sarovar: 1089s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+          name  survey_year  survey_live_now_mcm  satellite_live_mcm  measured_share  difference_pct  history_median_err_m  history_matched_days
+        Mettur         2021               2206.6              2219.2           0.991             0.6                  0.28                 871.0
+    Idamalayar         2023               1107.8              1064.0           0.753            -3.9                  1.85                 290.0
+Sardar Sarovar         2024               5470.9              4273.3           0.998           -21.9                   NaN                   NaN

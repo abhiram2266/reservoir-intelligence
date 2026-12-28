@@ -1,0 +1,439 @@
+state,name_river,catchment_km2,year_built,year_survey,method,gross0,gross_loss,gross_pct,live_pct,dead_pct,live0,live_loss,dead0,dead_loss,lake,part,rain_mm,height_m,lat,lon,age,f
+Andhra Pradesh,Cumbum Tank Gundukarmma,993.0,1956,1978,hydrographic,105.76,21.61,20.43,,,,,,,andhra pradesh|cumbum tank gundukarmma,CONFIRM,,,,,22,0.2043305597579425
+Andhra Pradesh,Mylavaram Pennar,49720.0,1969,2021,hydrographic,198.58,21.68,10.92,8.64,35.87,181.97,15.72,16.610000000000014,5.959999999999999,andhra pradesh|mylavaram pennar,EXPLORE,520.0,43.0,14.870833333333334,77.40944444444445,52,0.10917514351898479
+Andhra Pradesh,Raiwada Dam Sarada,448.0,1982,2023,hydrographic,101.94,13.43,13.17,10.91,35.98,92.74,10.12,9.200000000000003,3.3100000000000005,andhra pradesh|raiwada dam sarada,EXPLORE,1376.0,28.0,18.008333333333333,82.98333333333333,41,0.13174416323327448
+Andhra Pradesh,Srisailam Reservoir Krishna,60350.0,1976,2021,hydrographic,8723.09,2891.38,33.15,28.76,53.34,7165.45,2060.51,1557.6400000000003,830.8699999999999,andhra pradesh|srisailam reservoir krishna,CONFIRM,,,,,45,0.3314628187947161
+Andhra Pradesh,Thandava Dam Thandava,448.0,1975,2023,hydrographic,140.5,16.11,11.47,7.25,44.58,124.64,9.04,15.86,7.07,andhra pradesh|thandava dam thandava,EXPLORE,1234.0,33.0,17.62138888888889,82.46166666666667,48,0.11466192170818505
+Andhra Pradesh,Yeleswaram Reservoir Yeleru,2232.0,1991,2021,hydrographic,682.77,25.38,3.72,0.76,12.32,508.0,3.85,174.76999999999998,21.529999999999998,andhra pradesh|yeleswaram reservoir yeleru,EXPLORE,1159.0,43.0,17.311666666666667,82.06777777777778,30,0.03717210773759831
+Arunanchal Pradesh,Ranganadi Ranganadi (Panior),1894.0,2002,2017,hydrographic,21.28,15.8,74.25,33.33,89.22,,,,,arunanchal pradesh|ranganadi ranganadi (panior),EXPLORE,,,,,15,0.7424812030075187
+Bihar,Anjan Anjan,82.0,1989,2022,hydrographic,26.68,1.26,4.72,1.58,44.16,24.71,0.39,1.9699999999999989,0.87,bihar|anjan anjan,EXPLORE,1056.0,29.15,25.03111111111111,86.29636944444444,33,0.0472263868065967
+Bihar,Badua Badua,480.7,1965,2006,hydrographic,129.25,15.81,12.23,9.21,29.17,109.66,10.1,19.590000000000003,5.710000000000001,bihar|badua badua,EXPLORE,1061.0,56.64,24.885277777777777,86.63916666666667,41,0.122321083172147
+Bihar,Bilashi Bilashi,56.46,2001,2022,hydrographic,32.57,1.5,4.61,0.42,37.22,28.87,0.12,3.6999999999999993,1.38,bihar|bilashi bilashi,CONFIRM,1073.0,31.4,24.963055555555556,86.82890277777777,21,0.0460546515198035
+Bihar,Kharagpur Lake Mani,178.94,1876,2021,hydrographic,16.51,1.16,7.03,7.03,,16.51,1.16,,,bihar|kharagpur lake mani,EXPLORE,,,,,145,0.07026044821320411
+Bihar,Orhni Orhni,146.5,2000,2022,hydrographic,51.56,17.44,33.82,35.16,25.39,44.59,15.68,6.969999999999999,1.7600000000000016,bihar|orhni orhni,EXPLORE,1073.0,32.0,24.871808333333334,86.82795277777777,22,0.33824670287044223
+Chhattisgarh,Baherakhar Kukurbahra,36.24,1981,2021,hydrographic,14.76,3.29,22.29,19.62,56.97,13.71,2.69,1.049999999999999,0.6000000000000001,chhattisgarh|baherakhar kukurbahra,EXPLORE,1280.0,21.8,21.886944444444445,80.86861111111111,40,0.22289972899729
+Chhattisgarh,Balar Balar Nallah,81.52,1982,2021,hydrographic,39.67,1.52,3.83,3.95,2.37,36.67,1.45,3.0,0.07000000000000006,chhattisgarh|balar balar nallah,EXPLORE,,,,,39,0.038316107890093265
+Chhattisgarh,Banki Banki,37.12,1994,2021,hydrographic,18.42,1.71,9.3,5.48,57.6,17.07,0.93,1.3500000000000014,0.7799999999999999,chhattisgarh|banki banki,EXPLORE,1466.0,32.4,23.120555555555555,83.26388888888889,27,0.09283387622149836
+Chhattisgarh,Chhirpani Phonk,163.3,1992,2021,hydrographic,51.92,11.04,21.27,20.06,57.31,50.24,10.08,1.6799999999999997,0.9599999999999991,chhattisgarh|chhirpani phonk,EXPLORE,1170.0,31.64,22.20138888888889,81.19916666666667,29,0.2126348228043143
+Chhattisgarh,Dudhawa Mahanadi,625.27,1963,2021,hydrographic,288.6,34.48,11.95,11.31,53.36,284.13,32.13,4.470000000000027,2.3499999999999943,chhattisgarh|dudhawa mahanadi,EXPLORE,1260.0,24.53,20.300833333333333,81.75444444444445,58,0.11947331947331945
+Chhattisgarh,Gej Gej,57.02,2002,2021,hydrographic,25.5,0.46,1.79,0.39,13.95,22.87,0.09,2.629999999999999,0.37,chhattisgarh|gej gej,EXPLORE,,,,,19,0.01803921568627451
+Chhattisgarh,Ghongha Ghongha,111.37,1981,2021,hydrographic,33.97,3.27,9.63,5.52,41.06,30.04,1.66,3.9299999999999997,1.61,chhattisgarh|ghongha ghongha,EXPLORE,,,,,40,0.09626140712393289
+Chhattisgarh,Ghunghutta (Shyam) Ghunghutta,492.0,2000,2021,hydrographic,82.0,23.14,28.22,22.1,47.23,62.05,13.72,19.950000000000003,9.42,chhattisgarh|ghunghutta (shyam) ghunghutta,EXPLORE,,,,,21,0.28219512195121954
+Chhattisgarh,Gondali Juar,194.25,1956,2021,hydrographic,101.55,5.34,5.26,4.58,18.64,96.57,4.42,4.980000000000004,0.9199999999999999,chhattisgarh|gondali juar,CONFIRM,,,,,65,0.05258493353028065
+Chhattisgarh,Jhumka Jhumka Nalla,69.15,1993,2021,hydrographic,25.31,1.66,6.55,2.01,49.77,22.9,0.46,2.41,1.2,chhattisgarh|jhumka jhumka nalla,EXPLORE,1310.0,29.8,23.262722222222223,82.53125,28,0.06558672461477677
+Chhattisgarh,Khamhar Pakut Khamhar Pakut,50.58,1991,2021,hydrographic,21.87,3.71,16.95,9.57,74.38,19.38,1.86,2.490000000000002,1.8499999999999999,chhattisgarh|khamhar pakut khamhar pakut,EXPLORE,,,,,30,0.16963877457704618
+Chhattisgarh,Kharkhara Kharkhara,371.66,1967,2021,hydrographic,169.9,1.49,0.88,-0.9,7.61,,,,,chhattisgarh|kharkhara kharkhara,EXPLORE,,,,,54,0.008769864626250736
+Chhattisgarh,Kharung Kharung,614.0,1930,2021,hydrographic,195.13,18.5,9.48,8.4,82.9,192.3,16.15,2.829999999999984,2.3500000000000014,chhattisgarh|kharung kharung,EXPLORE,,,,,91,0.09480858914569774
+Chhattisgarh,Kinkari Kinkari Nalla,42.91,1982,2021,hydrographic,16.79,2.19,13.07,10.88,45.23,15.72,1.71,1.0699999999999985,0.48,chhattisgarh|kinkari kinkari nalla,EXPLORE,1334.0,17.66,21.45611111111111,83.2961111111111,39,0.13043478260869565
+Chhattisgarh,Kodar Mahanadi,317.17,1984,2021,hydrographic,160.35,21.32,13.3,13.83,6.25,149.02,20.61,11.329999999999984,0.7100000000000009,chhattisgarh|kodar mahanadi,CONFIRM,1353.0,23.32,21.1975,82.18,37,0.1329591518553165
+Chhattisgarh,Maniyari Maniyari,854.2,1930,2021,hydrographic,151.26,40.96,27.08,25.51,92.25,147.7,37.68,3.5600000000000023,3.280000000000001,chhattisgarh|maniyari maniyari,EXPLORE,1217.0,28.96,22.39,81.59527777777777,91,0.27079201375115697
+Chhattisgarh,Matiyamoti Moti Nalla,82.875,1988,2021,hydrographic,29.46,5.22,17.73,16.68,27.05,26.48,4.42,2.9800000000000004,0.7999999999999998,chhattisgarh|matiyamoti moti nalla,EXPLORE,1230.0,34.65,21.54277777777778,80.92916666666667,33,0.17718940936863542
+Chhattisgarh,Minimata Bango Hasdeo,6730.0,1990,2021,hydrographic,3416.0,196.18,5.74,5.17,10.45,3046.0,157.52,370.0,38.66,chhattisgarh|minimata bango hasdeo,CONFIRM,1392.0,87.66,22.604722222222225,82.59805555555555,31,0.05742974238875878
+Chhattisgarh,Moorumsilli Siliyari,484.33,1923,2021,hydrographic,158.51,9.89,6.24,4.68,76.73,155.08,7.26,3.4299999999999784,2.630000000000001,chhattisgarh|moorumsilli siliyari,CONFIRM,1256.0,25.35,20.540833333333335,81.68166666666667,98,0.062393539839757754
+Chhattisgarh,Ravi Shankar Sagar Dam Mahanadi,3670.0,1979,2021,hydrographic,909.32,83.43,9.17,8.61,12.21,766.32,65.97,143.0,17.460000000000008,chhattisgarh|ravi shankar sagar dam mahanadi,EXPLORE,,,,,42,0.09174987903048432
+Chhattisgarh,Saroda Utani,94.25,1963,2021,hydrographic,31.15,3.27,10.49,8.3,76.8,30.15,2.5,1.0,0.77,chhattisgarh|saroda utani,CONFIRM,1171.0,30.48,21.977777777777778,81.1413888888889,58,0.10497592295345105
+Chhattisgarh,Sikaser Pairy,497.0,1977,2021,hydrographic,216.5,23.32,10.77,10.1,18.29,198.81,20.09,17.689999999999998,3.2300000000000004,chhattisgarh|sikaser pairy,EXPLORE,,,,,44,0.10771362586605081
+Chhattisgarh,Sondur Sondur,512.0,1988,2021,hydrographic,198.1,53.08,26.79,26.98,25.03,179.61,48.45,18.48999999999998,4.6299999999999955,chhattisgarh|sondur sondur,EXPLORE,1293.0,38.2,20.233333333333334,82.1,33,0.2679454820797577
+Chhattisgarh,Tandula Tandula and Sukha,827.09,1923,2021,hydrographic,312.25,23.32,7.47,7.35,10.94,302.27,22.23,9.980000000000018,1.0899999999999999,chhattisgarh|tandula tandula and sukha,CONFIRM,1294.0,25.15,20.7025,81.21944444444445,98,0.07468374699759808
+Goa,Anjunem Costi nadi,17.18,1989,2021,hydrographic,44.83,9.34,20.83,19.73,79.44,44.0,8.68,0.8299999999999983,0.6600000000000001,goa|anjunem costi nadi,CONFIRM,3290.0,42.8,15.616666666666667,74.08888888888889,32,0.20834262770466205
+Goa,Salaulim Selaulim River/ Zurai,209.04,1990,2021,hydrographic,234.0,25.18,10.76,10.25,27.15,226.97,23.27,7.030000000000001,1.9100000000000001,goa|salaulim selaulim river/ zurai,CONFIRM,,,,,31,0.1076068376068376
+Gujarat,Aji-II Tributory of Aji,450.66,1986,2022,hydrographic,22.09,3.44,15.58,11.12,85.26,20.76,2.31,1.3299999999999983,1.13,gujarat|aji-ii tributory of aji,CONFIRM,,,,,36,0.1557265731100045
+Gujarat,Aji-III Tributory of Aji,1378.53,1989,2022,hydrographic,61.95,8.18,13.2,10.19,49.49,57.2,5.83,4.75,2.3499999999999996,gujarat|aji-iii tributory of aji,EXPLORE,,,,,33,0.13204196933010492
+Gujarat,Ajwa Surya Rivulet,177.3,1891,1987,hydrographic,62.7,7.71,12.3,,,,,,,gujarat|ajwa surya rivulet,EXPLORE,,,,,96,0.12296650717703349
+Gujarat,Berachiya Tributory of Naira,160.06,1987,2022,hydrographic,6.87,1.01,14.66,4.36,57.16,5.53,0.24,1.3399999999999999,0.77,gujarat|berachiya tributory of naira,EXPLORE,,,,,35,0.1470160116448326
+Gujarat,Bhadar - 1 Bhadar,2406.0,1964,2021,hydrographic,237.86,24.69,10.38,4.81,98.33,223.7,10.77,14.160000000000025,13.920000000000002,gujarat|bhadar - 1 bhadar,CONFIRM,580.0,29.26,21.833333333333332,70.76666666666667,57,0.10380055494828891
+Gujarat,Bhadar - 2 Bhadar,612.78,2000,2021,hydrographic,49.0,7.21,14.72,15.89,7.89,41.85,6.65,7.149999999999999,0.5599999999999996,gujarat|bhadar - 2 bhadar,CONFIRM,688.0,20.74,21.762777777777778,70.42186111111111,21,0.14714285714285713
+Gujarat,Bhadar(P) Bhadar,407.0,1983,2009,hydrographic,46.72,15.77,33.76,26.88,73.96,39.9,10.73,6.82,5.039999999999999,gujarat|bhadar(p) bhadar,EXPLORE,861.0,45.78,23.324916666666667,73.69169444444445,26,0.3375428082191781
+Gujarat,Bhalot Tributory of Local,7.51,1976,2022,hydrographic,0.43,0.25,57.44,49.17,100.0,0.36,0.18,0.07,0.07,gujarat|bhalot tributory of local,EXPLORE,,,,,46,0.5813953488372093
+Gujarat,Bhimdad Madhu,109.82,1953,1986,hydrographic,11.19,4.5,40.21,,,,,,,gujarat|bhimdad madhu,EXPLORE,,,,,33,0.40214477211796246
+Gujarat,Bhukhi Tributory of Bhukhi,156.9,1983,2022,hydrographic,15.58,3.09,19.84,16.3,71.4,14.58,2.38,1.0,0.71,gujarat|bhukhi tributory of bhukhi,CONFIRM,365.0,23.14,23.428333333333335,69.35888888888888,39,0.19833119383825415
+Gujarat,Bhuvad Tributory of Local,14.76,1965,2022,hydrographic,0.89,0.04,4.72,-6.0,100.0,,,,,gujarat|bhuvad tributory of local,EXPLORE,,,,,57,0.0449438202247191
+Gujarat,Brahmani-1 Brahmani,699.3,1953,2021,hydrographic,74.95,1.37,1.83,1.46,9.15,71.36,1.04,3.5900000000000034,0.33000000000000007,gujarat|brahmani-1 brahmani,CONFIRM,521.0,18.9,22.883333333333333,71.16666666666667,68,0.01827885256837892
+Gujarat,Chhaparwadi - II Tributory of Chhaparvadi,375.43,1978,2022,hydrographic,17.26,1.03,5.98,10.41,-142.4,16.76,1.75,0.5,-0.72,gujarat|chhaparwadi - ii tributory of chhaparvadi,CONFIRM,,,,,44,0.05967555040556199
+Gujarat,Chopadvav Doman,27.84,1985,2020,hydrographic,10.15,4.53,44.63,40.21,100.0,9.4,3.78,0.75,0.7500000000000004,gujarat|chopadvav doman,CONFIRM,1168.0,31.3,21.535833333333336,73.75166666666667,35,0.4463054187192118
+Gujarat,Chunadi Tributory of Nag,6.73,1985,2022,hydrographic,0.4,0.22,54.09,46.04,98.39,0.34,0.16,0.06,0.06,gujarat|chunadi tributory of nag,EXPLORE,,,,,37,0.5499999999999999
+Gujarat,Damanganga_Madhuba n Damanganga.,1813.0,1983,2020,hydrographic,567.0,45.45,8.02,5.81,25.08,502.0,29.15,65.0,16.300000000000004,gujarat|damanganga_madhuba n damanganga.,EXPLORE,,,,,37,0.08015873015873017
+Gujarat,Dantiwada Banas,2862.0,1965,2020,hydrographic,464.39,75.32,16.22,13.66,74.04,444.71,60.75,19.680000000000007,14.569999999999993,gujarat|dantiwada banas,CONFIRM,626.0,61.0,24.333888888888886,72.36027777777777,55,0.1621912616550744
+Gujarat,Darsadi Tributory of Local,8.29,1971,2022,hydrographic,0.7,0.25,35.0,20.36,93.57,0.56,0.11,0.1399999999999999,0.14,gujarat|darsadi tributory of local,EXPLORE,,,,,51,0.35714285714285715
+Gujarat,Demi - I Tributory of Demi,170.65,1959,2022,hydrographic,22.17,0.15,0.65,0.55,32.43,22.1,0.12,0.07000000000000028,0.03,gujarat|demi - i tributory of demi,EXPLORE,552.0,17.0,22.558055555555555,70.75555555555556,63,0.006765899864682002
+Gujarat,Dev Deo,259.0,1986,2021,hydrographic,84.09,22.65,26.94,24.48,51.04,76.33,18.69,7.760000000000005,3.9599999999999973,gujarat|dev deo,CONFIRM,,,,,35,0.2693542632893328
+Gujarat,Dhaneti Tributory of Local,36.03,1953,2022,hydrographic,2.68,0.7,26.04,24.74,45.29,2.51,0.62,0.17000000000000037,0.07999999999999996,gujarat|dhaneti tributory of local,CONFIRM,,,,,69,0.26119402985074625
+Gujarat,Dhari Tributory of Sukhbhadar,64.25,1972,2022,hydrographic,3.62,0.45,12.51,9.03,23.88,2.77,0.25,0.8500000000000001,0.2,gujarat|dhari tributory of sukhbhadar,EXPLORE,,,,,50,0.12430939226519337
+Gujarat,Dharoi Sabarmati,5540.0,1976,2020,hydrographic,907.88,88.37,9.73,3.92,43.92,775.89,30.4,131.99,57.970000000000006,gujarat|dharoi sabarmati,EXPLORE,,,,,44,0.09733665242102481
+Gujarat,Dhatarwadi Dhatarwadi,429.94,1975,1986,hydrographic,32.73,5.93,18.12,,,,,,,gujarat|dhatarwadi dhatarwadi,EXPLORE,,,,,11,0.18117934616559733
+Gujarat,Don Tributory of Khrod,140.29,1987,2022,hydrographic,2.28,0.33,14.37,-2.67,40.9,,,,,gujarat|don tributory of khrod,CONFIRM,,,,,35,0.14473684210526316
+Gujarat,Dondi Tributory of Dondi,52.0,2001,2022,hydrographic,3.8,0.87,22.87,16.95,42.5,2.92,0.5,0.8799999999999999,0.37,gujarat|dondi tributory of dondi,CONFIRM,632.0,15.74,22.28827777777778,70.60305555555556,21,0.22894736842105265
+Gujarat,Doswada Mindhola,62.16,1913,2021,hydrographic,5.0,1.57,31.4,30.63,50.0,4.8,1.47,0.20000000000000018,0.10000000000000009,gujarat|doswada mindhola,EXPLORE,1610.0,15.24,21.122222222222224,73.51777777777778,108,0.314
+Gujarat,Fachariya Tributory of Local,5.18,1961,2022,hydrographic,0.47,0.06,12.98,-18.75,80.67,,,,,gujarat|fachariya tributory of local,EXPLORE,,,,,61,0.1276595744680851
+Gujarat,Faddangbeti Tributory of Beti,106.0,1992,2022,hydrographic,5.89,0.11,1.95,1.77,3.85,5.37,0.09,0.5199999999999996,0.020000000000000004,gujarat|faddangbeti tributory of beti,CONFIRM,,,,,30,0.018675721561969442
+Gujarat,Faradi Tributory of Faradi,53.61,1964,2022,hydrographic,6.18,1.66,26.78,19.58,85.0,5.5,1.08,0.6799999999999997,0.5799999999999998,gujarat|faradi tributory of faradi,CONFIRM,439.0,13.26,22.955,69.51972222222223,58,0.2686084142394822
+Gujarat,Fatehgadh Malan,103.6,1987,2021,hydrographic,7.45,3.41,45.74,39.8,93.57,6.63,2.64,0.8200000000000003,0.77,gujarat|fatehgadh malan,EXPLORE,430.0,17.13,23.689722222222223,70.80166666666666,34,0.4577181208053691
+Gujarat,Fulzar-I Und,142.45,1957,1986,hydrographic,14.9,2.67,17.92,,,,,,,gujarat|fulzar-i und,EXPLORE,,,,,29,0.17919463087248322
+Gujarat,Gajansar Tributory of Naira,165.7,1967,2022,hydrographic,5.99,2.08,34.62,21.43,59.32,3.91,0.84,2.08,1.2400000000000002,gujarat|gajansar tributory of naira,EXPLORE,449.0,19.13,23.58611111111111,69.12388888888889,55,0.34724540901502504
+Gujarat,Gajod Tributory of Nagmati,167.25,1955,2022,hydrographic,10.67,3.36,31.52,26.85,87.56,9.85,2.65,0.8200000000000003,0.71,gujarat|gajod tributory of nagmati,CONFIRM,,,,,67,0.3149015932521087
+Gujarat,Ghee Ghee,129.49,1953,1986,hydrographic,13.84,1.23,8.89,,,,,,,gujarat|ghee ghee,EXPLORE,,,,,33,0.0888728323699422
+Gujarat,Ghelo Somnath Ghelo Tributory of Ghelo,59.57,1964,2022,hydrographic,8.13,3.23,39.67,35.76,74.91,7.32,2.62,0.8100000000000005,0.6099999999999999,gujarat|ghelo somnath ghelo tributory of ghelo,CONFIRM,,,,,58,0.39729397293972935
+Gujarat,Ghelo-I Ghelo,103.6,1963,1986,hydrographic,13.35,3.35,25.09,,,,,,,gujarat|ghelo-i ghelo,EXPLORE,,,,,23,0.250936329588015
+Gujarat,Ghodadhroi Tributory of Ghodadhroi,145.55,1990,2022,hydrographic,8.34,0.55,6.55,1.88,20.43,6.24,0.12,2.0999999999999996,0.43000000000000005,gujarat|ghodadhroi tributory of ghodadhroi,EXPLORE,,,,,32,0.06594724220623502
+Gujarat,Godhatad Tributory of Mitiariwali,187.7,1978,2022,hydrographic,13.97,3.69,26.42,20.53,83.85,12.67,2.6,1.3000000000000007,1.0899999999999999,gujarat|godhatad tributory of mitiariwali,EXPLORE,,,,,44,0.2641374373657838
+Gujarat,Goma Goma,155.4,1972,1986,hydrographic,18.26,2.35,12.87,,,,,,,gujarat|goma goma,EXPLORE,,,,,14,0.12869660460021906
+Gujarat,Guhai Guhai River,422.17,1990,2021,hydrographic,68.75,1.15,1.68,-0.43,18.86,,,,,gujarat|guhai guhai river,EXPLORE,,,,,31,0.016727272727272726
+Gujarat,Hadaf Hadaf,507.64,1986,2021,hydrographic,32.26,4.83,14.97,15.3,13.84,25.02,3.83,7.239999999999998,1.0,gujarat|hadaf hadaf,EXPLORE,901.0,29.5,22.890555555555554,73.87777777777777,35,0.14972101673899568
+Gujarat,Harnav Harnav,116.0,1990,2021,hydrographic,21.67,1.01,4.68,3.34,20.41,19.97,0.67,1.7000000000000028,0.33999999999999997,gujarat|harnav harnav,EXPLORE,809.0,32.35,23.985,73.29916666666666,31,0.046608214120904476
+Gujarat,Hathmati Hathmati,595.0,1971,2020,hydrographic,161.31,12.56,7.78,4.35,70.84,152.97,6.65,8.340000000000003,5.91,gujarat|hathmati hathmati,EXPLORE,,,,,49,0.07786250077490546
+Gujarat,Hiran-I Hiran,80.91,1966,1987,hydrographic,21.65,1.43,6.61,,,,,,,gujarat|hiran-i hiran,EXPLORE,,,,,21,0.06605080831408776
+Gujarat,Hiran-II Hiran,168.0,1981,1998,hydrographic,38.58,3.43,8.89,3.2,64.89,35.02,1.12,3.559999999999995,2.31,gujarat|hiran-ii hiran,CONFIRM,849.0,29.27,21.02361111111111,70.47111111111111,17,0.0889061689994816
+Gujarat,Ishwariya Tributory of Saran,54.8,1983,2022,hydrographic,5.25,0.54,10.32,6.58,55.75,4.85,0.32,0.40000000000000036,0.22000000000000003,gujarat|ishwariya tributory of saran,EXPLORE,532.0,13.2,21.984675,71.013797,39,0.10285714285714287
+Gujarat,Jamara Mis Tributory of Local,7.25,1950,2022,hydrographic,1.1,0.05,4.46,8.29,,1.1,0.09,,,gujarat|jamara mis tributory of local,EXPLORE,,,,,72,0.045454545454545456
+Gujarat,Jangadiya Tributory of Khari,147.63,1985,2022,hydrographic,9.05,1.96,21.71,9.24,60.58,6.85,0.63,2.200000000000001,1.33,gujarat|jangadiya tributory of khari,CONFIRM,,,,,37,0.21657458563535908
+Gujarat,Jhuj Ambika (Tributary of Kaveri),42.99,1990,2020,hydrographic,28.65,3.81,13.28,10.95,73.55,27.58,3.02,1.0700000000000003,0.79,gujarat|jhuj ambika (tributary of kaveri),EXPLORE,,,,,30,0.1329842931937173
+Gujarat,Jinkadi-2 Tributory of Local,2.59,1953,2022,hydrographic,0.39,0.18,46.67,47.44,,0.39,0.19,,,gujarat|jinkadi-2 tributory of local,CONFIRM,,,,,69,0.4615384615384615
+Gujarat,Kabir Sarovar Tributory of Chhaparwadi,90.655,1975,2022,hydrographic,6.49,0.01,0.17,7.02,-151.79,6.21,0.44,0.28000000000000025,-0.43,gujarat|kabir sarovar tributory of chhaparwadi,CONFIRM,,,,,47,0.0015408320493066256
+Gujarat,Kadana Mahi,25486.0,1977,2000,hydrographic,1543.0,293.74,19.04,20.64,13.36,1203.0,248.32,340.0,45.420000000000016,gujarat|kadana mahi,CONFIRM,861.0,66.0,23.305833333333332,73.82555555555555,23,0.19036941023979262
+Gujarat,Kaila Tributory of Kaila,178.0,1955,2022,hydrographic,13.98,5.44,38.89,29.28,100.0,12.08,3.54,1.9000000000000004,1.9000000000000004,gujarat|kaila tributory of kaila,EXPLORE,305.0,27.43,23.371405555555555,69.60164444444443,67,0.38912732474964234
+Gujarat,Kakdiamba Wagti,24.22,1985,2020,hydrographic,7.87,1.92,24.42,17.88,97.08,7.22,1.29,0.6500000000000004,0.6299999999999999,gujarat|kakdiamba wagti,EXPLORE,1168.0,31.21,21.515555555555554,73.73166666666667,35,0.2439644218551461
+Gujarat,Kalaghogha Tributory of Phot,170.94,1987,2022,hydrographic,4.96,1.73,34.89,25.42,90.69,4.24,1.08,0.7199999999999998,0.6499999999999999,gujarat|kalaghogha tributory of phot,EXPLORE,,,,,35,0.3487903225806452
+Gujarat,Kanazara Tributory of Local Stream,46.62,1964,2022,hydrographic,2.94,0.94,32.07,8.1,87.3,2.05,0.17,0.8900000000000001,0.7699999999999999,gujarat|kanazara tributory of local stream,EXPLORE,,,,,58,0.31972789115646255
+Gujarat,Kankavati Tributory of Kankavati,207.5,1956,2022,hydrographic,10.51,0.55,5.27,0.21,78.61,9.83,0.02,0.6799999999999997,0.53,gujarat|kankavati tributory of kankavati,EXPLORE,,,,,66,0.05233111322549953
+Gujarat,Karjan Karjan,1403.78,1984,2021,hydrographic,630.0,48.6,7.71,4.56,45.16,581.0,26.47,49.0,22.130000000000003,gujarat|karjan karjan,CONFIRM,1181.0,100.0,21.81511111111111,73.53666666666666,37,0.07714285714285715
+Gujarat,Karmal Tributory of Karmal,167.57,1984,2022,hydrographic,12.7,0.22,1.76,2.59,-1.79,10.3,0.27,2.3999999999999986,-0.05000000000000002,gujarat|karmal tributory of karmal,EXPLORE,,,,,38,0.01732283464566929
+Gujarat,Karnuki Tributory of Karnuki,103.6,2004,2022,hydrographic,8.54,0.07,0.83,0.3,19.74,8.31,0.03,0.22999999999999865,0.04000000000000001,gujarat|karnuki tributory of karnuki,CONFIRM,,,,,18,0.008196721311475412
+Gujarat,Kaswati Tributory of Kaswati,66.56,1987,2022,hydrographic,8.2,0.94,11.51,10.6,41.15,7.96,0.84,0.23999999999999932,0.09999999999999998,gujarat|kaswati tributory of kaswati,EXPLORE,,,,,35,0.11463414634146342
+Gujarat,Keliya Kharera Tributary of River Kaveri,27.58,1984,2020,hydrographic,18.1,2.44,13.46,10.4,85.37,17.36,1.81,0.740000000000002,0.6299999999999999,gujarat|keliya kharera tributary of river kaveri,CONFIRM,,,,,36,0.13480662983425412
+Gujarat,Khedoi Tributory of Local,56.46,2003,2022,hydrographic,2.75,0.1,3.56,2.34,36.0,2.65,0.06,0.10000000000000009,0.04000000000000001,gujarat|khedoi tributory of local,CONFIRM,417.0,12.1,23.051861111111112,69.908,19,0.03636363636363637
+Gujarat,Khengar Sagar Tributory of Bhukhi,151.51,1944,2022,hydrographic,9.6,2.57,26.72,17.93,88.82,8.41,1.51,1.1899999999999995,1.0599999999999998,gujarat|khengar sagar tributory of bhukhi,CONFIRM,,,,,78,0.2677083333333333
+Gujarat,Khodapipar Tributory of Ghogham,53.07,1996,2022,hydrographic,2.99,0.01,0.33,-3.91,15.3,,,,,gujarat|khodapipar tributory of ghogham,EXPLORE,,,,,26,0.0033444816053511705
+Gujarat,Khodiyar Shetrunji,383.0,1962,2021,hydrographic,40.36,9.55,23.65,23.65,,40.36,9.55,,,gujarat|khodiyar shetrunji,EXPLORE,,,,,59,0.23662041625371658
+Gujarat,Lakhigam Dhakani Khadi,13.34,1982,2021,hydrographic,4.9,0.64,12.97,11.87,30.88,4.61,0.55,0.29000000000000004,0.08999999999999997,gujarat|lakhigam dhakani khadi,EXPLORE,1456.0,17.9,21.32752,73.35222222222221,39,0.13061224489795917
+Gujarat,Ler Tributory of Pat,14.5,1939,2022,hydrographic,2.21,1.27,57.24,42.02,100.0,1.63,0.69,0.5800000000000001,0.5800000000000001,gujarat|ler tributory of pat,EXPLORE,,,,,83,0.574660633484163
+Gujarat,Limbdi-Bhogavo Limbdi-Bhogavo,331.5,1960,1986,hydrographic,30.15,7.66,25.41,,,,,,,gujarat|limbdi-bhogavo limbdi-bhogavo,CONFIRM,,,,,26,0.25406301824212274
+Gujarat,Loriya Tributory of Local Stream,9.6,1970,2022,hydrographic,0.57,0.27,47.89,35.51,100.0,0.46,0.16,0.10999999999999993,0.11000000000000001,gujarat|loriya tributory of local stream,EXPLORE,,,,,52,0.4736842105263159
+Gujarat,Machhannala Machhan,244.91,1982,2021,hydrographic,37.91,4.8,12.66,7.1,31.2,29.16,2.07,8.749999999999996,2.73,gujarat|machhannala machhan,CONFIRM,,,,,39,0.12661566868900026
+Gujarat,Machhu-1 Machhu,730.0,1959,2021,hydrographic,83.13,1.35,1.63,-0.44,100.0,,,,,gujarat|machhu-1 machhu,EXPLORE,,,,,62,0.01623962468422952
+Gujarat,Machhu-2 Machhu,1193.47,1972,2021,hydrographic,100.75,8.74,8.67,2.34,67.72,90.99,2.13,9.760000000000005,6.61,gujarat|machhu-2 machhu,CONFIRM,,,,,49,0.08674937965260546
+Gujarat,Machhu-3 Tributory of Machhu,2088.05,2015,2022,hydrographic,7.99,0.03,0.35,0.19,1.05,6.46,0.01,1.5300000000000002,0.019999999999999997,gujarat|machhu-3 tributory of machhu,EXPLORE,497.0,14.01,22.870833333333334,70.81305555555555,7,0.0037546933667083854
+Gujarat,Madhuvanti Madhuvanti,45.32,1973,1986,hydrographic,12.14,0.49,4.04,,,,,,,gujarat|madhuvanti madhuvanti,EXPLORE,,,,,13,0.04036243822075782
+Gujarat,Malgadh Tributory of Ghelo,32.24,1985,2022,hydrographic,2.65,0.25,9.45,7.5,54.55,2.54,0.19,0.10999999999999988,0.06,gujarat|malgadh tributory of ghelo,EXPLORE,578.0,15.0,22.015555555555554,71.41972222222223,37,0.09433962264150944
+Gujarat,Mamuara Tributory of Local,7.68,1943,2022,hydrographic,0.74,0.37,50.34,49.79,60.0,0.7,0.35,0.040000000000000036,0.020000000000000018,gujarat|mamuara tributory of local,EXPLORE,,,,,79,0.5
+Gujarat,Mathal Tributory of Dhadodh,114.0,1985,2022,hydrographic,12.29,1.43,11.64,6.32,65.82,11.19,0.71,1.0999999999999996,0.72,gujarat|mathal tributory of dhadodh,EXPLORE,436.0,21.35,23.434722222222224,69.17222222222223,37,0.11635475996745322
+Gujarat,Mazam Mazam,407.8,1984,2021,hydrographic,43.86,4.12,9.39,5.15,30.71,36.58,1.88,7.280000000000001,2.24,gujarat|mazam mazam,EXPLORE,,,,,37,0.09393524851801185
+Gujarat,Meshwo Meshwo,259.0,1968,2021,hydrographic,82.12,9.75,11.88,6.55,96.37,77.25,5.06,4.8700000000000045,4.69,gujarat|meshwo meshwo,CONFIRM,785.0,14.32,23.68277777777778,73.39055555555557,53,0.11872868972235752
+Gujarat,Mitti Mitti,260.295,1983,2021,hydrographic,20.24,4.23,20.92,12.3,56.3,16.28,2.0,3.9599999999999973,2.2300000000000004,gujarat|mitti mitti,CONFIRM,,,,,38,0.20899209486166012
+Gujarat,Moj Tributory of Moj,440.3,1995,2022,hydrographic,36.69,0.25,0.7,0.7,,36.69,0.25,,,gujarat|moj tributory of moj,CONFIRM,,,,,27,0.006813845734532571
+Gujarat,Motisar Tributory of Motisar,34.32,1992,2022,hydrographic,2.58,0.05,2.09,-3.08,51.43,,,,,gujarat|motisar tributory of motisar,EXPLORE,,,,,30,0.01937984496124031
+Gujarat,Mukteshwar Saraswati,305.62,1990,2021,hydrographic,41.0,9.82,23.94,19.9,40.12,32.81,6.53,8.189999999999998,3.29,gujarat|mukteshwar saraswati,EXPLORE,687.0,35.94,24.040000000000003,72.62777777777777,31,0.23951219512195124
+Gujarat,Nirona Tributory of Bharud,388.35,1958,2022,hydrographic,27.17,3.06,11.25,8.57,25.94,22.98,1.97,4.190000000000001,1.09,gujarat|nirona tributory of bharud,EXPLORE,,,,,64,0.11262421788737578
+Gujarat,Nyari-II Tributory of Nyari,314.0,1986,2022,hydrographic,13.0,1.19,9.12,2.11,72.15,11.7,0.25,1.3000000000000007,0.94,gujarat|nyari-ii tributory of nyari,EXPLORE,,,,,36,0.09153846153846154
+Gujarat,Panam Panam,2314.0,1977,2021,hydrographic,735.8,75.0,10.19,8.22,33.83,679.2,55.85,56.59999999999991,19.15,gujarat|panam panam,EXPLORE,894.0,56.36,23.054166666666667,73.71666666666667,44,0.10192987224789346
+Gujarat,Patadungri Khan,249.0,1954,2021,hydrographic,41.06,8.03,19.55,17.14,87.22,39.64,6.79,1.4200000000000017,1.2399999999999993,gujarat|patadungri khan,EXPLORE,804.0,25.3,22.725666666666665,74.28477777777778,67,0.19556746225036528
+Gujarat,Phophal-I Tributory of Phophal,525.77,1974,2022,hydrographic,59.61,10.4,17.45,6.53,88.61,51.68,3.38,7.93,7.0200000000000005,gujarat|phophal-i tributory of phophal,EXPLORE,621.0,27.43,21.84786111111111,70.51630555555556,48,0.17446737124643516
+Gujarat,Phot Tributory of Phot,18.13,1961,2022,hydrographic,2.3,0.18,7.9,8.55,3.21,2.02,0.17,0.2799999999999998,0.009999999999999981,gujarat|phot tributory of phot,EXPLORE,465.0,12.31,23.011111111111113,69.61305555555555,61,0.0782608695652174
+Gujarat,Puna Sasoi,137.27,1954,1986,hydrographic,13.99,4.15,29.66,,,,,,,gujarat|puna sasoi,EXPLORE,,,,,32,0.2966404574696212
+Gujarat,Punadi Tributory of Local,5.7,1959,2022,hydrographic,0.6,0.09,14.33,8.46,52.5,0.52,0.04,0.07999999999999996,0.049999999999999996,gujarat|punadi tributory of local,EXPLORE,,,,,63,0.15
+Gujarat,Rajki Malan,88.06,1964,1986,hydrographic,12.02,2.79,23.21,,,,,,,gujarat|rajki malan,CONFIRM,,,,,22,0.23211314475873546
+Gujarat,Rami Narmada,25.0,1983,1999,hydrographic,7.08,2.53,35.73,32.0,87.0,6.61,2.12,0.46999999999999975,0.4099999999999997,gujarat|rami narmada,EXPLORE,1009.0,26.52,22.078611111111112,74.00416666666666,16,0.35734463276836154
+Gujarat,Ranghola Rangholi,370.37,1952,1986,hydrographic,44.52,7.84,17.61,,,,,,,gujarat|ranghola rangholi,CONFIRM,,,,,34,0.1761006289308176
+Gujarat,Ratnal Tributory of Local Stream,29.78,1981,2022,hydrographic,1.67,0.07,4.31,1.21,16.0,1.32,0.02,0.34999999999999987,0.05,gujarat|ratnal tributory of local stream,EXPLORE,,,,,41,0.04191616766467066
+Gujarat,Rudramata Khari,383.17,1970,2021,hydrographic,64.74,4.82,7.44,0.81,48.59,55.76,0.45,8.979999999999997,4.37,gujarat|rudramata khari,EXPLORE,,,,,51,0.07445165276490578
+Gujarat,Sanandro Tributory of Kail,147.57,1955,2022,hydrographic,10.34,0.48,4.63,2.6,86.8,10.09,0.26,0.25,0.21999999999999997,gujarat|sanandro tributory of kail,EXPLORE,,,,,67,0.04642166344294004
+Gujarat,Sani Sani,506.0,1984,2010,hydrographic,55.08,16.06,29.16,30.28,23.38,46.15,13.98,8.93,2.0799999999999983,gujarat|sani sani,EXPLORE,469.0,18.65,21.976666666666667,69.49194444444444,26,0.2915758896151053
+Gujarat,Sardar Sarovar Narmada,26358.0,1995,2024,hydrographic,9460.0,1210.99,12.8,5.02,24.92,5760.0,289.09,3700.0,921.9000000000001,gujarat|sardar sarovar narmada,EXPLORE,,,,,29,0.12801162790697673
+Gujarat,Sasoi Sasoi,562.03,1954,2009,hydrographic,51.0,13.03,25.55,18.78,99.98,46.75,8.78,4.25,4.25,gujarat|sasoi sasoi,EXPLORE,482.0,20.0,22.345555555555553,69.96694444444445,55,0.2554901960784314
+Gujarat,Satapar Rata Tributory of Local,56.98,1950,2022,hydrographic,3.07,0.25,8.08,7.37,16.74,2.84,0.21,0.22999999999999998,0.04000000000000001,gujarat|satapar rata tributory of local,EXPLORE,,,,,72,0.08143322475570033
+Gujarat,Serai Mis Tributory of Serai,56.32,1981,2022,hydrographic,3.82,0.25,6.44,3.08,89.26,3.67,0.11,0.1499999999999999,0.14,gujarat|serai mis tributory of serai,EXPLORE,,,,,41,0.06544502617801047
+Gujarat,Shaktisagar (Brahmani- II) Tributory of Brahmani,850.81,2011,2022,hydrographic,19.8,0.5,2.5,12.9,-145.43,18.5,2.39,1.3000000000000007,-1.8900000000000001,gujarat|shaktisagar (brahmani- ii) tributory of brahmani,EXPLORE,,,,,11,0.025252525252525252
+Gujarat,Shetrunji Shetrunji,4317.0,1959,2008,hydrographic,415.41,81.22,19.55,12.38,85.83,374.83,46.39,40.58000000000004,34.83,gujarat|shetrunji shetrunji,CONFIRM,643.0,22.56,21.474444444444444,71.88,49,0.19551768132688185
+Gujarat,Sipu Banas,122.0,1992,2007,hydrographic,177.8,16.37,9.21,6.79,26.47,156.0,10.6,21.80000000000001,5.770000000000001,gujarat|sipu banas,EXPLORE,,,,,15,0.0920697412823397
+Gujarat,Sodvadar Utavali Tributory of Bhadar River,48.22,2001,2022,hydrographic,4.89,0.88,18.04,16.32,49.03,4.63,0.76,0.2599999999999998,0.12,gujarat|sodvadar utavali tributory of bhadar river,CONFIRM,,,,,21,0.17995910020449898
+Gujarat,Sukhi Sukhi,411.81,1987,2021,hydrographic,178.47,3.23,1.81,0.56,20.28,167.14,0.94,11.330000000000013,2.29,gujarat|sukhi sukhi,CONFIRM,1054.0,38.0,22.439722222222223,73.8825,34,0.01809827982293943
+Gujarat,Surkhan Tributory of Surkhan,58.27,1966,2022,hydrographic,4.02,0.57,14.18,1.89,60.71,3.18,0.06,0.8399999999999994,0.51,gujarat|surkhan tributory of surkhan,EXPLORE,417.0,20.0,23.035,69.84138888888889,56,0.1417910447761194
+Gujarat,Survo Tributory of Survo,238.11,2000,2022,hydrographic,13.9,0.58,4.17,5.17,-53.81,13.67,0.71,0.23000000000000043,-0.13,gujarat|survo tributory of survo,EXPLORE,,,,,22,0.04172661870503597
+Gujarat,Suvi Tributory of Suvi,160.52,1969,2022,hydrographic,14.28,5.43,38.04,31.65,70.0,11.9,3.77,2.379999999999999,1.6599999999999997,gujarat|suvi tributory of suvi,EXPLORE,365.0,20.42,23.608055555555556,70.49194444444444,53,0.3802521008403361
+Gujarat,Tappar Sakara,283.6,1967,2021,hydrographic,48.81,1.92,3.93,3.52,95.35,48.6,1.71,0.21000000000000085,0.20999999999999996,gujarat|tappar sakara,EXPLORE,359.0,15.85,23.251922222222223,70.15472222222223,54,0.03933620159803319
+Gujarat,Ukai Tapi,62225.0,1972,2003,hydrographic,8510.0,1095.71,12.88,5.17,51.56,7097.0,367.1,1413.0,728.61,gujarat|ukai tapi,EXPLORE,1387.0,80.77,21.24824166666667,73.58940833333332,31,0.12875558166862516
+Gujarat,Vadzar Tributory of Local,6.34,1984,2022,hydrographic,0.83,0.74,88.92,84.91,96.0,0.53,0.45,0.29999999999999993,0.29,gujarat|vadzar tributory of local,EXPLORE,,,,,38,0.891566265060241
+Gujarat,Varshamedi Tributory of Local,12.95,1942,2022,hydrographic,1.78,0.1,5.84,4.77,100.0,1.76,0.08,0.020000000000000018,0.020000000000000004,gujarat|varshamedi tributory of local,EXPLORE,,,,,80,0.05617977528089888
+Gujarat,Vartu Vartu,170.94,1964,1986,hydrographic,13.3,1.6,12.03,,,,,,,gujarat|vartu vartu,EXPLORE,,,,,22,0.12030075187969924
+Gujarat,Venu - II Tributory of Venu,781.68,1988,2022,hydrographic,22.58,6.06,26.84,23.16,45.12,18.8,4.35,3.7799999999999976,1.71,gujarat|venu - ii tributory of venu,EXPLORE,719.0,15.0,21.783333333333335,70.18333333333334,34,0.2683790965456156
+Gujarat,Ver_2-Amli Ver,90.0,1984,2020,hydrographic,38.3,6.42,16.77,14.39,87.44,37.05,5.33,1.25,1.0899999999999999,gujarat|ver_2-amli ver,EXPLORE,,,,,36,0.16762402088772846
+Gujarat,Veri Tributory of Veri,178.42,1901,2022,hydrographic,10.88,3.14,28.86,36.56,1.67,8.48,3.1,2.4000000000000004,0.040000000000000036,gujarat|veri tributory of veri,EXPLORE,616.0,15.06,22.000688383333333,70.80416666666666,121,0.28860294117647056
+Gujarat,Vijaysagar Mis Tributory of Kojachora,229.21,1948,2022,hydrographic,20.82,2.88,13.84,7.8,92.77,19.34,1.51,1.4800000000000004,1.3699999999999999,gujarat|vijaysagar mis tributory of kojachora,EXPLORE,,,,,74,0.13832853025936598
+Gujarat,Wadhovan Bhogavo Wadhovan Bhogavo,435.1,1960,1986,hydrographic,18.15,2.67,14.71,,,,,,,gujarat|wadhovan bhogavo wadhovan bhogavo,EXPLORE,,,,,26,0.14710743801652892
+Gujarat,Wadhovan Bhogavo-II Wadhovan Bhogavo,569.77,1959,1986,hydrographic,23.36,2.97,12.71,,,,,,,gujarat|wadhovan bhogavo-ii wadhovan bhogavo,EXPLORE,,,,,27,0.12714041095890413
+Gujarat,Wankleshwar Bed River (River that joins Panam,44.5,1978,2021,hydrographic,13.3,0.68,5.11,4.72,7.95,11.69,0.55,1.6100000000000012,0.13,gujarat|wankleshwar bed river (river that joins panam,EXPLORE,,,,,43,0.05112781954887218
+Gujarat,Watrak Watrak,1114.0,1984,2021,hydrographic,176.2,7.71,4.38,4.08,6.33,152.79,6.23,23.409999999999997,1.4799999999999995,gujarat|watrak watrak,EXPLORE,827.0,29.73,23.31833333333333,73.40583333333333,37,0.043757094211123726
+Gujarat,Zuran Tributory of Zuran,14.77,1946,2022,hydrographic,0.93,0.49,52.37,49.66,100.0,0.88,0.44,0.050000000000000044,0.04999999999999999,gujarat|zuran tributory of zuran,EXPLORE,,,,,76,0.5268817204301075
+Himachal Pradesh,Baira Baira,669.0,1980,2017,hydrographic,3.75,3.05,81.33,75.81,92.13,2.48,1.88,1.27,1.17,himachal pradesh|baira baira,EXPLORE,1628.0,53.0,32.80694444444444,76.1413888888889,37,0.8133333333333332
+Himachal Pradesh,Bhakra Sutlej,56880.0,1963,2022,hydrographic,9867.84,2509.27,25.43,18.49,46.66,7436.03,1374.69,2431.8100000000004,1134.58,himachal pradesh|bhakra sutlej,CONFIRM,1133.0,225.55,31.41111111111111,76.43333333333334,59,0.25428766579109513
+Himachal Pradesh,Chamera-I Ravi,4725.0,1994,2018,hydrographic,391.3,196.2,50.14,7.33,63.84,94.85,6.95,296.45000000000005,189.25,himachal pradesh|chamera-i ravi,EXPLORE,1837.0,140.0,32.6,75.94166666666668,24,0.501405571173013
+Himachal Pradesh,Chamera-II Ravi,2593.0,2003,2018,hydrographic,2.25,0.57,25.33,11.46,55.88,1.57,0.18,0.6799999999999999,0.38999999999999996,himachal pradesh|chamera-ii ravi,EXPLORE,1755.0,43.0,32.483333333333334,76.18333333333334,15,0.2533333333333333
+Himachal Pradesh,Chamera-III Ravi,2203.0,2012,2018,hydrographic,5.48,2.51,45.8,20.88,95.11,3.64,0.76,1.8400000000000003,1.7499999999999998,himachal pradesh|chamera-iii ravi,EXPLORE,1735.0,64.0,32.47277777777778,76.43833333333333,6,0.4580291970802919
+Himachal Pradesh,Parbati-III Sainj,650.0,2014,2018,hydrographic,1.67,0.46,27.54,23.44,41.03,1.28,0.3,0.3899999999999999,0.16000000000000003,himachal pradesh|parbati-iii sainj,EXPLORE,1336.0,43.0,31.778055555555554,77.32666666666667,4,0.2754491017964072
+Himachal Pradesh,Pong Indus,12562.0,1974,2018,hydrographic,8579.0,1068.88,12.46,10.79,21.93,7291.22,786.53,1287.7799999999997,282.35000000000014,himachal pradesh|pong indus,EXPLORE,1336.0,132.59,31.97111111111111,75.94666666666667,44,0.12459260986128921
+Himachal Pradesh,Kol Sutlej,7361.0,2015,2021,hydrographic,576.0,111.0,19.27,18.86,19.34,89.12,16.81,486.88,94.19,himachal pradesh|kol sutlej,EXPLORE,,,,,6,0.19270833333333334
+Jharkhand,Getalsud Subarnrekha,717.0,1971,2022,hydrographic,291.73,31.86,10.92,5.99,30.03,231.89,13.89,59.84000000000003,17.97,jharkhand|getalsud subarnrekha,EXPLORE,1354.0,40.24,23.433333333333334,85.55,51,0.10921057141877763
+Jharkhand,Konar Damodar,842.0,1955,2020,hydrographic,281.35,94.15,33.46,28.61,50.88,220.05,62.96,61.30000000000001,31.190000000000005,jharkhand|konar damodar,EXPLORE,1220.0,57.6,23.929166666666667,85.76138888888889,65,0.3346365736626977
+Jharkhand,Maithon Barakar,6293.0,1955,2019,hydrographic,813.8,294.35,36.17,29.25,56.52,607.3,177.65,206.5,116.70000000000002,jharkhand|maithon barakar,EXPLORE,1194.0,56.08,23.78527777777778,86.81194444444444,64,0.36169820594740726
+Jharkhand,Panchet Hill Dam Damodar,10878.0,1956,2020,hydrographic,488.5,210.28,43.05,31.96,54.89,252.3,80.64,236.2,129.64,jharkhand|panchet hill dam damodar,EXPLORE,1194.0,45.0,23.680833333333336,86.74722222222222,64,0.430460593654043
+Jharkhand,Tenughat Damodar,4480.67,1978,2022,hydrographic,1013.92,44.24,4.36,-2.35,29.8,,,,,jharkhand|tenughat damodar,EXPLORE,,,,,44,0.04363263373836201
+Jharkhand,Tilaiya Barakar,984.0,1953,2019,hydrographic,335.52,184.57,55.01,43.23,71.33,194.9,84.26,140.61999999999998,100.30999999999999,jharkhand|tilaiya barakar,EXPLORE,1086.0,30.18,24.324444444444445,85.5213888888889,66,0.5501013352408203
+Jharkhand,& West Bengal Massanjore Dam Mayurakshi,1859.6,1954,2022,hydrographic,608.21,51.98,8.55,5.35,33.9,540.13,28.9,68.08000000000004,23.08,jharkhand|& west bengal massanjore dam mayurakshi,CONFIRM,,,,,68,0.08546390227059732
+Karnataka,Almatti Krishna,35925.0,2001,2007,hydrographic,3486.0,150.34,4.31,-1.54,39.24,,,,,karnataka|almatti krishna,EXPLORE,,,,,6,0.04312679288582903
+Karnataka,Basavasagara Reservoir Krishna,47850.0,1982,2022,hydrographic,1071.55,298.73,27.88,13.15,90.91,868.55,114.19,203.0,184.54000000000002,karnataka|basavasagara reservoir krishna,EXPLORE,,,,,40,0.2787830712519248
+Karnataka,Gerusuppa Sharavathi,151.5,2001,2021,hydrographic,130.74,4.77,3.65,1.38,5.5,58.7,0.81,72.04,3.9599999999999995,karnataka|gerusuppa sharavathi,CONFIRM,,,,,20,0.03648462597521798
+Karnataka,Ghataprabha (Hidkal) Ghatraprabha,1411.55,1974,2000,hydrographic,1434.14,115.52,8.06,6.51,39.03,1366.14,88.98,68.0,26.539999999999992,karnataka|ghataprabha (hidkal) ghatraprabha,CONFIRM,1419.0,76.2,16.143055555555556,74.64277777777778,26,0.08055001603748588
+Karnataka,Harangi Cauvery,419.58,1982,2009,hydrographic,240.69,23.57,9.79,9.09,23.14,228.59,20.77,12.099999999999994,2.8000000000000007,karnataka|harangi cauvery,EXPLORE,1829.0,53.0,12.493888888888888,75.905,27,0.09792679380115502
+Karnataka,Hemavathy Cauvery,2810.0,1979,2009,hydrographic,1050.63,76.13,7.25,9.06,-41.18,1012.6,91.79,38.030000000000086,-15.66000000000001,karnataka|hemavathy cauvery,EXPLORE,,,,,30,0.07246128513368168
+Karnataka,Hippargi Krishna,22699.0,1998,2007,hydrographic,99.74,3.57,3.58,1.98,7.06,68.35,1.36,31.39,2.21,karnataka|hippargi krishna,EXPLORE,,,,,9,0.035793061961098854
+Karnataka,Kabini Kabini,2141.9,1974,2010,hydrographic,552.63,23.06,4.17,-3.05,33.55,,,,,karnataka|kabini kabini,EXPLORE,,,,,36,0.041727738269728386
+Karnataka,Kadra Kali river,433.0,1997,2022,hydrographic,388.92,16.16,4.16,-0.04,9.03,,,,,karnataka|kadra kali river,EXPLORE,,,,,25,0.04155096163735472
+Karnataka,Krishnaraja Sagar Cauvery,10620.0,1932,2009,hydrographic,1400.31,93.91,6.71,4.58,28.49,1275.69,58.41,124.61999999999989,35.5,karnataka|krishnaraja sagar cauvery,CONFIRM,,,,,77,0.06706372160450186
+Karnataka,Linganamakki Sharavathi,1991.71,1963,2021,hydrographic,4435.35,475.54,10.72,9.33,53.13,4294.04,400.46,141.3100000000004,75.08000000000004,karnataka|linganamakki sharavathi,EXPLORE,,,,,58,0.10721589051596829
+Karnataka,Malaprabha Malaprabha,2176.0,1981,1991,hydrographic,1239.66,78.58,6.34,3.12,33.35,1106.66,34.58,133.0,44.0,karnataka|malaprabha malaprabha,EXPLORE,,,,,10,0.06338834841811464
+Karnataka,Mani Varahi,163.16,1989,2021,hydrographic,961.75,71.48,7.43,6.94,13.0,883.8,61.35,77.95000000000005,10.130000000000003,karnataka|mani varahi,EXPLORE,5124.0,59.0,13.676388888888889,75.04583333333333,32,0.0743228489732259
+Karnataka,Savehaklu Savehaklu,48.11,1980,2022,hydrographic,124.97,6.87,5.5,2.25,9.24,66.97,1.51,58.0,5.36,karnataka|savehaklu savehaklu,CONFIRM,,,,,42,0.05497319356645595
+Karnataka,Supa Kali river,1057.0,1987,2022,hydrographic,4178.0,123.79,2.96,1.77,13.68,3758.4,66.41,419.5999999999999,57.38000000000001,karnataka|supa kali river,EXPLORE,2233.0,101.0,15.276111111111112,74.52666666666667,35,0.02962900909526089
+Karnataka,Talakalale Sharavathi,46.62,1964,2021,hydrographic,129.65,4.78,3.69,-0.58,4.2,,,,,karnataka|talakalale sharavathi,EXPLORE,,,,,57,0.0368684920940995
+Karnataka,Tattihalla Tattihalla,1165.0,1980,2022,hydrographic,264.03,20.53,7.78,6.43,30.47,249.26,16.03,14.769999999999982,4.5,karnataka|tattihalla tattihalla,CONFIRM,1921.0,44.0,15.116944444444444,74.785,42,0.07775631557020037
+Karnataka,Tungabhadra Tungabhadra,28180.0,1953,2008,hydrographic,3751.17,895.28,23.87,23.19,100.0,3718.34,862.45,32.82999999999993,32.82999999999993,karnataka|tungabhadra tungabhadra,EXPLORE,671.0,49.39,15.255277777777778,76.33333333333333,55,0.23866686927012104
+Karnataka,Vani Vilas Sagar Reservoir Vedavathi,1554.0,1901,2022,hydrographic,850.3,16.47,1.94,0.05,33.68,802.5,0.38,47.799999999999955,16.09,karnataka|vani vilas sagar reservoir vedavathi,CONFIRM,,,,,121,0.019369634246736444
+Kerala,Anayirankal Panniar,65.68,1964,1997,hydrographic,49.84,15.41,30.92,,,,,,,kerala|anayirankal panniar,CONFIRM,,,,,33,0.30918940609951845
+Kerala,Chulliar Bharatpuzha,27.8,1966,2009,hydrographic,13.7,0.48,3.47,,,,,,,kerala|chulliar bharatpuzha,EXPLORE,,,,,43,0.035036496350364967
+Kerala,Idamalayar Idamalayar,375.0,1986,2023,hydrographic,1176.19,31.29,2.66,2.42,9.3,1135.23,27.48,40.960000000000036,3.8099999999999987,kerala|idamalayar idamalayar,CONFIRM,2790.0,102.0,10.221666666666668,76.70583333333333,37,0.026602844778479667
+Kerala,Idukki Periyar,668.83,1976,2023,hydrographic,1998.57,106.88,5.35,4.18,8.52,1461.6,61.13,536.97,45.74999999999999,kerala|idukki periyar,CONFIRM,2570.0,168.911,9.843611111111112,76.97627777777778,47,0.05347823693941168
+Kerala,Kakki Kakki,214.5,1966,2023,hydrographic,454.14,35.34,7.78,7.1,47.7,446.53,31.71,7.610000000000014,3.6300000000000026,kerala|kakki kakki,CONFIRM,2019.0,116.13,9.325277777777778,77.14194444444445,57,0.07781741313251421
+Kerala,Kallada Dam Kallada,549.0,1986,2018,hydrographic,577.25,169.86,29.43,19.66,99.88,507.0,99.7,70.25,70.16000000000001,kerala|kallada dam kallada,CONFIRM,1870.0,85.35,8.954722222222221,77.06972222222223,32,0.29425725422260723
+Kerala,Kallarkutty Mudhirapuzzha,759.85,1962,1992,hydrographic,6.8,0.75,11.0,,,,,,,kerala|kallarkutty mudhirapuzzha,CONFIRM,,,,,30,0.11029411764705882
+Kerala,Kanjirapuzha Kanjirapuzha,70.0,1980,2017,hydrographic,70.87,21.71,30.64,30.28,44.13,69.23,20.96,1.6400000000000006,0.75,kerala|kanjirapuzha kanjirapuzha,EXPLORE,,,,,37,0.3063355439537181
+Kerala,Karapuzha Dam Karapuzha,62.0,2005,2016,hydrographic,76.5,41.79,54.63,55.88,34.64,72.0,40.23,4.5,1.5600000000000023,kerala|karapuzha dam karapuzha,EXPLORE,,,,,11,0.5462745098039216
+Kerala,Kundala Palar,37.55,1948,1994,hydrographic,7.79,1.26,16.2,,,,,,,kerala|kundala palar,EXPLORE,,,,,46,0.16174582798459564
+Kerala,Kuttiyadi Kuttiyadi,108.78,1973,2010,hydrographic,120.52,28.65,23.77,20.17,81.43,113.44,22.88,7.079999999999998,5.77,kerala|kuttiyadi kuttiyadi,EXPLORE,,,,,37,0.2377198805177564
+Kerala,Madupetty Palar,104.9,1967,1995,hydrographic,55.22,6.43,11.65,,,,,,,kerala|madupetty palar,EXPLORE,,,,,28,0.11644331763853676
+Kerala,Malampuzha Bharathapuzha,147.64,1955,2006,hydrographic,226.0,30.67,13.57,8.65,91.13,213.6,18.49,12.400000000000006,12.180000000000003,kerala|malampuzha bharathapuzha,EXPLORE,,,,,51,0.13570796460176993
+Kerala,Mangalam Cherrukunapuzha,48.85,1966,2015,hydrographic,25.49,5.61,21.99,21.68,73.33,25.34,5.5,0.14999999999999858,0.11000000000000032,kerala|mangalam cherrukunapuzha,CONFIRM,2500.0,16.92,10.515277777777778,76.53333333333333,49,0.22008630835621815
+Kerala,Meenkara Meenkara,90.65,1960,2009,hydrographic,11.33,1.48,13.1,10.43,40.7,10.33,1.08,1.0,0.3999999999999999,kerala|meenkara meenkara,EXPLORE,,,,,49,0.13062665489849956
+Kerala,Neyyar Neyyar,139.86,1964,2015,hydrographic,106.25,8.91,8.38,0.68,78.43,95.73,0.66,10.519999999999996,8.25,kerala|neyyar neyyar,EXPLORE,,,,,51,0.08385882352941176
+Kerala,Parambikulam Parambikulam,230.5,1967,2013,hydrographic,504.66,62.36,12.36,,,,,,,kerala|parambikulam parambikulam,CONFIRM,,,,,46,0.12356834304284071
+Kerala,Pazhassy Dam Pazhassi,640.0,1979,2016,hydrographic,97.5,48.53,49.77,51.92,-672.32,97.5,50.62,,,kerala|pazhassy dam pazhassi,EXPLORE,,,,,37,0.49774358974358973
+Kerala,Peechi Manali,107.1,1957,2013,hydrographic,110.43,15.48,14.02,12.89,67.5,108.15,13.95,2.280000000000001,1.5300000000000011,kerala|peechi manali,CONFIRM,,,,,56,0.1401792991035045
+Kerala,Ponmudi Panniyar,220.52,1962,1992,hydrographic,51.54,11.08,21.5,,,,,,,kerala|ponmudi panniyar,EXPLORE,,,,,30,0.21497865735351185
+Kerala,Poomala Poomala,1.17,1968,2010,hydrographic,0.58,0.01,1.9,,,,,,,kerala|poomala poomala,EXPLORE,,,,,42,0.01724137931034483
+Kerala,Porinngalkuthu Chalakudi,512.0,1957,1993,hydrographic,31.99,8.16,25.5,,,,,,,kerala|porinngalkuthu chalakudi,EXPLORE,,,,,36,0.25507971241012817
+Kerala,Pothundi Bharatpuzha,31.0,1971,2009,hydrographic,50.91,1.81,3.55,2.33,11.12,43.9,1.03,7.009999999999998,0.78,kerala|pothundi bharatpuzha,EXPLORE,,,,,38,0.03555293655470439
+Kerala,Siruvani Dam Siruvani,22.47,1984,2012,hydrographic,25.5,2.94,11.53,2.32,35.49,18.42,0.43,7.079999999999998,2.51,kerala|siruvani dam siruvani,EXPLORE,2370.0,57.0,10.976666666666667,76.64166666666668,28,0.11529411764705882
+Kerala,Vazhani Wadakkanchery,20.48,1959,2009,hydrographic,18.12,1.0,5.54,-0.22,70.56,,,,,kerala|vazhani wadakkanchery,EXPLORE,,,,,50,0.05518763796909492
+Kerala,Walayar Dam Bharathapuzha,106.36,1956,2009,hydrographic,18.4,2.37,12.89,4.88,50.75,15.19,0.74,3.209999999999999,1.6300000000000001,kerala|walayar dam bharathapuzha,EXPLORE,1085.0,30.48,10.838333333333335,76.85333333333332,53,0.12880434782608696
+Madhya Pradesh,Bahoriband Bhuta Nalla,108.76,1927,2022,hydrographic,36.98,3.61,9.76,4.86,78.41,34.52,1.68,2.4599999999999937,1.93,madhya pradesh|bahoriband bhuta nalla,EXPLORE,,,,,95,0.09762033531638724
+Madhya Pradesh,Barna Barna,1176.0,1975,2023,hydrographic,539.1,86.24,16.0,13.7,28.58,455.9,62.46,83.20000000000005,23.779999999999994,madhya pradesh|barna barna,EXPLORE,,,,,48,0.15997032090521238
+Madhya Pradesh,Chandrakeshar Chandrakeshar,111.37,1976,2022,hydrographic,30.08,3.81,12.66,9.51,69.18,28.49,2.71,1.5899999999999999,1.1,madhya pradesh|chandrakeshar chandrakeshar,EXPLORE,993.0,21.1,22.621111111111112,76.52916666666667,46,0.1266622340425532
+Madhya Pradesh,Dejla Dewada Kunda,335.4,1988,2022,hydrographic,56.35,5.01,8.88,0.6,77.61,50.29,0.3,6.060000000000002,4.71,madhya pradesh|dejla dewada kunda,EXPLORE,,,,,34,0.08890860692102928
+Madhya Pradesh,Gandhi Sagar Dam Chambal,23025.0,1960,2024,hydrographic,7746.0,846.2,10.92,7.21,41.66,6910.0,497.91,836.0,348.29,madhya pradesh|gandhi sagar dam chambal,EXPLORE,856.0,62.17,24.690255555555556,75.56696944444444,64,0.10924348050606765
+Madhya Pradesh,Harsi Dam Parwati,828.0,1935,2023,hydrographic,206.3,27.78,13.47,10.54,54.77,192.66,20.3,13.640000000000015,7.48,madhya pradesh|harsi dam parwati,EXPLORE,783.0,29.26,25.758252777777777,77.25495555555555,88,0.13465826466311198
+Madhya Pradesh,Man man,690.0,2007,2022,hydrographic,147.64,24.73,16.75,12.9,44.18,129.48,16.71,18.159999999999997,8.02,madhya pradesh|man man,EXPLORE,,,,,15,0.16750203196965593
+Madhya Pradesh,Mohini Pick Up Weir Sind,469.95,1989,2023,hydrographic,108.81,9.81,9.02,8.82,21.18,107.11,9.45,1.7000000000000028,0.3600000000000012,madhya pradesh|mohini pick up weir sind,EXPLORE,876.0,36.0,25.670833333333334,77.88611111111112,34,0.09015715467328371
+Madhya Pradesh,Pagara Asan,540.5,1927,2023,hydrographic,120.4,21.53,17.88,17.88,,120.4,21.53,,,madhya pradesh|pagara asan,EXPLORE,,,,,96,0.17882059800664452
+Madhya Pradesh,Samrat Ashok Sagar (Halali) Halali (Thal),735.0,1976,2023,hydrographic,329.61,45.9,13.93,9.93,60.85,303.71,30.15,25.900000000000034,15.75,madhya pradesh|samrat ashok sagar (halali) halali (thal),EXPLORE,,,,,47,0.1392554837535269
+Madhya Pradesh,Sarthi Vartu,197.57,1974,1986,hydrographic,10.69,3.38,31.62,,,,,,,madhya pradesh|sarthi vartu,EXPLORE,,,,,12,0.3161833489242283
+Madhya Pradesh,Sukta Sukta,468.79,1984,2022,hydrographic,89.38,12.91,14.44,10.7,40.23,78.06,8.35,11.319999999999993,4.5600000000000005,madhya pradesh|sukta sukta,EXPLORE,919.0,32.0,21.586388888888887,76.26666666666667,38,0.14443947191765497
+Madhya Pradesh,Tawa Tawa,5396.0,1975,2023,hydrographic,2311.54,546.22,23.63,16.39,61.91,1943.96,318.64,367.5799999999999,227.58000000000004,madhya pradesh|tawa tawa,EXPLORE,1264.0,57.92,22.561666666666667,77.97694444444444,48,0.2363013402320531
+Madhya Pradesh,Upper Beda Narmada/Beda,523.0,2010,2022,hydrographic,91.82,22.31,24.3,19.12,49.62,76.24,14.58,15.579999999999998,7.729999999999999,madhya pradesh|upper beda narmada/beda,EXPLORE,,,,,12,0.2429753866260074
+Maharashtra,Ashti Ashti Nalla,238.28,1882,2023,hydrographic,41.54,22.42,53.97,42.62,95.0,32.54,13.87,9.0,8.550000000000002,maharashtra|ashti ashti nalla,EXPLORE,665.0,17.61,18.79743888888889,75.16694444444445,141,0.5397207510832933
+Maharashtra,Asolamendha Pathari,246.0,1918,1994,hydrographic,92.96,29.97,32.24,,,,,,,maharashtra|asolamendha pathari,EXPLORE,,,,,76,0.32239672977624784
+Maharashtra,Bendsura Bendsura,188.42,1955,1995,hydrographic,13.12,5.24,39.95,,,,,,,maharashtra|bendsura bendsura,EXPLORE,,,,,40,0.39939024390243905
+Maharashtra,Bhatghar Yelwandi,331.5,1927,2007,hydrographic,672.65,108.59,16.14,16.14,,672.65,108.59,,,maharashtra|bhatghar yelwandi,EXPLORE,,,,,80,0.16143611090463095
+Maharashtra,Bhima (Ujjani) Bhima,9201.4,1977,2023,hydrographic,3320.0,545.05,16.42,12.04,20.1,1517.2,182.67,1802.8,362.38,maharashtra|bhima (ujjani) bhima,CONFIRM,561.0,56.4,18.073333333333334,75.12083333333332,46,0.16417168674698793
+Maharashtra,Chankapur Girna,269.0,1913,2009,hydrographic,79.94,17.52,21.92,18.79,100.0,76.86,14.44,3.0799999999999983,3.08,maharashtra|chankapur girna,EXPLORE,950.0,39.01,20.49888888888889,73.89361111111111,96,0.21916437327995997
+Maharashtra,Chaskaman Dam Bhima,305.56,1991,2023,hydrographic,241.69,18.73,7.75,4.97,29.68,214.5,10.66,27.189999999999998,8.07,maharashtra|chaskaman dam bhima,EXPLORE,,,,,32,0.07749596590674004
+Maharashtra,Dimbhe Ghod,298.0,1988,2023,hydrographic,420.67,8.17,1.94,1.32,8.21,382.79,5.05,37.879999999999995,3.12,maharashtra|dimbhe ghod,EXPLORE,,,,,35,0.019421399196519838
+Maharashtra,Ekrukh Adhella Nalla,411.81,1871,2023,hydrographic,94.3,31.78,33.7,34.04,27.31,89.54,30.48,4.759999999999991,1.3000000000000007,maharashtra|ekrukh adhella nalla,EXPLORE,708.0,21.45,17.738333333333333,75.90916666666668,152,0.3370095440084836
+Maharashtra,Gangapur Godavari,357.4,1965,1997,hydrographic,212.51,48.89,23.01,,,,,,,maharashtra|gangapur godavari,CONFIRM,,,,,32,0.23005976189355795
+Maharashtra,Ghod Ghod,2541.3,1965,2023,hydrographic,216.31,42.57,19.68,7.24,51.0,154.8,11.2,61.50999999999999,31.37,maharashtra|ghod ghod,EXPLORE,481.0,24.38,18.68,74.49694444444445,58,0.196800887614997
+Maharashtra,Girna Girna,4727.3,1969,2010,hydrographic,608.45,42.88,7.05,2.55,34.78,523.55,13.35,84.90000000000009,29.53,maharashtra|girna girna,EXPLORE,624.0,54.56,20.466666666666665,74.71666666666667,41,0.07047415564138385
+Maharashtra,Gosi Khurd Dam Wainganga,5902.0,2010,2023,hydrographic,1146.08,80.22,7.0,3.79,11.45,665.91,25.24,480.16999999999996,54.980000000000004,maharashtra|gosi khurd dam wainganga,EXPLORE,,,,,13,0.06999511377914282
+Maharashtra,Jayakwadi Godavari,21774.0,1976,1999,hydrographic,2909.04,249.8,8.59,4.34,21.09,2170.94,94.15,738.0999999999999,155.65,maharashtra|jayakwadi godavari,CONFIRM,714.0,41.3,19.48575,75.36888888888888,23,0.08587025272942277
+Maharashtra,Karanjvan Kadwa,248.0,1974,2008,hydrographic,175.57,16.96,9.66,5.23,73.55,164.19,8.59,11.379999999999995,8.370000000000001,maharashtra|karanjvan kadwa,EXPLORE,,,,,34,0.0965996468644985
+Maharashtra,Kasari Kasari,32.28,1989,2023,hydrographic,78.56,2.63,3.35,2.99,50.0,77.96,2.33,0.6000000000000085,0.2999999999999998,maharashtra|kasari kasari,EXPLORE,,,,,34,0.03347759674134419
+Maharashtra,Khairy Kar nadi,207.8,1990,2023,hydrographic,15.11,2.7,17.87,14.12,54.74,13.74,1.94,1.3699999999999992,0.7600000000000002,maharashtra|khairy kar nadi,EXPLORE,,,,,33,0.17868960953011254
+Maharashtra,Khaspur Sina,554.2,1954,1996,hydrographic,19.82,6.34,31.97,,,,,,,maharashtra|khaspur sina,EXPLORE,,,,,42,0.31987891019172554
+Maharashtra,Khelna Khelna,161.6,1964,1985,hydrographic,12.61,0.7,5.57,,,,,,,maharashtra|khelna khelna,EXPLORE,,,,,21,0.05551149881046788
+Maharashtra,Kolgaon Hanga,55.74,1956,1988,hydrographic,2.87,1.37,47.87,,,,,,,maharashtra|kolgaon hanga,EXPLORE,,,,,32,0.47735191637630664
+Maharashtra,Koyna Koyna,891.78,1962,2012,hydrographic,2980.68,173.79,5.83,4.87,28.68,2860.89,139.43,119.78999999999996,34.359999999999985,maharashtra|koyna koyna,EXPLORE,,,,,50,0.05830548733845968
+Maharashtra,Lower Terna Terna,1373.0,1989,2023,hydrographic,160.49,48.76,30.38,24.01,46.0,113.99,27.37,46.500000000000014,21.389999999999997,maharashtra|lower terna terna,CONFIRM,877.0,25.6,18.02836111111111,76.43022222222223,34,0.3038195526201009
+Maharashtra,Majalgaon Sindfana,3840.0,1987,2010,hydrographic,454.0,45.92,10.11,6.17,18.79,312.0,19.24,142.0,26.680000000000003,maharashtra|majalgaon sindfana,EXPLORE,810.0,31.0,19.16113888888889,76.19022222222223,23,0.10114537444933921
+Maharashtra,Manar Manar,1585.08,1969,1999,hydrographic,138.35,18.73,13.54,,,,,,,maharashtra|manar manar,EXPLORE,,,,,30,0.13538127936393207
+Maharashtra,Mangi Kanola,304.0,1955,1995,hydrographic,33.84,3.44,10.15,,,,,,,maharashtra|mangi kanola,CONFIRM,,,,,40,0.1016548463356974
+Maharashtra,Manikdoh Dam Kukadi,110.0,1984,2023,hydrographic,308.0,30.0,9.74,7.85,37.18,288.18,22.63,19.819999999999993,7.370000000000001,maharashtra|manikdoh dam kukadi,CONFIRM,1641.0,53.0,19.23490277777778,73.814125,39,0.09740259740259741
+Maharashtra,Manjara Manjara,2061.88,1980,2023,hydrographic,270.28,38.12,14.1,7.4,30.81,192.9,14.28,77.37999999999997,23.839999999999996,maharashtra|manjara manjara,EXPLORE,,,,,43,0.14103892259878645
+Maharashtra,Mhaswad Man,1243.2,1888,1990,hydrographic,86.94,45.24,52.04,,,,,,,maharashtra|mhaswad man,EXPLORE,,,,,102,0.5203588681849551
+Maharashtra,Mukti Motinala,88.6,1893,1991,hydrographic,9.68,2.81,29.03,,,,,,,maharashtra|mukti motinala,EXPLORE,,,,,98,0.2902892561983471
+Maharashtra,Mula Mula,2275.86,1972,2008,hydrographic,738.02,41.57,5.63,3.98,13.26,609.34,24.25,128.67999999999995,17.32,maharashtra|mula mula,EXPLORE,563.0,46.63,20.583333333333332,74.62083333333332,36,0.0563263868187854
+Maharashtra,Nalganga Nalganga,315.98,1963,1985,hydrographic,76.2,4.34,5.69,,,,,,,maharashtra|nalganga nalganga,CONFIRM,,,,,22,0.05695538057742782
+Maharashtra,Nazare Karha,397.82,1975,1986,hydrographic,22.32,7.68,34.43,,,,,,,maharashtra|nazare karha,EXPLORE,,,,,11,0.3440860215053763
+Maharashtra,Panshet Ambi,120.3,1968,2007,hydrographic,310.62,28.43,9.15,8.32,36.44,301.45,25.09,9.170000000000016,3.34,maharashtra|panshet ambi,EXPLORE,2590.0,63.56,18.379444444444445,73.61138888888888,39,0.09152662417101282
+Maharashtra,Pimpalgaon Joge Pushpavati-Aar,100.0,2000,2023,hydrographic,235.53,2.04,0.87,1.15,0.62,110.32,1.27,125.21000000000001,0.77,maharashtra|pimpalgaon joge pushpavati-aar,CONFIRM,884.0,28.6,19.310277777777777,73.88111111111111,23,0.008661317029677748
+Maharashtra,Powai Local nala,6.61,1890,1996,hydrographic,5.45,1.06,19.45,,,,,,,maharashtra|powai local nala,EXPLORE,,,,,106,0.1944954128440367
+Maharashtra,Radhnagri Bhogavati,108.8,1908,2011,hydrographic,236.79,27.97,11.81,7.68,65.81,219.97,16.9,16.819999999999993,11.07,maharashtra|radhnagri bhogavati,EXPLORE,,,,,103,0.11812154229486042
+Maharashtra,Ramsagar Sur,212.35,1914,1987,hydrographic,117.18,14.78,12.61,,,,,,,maharashtra|ramsagar sur,EXPLORE,,,,,73,0.12613073903396482
+Maharashtra,Sina Sina,1266.52,1985,2023,hydrographic,67.95,29.04,42.74,44.7,36.17,52.3,23.38,15.650000000000006,5.66,maharashtra|sina sina,EXPLORE,563.0,22.9,18.828388888888888,74.94680555555556,38,0.42737306843267103
+Maharashtra,Sina Kolegaon Sina,3841.23,2007,2023,hydrographic,150.49,17.13,11.38,5.84,19.48,89.35,5.22,61.140000000000015,11.91,maharashtra|sina kolegaon sina,EXPLORE,669.0,36.0,18.31638888888889,75.39861111111112,16,0.11382816133962388
+Maharashtra,Tulshi Tulshi,34.92,1978,2023,hydrographic,98.29,3.47,3.53,2.65,18.04,92.69,2.46,5.6000000000000085,1.0100000000000002,maharashtra|tulshi tulshi,EXPLORE,4169.0,20.3,18.35,73.21666666666667,45,0.035303693152914845
+Maharashtra,Upper Wardha Wardha,4196.19,1993,2023,hydrographic,802.98,88.13,10.98,8.7,18.29,612.51,53.3,190.47000000000003,34.83,maharashtra|upper wardha wardha,CONFIRM,859.0,53.5,21.27461111111111,78.06055555555555,30,0.10975366758823382
+Maharashtra,Varasgaon Musa,130.0,1986,2007,hydrographic,375.36,2.12,0.57,0.54,1.36,363.19,1.96,12.170000000000016,0.16000000000000014,maharashtra|varasgaon musa,EXPLORE,,,,,21,0.005647911338448423
+Maharashtra,Vir Nira,1756.0,1965,2008,hydrographic,278.5,39.36,14.13,11.36,74.37,266.25,30.25,12.25,9.11,maharashtra|vir nira,EXPLORE,,,,,43,0.14132854578096948
+Maharashtra,Visapur Hanga,328.0,1927,2023,hydrographic,37.63,4.94,13.13,,,,,,,maharashtra|visapur hanga,EXPLORE,,,,,96,0.13127823545043849
+Maharashtra,Wadaj Meena,155.0,1983,2023,hydrographic,35.9,4.66,12.98,9.4,55.36,33.1,3.11,2.799999999999997,1.5500000000000003,maharashtra|wadaj meena,EXPLORE,751.0,28.0,19.15138888888889,73.86666666666666,40,0.12980501392757662
+Maharashtra,Waghad Kolvan,119.0,1978,2011,hydrographic,75.1,7.38,9.83,8.0,40.24,70.85,5.67,4.25,1.71,maharashtra|waghad kolvan,CONFIRM,1258.0,46.92,20.23222222222222,73.72833333333334,33,0.09826897470039947
+Maharashtra,Warna Warna,301.0,1984,2003,hydrographic,974.19,49.15,5.05,1.91,17.57,779.35,14.91,194.84000000000003,34.239999999999995,maharashtra|warna warna,EXPLORE,,,,,19,0.0504521705211509
+Maharashtra,Yedgaon Dam Kukadi,408.3,1977,2023,hydrographic,93.43,27.07,28.97,33.16,5.65,79.28,26.29,14.150000000000006,0.7800000000000011,maharashtra|yedgaon dam kukadi,EXPLORE,607.0,24.6,19.16861111111111,74.02361111111111,46,0.2897356309536551
+Maharashtra,Yeldari Puma,7329.7,1968,2011,hydrographic,934.44,134.34,14.38,8.15,54.81,809.77,66.01,124.67000000000007,68.33,maharashtra|yeldari puma,CONFIRM,,,,,43,0.14376524977526647
+Manipur,Khoupum Manchen Diu,18.88,1995,2020,hydrographic,2.78,0.05,1.98,,,,,,,manipur|khoupum manchen diu,EXPLORE,,,,,25,0.01798561151079137
+Manipur,Singda Singda,25.3,1995,2020,hydrographic,9.71,3.28,33.78,,,,,,,manipur|singda singda,EXPLORE,,,,,25,0.3377960865087538
+Meghalaya,Umiam Umiam,220.0,1965,2004,hydrographic,179.76,20.55,11.43,5.01,37.77,141.8,7.11,37.95999999999998,13.440000000000001,meghalaya|umiam umiam,CONFIRM,3564.0,73.2,25.659166666666664,91.9,39,0.11431909212283045
+Odisha,Balimela Sileru,2953.0,1972,2023,hydrographic,3610.53,476.53,13.2,9.22,24.6,2676.04,246.69,934.4900000000002,229.83999999999997,odisha|balimela sileru,EXPLORE,1369.0,92.34,18.14003611111111,82.12369722222222,51,0.13198339301986134
+Odisha,Harabhangi Dam Harabhangi,503.8,1998,2023,hydrographic,141.25,3.03,2.15,2.35,1.82,86.25,2.03,55.0,1.0,odisha|harabhangi dam harabhangi,CONFIRM,1549.0,49.83,19.51388888888889,84.13277777777778,25,0.021451327433628316
+Odisha,Hirakud Dam Mahanadi,83400.0,1957,2024,hydrographic,8144.14,2202.28,27.04,17.59,50.8,5825.84,1024.58,2318.3,1177.7000000000003,odisha|hirakud dam mahanadi,EXPLORE,1578.0,60.98,21.53638888888889,83.87305555555555,67,0.27041283671449656
+Odisha,Rengali Brahmani,25250.0,1985,2023,hydrographic,4400.0,346.93,7.88,4.06,21.12,3413.71,138.63,986.29,208.3,odisha|rengali brahmani,EXPLORE,1368.0,68.5,21.27722222222222,85.03083333333333,38,0.07884772727272728
+Odisha,Upper Kolab Kolab,1641.1,1986,2023,hydrographic,1215.0,183.45,15.1,10.25,31.29,,,,,odisha|upper kolab kolab,EXPLORE,,,,,37,0.15098765432098765
+Punjab,Dholbaha Dam Dholbaha Khad,56.14,1987,2021,hydrographic,11.38,1.87,16.43,11.77,63.75,10.36,1.22,1.0200000000000014,0.6500000000000001,punjab|dholbaha dam dholbaha khad,CONFIRM,1161.0,47.0,31.73777777777778,75.88916666666667,34,0.16432337434094904
+Punjab,Jainti Dam Soonk,7.1,2003,2021,hydrographic,2.87,0.67,23.16,17.93,76.82,2.62,0.47,0.25,0.20000000000000007,punjab|jainti dam soonk,CONFIRM,1008.0,19.75,30.81416666666667,76.78027777777778,18,0.23344947735191637
+Punjab,Janauri Dam Janauri Khad,6.1,1986,2021,hydrographic,2.28,1.34,58.73,50.77,92.02,1.84,0.93,0.4399999999999997,0.41000000000000003,punjab|janauri dam janauri khad,EXPLORE,1161.0,26.0,31.71333333333333,75.90305555555557,35,0.5877192982456141
+Punjab,Maili Dam Maili Choe,17.0,1986,2021,hydrographic,4.81,2.35,48.86,41.04,96.52,4.13,1.7,0.6799999999999997,0.6500000000000001,punjab|maili dam maili choe,EXPLORE,928.0,23.5,31.426944444444445,76.10222222222221,35,0.48856548856548865
+Punjab,Mirzapur Dam Budki,13.9,1996,2021,hydrographic,4.3,3.12,72.44,62.38,100.0,3.15,1.97,1.15,1.1500000000000001,punjab|mirzapur dam budki,EXPLORE,1107.0,22.4,30.901213888888886,76.71414444444444,25,0.7255813953488373
+Punjab,Patiari Dam Patiari,11.71,2002,2021,hydrographic,3.46,1.84,53.09,50.7,100.0,3.29,1.67,0.16999999999999993,0.17000000000000015,punjab|patiari dam patiari,EXPLORE,1064.0,37.0,31.522499999999997,76.065,19,0.5317919075144509
+Punjab,Perch Dam Perch Khad,5.6,1993,2021,hydrographic,1.25,1.16,92.5,83.52,100.0,0.57,0.47,0.68,0.69,punjab|perch dam perch khad,CONFIRM,1008.0,22.2,30.81388888888889,76.80694444444444,28,0.9279999999999999
+Punjab,Saleran Dam Saleran,7.2,1998,2021,hydrographic,7.55,2.9,38.44,38.25,91.25,7.52,2.88,0.03000000000000025,0.020000000000000018,punjab|saleran dam saleran,EXPLORE,,,,,23,0.3841059602649007
+Punjab,Siswan Dam Siswan,15.2,1996,2021,hydrographic,4.8,1.9,39.53,15.38,100.0,3.43,0.53,1.3699999999999997,1.3699999999999999,punjab|siswan dam siswan,EXPLORE,1107.0,24.0,30.86916666666667,76.74638888888889,25,0.3958333333333333
+Rajasthan,Bisalpur Banas,27726.0,2004,2021,hydrographic,1095.84,65.9,6.01,4.33,36.9,1039.22,45.0,56.61999999999989,20.900000000000006,rajasthan|bisalpur banas,EXPLORE,,,,,17,0.06013651627974888
+Rajasthan,Chhapi Chhapi,751.53,2006,2023,hydrographic,82.57,9.09,11.01,6.61,47.0,73.57,4.86,9.0,4.2299999999999995,rajasthan|chhapi chhapi,EXPLORE,919.0,34.4,24.341944444444444,76.47194444444445,17,0.11008840983408018
+Rajasthan,Gambhiri Dam Gambhiri,948.04,1957,2023,hydrographic,55.01,0.68,1.24,0.92,12.42,53.48,0.49,1.5300000000000011,0.19000000000000006,rajasthan|gambhiri dam gambhiri,EXPLORE,787.0,30.0,24.703527777777776,74.73416944444445,66,0.012361388838393021
+Rajasthan,Jaisamand Gomti,1792.19,1973,2023,hydrographic,422.74,49.28,11.66,5.89,25.46,298.09,17.55,124.65000000000003,31.73,rajasthan|jaisamand gomti,CONFIRM,,,,,50,0.11657283436627715
+Rajasthan,Jakham Jakham,1010.0,1986,2021,hydrographic,182.73,14.38,7.87,7.27,22.12,175.45,12.76,7.280000000000001,1.620000000000001,rajasthan|jakham jakham,EXPLORE,,,,,35,0.07869534285557928
+Rajasthan,Jawahar Sagar Chambal,2331.0,1972,2023,hydrographic,67.11,6.08,9.06,-1.29,14.85,,,,,rajasthan|jawahar sagar chambal,EXPLORE,,,,,51,0.0905975264491134
+Rajasthan,Jawai Jawai,733.0,1950,2021,hydrographic,207.52,6.15,2.96,-3.0,85.25,,,,,rajasthan|jawai jawai,EXPLORE,,,,,71,0.029635697764070934
+Rajasthan,Kota Barrage Chambal,2005.0,1960,2021,hydrographic,112.06,11.22,10.01,2.94,12.59,29.92,0.88,82.14,10.34,rajasthan|kota barrage chambal,EXPLORE,742.0,37.35,25.17638888888889,75.82527777777777,61,0.1001249330715688
+Rajasthan,Ora Khari,235.52,1958,2023,hydrographic,22.65,2.14,9.45,8.12,91.89,22.28,1.81,0.36999999999999744,0.33000000000000007,rajasthan|ora khari,CONFIRM,435.0,17.67,25.70583333333333,74.28166666666667,65,0.09448123620309051
+Rajasthan,Panchana Dam Utangan/Gambhir,620.31,2006,2023,hydrographic,59.45,8.13,13.68,8.62,52.79,52.65,4.54,6.800000000000004,3.5900000000000007,rajasthan|panchana dam utangan/gambhir,CONFIRM,,,,,17,0.13675357443229605
+Rajasthan,Parbati Parbati,786.0,1963,2021,hydrographic,115.24,25.96,22.53,18.2,58.51,102.89,18.73,12.349999999999994,7.23,rajasthan|parbati parbati,EXPLORE,749.0,27.24,26.628055555555555,77.44694444444445,58,0.22526900381811873
+Rajasthan,Ranapratap Sagar Chambal,2280.0,1970,2021,hydrographic,3128.11,296.91,9.49,0.76,20.08,1715.74,13.03,1412.3700000000001,283.88000000000005,rajasthan|ranapratap sagar chambal,EXPLORE,857.0,53.95,24.916944444444447,75.58138888888888,51,0.09491673886148505
+Rajasthan,Som Kamla Amba Som,1242.5,1992,2021,hydrographic,188.72,13.49,7.15,4.96,38.37,176.34,8.74,12.379999999999995,4.75,rajasthan|som kamla amba som,EXPLORE,,,,,29,0.07148155998304366
+Rajasthan,Sukli Selwara Sukli River,201.96,2008,2023,hydrographic,29.52,1.76,5.96,4.96,12.44,25.58,1.27,3.9400000000000013,0.49,rajasthan|sukli selwara sukli river,EXPLORE,632.0,18.08,24.648333333333333,72.60666666666665,15,0.05962059620596206
+Rajasthan,West Banas West Banas,414.4,1962,2023,hydrographic,39.08,4.87,12.46,7.12,80.57,36.25,2.58,2.8299999999999983,2.29,rajasthan|west banas west banas,CONFIRM,733.0,17.24,24.6975,72.92777777777778,61,0.12461617195496419
+Sikkim,Rangit-III Rangit,979.0,2000,2018,hydrographic,1.79,1.1,61.45,42.74,96.77,1.17,0.5,0.6200000000000001,0.6000000000000001,sikkim|rangit-iii rangit,EXPLORE,2601.0,43.0,27.294444444444448,88.29222222222222,18,0.6145251396648045
+Sikkim,Teesta-V Teesta,4307.0,2008,2018,hydrographic,13.52,4.22,31.21,11.31,32.32,6.28,0.71,7.239999999999999,3.51,sikkim|teesta-v teesta,CONFIRM,2245.0,88.6,27.386944444444445,88.50361111111111,10,0.3121301775147929
+Tamil Nadu,Adavinainar  Hanumannathi,15.54,2003,2010,hydrographic,4.93,0.09,1.79,1.79,,4.93,0.09,,,tamil nadu|adavinainar  hanumannathi,CONFIRM,,,,,7,0.018255578093306288
+Tamil Nadu,Aliyar Aliyar,195.0,1962,2004,hydrographic,112.75,9.34,8.28,,,,,,,tamil nadu|aliyar aliyar,EXPLORE,,,,,42,0.08283813747228382
+Tamil Nadu,Amravathy Amravathy,839.16,1958,2013,hydrographic,117.16,22.58,19.27,,,,,,,tamil nadu|amravathy amravathy,CONFIRM,,,,,55,0.19272789347900307
+Tamil Nadu,Anaikuttam Arjuna,795.27,1990,2014,hydrographic,3.6,0.34,9.52,5.59,100.0,3.45,0.19,0.1499999999999999,0.15000000000000002,tamil nadu|anaikuttam arjuna,EXPLORE,824.0,16.2,9.508611111111112,77.82083333333333,24,0.09444444444444444
+Tamil Nadu,Anaimaduvu Anaimaduvu,145.02,1993,2013,hydrographic,7.56,0.31,4.14,,,,,,,tamil nadu|anaimaduvu anaimaduvu,CONFIRM,,,,,20,0.04100529100529101
+Tamil Nadu,Barur Tank Pannaiyar,35.07,1919,1986,hydrographic,7.04,0.18,2.56,,,,,,,tamil nadu|barur tank pannaiyar,CONFIRM,,,,,67,0.025568181818181816
+Tamil Nadu,Berijam -,7.77,1911,1987,hydrographic,2.2,0.39,17.81,17.81,,2.2,0.39,,,tamil nadu|berijam -,EXPLORE,,,,,76,0.17727272727272728
+Tamil Nadu,Bhavani Sagar Bhavani,4134.5,1953,2021,hydrographic,813.56,97.92,12.04,10.51,69.34,792.46,83.29,21.09999999999991,14.629999999999995,tamil nadu|bhavani sagar bhavani,EXPLORE,,,,,68,0.1203598997000836
+Tamil Nadu,Chittar-I Chittar,22.01,1970,1997,hydrographic,17.28,2.85,16.49,0.0,46.34,,,,,tamil nadu|chittar-i chittar,EXPLORE,,,,,27,0.16493055555555555
+Tamil Nadu,Chittar-II Chittar,26.16,1972,2010,hydrographic,28.59,5.93,20.74,0.0,51.16,,,,,tamil nadu|chittar-ii chittar,CONFIRM,,,,,38,0.2074151801329136
+Tamil Nadu,Emeraldavalanchi Kundah,58.53,1961,2000,hydrographic,156.75,7.18,4.58,,,,,,,tamil nadu|emeraldavalanchi kundah,CONFIRM,,,,,39,0.04580542264752791
+Tamil Nadu,Gadana Gadana,46.46,1971,2003,hydrographic,9.97,1.84,18.49,18.49,,9.97,1.84,,,tamil nadu|gadana gadana,EXPLORE,,,,,32,0.18455366098294884
+Tamil Nadu,Glennmorgan (Fb) Glennmorgan Stream,12.43,1976,1998,hydrographic,5.85,2.3,39.32,39.32,,5.85,2.3,,,tamil nadu|glennmorgan (fb) glennmorgan stream,EXPLORE,,,,,22,0.39316239316239315
+Tamil Nadu,Glennmorgan (Kariappa) Glennmorgan Stream,2.59,1930,2013,hydrographic,0.74,0.04,5.41,5.41,,0.74,0.04,,,tamil nadu|glennmorgan (kariappa) glennmorgan stream,EXPLORE,,,,,83,0.05405405405405406
+Tamil Nadu,Gomukhinathi Gomukhi (Vellar),292.67,1965,2002,hydrographic,15.86,2.91,18.37,,,,,,,tamil nadu|gomukhinathi gomukhi (vellar),EXPLORE,,,,,37,0.18348045397225726
+Tamil Nadu,Gunderipallam Gunderipallam,72.23,1979,2010,hydrographic,3.06,0.3,9.8,,,,,,,tamil nadu|gunderipallam gunderipallam,EXPLORE,,,,,31,0.09803921568627451
+Tamil Nadu,Kamraj Sagar Kundah,44.04,1963,2002,hydrographic,26.62,6.83,25.66,14.37,,23.11,3.32,3.5100000000000016,3.5100000000000002,tamil nadu|kamraj sagar kundah,EXPLORE,,,,,39,0.2565740045078888
+Tamil Nadu,Kaveripakkam Palar,157.99,1902,1996,hydrographic,41.73,4.8,11.5,,,,,,,tamil nadu|kaveripakkam palar,EXPLORE,,,,,94,0.11502516175413371
+Tamil Nadu,Kodaganar Kodaganar,1670.0,1977,2007,hydrographic,12.29,2.16,17.53,17.53,,12.29,2.16,,,tamil nadu|kodaganar kodaganar,CONFIRM,,,,,30,0.17575264442636293
+Tamil Nadu,Krishnagiri Ponnaiyar,5428.0,1957,2006,hydrographic,68.2,28.5,41.79,,,,,,,tamil nadu|krishnagiri ponnaiyar,EXPLORE,,,,,49,0.41788856304985333
+Tamil Nadu,Kundah Kundah,113.96,1960,1982,hydrographic,1.76,1.11,63.07,58.33,100.0,1.56,0.91,0.19999999999999996,0.20000000000000007,tamil nadu|kundah kundah,EXPLORE,,,,,22,0.6306818181818182
+Tamil Nadu,Kuthiraiyar Kuthiraiyar,71.4,1990,2002,hydrographic,7.36,0.05,0.68,,,,,,,tamil nadu|kuthiraiyar kuthiraiyar,EXPLORE,,,,,12,0.006793478260869565
+Tamil Nadu,Madhuranthagam Killivaru,34.82,1798,2005,hydrographic,17.25,1.17,6.78,,,,,,,tamil nadu|madhuranthagam killivaru,EXPLORE,,,,,207,0.06782608695652173
+Tamil Nadu,Manimukthanadi Manimuktha,478.72,1970,2012,hydrographic,20.88,2.6,12.47,,,,,,,tamil nadu|manimukthanadi manimuktha,EXPLORE,,,,,42,0.12452107279693488
+Tamil Nadu,Manimuthar Thamirabarani,161.62,1958,2006,hydrographic,159.73,10.29,6.44,6.3,,159.5,10.05,0.22999999999998977,0.23999999999999844,tamil nadu|manimuthar thamirabarani,EXPLORE,1685.0,45.72,8.653333333333334,77.41375000000001,48,0.06442121079321354
+Tamil Nadu,Manjalar Manjalar,119.14,1967,2009,hydrographic,13.76,4.31,31.34,31.34,,13.76,4.31,,,tamil nadu|manjalar manjalar,EXPLORE,,,,,42,0.3132267441860465
+Tamil Nadu,Manodai Cauvery,21.42,1962,1986,hydrographic,2.47,0.16,6.57,,,,,,,tamil nadu|manodai cauvery,EXPLORE,,,,,24,0.06477732793522267
+Tamil Nadu,Maravakandy Pykara,20.72,1947,2004,hydrographic,0.96,0.35,36.6,26.03,100.0,0.82,0.21,0.14,0.13999999999999999,tamil nadu|maravakandy pykara,CONFIRM,1639.0,21.8,11.574166666666667,76.6538888888889,57,0.3645833333333333
+Tamil Nadu,Marudhanadhi Marudhanathi,53.32,1979,2010,hydrographic,5.34,0.41,7.7,3.62,100.0,5.11,0.19,0.22999999999999954,0.21999999999999997,tamil nadu|marudhanadhi marudhanathi,EXPLORE,795.0,34.44,10.26,77.69361111111111,31,0.07677902621722846
+Tamil Nadu,Mettur Cauvery,30569.6,1934,2021,hydrographic,2708.76,484.47,17.89,16.63,71.5,2646.75,440.14,62.01000000000022,44.33000000000004,tamil nadu|mettur cauvery,EXPLORE,793.0,65.53,11.803055555555556,77.80666666666666,87,0.178853054534178
+Tamil Nadu,Mukurthy Pykara,25.25,1938,2006,hydrographic,50.98,18.99,37.25,36.92,100.0,50.71,18.72,0.269999999999996,0.2699999999999996,tamil nadu|mukurthy pykara,EXPLORE,1578.0,56.0,11.462222222222222,76.60305555555556,68,0.37249901922322476
+Tamil Nadu,Nagavathy Nagavathy,105.36,1985,2012,hydrographic,4.65,0.48,10.25,,,,,,,tamil nadu|nagavathy nagavathy,CONFIRM,,,,,27,0.10322580645161289
+Tamil Nadu,Palar Poranthalar Palar  and Poranthalar,259.0,1978,2000,hydrographic,43.19,1.56,3.61,,,,,,,tamil nadu|palar poranthalar palar  and poranthalar,EXPLORE,,,,,22,0.036119472100023156
+Tamil Nadu,Pambar Pambar,1736.0,1983,2013,hydrographic,7.93,0.39,4.92,,,,,,,tamil nadu|pambar pambar,EXPLORE,,,,,30,0.049180327868852465
+Tamil Nadu,Parappalar Nangangi,72.88,1974,2003,hydrographic,5.61,1.59,28.27,28.27,,5.61,1.59,,,tamil nadu|parappalar nangangi,CONFIRM,,,,,29,0.28342245989304815
+Tamil Nadu,Parson' Valley Kundah,14.5,1966,1995,hydrographic,19.25,8.25,42.86,36.01,100.0,17.19,6.19,2.0599999999999987,2.0599999999999996,tamil nadu|parson' valley kundah,EXPLORE,1578.0,43.0,11.394444444444444,76.59305555555555,29,0.42857142857142855
+Tamil Nadu,Pechipparai Kodayar,172.0,1971,2013,hydrographic,150.27,43.5,28.94,13.35,100.0,123.23,16.46,27.040000000000006,27.04,tamil nadu|pechipparai kodayar,EXPLORE,1685.0,87.78,8.521944444444445,77.35972222222222,42,0.2894789379117588
+Tamil Nadu,Pegumbahalla Kundah,41.44,1966,1982,hydrographic,1.07,0.44,41.12,38.83,100.0,1.03,0.4,0.040000000000000036,0.03999999999999998,tamil nadu|pegumbahalla kundah,CONFIRM,,,,,16,0.411214953271028
+Tamil Nadu,Perumal Tank Paravahar,504.59,1961,1998,hydrographic,17.77,2.78,15.65,,,,,,,tamil nadu|perumal tank paravahar,EXPLORE,,,,,37,0.15644344400675295
+Tamil Nadu,Perumpallam Perumpallam Odai,44.53,1990,2012,hydrographic,3.28,0.13,4.09,,,,,,,tamil nadu|perumpallam perumpallam odai,EXPLORE,,,,,22,0.039634146341463415
+Tamil Nadu,Pillavukkal Periyar Periyar,36.0,1976,2013,hydrographic,5.44,0.26,4.86,4.86,,5.44,0.26,,,tamil nadu|pillavukkal periyar periyar,EXPLORE,,,,,37,0.04779411764705882
+Tamil Nadu,Pillur Bhavani,1191.4,1967,2013,hydrographic,44.4,18.49,41.64,25.91,100.0,34.97,9.06,9.43,9.429999999999998,tamil nadu|pillur bhavani,CONFIRM,1360.0,87.78,11.25965,76.80623888888888,46,0.4164414414414414
+Tamil Nadu,Ponnaniyar Ponnaniyar,87.02,1974,1995,hydrographic,3.39,1.08,31.9,31.9,,3.39,1.08,,,tamil nadu|ponnaniyar ponnaniyar,CONFIRM,,,,,21,0.3185840707964602
+Tamil Nadu,Porthimund Kundah,10.55,1966,1996,hydrographic,60.0,12.11,20.18,0.0,84.84,,,,,tamil nadu|porthimund kundah,EXPLORE,,,,,30,0.20183333333333334
+Tamil Nadu,Pykara Pykara,38.1,1954,2010,hydrographic,56.7,21.53,37.97,35.49,100.0,54.52,19.35,2.1799999999999997,2.1799999999999997,tamil nadu|pykara pykara,EXPLORE,,,,,56,0.3797178130511464
+Tamil Nadu,Sathanur Ponnaniyar,10826.1,1957,1982,hydrographic,234.83,27.53,11.72,,,,,,,tamil nadu|sathanur ponnaniyar,EXPLORE,,,,,25,0.11723374355917046
+Tamil Nadu,Sathiyarar Sathiyarar,95.71,1965,2010,hydrographic,1.59,0.46,28.81,15.37,100.0,1.33,0.21,0.26,0.25,tamil nadu|sathiyarar sathiyarar,CONFIRM,,,,,45,0.2893081761006289
+Tamil Nadu,Thirumurthy Palar,80.29,1967,2009,hydrographic,54.8,7.0,12.77,,,,,,,tamil nadu|thirumurthy palar,EXPLORE,,,,,42,0.12773722627737227
+Tamil Nadu,Thoppiyar Thoppiyar,276.9,1987,2012,hydrographic,8.46,0.5,5.92,,,,,,,tamil nadu|thoppiyar thoppiyar,EXPLORE,,,,,25,0.05910165484633569
+Tamil Nadu,Thunakadavu Thunakadavu,43.36,1965,2013,hydrographic,15.76,2.61,16.56,,,,,,,tamil nadu|thunakadavu thunakadavu,EXPLORE,,,,,48,0.16560913705583755
+Tamil Nadu,Uppar Dam Uppar,903.56,1968,1995,hydrographic,16.2,6.91,42.63,,,,,,,tamil nadu|uppar dam uppar,EXPLORE,,,,,27,0.42654320987654326
+Tamil Nadu,Upper Bhawani Bhavani,33.57,1965,1985,hydrographic,101.2,3.72,3.68,0.0,23.25,,,,,tamil nadu|upper bhawani bhavani,EXPLORE,,,,,20,0.036758893280632414
+Tamil Nadu,Vaigai Vaigai,2255.13,1958,2012,hydrographic,194.79,32.07,16.46,15.83,100.0,193.33,30.61,1.4599999999999795,1.4600000000000009,tamil nadu|vaigai vaigai,EXPLORE,716.0,33.83,10.053611111111111,77.58972222222222,54,0.16463884182966274
+Tamil Nadu,Vaniyar Vaniyar,107.76,1983,2010,hydrographic,11.84,0.69,5.79,,,,,,,tamil nadu|vaniyar vaniyar,CONFIRM,,,,,27,0.05827702702702702
+Tamil Nadu,Varattupallam Varattupallam,66.82,1980,2010,hydrographic,3.94,0.28,7.11,,,,,,,tamil nadu|varattupallam varattupallam,CONFIRM,,,,,30,0.07106598984771574
+Tamil Nadu,Veeranam Coleroon,427.35,1923,1991,hydrographic,40.81,13.06,32.01,,,,,,,tamil nadu|veeranam coleroon,CONFIRM,,,,,68,0.32001960303847093
+Tamil Nadu,Vembakottai Vaippar,1593.55,1989,2013,hydrographic,11.29,1.12,9.94,9.82,100.0,11.28,1.11,0.009999999999999787,0.010000000000000009,tamil nadu|vembakottai vaippar,EXPLORE,833.0,12.0,9.334777777777779,77.75038888888889,24,0.0992028343666962
+Tamil Nadu,Vidur Varahanadi,1298.0,1959,2009,hydrographic,17.73,3.09,17.44,,,,,,,tamil nadu|vidur varahanadi,CONFIRM,,,,,50,0.1742808798646362
+Tamil Nadu,Wallajah Vellar,191.58,1923,1997,hydrographic,2.57,0.9,34.93,,,,,,,tamil nadu|wallajah vellar,EXPLORE,,,,,74,0.3501945525291829
+Tamil Nadu,Wellingdon Vellar,2849.5,1924,1991,hydrographic,71.46,19.43,27.19,,,,,,,tamil nadu|wellingdon vellar,CONFIRM,,,,,67,0.27190036383991045
+Telangana,Dindi Project Dindi,3920.0,1943,2022,hydrographic,73.83,6.07,8.22,,,,,,,telangana|dindi project dindi,EXPLORE,,,,,79,0.08221590139509685
+Telangana,Himayatsagar Easa,1307.94,1927,1976,hydrographic,107.79,28.63,26.56,,,,,,,telangana|himayatsagar easa,EXPLORE,,,,,49,0.2656090546432878
+Telangana,Kaddam Kaddam,2656.25,1958,1977,hydrographic,124.43,46.25,37.17,,,,,,,telangana|kaddam kaddam,EXPLORE,,,,,19,0.37169492887567307
+Telangana,Lakhamvaram Lake Lakhamvaram,268.06,1909,1975,hydrographic,60.42,18.84,31.18,,,,,,,telangana|lakhamvaram lake lakhamvaram,EXPLORE,,,,,66,0.3118172790466733
+Telangana,Large Tank Bayyaram Munneru,576.0,1962,2023,hydrographic,11.62,1.09,9.38,6.49,94.59,11.24,0.73,0.379999999999999,0.3600000000000001,telangana|large tank bayyaram munneru,EXPLORE,,,,,61,0.09380378657487093
+Telangana,M. Baga Reddy Singur Project Manjeera,16097.0,1989,2022,hydrographic,847.15,20.93,2.47,0.5,67.95,822.46,4.15,24.68999999999994,16.78,telangana|m. baga reddy singur project manjeera,EXPLORE,,,,,33,0.02470636841173346
+Telangana,Manjira Manjira,16770.25,1966,1977,hydrographic,50.94,18.74,36.79,,,,,,,telangana|manjira manjira,EXPLORE,,,,,11,0.3678837848449156
+Telangana,Mathadivagu Project Mathadivagu,236.0,2008,2022,hydrographic,16.17,2.88,17.79,13.01,54.73,14.32,1.86,1.8500000000000014,1.0199999999999998,telangana|mathadivagu project mathadivagu,EXPLORE,1109.0,20.5,19.68305555555556,78.44722222222222,14,0.17810760667903522
+Telangana,Nagarjuna Sagar Krishna,215185.0,1967,2009,hydrographic,11553.0,2716.96,23.52,11.66,40.73,6840.0,797.51,4713.0,1919.45,telangana|nagarjuna sagar krishna,EXPLORE,,,,,42,0.23517354799619147
+Telangana,Nizamsagar Manjara,21694.0,1930,1992,hydrographic,841.18,508.66,60.47,,,,,,,telangana|nizamsagar manjara,EXPLORE,,,,,62,0.6046981621056136
+Telangana,Ntr Sagar Project (Chelimela Vagu) Chalamala Vagu,103.0,1998,2022,hydrographic,10.49,1.71,16.3,7.2,62.51,8.76,0.63,1.7300000000000004,1.08,telangana|ntr sagar project (chelimela vagu) chalamala vagu,CONFIRM,,,,,24,0.16301239275500476
+Telangana,Palair Palair,1686.71,1928,1977,hydrographic,56.56,1.21,2.14,,,,,,,telangana|palair palair,CONFIRM,,,,,49,0.021393210749646393
+Telangana,Pocharam Aliaru,673.4,1922,1978,hydrographic,16.85,3.78,22.45,,,,,,,telangana|pocharam aliaru,EXPLORE,,,,,56,0.2243323442136498
+Telangana,Priyadarshini Jurala Project Krishna,82471.0,1996,2022,hydrographic,338.13,64.95,19.21,7.08,35.23,192.44,13.63,145.69,51.32,telangana|priyadarshini jurala project krishna,CONFIRM,,,,,26,0.19208588412740663
+Telangana,Ralivagu Project Ralivagu,131.36,2016,2022,hydrographic,11.57,5.01,43.3,40.23,87.3,10.81,4.35,0.7599999999999998,0.6600000000000001,telangana|ralivagu project ralivagu,EXPLORE,1054.0,17.9,18.891388888888887,79.375,6,0.4330164217804667
+Telangana,Ramadugu Project Pedda Vagu,185.187,1964,2022,hydrographic,27.35,8.09,29.58,28.11,50.85,25.58,7.19,1.7700000000000031,0.8999999999999995,telangana|ramadugu project pedda vagu,CONFIRM,1071.0,15.4,18.623333333333335,78.28999999999999,58,0.2957952468007312
+Telangana,Shanigram Tank Siddipet,321.0,1891,1972,hydrographic,29.08,2.95,10.14,,,,,,,telangana|shanigram tank siddipet,EXPLORE,,,,,81,0.10144429160935352
+Telangana,Sri Komarambheem Project Peddavagu,1132.0,2011,2022,hydrographic,294.29,25.03,8.5,-0.34,51.13,,,,,telangana|sri komarambheem project peddavagu,EXPLORE,,,,,11,0.08505215943457134
+Telangana,Sri Ram Sagar Project Godavari,51212.0,1970,2022,hydrographic,3171.94,892.44,28.14,19.04,52.09,2298.95,437.73,872.9900000000002,454.71000000000004,telangana|sri ram sagar project godavari,EXPLORE,,,,,52,0.2813546283977629
+Telangana,Suddavagu Project (Gaddenavagu) Suddavagu,699.0,2006,2022,hydrographic,52.46,0.62,1.17,-5.35,64.11,,,,,telangana|suddavagu project (gaddenavagu) suddavagu,EXPLORE,,,,,16,0.01181852840259245
+Telangana,Swarna Reservoir Swarna,290.0,1978,2022,hydrographic,42.05,12.66,30.11,19.98,89.44,35.83,7.16,6.219999999999999,5.5,telangana|swarna reservoir swarna,EXPLORE,1041.0,22.41,19.24888888888889,78.18444444444445,44,0.3010701545778835
+Telangana,Upper Manair Reservoir Upper Manair,2166.0,1950,2022,hydrographic,84.97,25.79,30.35,22.41,96.52,75.87,17.0,9.099999999999994,8.79,telangana|upper manair reservoir upper manair,EXPLORE,927.0,20.27,18.27027777777778,78.5436111111111,72,0.303518889019654
+Telangana,Wyra Wyra,709.66,1929,1977,hydrographic,24.66,9.78,39.66,,,,,,,telangana|wyra wyra,EXPLORE,,,,,48,0.3965936739659367
+,UT of Jammu & Kashmir Dulhasti Chenab,10500.0,2006,2017,hydrographic,12.98,0.59,4.55,3.25,20.41,12.0,0.39,0.9800000000000004,0.19999999999999996,|ut of jammu & kashmir dulhasti chenab,EXPLORE,,,,,11,0.04545454545454545
+,UT of Jammu & Kashmir Salal Chenab,21497.0,1987,2018,hydrographic,285.0,272.57,95.64,,95.64,,,,,|ut of jammu & kashmir salal chenab,EXPLORE,,,,,31,0.9563859649122807
+,UT of Jammu & Kashmir Sewa-II Sewa,341.0,2010,2018,hydrographic,7.05,1.14,16.17,3.19,37.59,4.39,0.14,2.66,0.9999999999999999,|ut of jammu & kashmir sewa-ii sewa,EXPLORE,,,,,8,0.16170212765957445
+,UT of Jammu & Kashmir Uri-I Jhelum,12750.0,1997,2018,hydrographic,0.36,0.12,34.11,,,,,,,|ut of jammu & kashmir uri-i jhelum,EXPLORE,,,,,21,0.3333333333333333
+,UT of Jammu & Kashmir Uri-Ii Jhelum,13400.0,2013,2018,hydrographic,6.34,2.01,31.74,,,,,,,|ut of jammu & kashmir uri-ii jhelum,CONFIRM,,,,,5,0.3170347003154574
+,UT of Laddakh Chutak Suru,3488.0,2012,2018,hydrographic,0.59,0.17,28.23,,,,,,,|ut of laddakh chutak suru,EXPLORE,,,,,6,0.288135593220339
+,UT of Laddakh Nimoo Bazgo Indus,58880.0,2013,2016,hydrographic,52.82,19.12,36.2,5.8,43.0,9.66,0.56,43.16,18.560000000000002,|ut of laddakh nimoo bazgo indus,EXPLORE,,,,,3,0.36198409693297995
+Uttar Pradesh,Matatila Betwa,4403.0,1956,2023,hydrographic,985.65,306.94,31.14,23.73,90.7,876.63,208.06,109.01999999999998,98.88,uttar pradesh|matatila betwa,EXPLORE,,,,,67,0.31140871506112716
+Uttar Pradesh,Rihand Rihand,13333.0,1962,2003,hydrographic,10608.32,1588.33,14.97,14.99,14.86,8979.94,1346.35,1628.3799999999992,241.98000000000002,uttar pradesh|rihand rihand,CONFIRM,1101.0,91.46,24.2025,83.00805555555556,41,0.14972493288286928
+Uttar Pradesh,Dhukwan Betwa,21340.0,1907,1980,hydrographic,106.45,47.42,44.55,,,,,,,uttar pradesh|dhukwan betwa,EXPLORE,,,,,73,0.44546735556599343
+Uttar Pradesh,Pili Pili,162.0,1962,2011,hydrographic,55.27,16.07,29.07,27.78,100.0,54.28,15.08,0.990000000000002,0.9900000000000002,uttar pradesh|pili pili,EXPLORE,,,,,49,0.29075447801700743
+Uttar Pradesh,& Madhya Pradesh Rajghat Betwa,16317.0,1999,2023,hydrographic,2172.0,135.66,6.25,1.55,46.45,1945.0,30.21,227.0,105.44999999999999,uttar pradesh|& madhya pradesh rajghat betwa,EXPLORE,,,,,24,0.0624585635359116
+Uttarakhand,Baur Baur & Kakrala,307.2,1967,2023,hydrographic,103.36,15.74,15.23,14.67,82.35,102.51,15.04,0.8499999999999943,0.7000000000000011,uttarakhand|baur baur & kakrala,EXPLORE,1438.0,17.96,29.133333333333333,79.3,56,0.15228328173374614
+Uttarakhand,"Haripura Bhakra, Khazia & Nihal",294.4,1975,2023,hydrographic,28.32,13.15,46.43,45.07,98.61,27.6,12.44,0.7199999999999989,0.7100000000000009,"uttarakhand|haripura bhakra, khazia & nihal",EXPLORE,,,,,48,0.4643361581920904
+Uttrakhand,Baigul Baigul,302.0,1968,2005,hydrographic,86.68,21.26,24.53,16.51,100.0,78.36,12.94,8.320000000000007,8.320000000000002,uttrakhand|baigul baigul,EXPLORE,,,,,37,0.245269958467928
+Uttrakhand,Dhauliganga Dhauliganga,1360.0,2005,2018,hydrographic,6.2,2.8,45.16,27.19,64.33,3.2,0.87,3.0,1.9299999999999997,uttrakhand|dhauliganga dhauliganga,EXPLORE,,,,,13,0.4516129032258064
+Uttrakhand,Dhora Dhora,134.68,1962,2005,hydrographic,54.81,11.2,20.43,15.78,82.47,50.99,8.05,3.8200000000000003,3.1499999999999986,uttrakhand|dhora dhora,CONFIRM,,,,,43,0.20434227330779053
+Uttrakhand,Ichari Tons,4913.0,1966,2003,hydrographic,11.55,5.46,47.27,47.27,,11.55,5.46,,,uttrakhand|ichari tons,EXPLORE,,,,,37,0.4727272727272727
+Uttrakhand,Nanaksagar Deoha,570.0,1962,2008,hydrographic,209.8,29.3,13.97,12.43,47.1,200.5,24.92,9.300000000000011,4.379999999999999,uttrakhand|nanaksagar deoha,EXPLORE,,,,,46,0.13965681601525262
+Uttrakhand,Ramganga Ramganga,3134.0,1974,2023,hydrographic,2448.16,145.67,5.95,2.18,38.35,2192.81,47.75,255.3499999999999,97.91999999999999,uttrakhand|ramganga ramganga,EXPLORE,,,,,49,0.059501829945755175
+Uttrakhand,Sarda Sagar Sarda,127.0,1962,2009,hydrographic,493.16,116.03,23.53,15.64,45.92,364.67,57.03,128.49,59.0,uttrakhand|sarda sagar sarda,EXPLORE,,,,,47,0.2352786114040068
+Uttrakhand,Tanakpur Sharda,15100.0,1992,2018,hydrographic,5.96,1.91,32.05,,,,,,,uttrakhand|tanakpur sharda,EXPLORE,,,,,26,0.32046979865771813
+Uttrakhand,Tehri Dam Bhagirathi,7511.0,2005,2008,hydrographic,3548.51,21.01,0.59,0.59,0.6,2632.3,15.48,916.21,5.530000000000001,uttrakhand|tehri dam bhagirathi,CONFIRM,,,,,3,0.0059207949251939545
+West Bengal,Buridumur Dam Buridumur,3.23,1977,2021,hydrographic,0.19,0.01,5.15,-3.95,11.02,,,,,west bengal|buridumur dam buridumur,CONFIRM,,,,,44,0.05263157894736842
+West Bengal,Fuljore Dam Fuljore,3.885,1976,2021,hydrographic,0.2,0.17,82.5,,,,,,,west bengal|fuljore dam fuljore,EXPLORE,,,,,45,0.85
+West Bengal,Kangsabati Dam Kangsabati and Kumari,1606.0,1965,2022,hydrographic,499.93,56.92,11.39,7.67,36.18,434.72,33.33,65.20999999999998,23.590000000000003,west bengal|kangsabati dam kangsabati and kumari,EXPLORE,,,,,57,0.11385593983157642
+West Bengal,Kestobazar Dam Kestobazar Nala,16.64,1969,2021,hydrographic,0.71,0.1,14.57,3.24,92.22,0.62,0.02,0.08999999999999997,0.08,west bengal|kestobazar dam kestobazar nala,CONFIRM,,,,,52,0.14084507042253522
+West Bengal,Kulbera Dam Kulberia,20.48,1982,2021,hydrographic,0.8,0.77,96.36,,,,,,,west bengal|kulbera dam kulberia,EXPLORE,,,,,39,0.9625
+West Bengal,Kumari Dam Kumari,2020.0,1976,2022,hydrographic,544.63,49.34,9.06,6.85,22.07,465.41,31.86,79.21999999999997,17.480000000000004,west bengal|kumari dam kumari,CONFIRM,,,,,46,0.09059361401318326
+West Bengal,Majra Dam Majrajore,21.963,1982,2021,hydrographic,0.36,0.13,36.06,,,,,,,west bengal|majra dam majrajore,EXPLORE,,,,,39,0.36111111111111116
+West Bengal,Tara Dam Tara,27.52,1975,2021,hydrographic,0.95,0.19,19.47,10.0,31.43,0.53,0.05,0.41999999999999993,0.14,west bengal|tara dam tara,EXPLORE,,,,,46,0.2
+West Bengal,TLDP-III Teesta,7755.0,2013,2016,hydrographic,18.36,7.19,39.16,5.44,59.03,6.8,0.37,11.559999999999999,6.82,west bengal|tldp-iii teesta,CONFIRM,3417.0,32.0,27.00206111111111,88.44292777777778,3,0.39161220043572986
+West Bengal,TLDP-IV Teesta,8021.0,2016,2018,hydrographic,36.63,15.41,42.07,2.41,52.98,7.9,0.19,28.730000000000004,15.22,west bengal|tldp-iv teesta,EXPLORE,3706.0,45.0,26.92796388888889,88.45566666666667,2,0.4206934206934207
+West Bengal,Durgapur Barrage Damodar,2295.0,1955,2011,hydrographic,11.85,5.41,45.68,35.43,56.56,6.1,2.16,5.75,3.25,west bengal|durgapur barrage damodar,EXPLORE,,,,,56,0.45654008438818566

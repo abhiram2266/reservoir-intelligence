@@ -1,0 +1,189 @@
+5.5,93.5: 419 places
+7.5,75.5: retry 1 (HTTP Error 504: Gateway Timeout)
+7.5,75.5: 2977 places
+7.5,77.5: 807 places
+9.5,75.5: retry 1 (HTTP Error 504: Gateway Time-out)
+9.5,75.5: 5399 places
+9.5,77.5: 12134 places
+9.5,79.5: retry 1 (HTTP Error 504: Gateway Time-out)
+9.5,79.5: 2817 places
+9.5,91.5: 3 places
+11.5,73.5: retry 1 (HTTP Error 504: Gateway Time-out)
+11.5,73.5: 1936 places
+11.5,75.5: retry 1 (HTTP Error 504: Gateway Time-out)
+11.5,75.5: retry 2 (HTTP Error 504: Gateway Time-out)
+11.5,75.5: 8369 places
+11.5,77.5: 9162 places
+11.5,79.5: 2578 places
+11.5,91.5: 51 places
+13.5,73.5: retry 1 (HTTP Error 504: Gateway Timeout)
+13.5,73.5: 3505 places
+13.5,75.5: 5694 places
+13.5,77.5: retry 1 (HTTP Error 504: Gateway Time-out)
+13.5,77.5: retry 2 (HTTP Error 504: Gateway Time-out)
+13.5,77.5: 9545 places
+13.5,79.5: retry 1 (HTTP Error 504: Gateway Timeout)
+13.5,79.5: 3223 places
+15.5,71.5: 107 places
+15.5,73.5: retry 1 (HTTP Error 504: Gateway Time-out)
+15.5,73.5: 4572 places
+15.5,75.5: 3408 places
+15.5,77.5: 5711 places
+15.5,79.5: 6489 places
+15.5,81.5: 2824 places
+17.5,71.5: retry 1 (HTTP Error 504: Gateway Time-out)
+17.5,71.5: retry 2 (HTTP Error 504: Gateway Time-out)
+17.5,71.5: 1764 places
+17.5,73.5: 2463 places
+17.5,75.5: retry 1 (HTTP Error 504: Gateway Time-out)
+17.5,75.5: retry 2 (HTTP Error 504: Gateway Time-out)
+17.5,75.5: 5999 places
+17.5,77.5: 6572 places
+17.5,79.5: 4688 places
+17.5,81.5: 14811 places
+17.5,83.5: retry 1 (HTTP Error 504: Gateway Timeout)
+17.5,83.5: retry 2 (HTTP Error 504: Gateway Time-out)
+17.5,83.5: 5732 places
+19.5,69.5: retry 1 (HTTP Error 504: Gateway Time-out)
+19.5,69.5: 132 places
+19.5,71.5: retry 1 (HTTP Error 504: Gateway Time-out)
+19.5,71.5: retry 2 (HTTP Error 504: Gateway Timeout)
+19.5,71.5: 402 places
+19.5,73.5: retry 1 (HTTP Error 504: Gateway Time-out)
+19.5,73.5: retry 2 (HTTP Error 504: Gateway Time-out)
+19.5,73.5: 3322 places
+19.5,75.5: 5671 places
+19.5,77.5: retry 1 (HTTP Error 504: Gateway Time-out)
+19.5,77.5: 6744 places
+19.5,79.5: 5211 places
+19.5,81.5: retry 1 (HTTP Error 504: Gateway Time-out)
+19.5,81.5: 2742 places
+19.5,83.5: 1474 places
+19.5,85.5: retry 1 (HTTP Error 504: Gateway Time-out)
+19.5,85.5: 402 places
+21.5,67.5: 659 places
+21.5,69.5: 938 places
+21.5,71.5: 696 places
+21.5,73.5: retry 1 (HTTP Error 504: Gateway Time-out)
+21.5,73.5: retry 2 (HTTP Error 504: Gateway Timeout)
+21.5,73.5: retry 3 (HTTP Error 504: Gateway Timeout)
+21.5,73.5: retry 4 (HTTP Error 504: Gateway Time-out)
+21.5,73.5: 2154 places
+21.5,75.5: retry 1 (HTTP Error 504: Gateway Timeout)
+21.5,75.5: 4224 places
+21.5,77.5: retry 1 (HTTP Error 504: Gateway Time-out)
+21.5,77.5: retry 2 (HTTP Error 504: Gateway Time-out)
+21.5,77.5: retry 3 (HTTP Error 504: Gateway Time-out)
+21.5,77.5: 5252 places
+21.5,79.5: 1563 places
+21.5,81.5: retry 1 (HTTP Error 504: Gateway Time-out)
+21.5,81.5: 404 places
+21.5,83.5: retry 1 (HTTP Error 504: Gateway Time-out)
+21.5,83.5: retry 2 (HTTP Error 504: Gateway Time-out)
+21.5,83.5: 1158 places
+21.5,85.5: retry 1 (HTTP Error 504: Gateway Time-out)
+21.5,85.5: 1502 places
+21.5,87.5: retry 1 (HTTP Error 504: Gateway Time-out)
+21.5,87.5: retry 2 (HTTP Error 504: Gateway Time-out)
+21.5,87.5: 3068 places
+21.5,89.5: 1770 places
+21.5,91.5: retry 1 (HTTP Error 504: Gateway Time-out)
+21.5,91.5: retry 2 (HTTP Error 504: Gateway Time-out)
+21.5,91.5: 699 places
+23.5,67.5: 1122 places
+23.5,69.5: retry 1 (HTTP Error 504: Gateway Time-out)
+23.5,69.5: 1289 places
+23.5,71.5: 2378 places
+23.5,73.5: 7864 places
+23.5,75.5: retry 1 (HTTP Error 504: Gateway Time-out)
+23.5,75.5: 7545 places
+23.5,77.5: 5110 places
+23.5,79.5: retry 1 (HTTP Error 504: Gateway Time-out)
+23.5,79.5: 3410 places
+23.5,81.5: retry 1 (HTTP Error 504: Gateway Time-out)
+23.5,81.5: 713 places
+23.5,83.5: 1265 places
+23.5,85.5: retry 1 (HTTP Error 504: Gateway Time-out)
+23.5,85.5: 2156 places
+23.5,87.5: retry 1 (HTTP Error 504: Gateway Time-out)
+23.5,87.5: 2775 places
+23.5,89.5: retry 1 (HTTP Error 504: Gateway Time-out)
+23.5,89.5: retry 2 (HTTP Error 504: Gateway Timeout)
+23.5,89.5: retry 3 (HTTP Error 504: Gateway Time-out)
+23.5,89.5: 1625 places
+23.5,91.5: 1340 places
+23.5,93.5: 2356 places
+25.5,69.5: retry 1 (HTTP Error 504: Gateway Time-out)
+25.5,69.5: 733 places
+25.5,71.5: 1681 places
+25.5,73.5: 5336 places
+25.5,75.5: 8230 places
+25.5,77.5: 5098 places
+25.5,79.5: retry 1 (HTTP Error 504: Gateway Time-out)
+25.5,79.5: 338 places
+25.5,81.5: 548 places
+25.5,83.5: 745 places
+25.5,85.5: 2294 places
+25.5,87.5: 2504 places
+25.5,89.5: retry 1 (HTTP Error 504: Gateway Time-out)
+25.5,89.5: 749 places
+25.5,91.5: retry 1 (HTTP Error 504: Gateway Time-out)
+25.5,91.5: 742 places
+25.5,93.5: 1021 places
+25.5,95.5: retry 1 (HTTP Error 504: Gateway Time-out)
+25.5,95.5: retry 2 (HTTP Error 504: Gateway Time-out)
+25.5,95.5: 500 places
+27.5,69.5: 250 places
+27.5,71.5: 1093 places
+27.5,73.5: 2640 places
+27.5,75.5: 5397 places
+27.5,77.5: 2644 places
+27.5,79.5: 3550 places
+27.5,81.5: retry 1 (HTTP Error 504: Gateway Time-out)
+27.5,81.5: 6665 places
+27.5,87.5: 1177 places
+27.5,91.5: 1482 places
+27.5,93.5: 1107 places
+27.5,95.5: 749 places
+29.5,71.5: retry 1 (HTTP Error 504: Gateway Time-out)
+29.5,71.5: 1792 places
+29.5,73.5: 5800 places
+29.5,75.5: retry 1 (HTTP Error 504: Gateway Time-out)
+29.5,75.5: retry 2 (HTTP Error 504: Gateway Time-out)
+29.5,75.5: retry 3 (HTTP Error 504: Gateway Time-out)
+29.5,75.5: 8213 places
+29.5,77.5: retry 1 (HTTP Error 504: Gateway Time-out)
+29.5,77.5: 12689 places
+29.5,79.5: 4355 places
+31.5,73.5: retry 1 (HTTP Error 504: Gateway Timeout)
+31.5,73.5: 8375 places
+31.5,75.5: 8932 places
+31.5,77.5: retry 1 (HTTP Error 504: Gateway Time-out)
+31.5,77.5: retry 2 (HTTP Error 504: Gateway Timeout)
+31.5,77.5: 686 places
+31.5,79.5: 102 places
+33.5,71.5: retry 1 (HTTP Error 504: Gateway Time-out)
+33.5,71.5: 3957 places
+33.5,73.5: 1964 places
+33.5,75.5: 1082 places
+33.5,77.5: retry 1 (HTTP Error 504: Gateway Timeout)
+33.5,77.5: retry 2 (HTTP Error 504: Gateway Time-out)
+33.5,77.5: 418 places
+33.5,79.5: retry 1 (HTTP Error 504: Gateway Time-out)
+33.5,79.5: retry 2 (HTTP Error 504: Gateway Timeout)
+33.5,79.5: retry 3 (HTTP Error 504: Gateway Time-out)
+33.5,79.5: 81 places
+35.5,71.5: retry 1 (HTTP Error 504: Gateway Time-out)
+35.5,71.5: retry 2 (HTTP Error 504: Gateway Time-out)
+35.5,71.5: retry 3 (HTTP Error 504: Gateway Time-out)
+35.5,71.5: 694 places
+35.5,73.5: retry 1 (HTTP Error 504: Gateway Time-out)
+35.5,73.5: retry 2 (HTTP Error 504: Gateway Time-out)
+35.5,73.5: retry 3 (HTTP Error 504: Gateway Time-out)
+35.5,73.5: 371 places
+35.5,75.5: 154 places
+35.5,77.5: 220 places
+35.5,79.5: retry 1 (HTTP Error 504: Gateway Timeout)
+35.5,79.5: retry 2 (HTTP Error 504: Gateway Time-out)
+35.5,79.5: 171 places
+done

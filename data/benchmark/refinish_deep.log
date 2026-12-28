@@ -1,0 +1,30 @@
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1643, 'name': 'Thein Dam', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Not checked; Storage at each day's level: Fair; Area at each level (storage curve): Weak; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak", 'status': 'done', 'seconds': 333}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1666, 'name': 'Bhakra Dam (Govind)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Good; Storage at each day's level: Good; Area at each level (storage curve): Fair; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Good; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 353}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1687, 'name': 'Tehri', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Good; Storage at each day's level: Good; Area at each level (storage curve): Fair; Bed shape (depth map): Weak; Deep part (always under water): Good; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 439}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1705, 'name': 'Ramganga', 'dam_wall': 'ok', 'catchment': 'error', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Fair; Storage at each day's level: Good; Area at each level (storage curve): Weak; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Good; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 665}

@@ -1,0 +1,32 @@
+{
+ "trained_on": {
+  "total": 438,
+  "dead": 296
+ },
+ "source": "CWC Compendium 2024 Vol I, hydrographic surveys",
+ "total_range_log": [
+  -2.1161259015005816,
+  1.1483721858388174
+ ],
+ "total_cv_median_abs_pct_error": 48.3905939914133,
+ "dead_range_log": {
+  "high": [
+   -1.3657358163323476,
+   0.27877852496934324
+  ],
+  "low": [
+   -1.72441412290295,
+   0.6757138054674696
+  ]
+ },
+ "dead_cv_median_abs_pct_error": {
+  "high": 14.014417263644036,
+  "low": 33.88328402018716
+ },
+ "locked_test": {
+  "total_M4_confirm_median_pct_error": 45,
+  "dead_confirm_median_pct_error": 29.7,
+  "dead_confirm_high_tier": 12.4,
+  "dead_confirm_low_tier": 34.2
+ }
+}

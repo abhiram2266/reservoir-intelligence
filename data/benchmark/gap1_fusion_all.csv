@@ -1,0 +1,69 @@
+rid,name,lake,truth,model,cap,age,yb,laser_loss,laser_det,band_pct,band_cover
+gdw-1666,Bhakra Dam (Govind),himachal pradesh|bhakra sutlej,2509.27,1601.419063349626,9621.0,59.0,1963.0,2041.4,True,,
+gdw-1687,Tehri,uttrakhand|tehri dam bhagirathi,21.01,235.8986880932329,3540.0,2.0,2006.0,,,2.4036785729154984,0.9918954748247292
+gdw-1705,Ramganga,uttrakhand|ramganga ramganga,145.67,225.1378999613159,2450.0,49.0,1974.0,271.95,False,1.158626318704943,0.7242420562639145
+gdw-1714,Nanak Sagar,uttrakhand|nanaksagar deoha,29.3,23.53283644388914,209.0,46.0,1962.0,,,27.200265233258598,0.8977272727272727
+gdw-1715,Baigul,uttrakhand|baigul baigul,21.26,12.313020752211635,70.7,37.0,1968.0,,,,
+gdw-1717,Sarda Sagar,uttrakhand|sarda sagar sarda,116.03,22.19157876746369,406.3,47.0,1962.0,,,0.4758493627523044,0.7666666666666667
+gdw-1753,Bisalpur,rajasthan|bisalpur banas,65.9,229.3481122167715,1095.8,28.0,1993.0,,,10.965583613095554,0.7223420074349426
+gdw-1756,Harsi,madhya pradesh|harsi dam parwati,27.78,44.23670525227193,207.0,88.0,1935.0,162.8,True,,
+gdw-1771,Matatila,uttar pradesh|matatila betwa,306.94,290.44748132484466,1132.7,59.0,1964.0,603.57,True,,
+gdw-1788,Tilaiya,jharkhand|tilaiya barakar,184.57,60.45350929860748,556.3,66.0,1953.0,,,,
+gdw-1789,Jai Samand,rajasthan|jaisamand gomti,49.28,71.3833069628376,566.0,293.0,1730.0,744.22,True,,
+gdw-1794,Konar,jharkhand|konar damodar,94.15,48.16695140151911,350.3,65.0,1955.0,,,,
+gdw-1798,Maithon (Maithon Reservoir),jharkhand|maithon barakar,294.35,245.48113549594024,1400.0,62.0,1957.0,,,,
+gdw-1799,Tenughat,jharkhand|tenughat damodar,44.24,71.11750676941244,594.3,46.0,1976.0,239.20000000000002,False,,
+gdw-1801,Panchet Hill (Panchet Hill Reservoir),jharkhand|panchet hill dam damodar,210.28,244.2362368574735,1500.0,61.0,1959.0,,,,
+gdw-1808,Kadana,gujarat|kadana mahi,293.74,154.28026011528334,1542.0,21.0,1979.0,53.55,True,,
+gdw-1813,Barna,madhya pradesh|barna barna,86.24,57.130857064013085,539.0,47.0,1976.0,668.34,True,,
+gdw-1821,Maniyari,chhattisgarh|maniyari maniyari,40.96,24.020833036336434,151.2,91.0,1930.0,,,,
+gdw-1834,Bhadar,gujarat|bhadar - 1 bhadar,24.69,45.88164584467955,238.0,57.0,1964.0,-27.36,False,,
+gdw-1841,Upper Wardha,maharashtra|upper wardha wardha,88.13,70.42194725747692,790.0,29.0,1994.0,,,1.0237821231371185,0.8358257345491409
+gdw-1843,Kodar,chhattisgarh|kodar mahanadi,21.32,13.491320459734874,160.3,40.0,1981.0,101.19999999999999,True,,
+gdw-1850,Kharkhara Tank,chhattisgarh|kharkhara kharkhara,1.49,22.74800098451475,169.9,54.0,1967.0,,,,
+gdw-1851,Tandula,chhattisgarh|tandula tandula and sukha,23.32,60.07800773872794,312.3,98.0,1923.0,530.1800000000001,True,8.301950549888277,0.7980769230769231
+gdw-1856,Girna,maharashtra|girna girna,42.88,95.6799622174887,609.0,41.0,1969.0,34.85,False,,
+gdw-1858,Sondur,chhattisgarh|sondur sondur,53.08,16.159536971445483,198.0,33.0,1988.0,,,33.16833507891846,0.6611111111111111
+gdw-1862,Gangapur,maharashtra|gangapur godavari,48.89,20.026528135656264,215.8,32.0,1965.0,,,,
+gdw-1866,Yeldari,maharashtra|yeldari puma,134.34,126.29866256955253,934.3,43.0,1968.0,470.84999999999997,True,4.890128412330285,1.0
+gdw-1868,Mula,maharashtra|mula mula,41.57,85.111794925373,736.3,36.0,1972.0,,,2.9939460647912064,0.9283368519821722
+gdw-1870,Pimpalgaon Joga,maharashtra|pimpalgaon joge pushpavati-aar,2.04,23.20941708426429,273.5,23.0,2000.0,,,,
+gdw-1871,Manikdoh,maharashtra|manikdoh dam kukadi,30.0,26.582592661591022,308.1,39.0,1984.0,,,6.591555814221673,0.8629340277777778
+gdw-1873,Majalgaon,maharashtra|majalgaon sindfana,45.92,47.73002438629035,453.6,23.0,1987.0,,,13.583407234513263,0.7753806089743603
+gdw-1874,Kaddam,telangana|kaddam kaddam,46.25,42.156952305935135,215.8,19.0,1958.0,50.160000000000004,True,14.711022097931542,0.9116788321167884
+gdw-1880,Upper Kolab,odisha|upper kolab kolab,183.45,99.43993850164037,1215.0,38.0,1985.0,360.62,True,0.6017320710810333,0.8012667855020759
+gdw-1881,Ghod,maharashtra|ghod ghod,42.57,38.55792956781054,216.3,58.0,1965.0,,,,
+gdw-1882,Manjara,maharashtra|manjara manjara,38.12,31.171365919978484,251.9,41.0,1982.0,,,,
+gdw-1888,Bhatghar,maharashtra|bhatghar yelwandi,108.59,44.088488742483484,672.7,80.0,1927.0,,,12.950328283225536,0.9115898959881129
+gdw-1893,Mhaswad,maharashtra|mhaswad man,45.24,13.846712095100798,47.9,103.0,1887.0,,,,
+gdw-1895,Koyna,maharashtra|koyna koyna,173.79,223.2325647162339,2800.0,48.0,1964.0,,,,
+gdw-1902,Wyra,telangana|wyra wyra,9.78,13.505767585798015,70.0,47.0,1930.0,,,,
+gdw-1903,Palair (Paleru Reservoir),telangana|palair palair,1.21,20.628321777624556,72.5,49.0,1928.0,,,,
+gdw-1908,Dindi,telangana|dindi project dindi,6.07,27.18952903529208,59.1,79.0,1943.0,,,,
+gdw-1910,Radhanagari,maharashtra|radhnagri bhogavati,27.97,40.46543930818315,236.8,57.0,1954.0,,,,
+gdw-1915,Malaprabha,karnataka|malaprabha malaprabha,78.58,63.89405743124519,1068.0,18.0,1973.0,57.42,False,-1.6071228386814276,0.9499382716049327
+gdw-1922,Saluli,goa|salaulim selaulim river/ zurai,25.18,15.684644370775809,234.4,21.0,2000.0,,,,
+gdw-1925,Kadra,karnataka|kadra kali river,16.16,58.056805148047744,388.9,25.0,1997.0,,,,
+gdw-1940,Hemavathy,karnataka|hemavathy cauvery,76.13,84.59838802429336,1050.6,26.0,1983.0,,,5.441322072381309,0.8769889428263214
+gdw-1946,Krisharaja Sagar (Khrishnaraja),karnataka|krishnaraja sagar cauvery,93.91,302.30216769633097,1400.0,78.0,1931.0,295.62,True,,
+gdw-1950,Kabini,karnataka|kabini kabini,23.06,59.11172396669127,552.7,36.0,1974.0,,,-1.7480026139221803,0.9077716957463766
+gdw-1956,Parambikulam,kerala|parambikulam parambikulam,62.36,57.727653807911224,504.7,46.0,1967.0,,,,
+gdw-1959,Idukki,kerala|idukki periyar,106.88,224.07818737381405,2000.0,49.0,1974.0,,,11.430315340590596,0.6290078106224449
+gdw-315,Pong Dam (Beas),himachal pradesh|pong indus,1068.88,1058.7541895952895,8600.0,44.0,1974.0,579.04,True,,
+gdw-325,Gandhi Sagar (Gandhi),madhya pradesh|gandhi sagar dam chambal,846.2,1148.9348187485703,7322.8,64.0,1960.0,2471.04,True,-2.790778360538774,0.9647232495971878
+gdw-326,Rihand (Govind Ballabah Pant),uttar pradesh|rihand rihand,1588.33,1287.273550108231,10600.0,41.0,1962.0,,,,
+gdw-331,Bango (Bango Reservoir),chhattisgarh|minimata bango hasdeo,196.18,291.53449834050497,3416.0,31.0,1990.0,122.76,False,,
+gdw-332,Tawa (Tawa Reservoir),madhya pradesh|tawa tawa,546.22,273.22809032257237,2310.0,56.0,1967.0,1804.32,True,11.595191592067687,0.9246502057613163
+gdw-334,Sardar Sarovar,gujarat|sardar sarovar narmada,1210.99,669.6612058272467,9500.0,18.0,2006.0,,,-3.134443916397208,0.9903862847222222
+gdw-336,Hirakud,odisha|hirakud dam mahanadi,2202.28,1886.5608498410118,8100.0,67.0,1957.0,2273.31,True,,
+gdw-337,Ukai (Ukal),gujarat|ukai tapi,1095.71,925.1617115793102,8510.0,31.0,1972.0,1532.95,True,6.962852662409029,0.8682099313155212
+gdw-341,Sriram Sagar,telangana|sri ram sagar project godavari,892.44,537.5262747975409,3172.0,45.0,1977.0,257.85,True,,
+gdw-343,Nizam Sagar,telangana|nizamsagar manjara,508.66,264.01478975028476,1100.0,61.0,1931.0,197.03,False,,
+gdw-344,Balimela,odisha|balimela sileru,476.53,368.9056906307784,3610.0,46.0,1977.0,500.94000000000005,False,1.0078969326618563,0.8052516193323391
+gdw-351,Nagarjuna Sagar (Nagarjuna),telangana|nagarjuna sagar krishna,2716.96,2642.3911690776044,11600.0,49.0,1960.0,106.82000000000001,False,,
+gdw-352,Almatti,karnataka|almatti krishna,150.34,737.6156439403678,6430.0,7.0,2000.0,,,-0.49746029154979704,0.9197745571658615
+gdw-355,Srisailam (Srisailam Reservoir),andhra pradesh|srisailam reservoir krishna,2891.38,1173.604181100448,8722.0,40.0,1981.0,-86.4,False,,
+gdw-356,Tungabhadra,karnataka|tungabhadra tungabhadra,895.28,818.1265053044287,3800.0,55.0,1953.0,441.65,True,,
+gdw-367,Mettur,tamil nadu|mettur cauvery,484.47,1123.98452402238,2708.8,87.0,1934.0,,,7.450419030842612,0.8848251389713422
+gdw-5205,Vaigai,tamil nadu|vaigai vaigai,32.07,31.46847799958731,194.8,53.0,1959.0,,,,
+gdw-6955,Sina Kolegaon,maharashtra|sina kolegaon sina,17.13,18.576229332989872,150.1,16.0,2007.0,,,,

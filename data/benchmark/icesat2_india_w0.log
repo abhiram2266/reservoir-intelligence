@@ -1,0 +1,1140 @@
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-327: 60 low-water passes, 10 fetched now (0 MB), 183,917 ground points; curve check 0.28 m, bias +0.03 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-339: 46 low-water passes, 16 fetched now (0 MB), 97,383 ground points; curve check 0.31 m, bias +0.24 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-343: 45 low-water passes, 18 fetched now (0 MB), 45,130 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-332: 40 low-water passes, 18 fetched now (0 MB), 54,197 ground points; curve check 0.46 m, bias -0.12 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916570_ATL08_20210706224429_02031207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916564_ATL08_20210604001646_10871107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916569_ATL08_20210702225249_01421207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916572_ATL08_20210727213714_05231207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916580_ATL08_20220504082015_06451507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916565_ATL08_20210621111205_13541101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916571_ATL08_20210724093951_04701201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916558_ATL08_20210502014903_05841107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916578_ATL08_20220426203112_05311501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916553_ATL08_20210403031300_01421107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916557_ATL08_20210428135139_05311101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916555_ATL08_20210424135959_04701101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916551_ATL08_20200729145750_05230807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916562_ATL08_20210531002506_10261107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916576_ATL08_20220422203936_04701501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916584_ATL08_20220602065626_10871507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916567_ATL08_20210628230109_00811207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916545_ATL08_20190429004133_04700301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916579_ATL08_20220430082834_05841507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916566_ATL08_20210625110346_00281201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916574_ATL08_20210731212855_05841207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916582_ATL08_20220529070443_10261507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916550_ATL08_20200726030028_04700801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916563_ATL08_20210531121924_10341101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916559_ATL08_20210506014043_06451107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916556_ATL08_20210428015721_05231107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916583_ATL08_20220529185901_10341501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916573_ATL08_20210728093132_05311201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916554_ATL08_20210407030440_02031107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916577_ATL08_20220426083655_05231507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916552_ATL08_20200730025207_05310801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916568_ATL08_20210629105527_00891201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916575_ATL08_20220401095233_01421507_007_01_subsetted.h5
+  retry 1: ATL08_20220525190715_09731501_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514916581_ATL08_20220525190715_09731501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965583_ATL08_20220730160254_05921601_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965578_ATL08_20220705052412_02031607_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965584_ATL08_20230403162320_02031907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965604_ATL08_20230724105524_05232007_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965606_ATL08_20230728104702_05842007_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965581_ATL08_20220726161113_05311601_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965609_ATL08_20240421215351_05232307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965585_ATL08_20230421031834_04701901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965592_ATL08_20230523135208_09651907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965597_ATL08_20230618003032_13541901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965580_ATL08_20220726041656_05231607_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965582_ATL08_20220730040837_05841607_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965607_ATL08_20230728224119_05922001_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965587_ATL08_20230425031028_05311901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965612_ATL08_20240426093945_05922301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965588_ATL08_20230428150748_05841907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965608_ATL08_20240418095637_04702301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965594_ATL08_20230527134344_10261907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965613_ATL08_20240429213714_06452307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965577_ATL08_20220701053229_01421607_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965611_ATL08_20240425214537_05842307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965591_ATL08_20230520015443_09121901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965601_ATL08_20230629121109_01422007_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965590_ATL08_20230502145929_06451907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965596_ATL08_20230531133523_10871907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965610_ATL08_20240422094808_05312301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965595_ATL08_20230528013803_10341901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514965593_ATL08_20230524014625_09731901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969692_ATL08_20250613134700_13542701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969686_ATL08_20250515151111_09122701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969690_ATL08_20250523145420_10342701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969684_ATL08_20250424161840_05922701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969708_ATL08_20260513214937_09123101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969677_ATL08_20240722052759_05312401_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969672_ATL08_20240623065153_00892401_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969700_ATL08_20250720120601_05312801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969681_ATL08_20250420043229_05232707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969680_ATL08_20250416163500_04702701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969704_ATL08_20260418111101_05233107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969687_ATL08_20250519030828_09652707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969693_ATL08_20250617133840_00282801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969695_ATL08_20250621133014_00892801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969703_ATL08_20260414231336_04703101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969682_ATL08_20250420162647_05312701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969698_ATL08_20250716121422_04702801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969688_ATL08_20250519150245_09732701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969705_ATL08_20260418230519_05313101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969689_ATL08_20250523030004_10262707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969710_ATL08_20260521093845_10263107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969694_ATL08_20250621013557_00812807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969683_ATL08_20250424042422_05842707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969706_ATL08_20260422110240_05843107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969685_ATL08_20250428041547_06452707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969691_ATL08_20250527025135_10872707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969702_ATL08_20250727235501_06452807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969707_ATL08_20260426105416_06453107_007_01_subsetted.h5
+  retry 1: ATL08_20260517214120_09733101_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\514969709_ATL08_20260517214120_09733101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\515041415_ATL08_20260615201729_00283201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\515041417_ATL08_20260619200905_00893201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\515041412_ATL08_20260521213302_10343101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\515041414_ATL08_20260611202536_13543101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\515041416_ATL08_20260619081448_00813207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\515041413_ATL08_20260525093023_10873107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\515041419_ATL08_20260714185340_04703201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\515041418_ATL08_20260623080613_01423207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39578\515041423_ATL08_20260726063447_06453207_007_01_subsetted.h5
+gdw-39578: 167 low-water passes, 132 fetched now (1,745 MB), 1,328,482 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1946\515046068_ATL08_20230612131014_12701907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1946\515046063_ATL08_20210615235147_12701107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1946\515046077_ATL08_20260705074135_03253207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1946\515046055_ATL08_20190522235129_08360301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1946\515046056_ATL08_20190620103312_12700307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1946\515046075_ATL08_20260606090517_12703107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1946\515046058_ATL08_20200520063043_08360701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1946\515046078_ATL08_20260709192735_03943201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1946\515046074_ATL08_20260508222335_08363101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1946\515046065_ATL08_20220614063122_12701507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1946\515046071_ATL08_20250510154503_08362701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1946\515046072_ATL08_20250608022634_12702707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1946\515046067_ATL08_20230515022845_08361901_007_01_subsetted.h5
+  retry 1: ATL08_20190723205507_03940401_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1946\515046057_ATL08_20190723205507_03940401_007_01_subsetted.h5
+gdw-1946: 24 low-water passes, 24 fetched now (235 MB), 29,265 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1816\515123294_ATL08_20190524230010_08660301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1816\515123295_ATL08_20190725200350_04240401_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1816\515123303_ATL08_20210629223530_00961207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1816\515123300_ATL08_20200723024308_04240801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1816\515123301_ATL08_20200730143211_05380807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1816\515123292_ATL08_20190404133718_00960307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1816\515123315_ATL08_20250622011016_00962807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1816\515123302_ATL08_20210520121844_08661101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1816\515123310_ATL08_20230717224042_04242001_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1816\515123307_ATL08_20220628051510_00961607_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1816\515123319_ATL08_20260719062545_05383207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1816\515123296_ATL08_20200401201617_00960707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1816\515123317_ATL08_20260510213217_08663101_007_01_subsetted.h5
+  retry 1: ATL08_20240623183205_00962407_007_01_subsetted.h5 (ProtocolError)
+  retry 1: ATL08_20200522053925_08660701_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1816\515123313_ATL08_20240623183205_00962407_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1816\515123298_ATL08_20200522053925_08660701_007_01_subsetted.h5
+gdw-1816: 28 low-water passes, 28 fetched now (252 MB), 14,677 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1790\515133873_ATL08_20260506214034_08053101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1790\515133864_ATL08_20220526064718_09801507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1790\515133874_ATL08_20260518092125_09803107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1790\515133875_ATL08_20260616075731_00353207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1790\515133870_ATL08_20250409162639_03632701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1790\515133863_ATL08_20220415203011_03631501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1790\515133869_ATL08_20230524132628_09801907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1790\515133866_ATL08_20230414030948_03631901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1790\515133856_ATL08_20190601104913_09800307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1790\515133860_ATL08_20200529172826_09800707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1790\515133857_ATL08_20190721201207_03630401_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1790\515133855_ATL08_20190422003234_03630301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1790\515133871_ATL08_20250520024248_09802707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1790\515133865_ATL08_20220715161030_03631601_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1790\515133868_ATL08_20230517013724_08661901_007_01_subsetted.h5
+gdw-1790: 22 low-water passes, 22 fetched now (252 MB), 14,291 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1753\515150641_ATL08_20210616114605_12781101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1753\515150638_ATL08_20200618050642_12780701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1753\515150639_ATL08_20200629164726_00660807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1753\515150643_ATL08_20220528073020_10111507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1753\515150642_ATL08_20210627232648_00661207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1753\515150651_ATL08_20250608142052_12782701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1753\515150640_ATL08_20210530005046_10111107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1753\515150655_ATL08_20260618084027_00663207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1753\515150648_ATL08_20230613010431_12781901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1753\515150650_ATL08_20250522032544_10112707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1753\515150637_ATL08_20200531181125_10110707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1753\515150652_ATL08_20260405235553_03333101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1753\515150633_ATL08_20190402142836_00660307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1753\515150653_ATL08_20260520100425_10113107_007_01_subsetted.h5
+  retry 1: ATL08_20190603113211_10110307_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1753\515150634_ATL08_20190603113211_10110307_007_01_subsetted.h5
+gdw-1753: 23 low-water passes, 23 fetched now (252 MB), 88,359 ground points; curve check 0.41 m, bias -0.04 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7277\515221411_ATL08_20240627064356_01502401_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7277\515221397_ATL08_20190620103312_12700307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7277\515221413_ATL08_20250608022634_12702707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7277\515221405_ATL08_20220401214650_01501501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7277\515221407_ATL08_20220614063122_12701507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7277\515221417_ATL08_20260606090517_12703107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7277\515221409_ATL08_20230612131014_12701907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7277\515221402_ATL08_20210403150717_01501101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7277\515221398_ATL08_20200405082756_01500701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7277\515221418_ATL08_20260705074135_03253207_007_01_subsetted.h5
+gdw-7277: 24 low-water passes, 24 fetched now (168 MB), 22,663 ground points; curve check 1.97 m, bias -1.7 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225961_ATL08_20260726063447_06453207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225948_ATL08_20230528013803_10341901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225947_ATL08_20230502145929_06451907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225934_ATL08_20190507002452_05920301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225940_ATL08_20200602054003_10340701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225942_ATL08_20210506014043_06451107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225950_ATL08_20240426093945_05922301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225939_ATL08_20200507190124_06450707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225943_ATL08_20210531121924_10341101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225954_ATL08_20250424161840_05922701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225951_ATL08_20240429213714_06452307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225959_ATL08_20260521213302_10343101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225955_ATL08_20250428041547_06452707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225935_ATL08_20190510122215_06450307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225958_ATL08_20260426105416_06453107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1886\515225957_ATL08_20250727235501_06452807_007_01_subsetted.h5
+gdw-1886: 28 low-water passes, 28 fetched now (268 MB), 28,971 ground points; curve check 0.41 m, bias +0.14 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1813\515239508_ATL08_20260405120135_03253107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1813\515239495_ATL08_20190608225230_10950301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1813\515239497_ATL08_20200515184444_07670707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1813\515239505_ATL08_20240507212025_07672307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1813\515239506_ATL08_20250506035922_07672707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1813\515239494_ATL08_20190518120533_07670307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1813\515239504_ATL08_20230510144249_07671907_007_01_subsetted.h5
+  retry 1: ATL08_20200606053143_10950701_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1813\515239498_ATL08_20200606053143_10950701_007_01_subsetted.h5
+gdw-1813: 17 low-water passes, 17 fetched now (134 MB), 11,190 ground points; curve check 0.14 m, bias +0.14 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241232_ATL08_20210419023941_03861107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241231_ATL08_20200622045823_13390701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241225_ATL08_20190423132115_03860307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241228_ATL08_20200420200022_03860707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241239_ATL08_20230415155830_03861907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241230_ATL08_20200621170406_13310707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241234_ATL08_20210620113745_13391101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241235_ATL08_20220417091900_03861507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241238_ATL08_20220717045912_03861607_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241242_ATL08_20230715113745_03862007_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241243_ATL08_20240412223615_03862307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241226_ATL08_20190624221909_13390301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241250_ATL08_20260709073318_03863207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241248_ATL08_20260610085657_13313107_007_01_subsetted.h5
+  retry 1: ATL08_20250711005404_03862807_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241247_ATL08_20260409115315_03863107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241246_ATL08_20250711005404_03862807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241249_ATL08_20260610205112_13393101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1940\515241241_ATL08_20230617005610_13391901_007_01_subsetted.h5
+gdw-1940: 26 low-water passes, 26 fetched now (302 MB), 11,385 ground points; curve check 0.5 m, bias -0.5 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-21959\515249110_ATL08_20240413221036_04012307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-21959\515249114_ATL08_20260406233014_03483101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-21959\515249096_ATL08_20190424125536_04010307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-21959\515249098_ATL08_20200418073719_03480701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-21959\515249111_ATL08_20250412044911_04012707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-21959\515249100_ATL08_20200721151430_04010807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-21959\515249104_ATL08_20220418085326_04011507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-21959\515249113_ATL08_20250712002825_04012807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-21959\515249101_ATL08_20210416141639_03481101_007_01_subsetted.h5
+  retry 1: ATL08_20220619055726_13461507_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-21959\515249105_ATL08_20220619055726_13461507_007_01_subsetted.h5
+gdw-21959: 22 low-water passes, 22 fetched now (168 MB), 4,395 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1868\515259736_ATL08_20210501021442_05691107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1868\515259752_ATL08_20260618084027_00663207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1868\515259750_ATL08_20260520100425_10113107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1868\515259731_ATL08_20190603113211_10110307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1868\515259746_ATL08_20250522032544_10112707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1868\515259748_ATL08_20260413233915_04553101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1868\515259739_ATL08_20220429085411_05691507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1868\515259735_ATL08_20200626045003_00130801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1868\515259745_ATL08_20230621004751_00132001_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1868\515259751_ATL08_20260614204306_00133201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1868\515259749_ATL08_20260421112820_05693107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1868\515259740_ATL08_20220528073020_10111507_007_01_subsetted.h5
+gdw-1868: 22 low-water passes, 22 fetched now (201 MB), 11,077 ground points; curve check 1.65 m, bias -1.65 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1822\515265354_ATL08_20260517214120_09733101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1822\515265345_ATL08_20220525190715_09731501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1822\515265348_ATL08_20240429213714_06452307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1822\515265351_ATL08_20250519150245_09732701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1822\515265341_ATL08_20200507190124_06450707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1822\515265339_ATL08_20190510122215_06450307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1822\515265350_ATL08_20250428041547_06452707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1822\515265342_ATL08_20200529054823_09730701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1822\515265353_ATL08_20260426105416_06453107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1822\515265347_ATL08_20230524014625_09731901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1822\515265344_ATL08_20220504082015_06451507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1822\515265343_ATL08_20210506014043_06451107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1822\515265349_ATL08_20240729171656_06452407_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1822\515265340_ATL08_20190531230909_09730301_007_01_subsetted.h5
+gdw-1822: 17 low-water passes, 17 fetched now (235 MB), 13,211 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1814\515285963_ATL08_20230429144212_05991907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1814\515285971_ATL08_20250724233744_05992807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1814\515285959_ATL08_20220402092653_01571507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1814\515285961_ATL08_20220702050650_01571607_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1814\515285960_ATL08_20220522184954_09271501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1814\515285969_ATL08_20250516144522_09272701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1814\515285966_ATL08_20240426211948_05992307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1814\515285958_ATL08_20210404024720_01571107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1814\515285964_ATL08_20230521012905_09271901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1814\515285955_ATL08_20190528225150_09270301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1814\515285972_ATL08_20260514212357_09273101_007_01_subsetted.h5
+  retry 1: ATL08_20230729102123_05992007_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1814\515285954_ATL08_20190507120456_05990307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1814\515285965_ATL08_20230729102123_05992007_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1814\515285968_ATL08_20250425035829_05992707_007_01_subsetted.h5
+gdw-1814: 20 low-water passes, 20 fetched now (235 MB), 16,179 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1933\515288602_ATL08_20210624112925_00131201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1933\515288611_ATL08_20260713072456_04473207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1933\515288599_ATL08_20200626045003_00130801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1933\515288605_ATL08_20230621004751_00132001_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1933\515288610_ATL08_20260614204306_00133201_007_01_subsetted.h5
+gdw-1933: 13 low-water passes, 13 fetched now (84 MB), 869 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-25748\515289389_ATL08_20230625121933_00812007_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-25748\515289384_ATL08_20200630162147_00810807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-25748\515289386_ATL08_20220529185901_10341501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-25748\515289385_ATL08_20210628230109_00811207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-25748\515289382_ATL08_20190403140257_00810307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-25748\515289383_ATL08_20190604230049_10340301_007_01_subsetted.h5
+gdw-25748: 11 low-water passes, 11 fetched now (101 MB), 6,745 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1840\515292378_ATL08_20260514212357_09273101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1840\515292379_ATL08_20260522091305_10413107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1840\515292367_ATL08_20190528225150_09270301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1840\515292375_ATL08_20230528131806_10411907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1840\515292373_ATL08_20220530063905_10411507_007_01_subsetted.h5
+gdw-1840: 13 low-water passes, 13 fetched now (84 MB), 1,215 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1918\515296129_ATL08_20260701074945_02643207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1918\515296124_ATL08_20230608131832_12091907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1918\515296122_ATL08_20220610063940_12091507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1918\515296127_ATL08_20250604023454_12092707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1918\515296117_ATL08_20200613172045_12090707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1918\515296115_ATL08_20190715211143_02720401_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1918\515296116_ATL08_20200512064722_07140701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1918\515296128_ATL08_20260602091338_12093107_007_01_subsetted.h5
+gdw-1918: 16 low-water passes, 16 fetched now (134 MB), 5,531 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1825\515296960_ATL08_20200524180226_09040707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1825\515296958_ATL08_20190617221011_12320301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1825\515296962_ATL08_20210523004146_09041107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1825\515296966_ATL08_20230610004711_12321901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1825\515296963_ATL08_20220521072117_09041507_007_01_subsetted.h5
+gdw-1825: 13 low-water passes, 13 fetched now (84 MB), 5,997 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1867\515297773_ATL08_20240705062702_02722401_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1867\515297778_ATL08_20260409115315_03863107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1867\515297760_ATL08_20200519183626_08280707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1867\515297779_ATL08_20260508102917_08283107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1867\515297757_ATL08_20190616223550_12170301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1867\515297766_ATL08_20220516075519_08281507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1867\515297771_ATL08_20230609011250_12171901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1867\515297756_ATL08_20190522115712_08280307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1867\515297775_ATL08_20250510035045_08282707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1867\515297759_ATL08_20200413081118_02720701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1867\515297762_ATL08_20210411145038_02721101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1867\515297770_ATL08_20230514143427_08281907_007_01_subsetted.h5
+gdw-1867: 24 low-water passes, 24 fetched now (201 MB), 12,302 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7664\515302923_ATL08_20260619081448_00813207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7664\515302913_ATL08_20210531002506_10261107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7664\515302914_ATL08_20210629105527_00891201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7664\515302919_ATL08_20240623065153_00892401_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7664\515302917_ATL08_20230527134344_10261907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7664\515302915_ATL08_20220529070443_10261507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7664\515302922_ATL08_20260521093845_10263107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7664\515302921_ATL08_20250621133014_00892801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7664\515302910_ATL08_20200401083614_00890701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7664\515302909_ATL08_20190404015714_00890301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7664\515302911_ATL08_20200601174546_10260707_007_01_subsetted.h5
+gdw-7664: 15 low-water passes, 15 fetched now (185 MB), 12,622 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1860\515304322_ATL08_20200701041604_00890801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1860\515304334_ATL08_20250727235501_06452807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1860\515304319_ATL08_20190510122215_06450307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1860\515304321_ATL08_20200507190124_06450707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1860\515304318_ATL08_20190404015714_00890301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1860\515304332_ATL08_20250428041547_06452707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1860\515304324_ATL08_20210629105527_00891201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1860\515304320_ATL08_20200401083614_00890701_007_01_subsetted.h5
+gdw-1860: 19 low-water passes, 19 fetched now (134 MB), 10,024 ground points; curve check 0.88 m, bias -0.88 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307052_ATL08_20220422203936_04701501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307062_ATL08_20250416163500_04702701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307046_ATL08_20200708160505_02030807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307053_ATL08_20220705052412_02031607_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307059_ATL08_20230720225759_04702001_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307048_ATL08_20210424135959_04701101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307061_ATL08_20240718053605_04702401_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307060_ATL08_20240418095637_04702301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307055_ATL08_20230403162320_02031907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307063_ATL08_20250629011914_02032807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307056_ATL08_20230421031834_04701901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307065_ATL08_20260414231336_04703101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307044_ATL08_20200426072041_04700701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307047_ATL08_20210407030440_02031107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307041_ATL08_20190429004133_04700301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307043_ATL08_20200408202519_02030707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307066_ATL08_20260615201729_00283201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1759\515307067_ATL08_20260726063447_06453207_007_01_subsetted.h5
+gdw-1759: 28 low-water passes, 28 fetched now (302 MB), 15,520 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1888\515319281_ATL08_20260622083211_01273207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1888\515319266_ATL08_20200604180305_10720707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1888\515319264_ATL08_20190607112352_10720307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1888\515319273_ATL08_20230530140104_10721907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1888\515319270_ATL08_20210628112106_00741201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1888\515319279_ATL08_20260524095603_10723107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1888\515319263_ATL08_20190406142017_01270307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1888\515319262_ATL08_20190403022254_00740301_007_01_subsetted.h5
+gdw-1888: 20 low-water passes, 20 fetched now (134 MB), 4,524 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1714\515320461_ATL08_20230604131829_11481906_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1714\515320457_ATL08_20210607235957_11481106_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1714\515320459_ATL08_20220606063934_11481506_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1714\515320458_ATL08_20210621111907_13541102_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1714\515320468_ATL08_20260627074930_02033206_007_01_subsetted.h5
+  retry 1: ATL08_20260529091337_11483106_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1714\515320466_ATL08_20260529091337_11483106_007_01_subsetted.h5
+gdw-1714: 13 low-water passes, 13 fetched now (101 MB), 4,390 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-26557\515333433_ATL08_20220706165250_02261601_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-26557\515333435_ATL08_20230704233128_02262001_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-26557\515333429_ATL08_20200410075357_02260701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-26557\515333432_ATL08_20210612233428_12241107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-26557\515333430_ATL08_20200614165505_12240707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-26557\515333436_ATL08_20240402102958_02262301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-26557\515333427_ATL08_20190413011454_02260301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-26557\515333439_ATL08_20260603084758_12243107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-26557\515333428_ATL08_20190617101554_12240307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-26557\515333438_ATL08_20250605020913_12242707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-26557\515333434_ATL08_20230405035216_02261901_007_01_subsetted.h5
+gdw-26557: 13 low-water passes, 13 fetched now (185 MB), 7,051 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7657\515336594_ATL08_20210416141639_03481101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7657\515336605_ATL08_20260406233014_03483101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7657\515336597_ATL08_20210620231748_13461107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7657\515336606_ATL08_20260513095520_09043107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7657\515336601_ATL08_20230614003851_12931901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7657\515336607_ATL08_20260607203357_12933101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7657\515336603_ATL08_20250609135516_12932701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7657\515336598_ATL08_20220521072117_09041507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7657\515336593_ATL08_20200622163826_13460707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7657\515336589_ATL08_20190625095913_13460307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7657\515336604_ATL08_20250613015243_13462707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7657\515336600_ATL08_20220619055726_13461507_007_01_subsetted.h5
+gdw-7657: 22 low-water passes, 22 fetched now (201 MB), 2,536 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7660\515348765_ATL08_20210407030440_02031107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7660\515348767_ATL08_20210706224429_02031207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7660\515348769_ATL08_20230403162320_02031907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7660\515348763_ATL08_20200606053143_10950701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7660\515348762_ATL08_20200408202519_02030707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7660\515348760_ATL08_20190411134617_02030307_007_01_subsetted.h5
+gdw-7660: 15 low-water passes, 15 fetched now (101 MB), 4,613 ground points; curve check 0.68 m, bias -0.68 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1777\515419866_ATL08_20210605114525_11101101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1777\515419872_ATL08_20250429154420_06682701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1777\515419875_ATL08_20260526205900_11103101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1777\515419867_ATL08_20220505194852_06681501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1777\515419871_ATL08_20240501090602_06682301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1777\515419870_ATL08_20230515140847_08431907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1777\515419861_ATL08_20190511235053_06680301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1777\515419868_ATL08_20220517072940_08431507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1777\515419864_ATL08_20200520181047_08430707_007_01_subsetted.h5
+gdw-1777: 17 low-water passes, 17 fetched now (151 MB), 4,836 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1842\515492738_ATL08_20190710095122_01880407_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1842\515492745_ATL08_20210705231008_01881207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1842\515492751_ATL08_20230702122830_01882007_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1842\515492755_ATL08_20260618203443_00743201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1842\515492757_ATL08_20260725070030_06303207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1842\515492753_ATL08_20240622071709_00742401_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1842\515492739_ATL08_20200407205059_01880707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1842\515492750_ATL08_20230625003930_00742001_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1842\515492737_ATL08_20190410141156_01880307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1842\515492742_ATL08_20210406033019_01881107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1842\515492736_ATL08_20190403022254_00740301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1842\515492749_ATL08_20230402164904_01881907_007_01_subsetted.h5
+  retry 1: ATL08_20220404100953_01881507_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1842\515492746_ATL08_20220404100953_01881507_007_01_subsetted.h5
+gdw-1842: 22 low-water passes, 22 fetched now (218 MB), 7,212 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1854\515500899_ATL08_20230610004711_12321901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1854\515500896_ATL08_20210620231748_13461107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1854\515500897_ATL08_20220611180821_12321501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1854\515500898_ATL08_20220619055726_13461507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1854\515500902_ATL08_20260603204216_12323101_007_01_subsetted.h5
+gdw-1854: 14 low-water passes, 14 fetched now (84 MB), 693 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1821\515504341_ATL08_20210624230929_00201207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1821\515504347_ATL08_20240710055246_03482401_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1821\515504350_ATL08_20250708123107_03482801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1821\515504338_ATL08_20200418073719_03480701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1821\515504346_ATL08_20240410101317_03482301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1821\515504337_ATL08_20190421005813_03480301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1821\515504348_ATL08_20250408165208_03482701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1821\515504340_ATL08_20210416141639_03481101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1821\515504342_ATL08_20210716095630_03481201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1821\515504344_ATL08_20230413033522_03481901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1821\515504351_ATL08_20260406233014_03483101_007_01_subsetted.h5
+  retry 1: ATL08_20230621122754_00202007_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1821\515504345_ATL08_20230621122754_00202007_007_01_subsetted.h5
+gdw-1821: 15 low-water passes, 15 fetched now (201 MB), 3,571 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1890\515515454_ATL08_20260524095603_10723107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1890\515515451_ATL08_20240622071709_00742401_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1890\515515455_ATL08_20260622083211_01273207_007_01_subsetted.h5
+  retry 1: ATL08_20190403022254_00740301_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1890\515515438_ATL08_20190403022254_00740301_007_01_subsetted.h5
+gdw-1890: 18 low-water passes, 18 fetched now (67 MB), 706 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1789\515526639_ATL08_20200506192703_06300707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1789\515526655_ATL08_20260614204306_00133201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1789\515526650_ATL08_20240728174236_06302407_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1789\515526648_ATL08_20230731110421_06302007_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1789\515526646_ATL08_20230501152509_06301907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1789\515526640_ATL08_20200626045003_00130801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1789\515526642_ATL08_20210624112925_00131201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1789\515526652_ATL08_20250616140420_00132801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1789\515526638_ATL08_20190509124754_06300307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1789\515526654_ATL08_20260425111957_06303107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1789\515526651_ATL08_20250427044126_06302707_007_01_subsetted.h5
+  retry 1: ATL08_20230621004751_00132001_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1789\515526647_ATL08_20230621004751_00132001_007_01_subsetted.h5
+gdw-1789: 19 low-water passes, 19 fetched now (201 MB), 11,264 ground points; curve check 0.63 m, bias -0.62 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1806\515535541_ATL08_20220505075436_06601507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1806\515535548_ATL08_20260427102834_06603107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1806\515535544_ATL08_20230622235631_00432001_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1806\515535542_ATL08_20220624171746_00431601_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1806\515535536_ATL08_20190401013955_00430301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1806\515535540_ATL08_20210626103807_00431201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1806\515535539_ATL08_20210507011504_06601107_007_01_subsetted.h5
+  retry 1: ATL08_20200628035844_00430801_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1806\515535538_ATL08_20200628035844_00430801_007_01_subsetted.h5
+gdw-1806: 14 low-water passes, 14 fetched now (134 MB), 8,363 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611039_ATL08_20190728202813_04700402_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611054_ATL08_20240418100339_04702302_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611056_ATL08_20240718054307_04702402_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611050_ATL08_20230407160639_02641906_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611048_ATL08_20220422204638_04701502_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611063_ATL08_20260615202431_00283202_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611058_ATL08_20250416164202_04702702_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611037_ATL08_20190429004835_04700302_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611036_ATL08_20190415132925_02640306_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611047_ATL08_20210724094653_04701202_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611040_ATL08_20200412200831_02640706_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611049_ATL08_20220722162634_04701602_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611062_ATL08_20260414232038_04703102_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611045_ATL08_20210424140701_04701102_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611044_ATL08_20210411024750_02641106_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611051_ATL08_20230421032536_04701902_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1712\515611057_ATL08_20250403052254_02642706_007_01_subsetted.h5
+gdw-1712: 29 low-water passes, 29 fetched now (285 MB), 10,176 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1839\515637411_ATL08_20190510122215_06450307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1839\515637417_ATL08_20230425031028_05311901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1839\515637413_ATL08_20200507190124_06450707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1839\515637423_ATL08_20250420162647_05312701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1839\515637427_ATL08_20260418230519_05313101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1839\515637424_ATL08_20250428041547_06452707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1839\515637412_ATL08_20200430071219_05310701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1839\515637415_ATL08_20220426203112_05311501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1839\515637414_ATL08_20210428135139_05311101_007_01_subsetted.h5
+gdw-1839: 20 low-water passes, 20 fetched now (151 MB), 3,850 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1963\515787323_ATL08_20230707115429_02642007_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1963\515787324_ATL08_20240404225257_02642307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1963\515787319_ATL08_20210411025620_02641107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1963\515787315_ATL08_20190620222730_12780301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1963\515787316_ATL08_20200412201701_02640707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1963\515787329_ATL08_20260401120956_02643107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1963\515787326_ATL08_20250403053124_02642707_007_01_subsetted.h5
+  retry 1: ATL08_20200712155647_02640807_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1963\515787318_ATL08_20200712155647_02640807_007_01_subsetted.h5
+gdw-1963: 18 low-water passes, 18 fetched now (134 MB), 1,664 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7626\515923632_ATL08_20260718065121_05233207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7626\515923627_ATL08_20220627054049_00811607_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7626\515923625_ATL08_20200521060504_08510701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7626\515923630_ATL08_20250511151931_08512701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7626\515923628_ATL08_20230516020305_08511901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7626\515923624_ATL08_20190523232549_08510301_007_01_subsetted.h5
+gdw-7626: 9 low-water passes, 9 fetched now (101 MB), 5,008 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1762\515984538_ATL08_20200712155647_02640807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1762\515984532_ATL08_20190404015714_00890301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1762\515984539_ATL08_20210612000007_12091107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1762\515984536_ATL08_20200613172045_12090707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1762\515984534_ATL08_20200401083614_00890701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1762\515984543_ATL08_20220627173506_00891601_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1762\515984545_ATL08_20230407161509_02641907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1762\515984537_ATL08_20200701041604_00890801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1762\515984546_ATL08_20230608131832_12091907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1762\515984541_ATL08_20210710223610_02641207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1762\515984554_ATL08_20260701074945_02643207_007_01_subsetted.h5
+  retry 1: ATL08_20210629105527_00891201_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1762\515984550_ATL08_20250403053124_02642707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1762\515984540_ATL08_20210629105527_00891201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1762\515984553_ATL08_20260602091338_12093107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1762\515984542_ATL08_20220610063940_12091507_007_01_subsetted.h5
+gdw-1762: 23 low-water passes, 23 fetched now (252 MB), 22,943 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27093\516097055_ATL08_20220621050612_13761507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27093\516097062_ATL08_20250615010125_13762707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27093\516097059_ATL08_20240404093837_02562301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27093\516097064_ATL08_20260630183524_02563201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27093\516097058_ATL08_20230706224008_02562001_007_01_subsetted.h5
+gdw-27093: 18 low-water passes, 18 fetched now (84 MB), 230 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1706\516097642_ATL08_20190616103303_12090306_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1706\516097641_ATL08_20190531231611_09730302_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1706\516097647_ATL08_20250519150947_09732702_007_01_subsetted.h5
+gdw-1706: 9 low-water passes, 9 fetched now (50 MB), 788 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1748\516100985_ATL08_20190408014855_01500301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1748\516100987_ATL08_20200617171225_12700707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1748\516100992_ATL08_20220430202252_05921501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1748\516100991_ATL08_20220401214650_01501501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1748\516101002_ATL08_20260422225657_05923101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1748\516101001_ATL08_20250625132143_01502801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1748\516100997_ATL08_20230612131014_12701907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1748\516101005_ATL08_20260705074135_03253207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1748\516101003_ATL08_20260606090517_12703107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1748\516101004_ATL08_20260623200028_01503201_007_01_subsetted.h5
+gdw-1748: 21 low-water passes, 21 fetched now (168 MB), 4,098 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109344_ATL08_20190710095122_01880407_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109339_ATL08_20190410141156_01880307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109340_ATL08_20190428010712_04550301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109341_ATL08_20190509124754_06300307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109345_ATL08_20200407205059_01880707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109347_ATL08_20200506192703_06300707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109342_ATL08_20190530233449_09580301_007_01_subsetted.h5
+  retry 1: ATL08_20200425074621_04550701_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109349_ATL08_20200604180305_10720707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109343_ATL08_20190607112352_10720307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109354_ATL08_20210406033019_01881107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109365_ATL08_20220601072205_10721507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109348_ATL08_20200528061402_09580701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109363_ATL08_20220503084553_06301507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109346_ATL08_20200425074621_04550701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109355_ATL08_20210423142539_04551101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109356_ATL08_20210505020622_06301107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109357_ATL08_20210526125323_09581101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109374_ATL08_20230621004751_00132001_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109370_ATL08_20230420034415_04551901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109372_ATL08_20230523021205_09581901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109350_ATL08_20200626045003_00130801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109367_ATL08_20220704054951_01881607_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109364_ATL08_20220524193254_09581501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109361_ATL08_20220404100953_01881507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109375_ATL08_20230702122830_01882007_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109368_ATL08_20220721164506_04551601_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109378_ATL08_20230731110421_06302007_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109369_ATL08_20230402164904_01881907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109362_ATL08_20220421210512_04551501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109359_ATL08_20210624112925_00131201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109373_ATL08_20230530140104_10721907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109360_ATL08_20210705231008_01881207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109351_ATL08_20200707163044_01880807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516109371_ATL08_20230501152509_06301907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516145758_ATL08_20250526031717_10722707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516145756_ATL08_20250427044126_06302707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516145757_ATL08_20250518152828_09582701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516145753_ATL08_20240428220241_06302307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516145759_ATL08_20250616140420_00132801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516145765_ATL08_20260524095603_10723107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516145762_ATL08_20260413233915_04553101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516145764_ATL08_20260516220658_09583101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516145766_ATL08_20260614204306_00133201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516145763_ATL08_20260425111957_06303107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1808\516145755_ATL08_20250415170039_04552701_007_01_subsetted.h5
+gdw-1808: 57 low-water passes, 57 fetched now (755 MB), 287,156 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27068\516159042_ATL08_20210419143359_03941101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27068\516159046_ATL08_20230416035253_03941901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27068\516159048_ATL08_20240413103033_03942301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27068\516159037_ATL08_20190424011532_03940301_007_01_subsetted.h5
+  retry 1: ATL08_20200421075440_03940701_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27068\516159053_ATL08_20250711124822_03942801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27068\516159044_ATL08_20220417211320_03941501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27068\516159050_ATL08_20240713061009_03942401_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27068\516159039_ATL08_20200421075440_03940701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27068\516159051_ATL08_20250411170908_03942701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27068\516159045_ATL08_20220717165329_03941601_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27068\516159054_ATL08_20260409234732_03943101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-27068\516159041_ATL08_20210402033839_01271107_007_01_subsetted.h5
+gdw-27068: 19 low-water passes, 19 fetched now (201 MB), 6,042 ground points; curve check 3.57 m, bias +3.57 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7640\516167770_ATL08_20210406033019_01881107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7640\516167768_ATL08_20200407205059_01880707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7640\516167775_ATL08_20230402164904_01881907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7640\516167767_ATL08_20190410141156_01880307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7640\516167772_ATL08_20210705231008_01881207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7640\516167779_ATL08_20260520215842_10193101_007_01_subsetted.h5
+gdw-7640: 13 low-water passes, 13 fetched now (101 MB), 4,982 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1855\516169784_ATL08_20210716095630_03481201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1855\516169788_ATL08_20230523135208_09651907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1855\516169793_ATL08_20250519030828_09652707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1855\516169796_ATL08_20260517094702_09653107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1855\516169778_ATL08_20190421005813_03480301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1855\516169781_ATL08_20200718031707_03480801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1855\516169785_ATL08_20220525071258_09651507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1855\516169783_ATL08_20210527003326_09651107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1855\516169789_ATL08_20230712231443_03482001_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1855\516169779_ATL08_20190531111452_09650307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1855\516169794_ATL08_20250708123107_03482801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1855\516169790_ATL08_20240410101317_03482301_007_01_subsetted.h5
+  retry 1: ATL08_20250408165208_03482701_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1855\516169795_ATL08_20260505220611_07903101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1855\516169792_ATL08_20250408165208_03482701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1855\516169797_ATL08_20260615082311_00203207_007_01_subsetted.h5
+gdw-1855: 21 low-water passes, 21 fetched now (252 MB), 4,308 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1896\516178971_ATL08_20200508065541_06530701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1896\516178980_ATL08_20240503212859_07062307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1896\516178974_ATL08_20210510013225_07061107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1896\516178979_ATL08_20240430093139_06532301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1896\516178983_ATL08_20250502040730_07062707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1896\516178982_ATL08_20250428161002_06532701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1896\516178970_ATL08_20190514121355_07060307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1896\516178973_ATL08_20210506133500_06531101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1896\516178972_ATL08_20200511185305_07060707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1896\516178976_ATL08_20220508081156_07061507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1896\516178984_ATL08_20250728114918_06532801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1896\516178981_ATL08_20240730051112_06532401_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1896\516178987_ATL08_20260430104555_07063107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1896\516178985_ATL08_20250731234638_07062807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-327: 60 low-water passes, 10 fetched now (0 MB), 183,917 ground points; curve check 0.28 m, bias +0.03 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-339: 46 low-water passes, 16 fetched now (0 MB), 97,383 ground points; curve check 0.31 m, bias +0.24 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-343: 45 low-water passes, 18 fetched now (0 MB), 45,130 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-332: 40 low-water passes, 18 fetched now (0 MB), 54,197 ground points; curve check 0.46 m, bias -0.12 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-39578: 167 low-water passes, 32 fetched now (0 MB), 1,328,482 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1946: 24 low-water passes, 10 fetched now (0 MB), 29,265 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1816: 28 low-water passes, 13 fetched now (0 MB), 14,677 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1790: 22 low-water passes, 7 fetched now (0 MB), 14,291 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1753: 23 low-water passes, 8 fetched now (0 MB), 88,359 ground points; curve check 0.41 m, bias -0.04 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-7277: 24 low-water passes, 14 fetched now (0 MB), 22,663 ground points; curve check 1.97 m, bias -1.7 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1886: 28 low-water passes, 12 fetched now (0 MB), 28,971 ground points; curve check 0.41 m, bias +0.14 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1813: 17 low-water passes, 9 fetched now (0 MB), 11,190 ground points; curve check 0.14 m, bias +0.14 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1940: 26 low-water passes, 8 fetched now (0 MB), 11,385 ground points; curve check 0.5 m, bias -0.5 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-21959: 22 low-water passes, 12 fetched now (0 MB), 4,395 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1868: 22 low-water passes, 10 fetched now (0 MB), 11,077 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1822: 17 low-water passes, 3 fetched now (0 MB), 13,211 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1814: 20 low-water passes, 6 fetched now (0 MB), 16,179 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1933: 13 low-water passes, 8 fetched now (0 MB), 869 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-25748: 11 low-water passes, 5 fetched now (0 MB), 6,745 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1840: 13 low-water passes, 8 fetched now (0 MB), 1,215 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1918: 16 low-water passes, 8 fetched now (0 MB), 5,531 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1825: 13 low-water passes, 8 fetched now (0 MB), 5,997 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1867: 24 low-water passes, 12 fetched now (0 MB), 12,302 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-7664: 15 low-water passes, 4 fetched now (0 MB), 12,622 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1860: 19 low-water passes, 11 fetched now (0 MB), 10,024 ground points; curve check 0.88 m, bias -0.88 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1759: 28 low-water passes, 10 fetched now (0 MB), 15,520 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1888: 20 low-water passes, 12 fetched now (0 MB), 4,524 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1714: 13 low-water passes, 7 fetched now (0 MB), 4,390 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-26557: 13 low-water passes, 2 fetched now (0 MB), 7,051 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-7657: 22 low-water passes, 10 fetched now (0 MB), 2,536 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-7660: 15 low-water passes, 9 fetched now (0 MB), 4,613 ground points; curve check 0.68 m, bias -0.68 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1777: 17 low-water passes, 8 fetched now (0 MB), 4,836 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1842: 22 low-water passes, 9 fetched now (0 MB), 7,212 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1854: 14 low-water passes, 9 fetched now (0 MB), 693 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1821: 15 low-water passes, 3 fetched now (0 MB), 3,571 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1890: 18 low-water passes, 14 fetched now (0 MB), 706 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1789: 19 low-water passes, 7 fetched now (0 MB), 11,264 ground points; curve check 0.63 m, bias -0.62 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1806: 14 low-water passes, 6 fetched now (0 MB), 8,363 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1712: 29 low-water passes, 12 fetched now (0 MB), 10,176 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1839: 20 low-water passes, 11 fetched now (0 MB), 3,850 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1963: 18 low-water passes, 10 fetched now (0 MB), 1,664 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-7626: 9 low-water passes, 3 fetched now (0 MB), 5,008 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1762: 23 low-water passes, 8 fetched now (0 MB), 22,943 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-27093: 18 low-water passes, 13 fetched now (0 MB), 230 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+  gdw-1706 batch 0: job failed Exception: ('Bad Request', "Error: Invalid format for Job ID 'status'. Job ID must be a UUID.")
+gdw-1706: 9 low-water passes, 6 fetched now (0 MB), 788 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1748: 21 low-water passes, 11 fetched now (0 MB), 4,098 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1808: 57 low-water passes, 12 fetched now (0 MB), 287,156 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-27068: 19 low-water passes, 7 fetched now (0 MB), 6,042 ground points; curve check 3.57 m, bias +3.57 m
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-7640: 13 low-water passes, 7 fetched now (0 MB), 4,982 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1855: 21 low-water passes, 6 fetched now (0 MB), 4,308 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1896\517089769_ATL08_20190511001632_06530301_007_01_subsetted.h5
+gdw-1896: 19 low-water passes, 5 fetched now (17 MB), 7,389 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7663\517091708_ATL08_20200609172905_11480707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7663\517091712_ATL08_20210707103846_02111201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7663\517091707_ATL08_20200409081936_02110701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7663\517091709_ATL08_20210407145858_02111101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7663\517091704_ATL08_20190612104953_11480307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7663\517091705_ATL08_20190612224410_11560301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7663\517091703_ATL08_20190412014034_02110301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7663\517091716_ATL08_20230404041752_02111901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7663\517091719_ATL08_20240401105537_02112301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7663\517091724_ATL08_20260430104555_07063107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7663\517091725_ATL08_20260529092208_11483107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7663\517091711_ATL08_20210608000827_11481107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7663\517091726_ATL08_20260627075801_02033207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7663\517091727_ATL08_20260627195220_02113201_007_01_subsetted.h5
+  retry 1: ATL08_20230604132659_11481907_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7663\517091717_ATL08_20230604132659_11481907_007_01_subsetted.h5
+gdw-7663: 25 low-water passes, 25 fetched now (252 MB), 23,366 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1903\517150474_ATL08_20210502014903_05841107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1903\517150478_ATL08_20220730040837_05841607_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1903\517150470_ATL08_20200430071219_05310701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1903\517150479_ATL08_20230425031028_05311901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1903\517150483_ATL08_20250420162647_05312701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1903\517150476_ATL08_20220430082834_05841507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1903\517150475_ATL08_20210728093132_05311201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1903\517150471_ATL08_20200503190943_05840707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1903\517150481_ATL08_20240422094808_05312301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1903\517150472_ATL08_20200730025207_05310801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1903\517150477_ATL08_20220726161113_05311601_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1903\517150485_ATL08_20260422110240_05843107_007_01_subsetted.h5
+  retry 1: ATL08_20190503003312_05310301_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1903\517150469_ATL08_20190503003312_05310301_007_01_subsetted.h5
+gdw-1903: 17 low-water passes, 17 fetched now (218 MB), 5,840 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155401_ATL08_20240709061829_03332401_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155387_ATL08_20220512195755_07751501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155380_ATL08_20210423023121_04471107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155379_ATL08_20210415144217_03331101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155373_ATL08_20200424195204_04470707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155367_ATL08_20190518235950_07750301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155384_ATL08_20210715102208_03331201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155368_ATL08_20190526114852_08890307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155378_ATL08_20200724153150_04470807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155389_ATL08_20220622061451_00051607_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155366_ATL08_20190427131255_04470307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155403_ATL08_20250407171750_03332701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155372_ATL08_20200417080258_03330701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155399_ATL08_20240416222758_04472307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155388_ATL08_20220520074657_08891507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155374_ATL08_20200516063902_07750701_007_01_subsetted.h5
+  retry 1: ATL08_20190420012352_03330301_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155377_ATL08_20200717034246_03330801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155400_ATL08_20240508091442_07752301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155369_ATL08_20190620222730_12780301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155381_ATL08_20210514131823_07751101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155365_ATL08_20190420012352_03330301_007_01_subsetted.h5
+  retry 1: ATL08_20220421091054_04471507_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155394_ATL08_20230511023706_07751901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155395_ATL08_20230613010431_12781901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155382_ATL08_20210522010725_08891107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155404_ATL08_20250415050623_04472707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155393_ATL08_20230419155000_04471907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155398_ATL08_20240409103857_03332301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155386_ATL08_20220421091054_04471507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155392_ATL08_20230412040100_03331901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517155375_ATL08_20200523182806_08890707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517176611_ATL08_20250608142052_12782701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517176613_ATL08_20250715004545_04472807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517176614_ATL08_20260405235553_03333101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517176616_ATL08_20260504223149_07753101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517176619_ATL08_20260713072456_04473207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517176617_ATL08_20260512102059_08893107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517176618_ATL08_20260705193553_03333201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1846\517176615_ATL08_20260413114457_04473107_007_01_subsetted.h5
+gdw-1846: 50 low-water passes, 50 fetched now (638 MB), 128,704 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1894\517181311_ATL08_20190620103312_12700307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1894\517181310_ATL08_20190616223550_12170301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1894\517181312_ATL08_20200614051502_12170701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1894\517181323_ATL08_20260606090517_12703107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1894\517181315_ATL08_20210615235147_12701107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1894\517181314_ATL08_20210612115425_12171101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1894\517181318_ATL08_20230609011250_12171901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1894\517181316_ATL08_20220610183356_12171501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1894\517181317_ATL08_20220614063122_12701507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1894\517181319_ATL08_20230612131014_12701907_007_01_subsetted.h5
+gdw-1894: 15 low-water passes, 15 fetched now (168 MB), 6,817 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1770\517185134_ATL08_20260414231336_04703101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1770\517185130_ATL08_20210407030440_02031107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1770\517185136_ATL08_20260726063447_06453207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1770\517185127_ATL08_20200408202519_02030707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1770\517185135_ATL08_20260615201729_00283201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1770\517185132_ATL08_20220705052412_02031607_007_01_subsetted.h5
+gdw-1770: 10 low-water passes, 10 fetched now (101 MB), 3,847 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1902\517189659_ATL08_20210625110346_00281201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1902\517189658_ATL08_20200627042424_00280801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1902\517189662_ATL08_20250617133840_00282801_007_01_subsetted.h5
+gdw-1902: 6 low-water passes, 6 fetched now (50 MB), 449 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1786\517192442_ATL08_20210612000007_12091107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1786\517192444_ATL08_20220610063940_12091507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1786\517192437_ATL08_20190604230049_10340301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1786\517192441_ATL08_20210531121924_10341101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1786\517192445_ATL08_20230528013803_10341901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1786\517192449_ATL08_20260602091338_12093107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1786\517192450_ATL08_20260701074945_02643207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1786\517192443_ATL08_20220529185901_10341501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1786\517192447_ATL08_20250523145420_10342701_007_01_subsetted.h5
+gdw-1786: 14 low-water passes, 14 fetched now (151 MB), 4,276 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39585\517200410_ATL08_20260430224013_07143101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39585\517200407_ATL08_20220516075519_08281507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39585\517200400_ATL08_20190515000812_07140301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39585\517200411_ATL08_20260508102917_08283107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39585\517200409_ATL08_20250502160150_07142701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39585\517200402_ATL08_20200512064722_07140701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39585\517200408_ATL08_20230507024528_07141901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39585\517200403_ATL08_20210510132642_07141101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-39585\517200406_ATL08_20220508200612_07141501_007_01_subsetted.h5
+gdw-39585: 13 low-water passes, 13 fetched now (151 MB), 3,396 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1909\517207315_ATL08_20220401095233_01421507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1909\517207314_ATL08_20210403031300_01421107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1909\517207313_ATL08_20200404203339_01420707_007_01_subsetted.h5
+gdw-1909: 8 low-water passes, 8 fetched now (50 MB), 2,117 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7667\517208564_ATL08_20190404015714_00890301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7667\517208565_ATL08_20200630162147_00810807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7667\517208568_ATL08_20210629105527_00891201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7667\517208571_ATL08_20230625121933_00812007_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7667\517208563_ATL08_20190403140257_00810307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7667\517208576_ATL08_20250621133014_00892801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7667\517208567_ATL08_20210628230109_00811207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7667\517208575_ATL08_20250621013557_00812807_007_01_subsetted.h5
+gdw-7667: 16 low-water passes, 16 fetched now (134 MB), 6,323 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1910\517212754_ATL08_20190505125614_05690307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1910\517212766_ATL08_20250423044958_05692707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1910\517212753_ATL08_20190403022254_00740301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1910\517212763_ATL08_20240424221116_05692307_007_01_subsetted.h5
+gdw-1910: 15 low-water passes, 15 fetched now (67 MB), 1,727 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7646\517220001_ATL08_20260425111957_06303107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7646\517219991_ATL08_20200506192703_06300707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7646\517219999_ATL08_20240428220241_06302307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7646\517219990_ATL08_20190509124754_06300307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7646\517220000_ATL08_20250427044126_06302707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7646\517219997_ATL08_20230527020340_10191901_007_01_subsetted.h5
+gdw-7646: 13 low-water passes, 13 fetched now (101 MB), 2,710 ground points

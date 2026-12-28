@@ -1,0 +1,51 @@
+gdw_id,name,status,h0_m,n,bias_m,rmse_m,rmse_after_bias_m,unc_med_m,within_unc,sources
+1643,Thein Dam,ok,465.0,553,-5.53,6.26,2.2,2.18,0.81,CEA official
+1666,Bhakra Dam (Govind),ok,481.0,585,-4.63,6.18,3.5,2.22,0.52,CEA official
+1687,Tehri,ok,,572,-18.86,21.18,8.46,3.74,0.26,CEA official
+1705,Ramganga,ok,346.0,503,0.59,1.97,1.89,2.16,0.77,CEA official
+1717,Sarda Sagar,ok,186.0,15,0.44,9.23,9.09,2.02,0.87,SWOT
+1798,Maithon (Maithon Reservoir),ok,139.0,43,-0.95,1.14,0.49,2.05,1.0,SWOT
+1801,Panchet Hill (Panchet Hill Reservoir),ok,123.0,33,-0.78,0.99,0.58,2.03,1.0,SWOT
+1814,Chandil,ok,172.0,51,-0.63,1.11,0.76,2.1,0.96,SWOT
+1816,Kangsabati Kumari,ok,126.0,71,-0.8,0.85,0.27,2.03,1.0,SWOT
+1838,Totladoh,ok,481.0,24,-0.68,0.94,0.57,2.13,1.0,SWOT
+1840,Salandi,ok,75.0,3,,,,,,
+1841,Upper Wardha,ok,336.00000000000006,86,-0.36,0.8,0.62,2.04,1.0,SWOT
+1852,Ravishankar Sagar,ok,345.0,21,0.55,0.88,0.63,2.05,1.0,SWOT
+1873,Majalgaon,ok,427.0,54,-0.2,0.39,0.31,2.02,1.0,SWOT
+1880,Upper Kolab,ok,849.0,290,0.87,1.34,0.95,2.02,0.96,CEA official
+1883,Mulshi Lake,ok,599.0,379,3.9,3.8,1.82,2.33,0.91,CEA official
+1885,Jalaput,ok,845.0,6,21.0,20.84,0.41,32.57,1.0,CEA official
+1895,Koyna,ok,641.0,283,-7.7,8.06,1.39,2.26,0.94,CEA official
+1915,Malaprabha,ok,619.0,53,-0.24,1.64,1.68,2.03,0.94,SWOT
+1918,Gajuladinne,ok,,70,-0.32,1.1,1.03,2.03,0.99,SWOT
+1921,Supa,ok,544.0,132,1.19,2.23,2.19,2.67,0.89,CEA official
+1959,Idukki,ok,722.0,123,3.69,3.74,1.53,2.68,0.91,CEA official
+1961,Periyar,ok,861.0,163,827.65,827.7,1.2,2.81,0.97,CEA official
+1963,Kallada,ok,105.0,31,4.5,5.02,1.94,5.85,1.0,SWOT
+26725,Unnamed dam,ok,,89,-1.22,1.4,0.45,2.1,1.0,SWOT
+315,Pong Dam (Beas),ok,408.0,224,-2.14,3.3,1.99,2.07,0.88,CEA official
+323,Rana Pratap Sagar (Rana Pratap),ok,345.0,243,-0.03,0.77,0.77,2.06,0.96,CEA official
+325,Gandhi Sagar (Gandhi),ok,386.0,501,-0.7,0.98,0.56,2.01,0.99,CEA official
+326,Rihand (Govind Ballabah Pant),ok,263.9999999999999,30,3.13,3.17,0.23,2.07,1.0,CEA official
+327,Bansagar Dam (Bansagar Lake),ok,,104,-1.38,1.64,0.73,2.01,0.99,SWOT
+334,Sardar Sarovar,ok,108.0,223,8.79,19.08,15.06,2.08,0.71,CEA official
+336,Hirakud,ok,186.0,333,-0.06,1.47,1.47,2.01,0.92,"CEA official,Satellite shoreline"
+337,Ukai (Ukal),ok,97.0,549,0.25,0.64,0.65,2.01,0.98,CEA official
+339,Jayakwadi Stage 1 (Jayakwadi),ok,458.5,70,-0.15,0.39,0.33,2.01,1.0,SWOT
+340,Upper Indrawati,ok,639.0,391,12.75,16.36,7.51,2.16,0.91,"CEA official,SWOT"
+341,Sriram Sagar,ok,327.0,22,-3.93,4.66,1.66,2.01,0.73,SWOT
+344,Balimela,ok,449.0,364,1.55,1.94,1.07,2.07,0.91,CEA official
+345,Ujani,ok,492.50000000000006,82,-0.14,0.6,0.57,2.03,1.0,SWOT
+347,Singur,ok,520.0,14,1.26,2.34,1.62,2.03,1.0,SWOT
+351,Nagarjuna Sagar (Nagarjuna),ok,158.99999999999997,206,-0.18,2.29,2.25,2.17,0.79,CEA official
+352,Almatti,ok,507.0,340,1.32,1.44,0.82,2.0,0.96,CEA official
+355,Srisailam (Srisailam Reservoir),ok,261.0,106,0.35,0.7,0.58,2.01,0.99,CEA official
+363,Linganamakki,ok,551.0,273,8.72,8.94,1.46,2.02,0.9,CEA official
+367,Mettur,ok,235.0,121,0.88,1.26,1.07,2.31,0.95,"CEA official,Satellite shoreline"
+40154,Unnamed dam,ok,,99,-0.52,0.59,0.3,2.02,1.0,SWOT
+40181,Unnamed dam,ok,,874,0.0,0.0,0.0,2.08,1.0,Terrain shoreline (Copernicus DEM + NASADEM)
+5189,Pothundy,ok,88.0,30,-2.23,3.54,2.48,3.93,0.93,SWOT
+6951,Indirasagar,ok,257.0,0,,,,,,
+7434,Rengali,ok,116.9999999999999,168,-0.24,1.35,1.36,2.04,0.91,CEA official
+7673,Idamalayar,ok,156.0,68,1.56,2.3,1.77,5.44,0.99,CEA official

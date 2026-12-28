@@ -1,0 +1,51 @@
+REDONE gdw-1772 Rajsamand: 2026-12-14 seen 9.7 km2, hidden 0.0 km2, 322 s
+REDONE gdw-1778 Sirsi: 2026-12-10 seen 27.41 km2, hidden 0.0 km2, 399 s
+REDONE gdw-1786 Sajnam: 2026-12-11 seen 15.77 km2, hidden 0.0 km2, 426 s
+REDONE gdw-1794 Konar: 2026-12-17 seen 20.42 km2, hidden 0.0 km2, 505 s
+REDONE gdw-1802 Mahi (Mahi Bajaj Sagar Reservoir): 2026-12-09 seen 84.83 km2, hidden 0.0 km2, 1454 s
+REDONE gdw-1808 Kadana: 2026-12-17 seen 80.67 km2, hidden 32.32 km2, 5465 s
+REDONE gdw-1816 Kangsabati Kumari: 2026-12-17 seen 79.85 km2, hidden 0.0 km2, 460 s
+REDONE gdw-1825 Kharung: 2026-12-15 seen 27.73 km2, hidden 0.0 km2, 247 s
+REDONE gdw-1838 Totladoh: 2026-12-18 seen 27.73 km2, hidden 1.51 km2, 548 s
+FAIL gdw-1842 ValueError: no water seen on 2026-12-17
+REDONE gdw-1847 Lower Wunna: 2026-12-18 seen 20.06 km2, hidden 2.42 km2, 324 s
+REDONE gdw-1853 Murumsilli: 2026-12-10 seen 17.07 km2, hidden 0.0 km2, 176 s
+REDONE gdw-1858 Sondur: 2026-12-10 seen 11.99 km2, hidden 0.0 km2, 154 s
+REDONE gdw-1862 Gangapur: 2026-12-09 seen 17.03 km2, hidden 0.0 km2, 176 s
+FAIL gdw-1866 LookupError: no L9 image on 2026-12-12 in Planetary Computer
+REDONE gdw-1871 Manikdoh: 2026-12-04 seen 12.27 km2, hidden 0.72 km2, 213 s; 6m LookupError: no S2 image on 2026-06-04 in Planetary Computer
+REDONE gdw-1880 Upper Kolab: 2026-12-10 seen 92.69 km2, hidden 0.01 km2, 2401 s
+REDONE gdw-1885 Jalaput: 2026-12-10 seen 65.11 km2, hidden 0.0 km2, 687 s
+REDONE gdw-1889 Vir Baji Pasalkar: 2026-12-10 seen 17.17 km2, hidden 0.0 km2, 488 s
+REDONE gdw-1893 Mhaswad: 2026-12-09 seen 2.53 km2, hidden 0.0 km2, 144 s
+REDONE gdw-1901 Musi: 2026-12-08 seen 0.32 km2, hidden 26.02 km2, 217 s
+REDONE gdw-1908 Dindi: 2026-11-23 seen 2.47 km2, hidden 0.0 km2, 163 s
+REDONE gdw-1912 Jurala: 2026-12-08 seen 42.82 km2, hidden 0.11 km2, 450 s
+REDONE gdw-1918 Gajuladinne: 2026-12-18 seen 14.55 km2, hidden 0.0 km2, 216 s
+FAIL gdw-1928 LookupError: no L8 image on 2026-11-20 in Planetary Computer
+REDONE gdw-1940 Hemavathy: 2026-12-12 seen 43.26 km2, hidden 0.0 km2, 899 s
+REDONE gdw-1956 Parambikulam: 2026-12-08 seen 0.91 km2, hidden 18.14 km2, 212 s
+REDONE gdw-20845 Gondli Tank: 2026-12-14 seen 17.15 km2, hidden 0.0 km2, 344 s
+REDONE gdw-26113 Cumbhum Dam: 2026-12-08 seen 7.95 km2, hidden 7.59 km2, 191 s
+REDONE gdw-27062 Dam near Bheempura: 2026-12-09 seen 1.16 km2, hidden 0.0 km2, 140 s
+REDONE gdw-29087 Dam near Mirjapur: 2026-12-08 seen 9.52 km2, hidden 0.0 km2, 235 s
+REDONE gdw-326 Rihand (Govind Ballabah Pant): 2026-12-10 seen 386.59 km2, hidden 0.69 km2, 2041 s
+REDONE gdw-332 Tawa (Tawa Reservoir): 2026-12-12 seen 58.64 km2, hidden 94.18 km2, 2317 s
+REDONE gdw-339 Jayakwadi Stage 1 (Jayakwadi): 2026-12-04 seen 259.27 km2, hidden 40.34 km2, 2431 s
+REDONE gdw-344 Balimela: 2026-12-10 seen 144.42 km2, hidden 0.0 km2, 2342 s
+REDONE gdw-352 Almatti: 2026-12-08 seen 105.41 km2, hidden 216.07 km2, 3102 s
+REDONE gdw-367 Mettur: 2026-12-13 seen 62.87 km2, hidden 1.73 km2, 3803 s
+REDONE gdw-39582 Rajiv Sagar Dam: 2026-12-18 seen 15.85 km2, hidden 0.0 km2, 667 s
+REDONE gdw-40154 Dam near Gomewakdi: 2026-12-08 seen 28.36 km2, hidden 0.0 km2, 1445 s
+REDONE gdw-5205 Vaigai: 2026-11-04 seen 11.13 km2, hidden 0.49 km2, 468 s
+FAIL gdw-6953 ValueError: no water seen on 2026-12-14
+REDONE gdw-7337 North Koel: 2026-12-05 seen 70.75 km2, hidden 0.61 km2, 7654 s
+REDONE gdw-7620 Dam near Sirsi: 2026-12-07 seen 18.38 km2, hidden 0.0 km2, 379 s; 24m LookupError: no L8 image on 2024-12-09 in Planetary Computer
+FAIL gdw-7628 ValueError: no water seen on 2026-12-17
+REDONE gdw-7636 Dam near Balod: 2026-12-10 seen 37.25 km2, hidden 0.0 km2, 650 s
+REDONE gdw-7641 Bhatsa Dam: 2026-12-14 seen 20.04 km2, hidden 0.0 km2, 673 s; 6m LookupError: no S2 image on 2026-05-13 in Planetary Computer
+REDONE gdw-7651 Satiguda Dam: 2026-12-10 seen 10.64 km2, hidden 0.0 km2, 437 s; 6m LookupError: no S2 image on 2026-06-05 in Planetary Computer
+REDONE gdw-7659 Chandoli Dam: 2026-12-14 seen 11.76 km2, hidden 15.51 km2, 849 s
+FAIL gdw-7665 LookupError: no L9 image on 2026-12-12 in Planetary Computer
+REDONE gdw-7671 Veeranam Lake: 2026-11-30 seen 20.98 km2, hidden 0.08 km2, 532 s
+REDO-OUTLINES DONE

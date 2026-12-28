@@ -1,0 +1,191 @@
+5.5,93.5: 9 water bodies
+7.5,75.5: 2949 water bodies
+7.5,77.5: 43 water bodies
+9.5,75.5: retry 1 (HTTP Error 504: Gateway Time-out)
+9.5,75.5: retry 2 (HTTP Error 504: Gateway Time-out)
+9.5,75.5: retry 3 (HTTP Error 504: Gateway Time-out)
+9.5,75.5: retry 4 (HTTP Error 504: Gateway Time-out)
+9.5,75.5: retry 5 (HTTP Error 504: Gateway Time-out)
+9.5,77.5: 234 water bodies
+9.5,79.5: 169 water bodies
+9.5,91.5: 0 water bodies
+11.5,73.5: retry 1 (HTTP Error 504: Gateway Time-out)
+11.5,73.5: 1378 water bodies
+11.5,75.5: retry 1 (HTTP Error 504: Gateway Time-out)
+11.5,75.5: 948 water bodies
+11.5,77.5: retry 1 (HTTP Error 504: Gateway Timeout)
+11.5,77.5: retry 2 (HTTP Error 504: Gateway Time-out)
+11.5,77.5: 497 water bodies
+11.5,79.5: retry 1 (HTTP Error 504: Gateway Time-out)
+11.5,79.5: 437 water bodies
+11.5,91.5: 6 water bodies
+13.5,73.5: 113 water bodies
+13.5,75.5: 152 water bodies
+13.5,77.5: retry 1 (HTTP Error 504: Gateway Timeout)
+13.5,77.5: retry 2 (HTTP Error 504: Gateway Time-out)
+13.5,77.5: 94 water bodies
+13.5,79.5: 42 water bodies
+15.5,71.5: 2 water bodies
+15.5,73.5: 136 water bodies
+15.5,75.5: 43 water bodies
+15.5,77.5: retry 1 (HTTP Error 504: Gateway Time-out)
+15.5,77.5: retry 2 (HTTP Error 504: Gateway Time-out)
+15.5,77.5: 230 water bodies
+15.5,79.5: retry 1 (HTTP Error 504: Gateway Time-out)
+15.5,79.5: 188 water bodies
+15.5,81.5: retry 1 (HTTP Error 504: Gateway Timeout)
+15.5,81.5: 205 water bodies
+17.5,71.5: 263 water bodies
+17.5,73.5: retry 1 (HTTP Error 504: Gateway Timeout)
+17.5,73.5: 244 water bodies
+17.5,75.5: retry 1 (HTTP Error 504: Gateway Time-out)
+17.5,75.5: retry 2 (HTTP Error 504: Gateway Time-out)
+17.5,75.5: retry 3 (HTTP Error 504: Gateway Time-out)
+17.5,75.5: 70 water bodies
+17.5,77.5: 140 water bodies
+17.5,79.5: 72 water bodies
+17.5,81.5: 1184 water bodies
+17.5,83.5: 1969 water bodies
+19.5,69.5: 14 water bodies
+19.5,71.5: 79 water bodies
+19.5,73.5: retry 1 (HTTP Error 504: Gateway Time-out)
+19.5,73.5: 112 water bodies
+19.5,75.5: 27 water bodies
+19.5,77.5: retry 1 (HTTP Error 504: Gateway Time-out)
+19.5,77.5: retry 2 (HTTP Error 504: Gateway Timeout)
+19.5,77.5: retry 3 (HTTP Error 504: Gateway Time-out)
+19.5,77.5: retry 4 (HTTP Error 504: Gateway Time-out)
+19.5,77.5: 86 water bodies
+19.5,79.5: 64 water bodies
+19.5,81.5: 87 water bodies
+19.5,83.5: retry 1 (HTTP Error 504: Gateway Time-out)
+19.5,83.5: 95 water bodies
+19.5,85.5: 70 water bodies
+21.5,67.5: retry 1 (HTTP Error 504: Gateway Time-out)
+21.5,67.5: retry 2 (HTTP Error 504: Gateway Time-out)
+21.5,67.5: retry 3 (HTTP Error 504: Gateway Time-out)
+21.5,67.5: retry 4 (HTTP Error 504: Gateway Time-out)
+21.5,67.5: 32 water bodies
+21.5,69.5: retry 1 (HTTP Error 504: Gateway Timeout)
+21.5,69.5: 146 water bodies
+21.5,71.5: 124 water bodies
+21.5,73.5: 46 water bodies
+21.5,75.5: 43 water bodies
+21.5,77.5: 23 water bodies
+21.5,79.5: retry 1 (HTTP Error 504: Gateway Time-out)
+21.5,79.5: retry 2 (HTTP Error 504: Gateway Time-out)
+21.5,79.5: retry 3 (HTTP Error 504: Gateway Time-out)
+21.5,79.5: 63 water bodies
+21.5,81.5: retry 1 (HTTP Error 504: Gateway Timeout)
+21.5,81.5: 33 water bodies
+21.5,83.5: retry 1 (HTTP Error 504: Gateway Time-out)
+21.5,83.5: retry 2 (HTTP Error 504: Gateway Time-out)
+21.5,83.5: 51 water bodies
+21.5,85.5: 105 water bodies
+21.5,87.5: 984 water bodies
+21.5,89.5: 1664 water bodies
+21.5,91.5: retry 1 (HTTP Error 504: Gateway Timeout)
+21.5,91.5: retry 2 (HTTP Error 504: Gateway Time-out)
+21.5,91.5: retry 3 (HTTP Error 504: Gateway Timeout)
+21.5,91.5: 229 water bodies
+23.5,67.5: retry 1 (HTTP Error 504: Gateway Time-out)
+23.5,67.5: retry 2 (HTTP Error 504: Gateway Time-out)
+23.5,67.5: 37 water bodies
+23.5,69.5: 3 water bodies
+23.5,71.5: retry 1 (HTTP Error 504: Gateway Timeout)
+23.5,71.5: retry 2 (HTTP Error 504: Gateway Timeout)
+23.5,71.5: retry 3 (HTTP Error 504: Gateway Time-out)
+23.5,71.5: 60 water bodies
+23.5,73.5: retry 1 (HTTP Error 504: Gateway Timeout)
+23.5,73.5: retry 2 (HTTP Error 504: Gateway Time-out)
+23.5,73.5: retry 3 (HTTP Error 504: Gateway Time-out)
+23.5,73.5: 111 water bodies
+23.5,75.5: 48 water bodies
+23.5,77.5: retry 1 (HTTP Error 504: Gateway Time-out)
+23.5,77.5: 32 water bodies
+23.5,79.5: retry 1 (HTTP Error 504: Gateway Time-out)
+23.5,79.5: retry 2 (HTTP Error 504: Gateway Time-out)
+23.5,79.5: retry 3 (HTTP Error 504: Gateway Time-out)
+23.5,79.5: 42 water bodies
+23.5,81.5: retry 1 (HTTP Error 504: Gateway Timeout)
+23.5,81.5: 44 water bodies
+23.5,83.5: 48 water bodies
+23.5,85.5: retry 1 (HTTP Error 504: Gateway Time-out)
+23.5,85.5: 105 water bodies
+23.5,87.5: 316 water bodies
+23.5,89.5: retry 1 (HTTP Error 504: Gateway Timeout)
+23.5,89.5: 555 water bodies
+23.5,91.5: 123 water bodies
+23.5,93.5: 17 water bodies
+25.5,69.5: retry 1 (HTTP Error 504: Gateway Timeout)
+25.5,69.5: 1 water bodies
+25.5,71.5: retry 1 (HTTP Error 504: Gateway Time-out)
+25.5,71.5: 52 water bodies
+25.5,73.5: 48 water bodies
+25.5,75.5: 424 water bodies
+25.5,77.5: 66 water bodies
+25.5,79.5: 37 water bodies
+25.5,81.5: 67 water bodies
+25.5,83.5: 113 water bodies
+25.5,85.5: 186 water bodies
+25.5,87.5: 178 water bodies
+25.5,89.5: retry 1 (HTTP Error 504: Gateway Time-out)
+25.5,89.5: 83 water bodies
+25.5,91.5: 33 water bodies
+25.5,93.5: retry 1 (HTTP Error 504: Gateway Time-out)
+25.5,93.5: 47 water bodies
+25.5,95.5: 3 water bodies
+27.5,69.5: retry 1 (HTTP Error 504: Gateway Time-out)
+27.5,69.5: 26 water bodies
+27.5,71.5: retry 1 (HTTP Error 504: Gateway Time-out)
+27.5,71.5: retry 2 (HTTP Error 504: Gateway Time-out)
+27.5,71.5: 11 water bodies
+27.5,73.5: 16 water bodies
+27.5,75.5: retry 1 (HTTP Error 504: Gateway Time-out)
+27.5,75.5: retry 2 (HTTP Error 504: Gateway Time-out)
+27.5,75.5: 231 water bodies
+27.5,77.5: retry 1 (HTTP Error 504: Gateway Timeout)
+27.5,77.5: 38 water bodies
+27.5,79.5: 68 water bodies
+27.5,81.5: 131 water bodies
+27.5,87.5: 107 water bodies
+27.5,91.5: 75 water bodies
+27.5,93.5: 25 water bodies
+27.5,95.5: 80 water bodies
+29.5,71.5: 96 water bodies
+29.5,73.5: 104 water bodies
+29.5,75.5: 138 water bodies
+29.5,77.5: retry 1 (HTTP Error 504: Gateway Time-out)
+29.5,77.5: retry 2 (HTTP Error 504: Gateway Time-out)
+29.5,77.5: retry 3 (HTTP Error 504: Gateway Timeout)
+29.5,77.5: 89 water bodies
+29.5,79.5: 56 water bodies
+31.5,73.5: retry 1 (HTTP Error 504: Gateway Time-out)
+31.5,73.5: retry 2 (HTTP Error 504: Gateway Timeout)
+31.5,73.5: retry 3 (HTTP Error 504: Gateway Time-out)
+31.5,73.5: 159 water bodies
+31.5,75.5: 111 water bodies
+31.5,77.5: retry 1 (HTTP Error 504: Gateway Time-out)
+31.5,77.5: 68 water bodies
+31.5,79.5: 17 water bodies
+33.5,71.5: 127 water bodies
+33.5,73.5: 227 water bodies
+33.5,75.5: retry 1 (HTTP Error 504: Gateway Time-out)
+33.5,75.5: 51 water bodies
+33.5,77.5: 45 water bodies
+33.5,79.5: retry 1 (HTTP Error 504: Gateway Time-out)
+33.5,79.5: 31 water bodies
+35.5,71.5: retry 1 (HTTP Error 504: Gateway Time-out)
+35.5,71.5: 40 water bodies
+35.5,73.5: retry 1 (HTTP Error 504: Gateway Time-out)
+35.5,73.5: retry 2 (HTTP Error 504: Gateway Time-out)
+35.5,73.5: retry 3 (HTTP Error 504: Gateway Time-out)
+35.5,73.5: 47 water bodies
+35.5,75.5: 1 water bodies
+35.5,77.5: retry 1 (HTTP Error 504: Gateway Time-out)
+35.5,77.5: retry 2 (HTTP Error 504: Gateway Timeout)
+35.5,77.5: 11 water bodies
+35.5,79.5: 6 water bodies
+done
+9.5,75.5: 14785 water bodies
+done

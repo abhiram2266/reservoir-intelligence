@@ -1,0 +1,12 @@
+NONE gdw-1706 no river crosses the full-level lake edge (gap was None)
+NONE gdw-1715 no river crosses the full-level lake edge (gap was None)
+FAIL gdw-1717 TypeError: unsupported format string passed to NoneType.__format__
+FIXED gdw-1768 gap 1.1 km -> 1.06 km, rivers 1
+FIXED gdw-1781 gap 1.2 km -> 1.25 km, rivers 1
+NONE gdw-20845 no river crosses the full-level lake edge (gap was None)
+NONE gdw-26113 no river crosses the full-level lake edge (gap was None)
+FIXED gdw-27059 gap 1.0 km -> 1.04 km, rivers 1
+NONE gdw-38988 no river crosses the full-level lake edge (gap was None)
+FAIL gdw-7646 TypeError: unsupported format string passed to NoneType.__format__
+FIXED gdw-7664 gap 1.2 km -> 1.16 km, rivers 1
+NONE gdw-7667 no river crosses the full-level lake edge (gap was None)

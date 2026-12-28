@@ -1,0 +1,240 @@
+DONE gdw-1959 catchment 1183 -> 1581 km2, lake inside 1.000, outlets [4121152590, 4121599240, 4121152870, 4121152880, 4121599340], inlets 2, rivers rebuilt
+DONE gdw-367 catchment 43163 -> 43163 km2, lake inside 1.000, outlets [4121595310, 4121142570, 4121142590, 4121142900, 4121143160, 4121142920, 4121142330, 4121142640, 4121142580, 4121143150], inlets 3, rivers kept
+DONE gdw-1851 catchment 834 -> 834 km2, lake inside 1.000, outlets [4121033860, 4121033870], inlets 1, rivers rebuilt
+DONE gdw-355 catchment 210373 -> 210985 km2, lake inside 1.000, outlets [4121099710, 4121100550, 4121100590, 4121100560, 4121100570, 4121100040, 4121101520, 4121578840, 4121101680, 4121101640, 4121100050, 4121099780, 4121100230, 4121579080, 4121102130, 4121101500, 4121101510, 4121579000], inlets 3, rivers rebuilt
+DONE gdw-355 catchment 210985 -> 210985 km2, lake inside 1.000, outlets [4121099710, 4121100550, 4121100590, 4121100560, 4121100570, 4121100040, 4121101520, 4121578840, 4121101680, 4121101640, 4121100050, 4121099780, 4121100230, 4121579080, 4121102130, 4121101500, 4121101510, 4121579000], inlets 1, rivers kept
+DONE gdw-355 catchment 210985 -> 210985 km2, lake inside 1.000, outlets [4121099710, 4121100550, 4121100590, 4121100560, 4121100570, 4121100040, 4121101520, 4121578840, 4121101680, 4121101640, 4121100050, 4121099780, 4121100230, 4121579080, 4121102130, 4121101500, 4121101510, 4121579000], inlets 2, rivers rebuilt
+DONE gdw-1959 catchment 1581 -> 1581 km2, lake inside 1.000, outlets [4121152590, 4121599240, 4121152870, 4121152880, 4121599340], inlets 2, rivers rebuilt
+DONE gdw-10346 catchment 54610 -> 54610 km2, lake inside 1.000, outlets [4121585360], inlets 1, rivers kept
+DONE gdw-10557 catchment 169 -> 169 km2, lake inside 1.000, outlets [4121600890], inlets 1, rivers kept
+DONE gdw-1643 catchment 6310 -> 6310 km2, lake inside 1.000, outlets [4121408550, 4120689970, 4121406720, 4120690100, 4121407000], inlets 2, rivers kept
+DONE gdw-1666 catchment 52808 -> 52808 km2, lake inside 1.000, outlets [4120726490, 4120721510, 4120724980, 4120725310, 4120725320, 4120721650, 4120723650], inlets 1, rivers kept
+DONE gdw-1687 catchment 7483 -> 7483 km2, lake inside 1.000, outlets [4121434310, 4120753850, 4120750990, 4120748190, 4120753860], inlets 2, rivers kept
+DONE gdw-1705 catchment 3282 -> 3282 km2, lake inside 1.000, outlets [4121443640, 4120780820, 4120780620, 4120779210, 4120779220], inlets 2, rivers kept
+DONE gdw-1706 catchment 133 -> 133 km2, lake inside 1.000, outlets [4120792260], inlets 0, rivers rebuilt
+DONE gdw-1712 catchment 4323 -> 648 km2, lake inside 1.000, outlets [4121448760, 4120795470], inlets 1, rivers kept
+DONE gdw-1714 catchment 495 -> 443 km2, lake inside 1.000, outlets [4120800200, 4120800210], inlets 2, rivers kept
+DONE gdw-1715 catchment 309 -> 309 km2, lake inside 1.000, outlets [4120801990], inlets 0, rivers rebuilt
+DONE gdw-1717 catchment 140 -> 140 km2, lake inside 0.997, outlets [4120805870], inlets 1, rivers rebuilt
+DONE gdw-1748 catchment 411 -> 411 km2, lake inside 1.000, outlets [4121486870], inlets 1, rivers kept
+DONE gdw-1753 catchment 27726 -> 27726 km2, lake inside 1.000, outlets [4120897310, 4120892820, 4121493190, 4120899320, 4120898960, 4120895570, 4120895290], inlets 3, rivers kept
+DONE gdw-1756 catchment 2026 -> 2025 km2, lake inside 1.000, outlets [4121493040, 4121493200], inlets 1, rivers kept
+DONE gdw-1757 catchment 2518 -> 2518 km2, lake inside 1.000, outlets [4121492860, 4120901720, 4120902310, 4120902160, 4120901470], inlets 1, rivers kept
+DONE gdw-1759 catchment 1852 -> 1852 km2, lake inside 1.000, outlets [4120904330, 4120908250, 4120908260], inlets 2, rivers rebuilt
+DONE gdw-1761 catchment 126 -> 126 km2, lake inside 1.000, outlets [4120906390], inlets 1, rivers kept
+DONE gdw-1762 catchment 26485 -> 27159 km2, lake inside 1.000, outlets [4121496060, 4120912910, 4120912900, 4120911410, 4120909100], inlets 1, rivers kept
+DONE gdw-1768 catchment 20801 -> 20801 km2, lake inside 1.000, outlets [4120917790, 4121501720, 4121501160], inlets 1, rivers kept
+DONE gdw-1770 catchment 466 -> 466 km2, lake inside 1.000, outlets [4121501530], inlets 1, rivers rebuilt
+DONE gdw-1771 catchment 20391 -> 20544 km2, lake inside 1.000, outlets [4121501720, 4120924630, 4120922000, 4120921840, 4120921050, 4120920800], inlets 2, rivers kept
+DONE gdw-1772 catchment 495 -> 495 km2, lake inside 0.986, outlets [4120922170], inlets 1, rivers kept
+DONE gdw-1773 catchment 476 -> 476 km2, lake inside 1.000, outlets [4120919700, 4120923160, 4120923170], inlets 1, rivers rebuilt
+DONE gdw-1775 catchment 1093 -> 1093 km2, lake inside 1.000, outlets [4120923690, 4121504120], inlets 1, rivers kept
+DONE gdw-1777 catchment 921 -> 921 km2, lake inside 0.999, outlets [4120928380, 4121505360], inlets 1, rivers rebuilt
+DONE gdw-1778 catchment 566 -> 566 km2, lake inside 1.000, outlets [4120929560, 4121504980], inlets 1, rivers rebuilt
+DONE gdw-1780 catchment 16817 -> 16817 km2, lake inside 0.999, outlets [4121506200, 4121507140, 4120938510, 4121508120], inlets 1, rivers kept
+DONE gdw-1781 catchment 518 -> 518 km2, lake inside 1.000, outlets [4121507500], inlets 1, rivers rebuilt
+DONE gdw-1784 catchment 19535 -> 19535 km2, lake inside 0.966, outlets [4120934440, 4120936500, 4120936550], inlets 2, rivers kept
+DONE gdw-1786 catchment 426 -> 426 km2, lake inside 1.000, outlets [4121508650, 4120939120, 4120939280], inlets 1, rivers rebuilt
+DONE gdw-1788 catchment 971 -> 971 km2, lake inside 1.000, outlets [4120944080, 4120944070, 4120943950, 4120945100], inlets 1, rivers kept
+DONE gdw-1789 catchment 1893 -> 1893 km2, lake inside 1.000, outlets [4120947980, 4120946980, 4120946820, 4120946730, 4120946810], inlets 2, rivers kept
+DONE gdw-1790 catchment 1916 -> 1916 km2, lake inside 1.000, outlets [4120952700, 4120948180, 4120948060, 4120950400, 4120950410], inlets 2, rivers kept
+DONE gdw-1794 catchment 1112 -> 1112 km2, lake inside 1.000, outlets [4120959400, 4121516920], inlets 1, rivers kept
+DONE gdw-1798 catchment 6492 -> 6492 km2, lake inside 1.000, outlets [4120963430, 4121518580, 4121517890], inlets 1, rivers kept
+DONE gdw-1799 catchment 4637 -> 4637 km2, lake inside 1.000, outlets [4120961650, 4120963230, 4120963520], inlets 1, rivers kept
+DONE gdw-1801 catchment 11346 -> 11346 km2, lake inside 1.000, outlets [4120964080, 4120965120, 4120964320, 4120964410, 4120964070, 4120964210, 4120965250], inlets 1, rivers kept
+DONE gdw-1802 catchment 6407 -> 6407 km2, lake inside 1.000, outlets [4121519240, 4120965550, 4120965560, 4120965940, 4120965660, 4120964010, 4120969360, 4120969370], inlets 3, rivers kept
+DONE gdw-1804 catchment 814 -> 814 km2, lake inside 1.000, outlets [4120969930, 4120970490, 4120969180, 4120970590, 4120969380], inlets 2, rivers kept
+DONE gdw-1805 catchment 650 -> 650 km2, lake inside 1.000, outlets [4120970430, 4120969970, 4120970100], inlets 2, rivers rebuilt
+DONE gdw-1806 catchment 856 -> 856 km2, lake inside 1.000, outlets [4121523350, 4121523340], inlets 1, rivers kept
+DONE gdw-1808 catchment 26056 -> 26056 km2, lake inside 1.000, outlets [4120975120, 4120973720, 4120974530, 4120973840, 4120974540, 4121524240, 4120971400, 4120971120, 4120968680, 4120967370, 4120965920], inlets 3, rivers kept
+DONE gdw-1813 catchment 1303 -> 1303 km2, lake inside 1.000, outlets [4120982920, 4120981400, 4120981110, 4120981120, 4120981210], inlets 3, rivers kept
+DONE gdw-1814 catchment 5772 -> 5772 km2, lake inside 1.000, outlets [4120983760, 4120981800, 4120982050, 4120981940], inlets 3, rivers kept
+DONE gdw-1815 catchment 651 -> 651 km2, lake inside 1.000, outlets [4121529760, 4120984090, 4120983840, 4121529900], inlets 1, rivers kept
+DONE gdw-1816 catchment 3776 -> 3776 km2, lake inside 1.000, outlets [4121530170, 4120984020, 4120983770, 4120983850, 4120983660], inlets 3, rivers kept
+DONE gdw-1819 catchment 456 -> 456 km2, lake inside 0.999, outlets [4120994430, 4121534520, 4120993480, 4120993370], inlets 2, rivers kept
+DONE gdw-1821 catchment 823 -> 919 km2, lake inside 1.000, outlets [4121536590, 4121536130], inlets 1, rivers kept
+DONE gdw-1822 catchment 2090 -> 2090 km2, lake inside 1.000, outlets [4120996440, 4121536550, 4121536580], inlets 1, rivers kept
+DONE gdw-1825 catchment 609 -> 609 km2, lake inside 1.000, outlets [4121537280], inlets 1, rivers rebuilt
+DONE gdw-1826 catchment 6073 -> 6073 km2, lake inside 1.000, outlets [4121001200, 4120999850, 4120999780], inlets 1, rivers kept
+DONE gdw-1834 catchment 2580 -> 2580 km2, lake inside 1.000, outlets [4121013060, 4121011400, 4121011760], inlets 2, rivers rebuilt
+DONE gdw-1835 catchment 1492 -> 1492 km2, lake inside 1.000, outlets [4121008960, 4121012290, 4121012300], inlets 2, rivers kept
+DONE gdw-1838 catchment 4417 -> 4417 km2, lake inside 1.000, outlets [4121543880, 4121014890, 4121014810], inlets 1, rivers kept
+DONE gdw-1839 catchment 274 -> 274 km2, lake inside 0.999, outlets [4121545750, 4121545160], inlets 1, rivers kept
+DONE gdw-1840 catchment 768 -> 768 km2, lake inside 1.000, outlets [4121546680, 4121545770, 4121545920], inlets 1, rivers kept
+DONE gdw-1841 catchment 4192 -> 4192 km2, lake inside 1.000, outlets [4121023390, 4121022600, 4121021350, 4121022480, 4121021220, 4121021210], inlets 1, rivers kept
+DONE gdw-1842 catchment 62987 -> 62987 km2, lake inside 1.000, outlets [4121546290, 4121023160, 4121546370], inlets 1, rivers kept
+DONE gdw-1843 catchment 328 -> 328 km2, lake inside 1.000, outlets [4121546790], inlets 1, rivers kept
+DONE gdw-1845 catchment 489 -> 489 km2, lake inside 1.000, outlets [4121027880, 4121546810, 4121547210], inlets 1, rivers kept
+DONE gdw-1846 catchment 29877 -> 29877 km2, lake inside 1.000, outlets [4121027010, 4121026220, 4121026230, 4121024940, 4121026400, 4121026240, 4121547890, 4121547600, 4121028380, 4121028950, 4121024210], inlets 2, rivers kept
+DONE gdw-1847 catchment 1187 -> 1187 km2, lake inside 1.000, outlets [4121033440, 4121030580, 4121030590], inlets 1, rivers rebuilt
+DONE gdw-1850 catchment 435 -> 435 km2, lake inside 1.000, outlets [4121549230], inlets 1, rivers rebuilt
+DONE gdw-1851 catchment 834 -> 834 km2, lake inside 1.000, outlets [4121033860, 4121033870], inlets 1, rivers rebuilt
+DONE gdw-1852 catchment 4013 -> 3884 km2, lake inside 0.998, outlets [4121035360, 4121035370, 4121035870, 4121035820], inlets 3, rivers kept
+DONE gdw-1853 catchment 591 -> 591 km2, lake inside 1.000, outlets [4121035370], inlets 1, rivers rebuilt
+DONE gdw-1854 catchment 494 -> 494 km2, lake inside 1.000, outlets [4121036460, 4121037520, 4121037600], inlets 1, rivers rebuilt
+DONE gdw-1855 catchment 465 -> 465 km2, lake inside 1.000, outlets [4120946210], inlets 1, rivers rebuilt
+DONE gdw-1856 catchment 4676 -> 4676 km2, lake inside 1.000, outlets [4121036810, 4121036800, 4121037470, 4121037700, 4121037240, 4121037120], inlets 1, rivers kept
+DONE gdw-1858 catchment 679 -> 679 km2, lake inside 1.000, outlets [4121040010], inlets 1, rivers rebuilt
+DONE gdw-1859 catchment 1878 -> 1878 km2, lake inside 1.000, outlets [4121041220, 4121554230], inlets 1, rivers kept
+FAIL gdw-1860 ValueError: Cannot linemerge LINESTRING (79.35208333333301 20.195833333332992, 79.35208333333301 20.18958333333301, 79.34791666666635 20.18541666666635, 79.33958333333302 20.18541666666635, 79.33541666666636 20.1
+DONE gdw-1861 catchment 1072 -> 1072 km2, lake inside 1.000, outlets [4121554820, 4121042640, 4121042490], inlets 2, rivers kept
+DONE gdw-1862 catchment 370 -> 370 km2, lake inside 1.000, outlets [4121043970, 4121044070, 4121043850], inlets 1, rivers kept
+DONE gdw-1863 catchment 272 -> 272 km2, lake inside 0.981, outlets [4121557500, 4121556710], inlets 2, rivers kept
+DONE gdw-1864 catchment 380 -> 634 km2, lake inside 1.000, outlets [4121047520, 4121557230, 4121047920], inlets 1, rivers kept
+DONE gdw-1865 catchment 4567 -> 4567 km2, lake inside 1.000, outlets [4121557730, 4121557340, 4121557080, 4121556780], inlets 1, rivers kept
+DONE gdw-1866 catchment 7446 -> 7446 km2, lake inside 0.999, outlets [4121557600, 4121048940, 4121048300, 4121048890, 4121048310], inlets 1, rivers kept
+DONE gdw-1867 catchment 7825 -> 7825 km2, lake inside 0.998, outlets [4121051440, 4121557610, 4121558070], inlets 1, rivers kept
+DONE gdw-1868 catchment 2385 -> 2385 km2, lake inside 1.000, outlets [4121054150, 4121055180, 4121055390, 4121055380, 4121055250], inlets 2, rivers kept
+DONE gdw-1870 catchment 202 -> 202 km2, lake inside 1.000, outlets [4121056460], inlets 1, rivers kept
+DONE gdw-1871 catchment 246 -> 246 km2, lake inside 1.000, outlets [4121057880], inlets 1, rivers rebuilt
+DONE gdw-1873 catchment 3896 -> 3896 km2, lake inside 1.000, outlets [4121057890, 4121058900, 4121561170, 4121058660, 4121058650], inlets 2, rivers kept
+DONE gdw-1874 catchment 2716 -> 2716 km2, lake inside 1.000, outlets [4121059800, 4121561200], inlets 1, rivers kept
+DONE gdw-1878 catchment 213 -> 213 km2, lake inside 0.998, outlets [4121064500], inlets 1, rivers rebuilt
+DONE gdw-1880 catchment 1723 -> 1723 km2, lake inside 1.000, outlets [4121064430, 4121064650, 4121064660, 4121563910, 4121563590, 4121064740, 4121064820], inlets 2, rivers kept
+DONE gdw-1881 catchment 3708 -> 3708 km2, lake inside 1.000, outlets [4121066620, 4121563360, 4121063550], inlets 1, rivers kept
+DONE gdw-1882 catchment 2507 -> 2507 km2, lake inside 1.000, outlets [4121067330, 4121067190, 4121067260, 4121067160, 4121067200], inlets 1, rivers kept
+DONE gdw-1883 catchment 322 -> 322 km2, lake inside 1.000, outlets [4121564600, 4121564430], inlets 2, rivers rebuilt
+DONE gdw-1885 catchment 2053 -> 2053 km2, lake inside 1.000, outlets [4121068110, 4121069460, 4121069380, 4121565410], inlets 3, rivers rebuilt
+DONE gdw-1886 catchment 6810 -> 6684 km2, lake inside 0.999, outlets [4121070080, 4121070000, 4121070090], inlets 2, rivers kept
+DONE gdw-1887 catchment 216 -> 216 km2, lake inside 1.000, outlets [4121566120], inlets 1, rivers rebuilt
+DONE gdw-1888 catchment 272 -> 272 km2, lake inside 1.000, outlets [4121073250, 4121566580], inlets 1, rivers rebuilt
+DONE gdw-1889 catchment 1954 -> 1954 km2, lake inside 1.000, outlets [4121567060, 4121073860, 4121073930, 4121073460, 4121073310], inlets 1, rivers kept
+DONE gdw-1890 catchment 322 -> 322 km2, lake inside 1.000, outlets [4121568140, 4121567980], inlets 2, rivers kept
+DONE gdw-1891 catchment 2135 -> 2135 km2, lake inside 1.000, outlets [4121568250, 4121078230, 4121077260, 4121078180, 4121077270, 4121569260], inlets 2, rivers rebuilt
+DONE gdw-1892 catchment 1468 -> 1468 km2, lake inside 1.000, outlets [4121569810, 4121569570], inlets 1, rivers rebuilt
+DONE gdw-1893 catchment 1292 -> 1292 km2, lake inside 1.000, outlets [4121081780], inlets 1, rivers kept
+DONE gdw-1894 catchment 2560 -> 2560 km2, lake inside 1.000, outlets [4121084120, 4121082650, 4121083110, 4121083120], inlets 1, rivers kept
+DONE gdw-1895 catchment 909 -> 909 km2, lake inside 0.998, outlets [4121571330, 4121569060, 4121079280, 4121079220, 4121570340, 4121570880], inlets 2, rivers kept
+DONE gdw-1896 catchment 836 -> 836 km2, lake inside 1.000, outlets [4121084040, 4121571280], inlets 1, rivers kept
+DONE gdw-1901 catchment 9520 -> 9661 km2, lake inside 1.000, outlets [4121572530, 4121085590, 4121085550], inlets 1, rivers rebuilt
+DONE gdw-1902 catchment 770 -> 642 km2, lake inside 1.000, outlets [4121086210, 4121086240], inlets 1, rivers kept
+DONE gdw-1903 catchment 1796 -> 1773 km2, lake inside 0.999, outlets [4121086130, 4121086140], inlets 1, rivers rebuilt
+DONE gdw-1905 catchment 1244 -> 1244 km2, lake inside 1.000, outlets [4121087990, 4121087410, 4121087250], inlets 1, rivers rebuilt
+DONE gdw-1908 catchment 3840 -> 3840 km2, lake inside 1.000, outlets [4121576480, 4121576530], inlets 1, rivers rebuilt
+FAIL gdw-1909 ValueError: Cannot linemerge LINESTRING (79.4854166666664 16.495833333333103, 79.4854166666664 16.51041666666645, 79.49791666666627 16.522916666666426, 79.49791666666627 16.53958333333305)
+DONE gdw-1910 catchment 183 -> 183 km2, lake inside 1.000, outlets [4121577010], inlets 1, rivers rebuilt
+FAIL gdw-1911 ValueError: Cannot linemerge LINESTRING (73.93333333333308 16.26249999999977, 73.92708333333317 16.26874999999975, 73.92708333333317 16.281249999999723, 73.92291666666645 16.28541666666643, 73.92291666666645 16.2
+DONE gdw-1912 catchment 129422 -> 129422 km2, lake inside 1.000, outlets [4121097570, 4121097150, 4121096900, 4121096840, 4121097330, 4121097060], inlets 1, rivers rebuilt
+DONE gdw-1913 catchment 47691 -> 47691 km2, lake inside 1.000, outlets [4121098200, 4121097610, 4121098720, 4121098680, 4121099090, 4121099110, 4121577860, 4121578380, 4121099180, 4121099190], inlets 2, rivers rebuilt
+DONE gdw-1914 catchment 1412 -> 1412 km2, lake inside 0.995, outlets [4121099000, 4121578520, 4121578790], inlets 1, rivers rebuilt
+DONE gdw-1915 catchment 2300 -> 2300 km2, lake inside 1.000, outlets [4121102810, 4121103540, 4121104010, 4121580150, 4121579970, 4121103450], inlets 3, rivers rebuilt
+DONE gdw-1918 catchment 1306 -> 1306 km2, lake inside 0.990, outlets [4121580490, 4121580620], inlets 1, rivers rebuilt
+DONE gdw-1921 catchment 1095 -> 1095 km2, lake inside 1.000, outlets [4121109420, 4121109410, 4121109210, 4121109320, 4121109150], inlets 3, rivers rebuilt
+DONE gdw-1922 catchment 243 -> 243 km2, lake inside 0.997, outlets [4121109920], inlets 2, rivers rebuilt
+DONE gdw-1925 catchment 4325 -> 4325 km2, lake inside 1.000, outlets [4121113480, 4121583790], inlets 1, rivers rebuilt
+DONE gdw-1928 catchment 51181 -> 51181 km2, lake inside 1.000, outlets [4121117670, 4121118440, 4121118950, 4121118740, 4121118910, 4121118500, 4121118320, 4121118670, 4121118360, 4121118300, 4121118290], inlets 3, rivers rebuilt
+DONE gdw-1931 catchment 5548 -> 5548 km2, lake inside 1.000, outlets [4121124440, 4121125670, 4121125630, 4121125310, 4121124880, 4121125380, 4121124870], inlets 1, rivers rebuilt
+DONE gdw-1932 catchment 2055 -> 2055 km2, lake inside 1.000, outlets [4121126390, 4121588500, 4121588720], inlets 1, rivers rebuilt
+DONE gdw-1933 catchment 271 -> 271 km2, lake inside 1.000, outlets [4121588540, 4121588550], inlets 2, rivers rebuilt
+DONE gdw-1940 catchment 3072 -> 3072 km2, lake inside 1.000, outlets [4121135090, 4121134970, 4121134550, 4121135230, 4121591570, 4121135240, 4121135170, 4121134470], inlets 2, rivers rebuilt
+DONE gdw-1946 catchment 11013 -> 11013 km2, lake inside 1.000, outlets [4121592950, 4121593000, 4121138610, 4121138510, 4121138020, 4121138070, 4121138080], inlets 3, rivers rebuilt
+DONE gdw-1950 catchment 2265 -> 2265 km2, lake inside 1.000, outlets [4121594370, 4121142320, 4121594600, 4121142290], inlets 1, rivers rebuilt
+DONE gdw-1952 catchment 4258 -> 4258 km2, lake inside 1.000, outlets [4121595750, 4121145450, 4121145540], inlets 2, rivers rebuilt
+DONE gdw-1956 catchment 267 -> 267 km2, lake inside 1.000, outlets [4121151430, 4121598440], inlets 1, rivers rebuilt
+DONE gdw-1959 catchment 1581 -> 1581 km2, lake inside 1.000, outlets [4121152590, 4121599240, 4121152870, 4121152880, 4121599340], inlets 2, rivers rebuilt
+DONE gdw-1961 catchment 670 -> 670 km2, lake inside 1.000, outlets [4121599730, 4121153440, 4121599770], inlets 1, rivers rebuilt
+DONE gdw-1963 catchment 626 -> 626 km2, lake inside 1.000, outlets [4121600440, 4121154990, 4121154960], inlets 1, rivers rebuilt
+DONE gdw-20845 catchment 257 -> 257 km2, lake inside 1.000, outlets [4121032740, 4121550150], inlets 0, rivers rebuilt
+DONE gdw-21959 catchment 2417 -> 2417 km2, lake inside 1.000, outlets [4121572380, 4121085000, 4121084950], inlets 1, rivers rebuilt
+DONE gdw-25748 catchment 2911 -> 2911 km2, lake inside 1.000, outlets [4121590120], inlets 1, rivers rebuilt
+DONE gdw-26037 catchment 5793 -> 5793 km2, lake inside 1.000, outlets [4121584990, 4121118080, 4121117740, 4121117770], inlets 1, rivers rebuilt
+DONE gdw-26113 catchment 1018 -> 1008 km2, lake inside 1.000, outlets [4121105820, 4121105850], inlets 0, rivers rebuilt
+DONE gdw-26557 catchment 2462 -> 2462 km2, lake inside 1.000, outlets [4121067080, 4121067050, 4121066990], inlets 1, rivers rebuilt
+DONE gdw-26725 catchment 2315 -> 2315 km2, lake inside 1.000, outlets [4121548260, 4121030170, 4121030030, 4121031200, 4121031190, 4121031210], inlets 2, rivers rebuilt
+DONE gdw-27059 catchment 749 -> 749 km2, lake inside 1.000, outlets [4120900510], inlets 1, rivers rebuilt
+FAIL gdw-27062 ValueError: Cannot linemerge LINESTRING (74.81666666666652 25.75624999999959, 74.84791666666646 25.75624999999959, 74.85208333333301 25.752083333332926, 74.86874999999984 25.752083333332926, 74.87291666666638 25.
+DONE gdw-27068 catchment 1267 -> 1267 km2, lake inside 1.000, outlets [4120899300], inlets 1, rivers rebuilt
+FAIL gdw-27092 ValueError: Cannot linemerge LINESTRING (76.03333333333305 26.206249999999578, 76.04374999999979 26.206249999999578, 76.04791666666634 26.202083333332915, 76.05208333333312 26.206249999999578, 76.05624999999966 2
+DONE gdw-27093 catchment 2627 -> 2627 km2, lake inside 1.000, outlets [4120891040, 4121487240, 4120885120, 4120884970], inlets 2, rivers rebuilt
+DONE gdw-29087 catchment 702 -> 702 km2, lake inside 1.000, outlets [4121059620], inlets 1, rivers rebuilt
+DONE gdw-315 catchment 12651 -> 12651 km2, lake inside 1.000, outlets [4120705280, 4120703330, 4120705290, 4120705470, 4120705590, 4120705480, 4120703490, 4120702480, 4120702470], inlets 3, rivers rebuilt
+DONE gdw-323 catchment 24562 -> 25051 km2, lake inside 1.000, outlets [4120926190, 4120931080, 4120928370, 4120928260, 4120932590, 4120932120, 4120931880, 4120931070, 4120932040], inlets 2, rivers rebuilt
+DONE gdw-325 catchment 22803 -> 22936 km2, lake inside 1.000, outlets [4120932040, 4121508320, 4121507490, 4120939900, 4120939790, 4120942290, 4120945180, 4120944940, 4120942280, 4120944770, 4120941020, 4120939410, 4120940880, 4120946830, 4120946990], inlets 3, rivers rebuilt
+DONE gdw-326 catchment 12890 -> 12890 km2, lake inside 1.000, outlets [4121512910, 4120953390, 4120954500, 4120951020, 4120953380, 4120950860, 4120954300, 4120950620, 4120953150, 4121513710, 4120950100, 4120950240, 4120950450], inlets 3, rivers rebuilt
+DONE gdw-327 catchment 18749 -> 18749 km2, lake inside 0.998, outlets [4120948870, 4120952600, 4120953140, 4120952200, 4120952860, 4120952470, 4121514500, 4120951980, 4120949810, 4121514560, 4120950090], inlets 3, rivers rebuilt
+DONE gdw-330 catchment 15045 -> 15045 km2, lake inside 1.000, outlets [4120983390, 4120987390, 4121532210, 4120987400, 4120984890, 4120988270, 4120988160, 4121532610, 4121532830, 4120984590, 4120984850, 4120984370], inlets 1, rivers rebuilt
+DONE gdw-331 catchment 6728 -> 6728 km2, lake inside 0.999, outlets [4120993300, 4120985900, 4120985710, 4121532250, 4120991450, 4120986550, 4120986540, 4120991460, 4120990430, 4120990530], inlets 2, rivers rebuilt
+DONE gdw-332 catchment 6218 -> 6218 km2, lake inside 1.000, outlets [4121533280, 4120997300, 4120996230, 4120997360, 4120994210, 4120996350, 4120996000, 4120996770, 4120994220, 4120996650, 4120994230], inlets 2, rivers rebuilt
+DONE gdw-334 catchment 87466 -> 87466 km2, lake inside 1.000, outlets [4121010130, 4121010990, 4121541260, 4121541020, 4121008980, 4121540710, 4121008810, 4121006460, 4121539840, 4121539680, 4121005500, 4121005580, 4121005360, 4121004090, 4121003380], inlets 2, rivers rebuilt
+DONE gdw-336 catchment 85315 -> 85175 km2, lake inside 0.980, outlets [4121017990, 4121542900, 4121016240, 4121014970, 4121013470, 4121013460, 4121013560, 4121014550, 4121014540, 4121015630, 4121015640, 4121016940, 4121016950, 4121014150], inlets 2, rivers kept
+DONE gdw-337 catchment 62508 -> 62508 km2, lake inside 1.000, outlets [4121546370, 4121023770, 4121023380, 4121020080, 4121023690, 4121545790, 4121023530, 4121023700, 4121023540, 4121020090, 4121019490, 4121019120, 4121019330, 4121018490, 4121018360], inlets 1, rivers rebuilt
+DONE gdw-339 catchment 22234 -> 22234 km2, lake inside 1.000, outlets [4121053330, 4121051200, 4121052520, 4121053090, 4121051090, 4121053430, 4121051600, 4121051690, 4121052650, 4121053000, 4121052440], inlets 3, rivers rebuilt
+DONE gdw-340 catchment 2824 -> 2622 km2, lake inside 0.848, outlets [4121056680, 4121057660, 4121056760, 4121059400, 4121059390, 4121055840, 4121055720], inlets 3, rivers rebuilt
+DONE gdw-341 catchment 89147 -> 90250 km2, lake inside 1.000, outlets [4121060960, 4121063940, 4121061660, 4121061760, 4121060950, 4121060870, 4121061820, 4121061670], inlets 2, rivers rebuilt
+DONE gdw-343 catchment 22840 -> 22292 km2, lake inside 0.954, outlets [4121072670, 4121074000, 4121074010, 4121073590, 4121073690], inlets 1, rivers rebuilt
+DONE gdw-344 catchment 5037 -> 5037 km2, lake inside 0.985, outlets [4121074930, 4121073490, 4121073400, 4121071460, 4121071370, 4121070590, 4121069910], inlets 2, rivers rebuilt
+DONE gdw-345 catchment 15226 -> 15226 km2, lake inside 1.000, outlets [4121567650, 4121566360, 4121071040, 4121071510, 4121074260, 4121074200, 4121073270, 4121073180, 4121072860, 4121072920, 4121072240, 4121072180, 4121071970], inlets 1, rivers rebuilt
+DONE gdw-347 catchment 16214 -> 16214 km2, lake inside 0.895, outlets [4121079140, 4121568280, 4121568150, 4121568510, 4121568740, 4121568920, 4121078630, 4121078570], inlets 1, rivers rebuilt
+DONE gdw-351 catchment 220330 -> 220330 km2, lake inside 1.000, outlets [4121093970, 4121098310, 4121097250, 4121098450, 4121096870, 4121096860, 4121094520, 4121094360, 4121094410, 4121094250], inlets 1, rivers rebuilt
+DONE gdw-352 catchment 33864 -> 33864 km2, lake inside 1.000, outlets [4121097610, 4121095740, 4121096000, 4121096200, 4121096390, 4121097120, 4121096720, 4121578210, 4121577760, 4121578200, 4121097210, 4121096830, 4121096990, 4121097040], inlets 2, rivers rebuilt
+DONE gdw-355 catchment 210985 -> 210985 km2, lake inside 1.000, outlets [4121099710, 4121100550, 4121100590, 4121100560, 4121100570, 4121100040, 4121101520, 4121578840, 4121101680, 4121101640, 4121100050, 4121099780, 4121100230, 4121579080, 4121102130, 4121101500, 4121101510, 4121579000], inlets 2, rivers rebuilt
+DONE gdw-356 catchment 29056 -> 29056 km2, lake inside 1.000, outlets [4121108430, 4121110710, 4121109490, 4121109880, 4121109930, 4121110720, 4121110090, 4121109480, 4121109900, 4121109830, 4121109970], inlets 3, rivers rebuilt
+DONE gdw-363 catchment 2193 -> 2193 km2, lake inside 1.000, outlets [4121120560, 4121123490, 4121121880, 4121123620, 4121121940, 4121121560, 4121121480, 4121123090, 4121122980, 4121123810, 4121123630, 4121123230, 4121123750], inlets 3, rivers rebuilt
+DONE gdw-367 catchment 43163 -> 43163 km2, lake inside 1.000, outlets [4121595310, 4121142570, 4121142590, 4121142900, 4121143160, 4121142920, 4121142330, 4121142640, 4121142580, 4121143150], inlets 2, rivers kept
+DONE gdw-38907 catchment 0 -> 49441 km2, lake inside 0.199, outlets [4120938340, 4120937390, 4120938240, 4120924020], inlets 3, rivers rebuilt
+DONE gdw-38988 catchment 596 -> 596 km2, lake inside 1.000, outlets [4120950380], inlets 0, rivers rebuilt
+DONE gdw-39578 catchment 0 -> 201784 km2, lake inside 0.261, outlets [4121064380, 4121053180, 4121063760, 4121063240], inlets 3, rivers rebuilt
+DONE gdw-39582 catchment 1568 -> 1568 km2, lake inside 1.000, outlets [4121016330, 4121016620, 4121017460, 4121016520, 4121017380], inlets 1, rivers rebuilt
+DONE gdw-39584 catchment 1666 -> 1666 km2, lake inside 1.000, outlets [4121064070, 4121063210, 4121063330], inlets 1, rivers rebuilt
+FAIL gdw-39585 ValueError: Cannot linemerge LINESTRING (77.14374999999964 20.43749999999968, 77.14374999999964 20.443749999999675, 77.13958333333315 20.447916666666337)
+DONE gdw-40143 catchment 139 -> 139 km2, lake inside 1.000, outlets [4121569790], inlets 1, rivers rebuilt
+DONE gdw-40154 catchment 4169 -> 4169 km2, lake inside 1.000, outlets [4121052530, 4121051810, 4121051100, 4121051000, 4121051930], inlets 1, rivers rebuilt
+DONE gdw-40181 catchment 1905 -> 1905 km2, lake inside 1.000, outlets [4121539980, 4121004490, 4121004500, 4121004690, 4121004770], inlets 2, rivers rebuilt
+DONE gdw-5085 catchment 132 -> 132 km2, lake inside 1.000, outlets [4121070210], inlets 1, rivers rebuilt
+FAIL gdw-5189 ValueError: Cannot linemerge LINESTRING (76.68333333333302 10.547916666666517, 76.67708333333306 10.547916666666517, 76.6729166666664 10.543749999999811, 76.65624999999969 10.543749999999811, 76.65208333333302 10
+DONE gdw-5205 catchment 2413 -> 2413 km2, lake inside 1.000, outlets [4121152230, 4121152220], inlets 1, rivers rebuilt
+DONE gdw-6948 catchment 265 -> 265 km2, lake inside 1.000, outlets [4121562920, 4121562600], inlets 1, rivers rebuilt
+DONE gdw-6951 catchment 62693 -> 62693 km2, lake inside 1.000, outlets [4120999360, 4121005690, 4121001690, 4121002820, 4121001610, 4121006470, 4121006550, 4121004160, 4121004100, 4121003940, 4121004110, 4121002700, 4121000690, 4120999840, 4121000930, 4121001460, 4121000920, 4121000570, 4120999630, 4120999770], inlets 2, rivers rebuilt
+DONE gdw-6952 catchment 1102 -> 1102 km2, lake inside 1.000, outlets [4121530130, 4120986090, 4120986100, 4120986970, 4120987090], inlets 1, rivers rebuilt
+DONE gdw-6953 catchment 133 -> 133 km2, lake inside 1.000, outlets [4121567100], inlets 1, rivers rebuilt
+DONE gdw-6954 catchment 65964 -> 65964 km2, lake inside 1.000, outlets [4121001440, 4121001450, 4121000230, 4121001590, 4121002690, 4121002500, 4121000240, 4120999360], inlets 2, rivers rebuilt
+DONE gdw-6955 catchment 5634 -> 5634 km2, lake inside 1.000, outlets [4121071610, 4121070560, 4121070340, 4121070320, 4121070610, 4121070260], inlets 1, rivers rebuilt
+DONE gdw-7277 catchment 5498 -> 5498 km2, lake inside 0.989, outlets [4120904810, 4120907950, 4120907960, 4121497400], inlets 2, rivers rebuilt
+DONE gdw-7337 catchment 11216 -> 65832 km2, lake inside 0.665, outlets [4120938240, 4121510140, 4121509640, 4121509280, 4120938980, 4120938070, 4121509370, 4120934560], inlets 3, rivers rebuilt
+DONE gdw-7338 catchment 21656 -> 21656 km2, lake inside 0.745, outlets [4121576330, 4121093850, 4121092420, 4121094240, 4121094030, 4121092920, 4121092880, 4121093890, 4121576640, 4121576620, 4121091250], inlets 1, rivers rebuilt
+DONE gdw-7392 catchment 1926 -> 1926 km2, lake inside 1.000, outlets [4121509930, 4121515780, 4121514650, 4121513670, 4121512450, 4121511740], inlets 1, rivers rebuilt
+DONE gdw-7434 catchment 25428 -> 25428 km2, lake inside 1.000, outlets [4121023810, 4121021560, 4121020420, 4121020210, 4121017900, 4121022610, 4121021640, 4121022670, 4121545180], inlets 3, rivers rebuilt
+DONE gdw-7620 catchment 2100 -> 2100 km2, lake inside 1.000, outlets [4121504520, 4120929560, 4120929680], inlets 1, rivers rebuilt
+DONE gdw-7621 catchment 320 -> 320 km2, lake inside 1.000, outlets [4121508510, 4121508130], inlets 1, rivers rebuilt
+DONE gdw-7623 catchment 5518 -> 5518 km2, lake inside 1.000, outlets [4120958140, 4120953770, 4120953920, 4120954090, 4120953560], inlets 3, rivers rebuilt
+DONE gdw-7626 catchment 1611 -> 1611 km2, lake inside 1.000, outlets [4121524410, 4121525520], inlets 1, rivers rebuilt
+DONE gdw-7628 catchment 2449 -> 2449 km2, lake inside 1.000, outlets [4121528020, 4120983830, 4121529160, 4121528640], inlets 1, rivers rebuilt
+DONE gdw-7633 catchment 4758 -> 4758 km2, lake inside 1.000, outlets [4121545390, 4121544270, 4121543880], inlets 1, rivers rebuilt
+DONE gdw-7634 catchment 511 -> 445 km2, lake inside 0.998, outlets [4121027070, 4121027170, 4121547910], inlets 2, rivers rebuilt
+DONE gdw-7635 catchment 538 -> 538 km2, lake inside 1.000, outlets [4121550050, 4121550590, 4121550420], inlets 1, rivers rebuilt
+DONE gdw-7636 catchment 216 -> 834 km2, lake inside 1.000, outlets [4121033870, 4121033860], inlets 1, rivers rebuilt
+DONE gdw-7637 catchment 313 -> 313 km2, lake inside 1.000, outlets [4121040860, 4121553050], inlets 1, rivers rebuilt
+DONE gdw-7639 catchment 191 -> 191 km2, lake inside 0.989, outlets [4121047810], inlets 1, rivers rebuilt
+DONE gdw-7640 catchment 142 -> 142 km2, lake inside 1.000, outlets [4121558580], inlets 1, rivers rebuilt
+DONE gdw-7641 catchment 592 -> 592 km2, lake inside 1.000, outlets [4121559290, 4121052510, 4121052610], inlets 2, rivers rebuilt
+DONE gdw-7643 catchment 207 -> 207 km2, lake inside 1.000, outlets [4121057210], inlets 1, rivers rebuilt
+DONE gdw-7646 catchment 115 -> 115 km2, lake inside 0.977, outlets [4121064490], inlets 1, rivers rebuilt
+DONE gdw-7647 catchment 136 -> 136 km2, lake inside 1.000, outlets [4121563610], inlets 2, rivers rebuilt
+DONE gdw-7651 catchment 213 -> 213 km2, lake inside 1.000, outlets [4121071530], inlets 1, rivers rebuilt
+DONE gdw-7656 catchment 1979 -> 1979 km2, lake inside 1.000, outlets [4121075500, 4121074430, 4121075490, 4121074320, 4121075420], inlets 1, rivers rebuilt
+DONE gdw-7657 catchment 5914 -> 5914 km2, lake inside 1.000, outlets [4121076910, 4121568020, 4121075610], inlets 1, rivers rebuilt
+DONE gdw-7658 catchment 329 -> 329 km2, lake inside 1.000, outlets [4121079540, 4121569280], inlets 1, rivers rebuilt
+DONE gdw-7659 catchment 262 -> 262 km2, lake inside 1.000, outlets [4121572820, 4121572520], inlets 1, rivers rebuilt
+DONE gdw-7660 catchment 433 -> 433 km2, lake inside 1.000, outlets [4121104940, 4121580180], inlets 2, rivers rebuilt
+DONE gdw-7663 catchment 19946 -> 19946 km2, lake inside 1.000, outlets [4121583920, 4121114520, 4121114660, 4121114720], inlets 1, rivers rebuilt
+FAIL gdw-7664 ValueError: Cannot linemerge LINESTRING (79.81666666666635 14.683333333333103, 79.82708333333298 14.672916666666445, 79.82291666666632 14.668749999999797, 79.82291666666632 14.65624999999978, 79.81874999999965 14
+DONE gdw-7665 catchment 14661 -> 14661 km2, lake inside 1.000, outlets [4121117370, 4121118070, 4121117730, 4121118120, 4121117830], inlets 1, rivers rebuilt
+FAIL gdw-7666 ValueError: Cannot linemerge LINESTRING (79.44999999999962 14.262499999999754, 79.45624999999964 14.268749999999777, 79.4854166666664 14.268749999999777, 79.48958333333294 14.27291666666644, 79.49374999999972 14.
+DONE gdw-7667 catchment 223 -> 223 km2, lake inside 1.000, outlets [4121120710], inlets 0, rivers rebuilt
+FAIL gdw-7669 ValueError: Cannot linemerge LINESTRING (78.71666666666633 12.218749999999794, 78.72708333333313 12.218749999999794, 78.73124999999962 12.214583333333131, 78.73541666666634 12.218749999999794, 78.74374999999966 1
+FAIL gdw-7671 ValueError: Cannot linemerge LINESTRING (79.52708333333297 11.262499999999825, 79.52708333333297 11.285416666666485, 79.5229166666663 11.289583333333148, 79.52708333333297 11.293749999999854, 79.52708333333297 11
+DONE gdw-7673 catchment 532 -> 532 km2, lake inside 1.000, outlets [4121151930, 4121598700], inlets 2, rivers rebuilt
+DONE gdw-9474 catchment 603 -> 603 km2, lake inside 1.000, outlets [4120881990, 4121486860], inlets 1, rivers rebuilt
+FAIL gdw-9875 ValueError: Cannot linemerge LINESTRING (80.1437499999997 20.854166666666337, 80.1437499999997 20.847916666666343, 80.15208333333302 20.83958333333299, 80.16041666666635 20.83958333333299, 80.16458333333307 20.83
+DONE gdw-1860 catchment 795 -> 795 km2, lake inside 1.000, outlets [4121554980, 4121553980, 4121554490], inlets 2, rivers rebuilt
+DONE gdw-1909 catchment 197 -> 197 km2, lake inside 1.000, outlets [4121576340], inlets 1, rivers rebuilt
+DONE gdw-1911 catchment 302 -> 302 km2, lake inside 1.000, outlets [4121577020, 4121577540], inlets 2, rivers rebuilt
+DONE gdw-27062 catchment 738 -> 738 km2, lake inside 1.000, outlets [4120901820, 4120902320, 4120901950], inlets 1, rivers rebuilt
+DONE gdw-27092 catchment 796 -> 796 km2, lake inside 0.997, outlets [4120887170, 4120885050, 4120885060], inlets 1, rivers rebuilt
+DONE gdw-39585 catchment 542 -> 542 km2, lake inside 1.000, outlets [4121551970], inlets 1, rivers rebuilt
+DONE gdw-5189 catchment 183 -> 183 km2, lake inside 1.000, outlets [4121150780], inlets 1, rivers rebuilt
+DONE gdw-7664 catchment 208 -> 208 km2, lake inside 1.000, outlets [4121118000], inlets 1, rivers rebuilt
+DONE gdw-7666 catchment 425 -> 425 km2, lake inside 0.998, outlets [4121585900, 4121585860, 4121585920], inlets 2, rivers rebuilt
+DONE gdw-7669 catchment 11047 -> 11047 km2, lake inside 1.000, outlets [4121141150, 4121593870], inlets 1, rivers rebuilt
+DONE gdw-7671 catchment 330 -> 330 km2, lake inside 0.994, outlets [4121146480, 4121146440], inlets 2, rivers rebuilt
+DONE gdw-9875 catchment 797 -> 797 km2, lake inside 1.000, outlets [4121033560, 4121549540, 4121031310], inlets 2, rivers rebuilt

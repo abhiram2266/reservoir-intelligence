@@ -1,0 +1,174 @@
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+  retry 1: ATL08_20220622180909_00131601_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115406_ATL08_20220622061451_00051607_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115405_ATL08_20220524073836_09501507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115408_ATL08_20230322050835_00131901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115393_ATL08_20190501130434_05080307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115399_ATL08_20210522130143_08971101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115424_ATL08_20250317182449_00132701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115394_ATL08_20190526234309_08970301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115407_ATL08_20220622180909_00131601_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115395_ATL08_20190530114031_09500307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115389_ATL08_20190329143655_00050307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115402_ATL08_20220421210512_04551501_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115400_ATL08_20210526005905_09501107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115423_ATL08_20250317063036_00052707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115409_ATL08_20230420034415_04551901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115403_ATL08_20220425090235_05081507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115420_ATL08_20240318235157_00052307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115418_ATL08_20240117144242_04552201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115414_ATL08_20230621004751_00132001_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115421_ATL08_20240319114614_00132301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115397_ATL08_20210427022301_05081107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115386_ATL08_20190130172455_05080207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115411_ATL08_20230519022021_08971901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115419_ATL08_20240219011604_09502207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115410_ATL08_20230423154151_05081907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115390_ATL08_20190330023113_00130301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115387_ATL08_20190225040333_08970201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115388_ATL08_20190228160056_09500207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115413_ATL08_20230620125334_00052007_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512115396_ATL08_20210423142539_04551101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512133598_ATL08_20260512221516_08973101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512133593_ATL08_20250514153649_08972701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512133592_ATL08_20250419045800_05082707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512133591_ATL08_20250415170039_04552701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512133601_ATL08_20260614204306_00133201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512133597_ATL08_20260417113640_05083107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512133596_ATL08_20260413233915_04553101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512133599_ATL08_20260516101240_09503107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512133600_ATL08_20260614084848_00053207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-352\512133594_ATL08_20250518033409_09502707_007_01_subsetted.h5
+gdw-352: 92 low-water passes, 51 fetched now (654 MB), 336,396 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-344\512135410_ATL08_20260509100338_08433107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-344\512135409_ATL08_20260505220611_07903101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-344\512135402_ATL08_20240212010705_08432207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-344\512135412_ATL08_20260706191017_03483201_007_01_subsetted.h5
+gdw-344: 68 low-water passes, 30 fetched now (67 MB), 96,824 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137487_ATL08_20240303122642_11562202_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137476_ATL08_20220504202135_06531502_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137462_ATL08_20210204180212_06531002_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137481_ATL08_20230306054852_11561802_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137499_ATL08_20250518032539_09502706_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137463_ATL08_20210224051044_09501006_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137486_ATL08_20230620124504_00052006_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137494_ATL08_20250301190522_11562602_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137471_ATL08_20210623232638_00051206_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137474_ATL08_20220307230929_11561402_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137483_ATL08_20230423153320_05081906_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137482_ATL08_20230404042454_02111902_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137475_ATL08_20220425085405_05081506_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137489_ATL08_20240401110239_02112302_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137472_ATL08_20210707104548_02111202_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137467_ATL08_20210427021430_05081106_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137466_ATL08_20210407150559_02111102_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137488_ATL08_20240318234327_00052306_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137495_ATL08_20250317062206_00052706_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137469_ATL08_20210526005035_09501106_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137496_ATL08_20250330174114_02112702_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137498_ATL08_20250428161704_06532702_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137461_ATL08_20200709040624_02110802_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137464_ATL08_20210309162955_11561002_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137497_ATL08_20250419044930_05082706_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137493_ATL08_20250216074615_09502606_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137485_ATL08_20230522140917_09501906_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137491_ATL08_20240430093841_06532302_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512137480_ATL08_20220725043406_05081606_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512144172_ATL08_20260627195922_02113202_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512144173_ATL08_20260726183604_06533202_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512144165_ATL08_20250616020133_00052806_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512144168_ATL08_20260516100410_09503106_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512144171_ATL08_20260614084018_00053206_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512144170_ATL08_20260529212327_11563102_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1666\512144167_ATL08_20260426225534_06533102_007_01_subsetted.h5
+gdw-1666: 49 low-water passes, 49 fetched now (604 MB), 87,766 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1883\512145875_ATL08_20240428220241_06302307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1883\512145869_ATL08_20210228170510_10191001_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1883\512145863_ATL08_20190207170817_06300207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1883\512145873_ATL08_20220503084553_06301507_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1883\512145878_ATL08_20260520215842_10193101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1883\512145876_ATL08_20250427044126_06302707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1883\512145871_ATL08_20210505020622_06301107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1883\512145864_ATL08_20190305034655_10190201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1883\512145865_ATL08_20190509124754_06300307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1883\512145874_ATL08_20230527020340_10191901_007_01_subsetted.h5
+gdw-1883: 16 low-water passes, 16 fetched now (168 MB), 11,640 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-325\512150640_ATL08_20190420012352_03330301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-325\512150635_ATL08_20190119054357_03330201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-325\512150636_ATL08_20190130172455_05080207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-325\512150645_ATL08_20190731084414_05080407_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-325\512150641_ATL08_20190501130434_05080307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-325\512150642_ATL08_20190522235129_08360301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-325\512150638_ATL08_20190322024754_12780201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-325\512150632_ATL08_20181122083158_08360101_007_01_subsetted.h5
+  retry 1: ATL08_20190620222730_12780301_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-325\512150633_ATL08_20181221070758_12780101_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-325\512150634_ATL08_20190101184845_00660207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-325\512150643_ATL08_20190620222730_12780301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-325\512150637_ATL08_20190221041151_08360201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-325\512150639_ATL08_20190402142836_00660307_007_01_subsetted.h5
+gdw-325: 14 low-water passes, 14 fetched now (218 MB), 131,790 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-336\512156353_ATL08_20250609020057_12852707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-336\512156356_ATL08_20260607083939_12853107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-336\512156339_ATL08_20210711221031_02791207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-336\512156333_ATL08_20200713153108_02790807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-336\512156345_ATL08_20230613124434_12851907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-336\512156349_ATL08_20240705180707_02792407_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-336\512156332_ATL08_20200618164646_12850707_007_01_subsetted.h5
+gdw-336: 69 low-water passes, 31 fetched now (117 MB), 131,172 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7673\512158401_ATL08_20190518120533_07670307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7673\512158409_ATL08_20230510144249_07671907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7673\512158411_ATL08_20230809102200_07672007_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7673\512158413_ATL08_20240507212025_07672307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7673\512158410_ATL08_20230515022845_08361901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7673\512158402_ATL08_20190522235129_08360301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7673\512158414_ATL08_20250506035922_07672707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-7673\512158415_ATL08_20250510154503_08362701_007_01_subsetted.h5
+gdw-7673: 17 low-water passes, 17 fetched now (134 MB), 985 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+gdw-1959: 19 low-water passes, 11 fetched now (0 MB), 1,667 ground points
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162411_ATL08_20221008005538_02641707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162405_ATL08_20210411025620_02641107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162413_ATL08_20230106203518_02641807_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162395_ATL08_20190415133755_02640307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162424_ATL08_20240704183252_02642407_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162423_ATL08_20240409103857_03332301_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162404_ATL08_20210317160613_12781001_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162390_ATL08_20181015221813_02640107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162393_ATL08_20190114175759_02640207_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162428_ATL08_20250102095147_02642607_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162394_ATL08_20190119054357_03330201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162414_ATL08_20230111082117_03331801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162422_ATL08_20240404225257_02642307_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162419_ATL08_20231006073355_02642107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162416_ATL08_20230412040100_03331901_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162429_ATL08_20250106213756_03332601_007_01_subsetted.h5
+  retry 1: ATL08_20190715091725_02640407_007_01_subsetted.h5 (ProtocolError)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512162397_ATL08_20190715091725_02640407_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512252464_ATL08_20260401120956_02643107_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512252459_ATL08_20250707125648_03332801_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512252460_ATL08_20251001205022_02642907_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512252468_ATL08_20260905163944_12783201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512252456_ATL08_20250403053124_02642707_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512252466_ATL08_20260705193553_03333201_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512252457_ATL08_20250407171750_03332701_007_01_subsetted.h5
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\data\raw\icesat2\gdw-1961\512252461_ATL08_20251231163003_02643007_007_01_subsetted.h5
+gdw-1961: 53 low-water passes, 53 fetched now (419 MB), 7,457 ground points

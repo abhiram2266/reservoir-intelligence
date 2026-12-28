@@ -1,0 +1,111 @@
+rid,lake,ndti_all,ndti_pm,ndti_inlet_pm,ndti_p90,shrink,a_early
+gdw-10557,kerala|neyyar neyyar,-0.2857142898461516,-0.28635704193107125,-0.2860230746329969,-0.14693898418879237,,
+gdw-1666,himachal pradesh|bhakra sutlej,,,,,-0.0028574954192546187,139.3878
+gdw-1687,uttrakhand|tehri dam bhagirathi,,,,,,
+gdw-1705,uttrakhand|ramganga ramganga,,,,,,
+gdw-1714,uttrakhand|nanaksagar deoha,,,,,0.1801206705076509,26.833399999999997
+gdw-1715,uttrakhand|baigul baigul,,,,,0.03691264008513173,12.0284
+gdw-1717,uttrakhand|sarda sagar sarda,,,,,0.050838820328825474,50.726
+gdw-1753,rajasthan|bisalpur banas,,,,,,
+gdw-1756,madhya pradesh|harsi dam parwati,,,,,0.0056124191189990125,22.8422
+gdw-1759,uttar pradesh|maudaha birma tributary,,,,,-0.7871659414122925,18.6831
+gdw-1770,rajasthan|urmila sagar babudhen,,,,,-0.1816711456925586,16.167949999999998
+gdw-1771,uttar pradesh|matatila betwa,,,,,,
+gdw-1778,uttar pradesh|sirsi sirsi,,,,,-0.0033808717547973988,27.6408
+gdw-1788,jharkhand|tilaiya barakar,,,,,0.047933157431838125,45.48
+gdw-1789,rajasthan|jaisamand gomti,,,,,-0.042453419969971984,49.986549999999994
+gdw-1794,jharkhand|konar damodar,,,,,-0.004766272944781269,21.1486
+gdw-1798,jharkhand|maithon barakar,,,,,-0.03432614523897559,77.3594
+gdw-1799,jharkhand|tenughat damodar,,,,,0.12056501437248812,38.4415
+gdw-1801,jharkhand|panchet hill dam damodar,,,,,0.013959609266410489,72.34085
+gdw-1802,rajasthan|mahi bajaj sagar mahi,,,,,-0.04109081180878826,121.1098
+gdw-1805,tripura|gumti gumti,,,,,0.038534590861003415,48.9638
+gdw-1808,gujarat|kadana mahi,,,,,-0.00013090272427662697,146.6738
+gdw-1813,madhya pradesh|barna barna,,,,,0.0035791566403811093,65.9932
+gdw-1815,madhya pradesh|kolar kolar,,,,,-0.023090732754173615,19.3844
+gdw-1819,madhya pradesh|thanwar thanwe,,,,,-0.0033684149655932583,20.751599999999996
+gdw-1821,chhattisgarh|maniyari maniyari,,,,,0.03909776737210979,19.6047
+gdw-1822,madhya pradesh|upper wainganga wainganga,,,,,-0.05729937098223559,43.400999999999996
+gdw-1825,chhattisgarh|kharung kharung,,,,,-0.007640089785728277,34.9276
+gdw-1834,gujarat|bhadar - 1 bhadar,,,,,-0.036333368565690805,41.6284
+gdw-1835,gujarat|karjan karjan,,,,,-0.01867169141933922,27.172150000000002
+gdw-1838,maharashtra|totladoh pench,,,,,-0.01861990628993304,70.43
+gdw-1840,odisha|salandi salandi,,,,,0.0914929830758856,31.139
+gdw-1841,maharashtra|upper wardha wardha,,,,,-0.030616727150142964,78.3134
+gdw-1843,chhattisgarh|kodar mahanadi,,,,,0.022910688461169615,21.91989999999999
+gdw-1845,odisha|ramial ramial,,,,,,
+gdw-1846,maharashtra|hatnur tapi,,,,,,
+gdw-1850,chhattisgarh|kharkhara kharkhara,,,,,,
+gdw-1851,chhattisgarh|tandula tandula and sukha,,,,,,
+gdw-1856,maharashtra|girna girna,,,,,-0.08175842402019606,49.19859999999998
+gdw-1858,chhattisgarh|sondur sondur,,,,,-0.33936609152288066,10.664
+gdw-1862,maharashtra|gangapur godavari,,,,,,
+gdw-1864,maharashtra|darna godavari,,,,,0.041090425285159604,26.94545
+gdw-1865,maharashtra|isapur penganga,,,,,-0.010968212143297684,89.185
+gdw-1866,maharashtra|yeldari puma,,,,,,
+gdw-1867,maharashtra|siddheshwar purna,,,,,,
+gdw-1868,maharashtra|mula mula,,,,,-0.014666677520319915,49.138600000000004
+gdw-1870,maharashtra|pimpalgaon joge pushpavati-aar,,,,,,
+gdw-1871,maharashtra|manikdoh dam kukadi,,,,,0.003549007174372787,15.06055
+gdw-1873,maharashtra|majalgaon sindfana,,,,,,
+gdw-1874,telangana|kaddam kaddam,,,,,,
+gdw-1880,odisha|upper kolab kolab,,,,,0.046665702985126956,101.34745
+gdw-1881,maharashtra|ghod ghod,,,,,,
+gdw-1882,maharashtra|manjara manjara,,,,,,
+gdw-1885,odisha|machhkund machhkund,,,,,-0.0045827286992816685,66.05235
+gdw-1888,maharashtra|bhatghar yelwandi,,,,,0.011277403035413136,32.733599999999996
+gdw-1890,maharashtra|dhom krishna,,,,,0.008992756343922603,21.8398
+gdw-1891,karnataka|karanja karanja,,,,,,
+gdw-1892,telangana|kinnersani kinnerasani,,,,,,
+gdw-1893,maharashtra|mhaswad man,,,,,,
+gdw-1894,karnataka|bennithora bennithora,,,,,,
+gdw-1895,maharashtra|koyna koyna,,,,,-0.028457925147376217,102.5268
+gdw-1901,telangana|musi musi,,,,,-0.05145132424733423,23.60775
+gdw-1902,telangana|wyra wyra,,,,,,
+gdw-1903,telangana|palair palair,,,,,,
+gdw-1905,andhra pradesh|yerracalva yerracalva,,,,,,
+gdw-1908,telangana|dindi project dindi,,,,,,
+gdw-1910,maharashtra|radhnagri bhogavati,,,,,,
+gdw-1915,karnataka|malaprabha malaprabha,,,,,,
+gdw-1922,goa|salaulim selaulim river/ zurai,,,,,-0.1748532611053608,16.1341
+gdw-1925,karnataka|kadra kali river,,,,,,
+gdw-1933,karnataka|mani varahi,,,,,,
+gdw-1940,karnataka|hemavathy cauvery,,,,,-0.06115158979553503,65.15774999999998
+gdw-1946,karnataka|krishnaraja sagar cauvery,,,,,-0.027380439578911897,114.2184
+gdw-1950,karnataka|kabini kabini,,,,,-0.012645778333361113,56.83715
+gdw-1956,kerala|parambikulam parambikulam,,,,,,
+gdw-1959,kerala|idukki periyar,,,,,,
+gdw-1963,kerala|kallada dam kallada,-0.24791101233894242,-0.25097679718640964,-0.25124018860301056,-0.13486592430378608,,
+gdw-26113,andhra pradesh|cumbum tank gundukarmma,,,,,,
+gdw-315,himachal pradesh|pong indus,,,,,0.008857283967152463,238.922
+gdw-325,madhya pradesh|gandhi sagar dam chambal,,,,,-0.05127350591952595,612.718
+gdw-326,uttar pradesh|rihand rihand,,,,,0.07587523251860873,427.25075
+gdw-330,madhya pradesh|bargi narmada,,,,,,
+gdw-331,chhattisgarh|minimata bango hasdeo,,,,,,
+gdw-332,madhya pradesh|tawa tawa,,,,,,
+gdw-334,gujarat|sardar sarovar narmada,,,,,-1.5146086094496507,111.1639
+gdw-336,odisha|hirakud dam mahanadi,,,,,0.031217766210800746,680.8655
+gdw-337,gujarat|ukai tapi,,,,,-0.04810452270430665,484.66025
+gdw-341,telangana|sri ram sagar project godavari,,,,,,
+gdw-343,telangana|nizamsagar manjara,,,,,-0.08411511459372312,113.94384999999998
+gdw-344,odisha|balimela sileru,,,,,-0.015292189508570253,148.54315
+gdw-351,telangana|nagarjuna sagar krishna,,,,,-0.0028736748504576415,279.29395
+gdw-352,karnataka|almatti krishna,,,,,,
+gdw-355,andhra pradesh|srisailam reservoir krishna,,,,,-0.003462555408477508,523.6450500000001
+gdw-356,karnataka|tungabhadra tungabhadra,,,,,,
+gdw-367,tamil nadu|mettur cauvery,-0.16891226374228063,-0.18274393147206053,-0.12646055789082705,-0.024520597900896415,-0.008278294551934406,135.6922
+gdw-39584,maharashtra|manar manar,,,,,,
+gdw-5205,tamil nadu|vaigai vaigai,-0.15529140140635805,-0.16310166128586245,-0.12429102492936009,-0.04188188327352342,0.040486202011870365,22.3076
+gdw-6948,maharashtra|bhama askhed bhama,,,,,-4.3654281912023905,2.780299999999999
+gdw-6952,rajasthan|mahi bajaj sagar mahi,,,,,,
+gdw-6953,maharashtra|niradeoghar godavari,,,,,-12.115117581187018,0.8929999999999995
+gdw-6955,maharashtra|sina kolegaon sina,,,,,,
+gdw-7434,odisha|rengali brahmani,,,,,0.005605122707519117,364.3542
+gdw-7623,gujarat|dharoi sabarmati,,,,,-0.024568545889016802,90.392
+gdw-7641,maharashtra|bhatsa bhatsa,,,,,-0.24117116312052644,17.34515
+gdw-7658,maharashtra|kanher venna,,,,,0.0011995801469486533,17.3394
+gdw-7663,andhra pradesh|mylavaram pennar,,,,,,
+gdw-7669,tamil nadu|sathanur ponnaniyar,,,,,,
+gdw-7673,kerala|idamalayar idamalayar,,,,,0.010524339527733129,28.2298
+gdw-9474,madhya pradesh|pagara asan,,,,,,
+gdw-9875,maharashtra|itiadoh garvi,,,,,,

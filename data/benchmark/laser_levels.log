@@ -1,0 +1,103 @@
+2026-12-10 22:49:14 gdw-343 levels + storage
+
+Analysing Nizam Sagar (gdw-343)
+C:\Users\a
+Analysing Nizam Sagar (gdw-343)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.C:\Users\abhik\Desk  [  0%] running: levels
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granuleC:\Users\abhik\Desktop\ASCII\reservoir-intellC:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+  [  4%] running: storage
+  [100%] done
+  levels     ok       407.7s  {"levels": 424, "pairs": 424, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       8.6s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+igence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 343, 'name': 'Nizam Sagar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Not C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 343, 'name': 'Nizam Sagar', 'dam_wall': 'ok', 'catchment': 'kept', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Not checked; Water levels (no gauge or altimeter here): Weak; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 682}
+2026-12-10 23:07:52 LASER-LEVELS gdw-343 ok
+2026-12-12 10:00:20 gdw-343 levels + storage
+
+Analysing Nizam Sagar (gdw-343)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+  [  0%] running: levels
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+  [  4%] running: storage
+  [100%] done
+  levels     ok       91.8s  {"levels": 424, "pairs": 424, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       10.1s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 343, 'name': 'Nizam Sagar', 'dam_wall': 'ok', 'catchment': 'kept', 'forecast': 'ok', 'depthmap': 'kept', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Not checked; Water levels (no gauge or altimeter here): Weak; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 45}
+2026-12-12 10:03:04 LASER-LEVELS gdw-343 ok
+2026-12-12 23:03:18 reservoirs with laser data and no storage curve: 38907 39578 
+2026-12-12 23:03:21 gdw-38907 levels + storage
+
+Analysing Dam near Obra (gdw-38907)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+  [  0%] running: levels
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+  [  4%] running: storage
+  [100%] done
+  levels     ok       188.2s  {"levels": 0, "pairs": 0, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target for th
+  storage    skipped  0.0s  only 0 image/level pairs (need 8+)
+
+Level 1 - Satellite monitoring
+2026-12-12 23:06:57 LASER-LEVELS gdw-38907 no curve
+2026-12-12 23:06:59 gdw-39578 levels + storage
+
+Analysing Parvati Reservoir (gdw-39578)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+  [  0%] running: levels
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+  [  4%] running: storage
+  [100%] done
+  levels     ok       151.3s  {"levels": 0, "pairs": 0, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target for th
+  storage    skipped  0.0s  only 0 image/level pairs (need 8+)
+
+Level 1 - Satellite monitoring
+2026-12-12 23:09:59 LASER-LEVELS gdw-39578 no curve
+warning: in the working copy of 'data/benchmark/icesat2_india.log', LF will be replaced by CRLF the next time Git touches it
+2026-12-12 23:10:53 pushed: Laser water levels: 2 reservoirs without a gauge now have storage curves
+2026-12-12 23:10:53 LASER-LEVELS DONE

@@ -1,0 +1,51 @@
+REDONE gdw-1775 Shahjad: 2026-12-12 seen 19.29 km2, hidden 0.02 km2, 450 s
+REDONE gdw-1781 Kanheinalla: 2026-12-15 seen 12.36 km2, hidden 0.0 km2, 374 s
+REDONE gdw-1789 Jai Samand: 2026-12-17 seen 34.42 km2, hidden 0.0 km2, 853 s
+REDONE gdw-1799 Tenughat: 2026-12-17 seen 32.29 km2, hidden 0.0 km2, 346 s
+REDONE gdw-1805 Gumti: 2026-12-18 seen 46.27 km2, hidden 0.11 km2, 608 s
+REDONE gdw-1814 Chandil: 2026-12-17 seen 70.77 km2, hidden 0.0 km2, 1167 s
+REDONE gdw-1821 Maniyari: 2026-12-18 seen 14.66 km2, hidden 0.0 km2, 281 s; 1m ValueError: no water seen on 2026-11-18
+REDONE gdw-1834 Bhadar: 2026-12-15 seen 11.38 km2, hidden 0.0 km2, 523 s; 6m LookupError: no S2 image on 2026-05-29 in Planetary Computer
+REDONE gdw-1840 Salandi: 2026-12-17 seen 15.61 km2, hidden 7.71 km2, 234 s
+REDONE gdw-1845 Ramiala: 2026-12-17 seen 10.7 km2, hidden 0.0 km2, 150 s
+REDONE gdw-1851 Tandula: 2026-12-14 seen 37.02 km2, hidden 0.0 km2, 365 s
+REDONE gdw-1855 Mahan: 2026-12-18 seen 15.18 km2, hidden 0.0 km2, 237 s
+REDONE gdw-1860 Erai (Erai Reservoir): 2026-12-08 seen 30.13 km2, hidden 0.0 km2, 317 s
+REDONE gdw-1864 Darna: 2026-12-04 seen 23.15 km2, hidden 0.01 km2, 361 s
+REDONE gdw-1868 Mula: 2026-12-10 seen 34.83 km2, hidden 0.0 km2, 364 s; 6m LookupError: no S2 image on 2026-05-28 in Planetary Computer
+REDONE gdw-1874 Kaddam: 2026-12-18 seen 7.05 km2, hidden 10.49 km2, 243 s
+REDONE gdw-1882 Manjara: 2026-12-08 seen 16.64 km2, hidden 0.0 km2, 364 s
+FAIL gdw-1887 LookupError: no L8 image on 2026-12-06 in Planetary Computer
+FAIL gdw-1891 LookupError: no L9 image on 2026-12-12 in Planetary Computer
+REDONE gdw-1895 Koyna: 2026-12-10 seen 96.01 km2, hidden 0.0 km2, 1162 s
+REDONE gdw-1903 Palair (Paleru Reservoir): 2026-11-23 seen 8.99 km2, hidden 3.31 km2, 171 s; 6m LookupError: no S2 image on 2026-06-01 in Planetary Computer; 24m ValueError: no water seen on 2024-11-28
+REDONE gdw-1910 Radhanagari: 2026-12-10 seen 13.66 km2, hidden 0.0 km2, 184 s
+REDONE gdw-1914 Hidkal: 2026-12-09 seen 62.39 km2, hidden 0.0 km2, 310 s
+REDONE gdw-1922 Saluli: 2026-12-09 seen 17.62 km2, hidden 0.0 km2, 243 s
+REDONE gdw-1932 Bhadra: 2026-12-04 seen 97.49 km2, hidden 1.22 km2, 579 s
+REDONE gdw-1950 Kabini: 2026-12-12 seen 41.64 km2, hidden 0.06 km2, 536 s
+REDONE gdw-1961 Periyar: 2026-12-05 seen 14.0 km2, hidden 0.0 km2, 250 s
+REDONE gdw-25748 Poondi Lake: 2026-11-21 seen 11.37 km2, hidden 0.43 km2, 141 s; 18m ValueError: no water seen on 2025-05-31
+REDONE gdw-26725 Dam near Kandari: 2026-12-09 seen 24.24 km2, hidden 0.0 km2, 242 s
+REDONE gdw-27092 Dam near Thadoli: 2026-12-01 seen 11.86 km2, hidden 0.02 km2, 220 s
+REDONE gdw-323 Rana Pratap Sagar (Rana Pratap): 2026-12-14 seen 174.81 km2, hidden 0.0 km2, 1203 s
+REDONE gdw-330 Bargi: 2026-12-08 seen 252.73 km2, hidden 0.0 km2, 2953 s
+REDONE gdw-336 Hirakud: 2026-12-16 seen 633.14 km2, hidden 0.0 km2, 3601 s
+REDONE gdw-341 Sriram Sagar: 2026-12-08 seen 197.64 km2, hidden 0.0 km2, 4231 s; 6m LookupError: no S2 image on 2026-05-30 in Planetary Computer
+REDONE gdw-347 Singur: 2026-11-18 seen 27.26 km2, hidden 12.12 km2, 3052 s; 6m LookupError: no S2 image on 2026-05-30 in Planetary Computer
+REDONE gdw-356 Tungabhadra: 2026-12-04 seen 123.58 km2, hidden 0.22 km2, 2022 s
+REDONE gdw-38988 Dam near Udliya Kheri: 2026-12-09 seen 10.55 km2, hidden 0.0 km2, 203 s
+REDONE gdw-39585 Katepurna: 2026-12-08 seen 4.37 km2, hidden 0.0 km2, 139 s; 6m ValueError: no water seen on 2026-06-09
+REDONE gdw-5085 Vir Baji Pasalkar: 2026-12-10 seen 17.39 km2, hidden 0.0 km2, 150 s; 6m ValueError: no water seen on 2026-05-15
+REDONE gdw-6951 Indirasagar: 2026-12-08 seen 729.8 km2, hidden 0.06 km2, 9939 s
+REDONE gdw-6955 Sina Kolegaon: 2026-12-09 seen 6.28 km2, hidden 0.0 km2, 510 s
+REDONE gdw-7392 Tuirial: 2026-12-10 seen 26.56 km2, hidden 0.0 km2, 1541 s
+REDONE gdw-7623 Dharoi Dam: 2026-12-17 seen 53.23 km2, hidden 0.0 km2, 1142 s
+REDONE gdw-7634 Dam near Kumbitola: 2026-12-18 seen 24.88 km2, hidden 0.13 km2, 679 s
+REDONE gdw-7639 Lake Mukni: 2026-12-17 seen 20.02 km2, hidden 0.07 km2, 601 s
+REDONE gdw-7646 Shirota  Lake: 2026-12-10 seen 11.4 km2, hidden 0.01 km2, 211 s; 6m ValueError: no water seen on 2026-05-18
+REDONE gdw-7657 Donkarayi Dam: 2026-12-10 seen 21.46 km2, hidden 0.0 km2, 1698 s
+REDONE gdw-7663 Mylavaram Dam: 2026-12-08 seen 44.91 km2, hidden 0.62 km2, 1177 s
+REDONE gdw-7667 Sarvepalli Reservoir: 2026-12-07 seen 13.12 km2, hidden 0.23 km2, 299 s
+REDONE gdw-9474 Pagara: 2026-11-25 seen 9.3 km2, hidden 0.0 km2, 466 s
+REDO-OUTLINES DONE

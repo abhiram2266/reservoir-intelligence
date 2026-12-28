@@ -1,0 +1,72 @@
+2 of 2 reservoirs to run
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+[1/2] Rihand (Govind Ballabah Pant): 612s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\results.py:343: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  self["size"] = self.size()
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\earthaccess\store.py:832: FutureWarning: As of version 1.0, `DataGranule.size` will be accessed as an attribute; e.g. use `DataCollection.size` **not** `DataCollection.size()`
+  total_size = round(sum(granule.size() for granule in granules) / 1024, 2)
+[2/2] Balimela: 740s {'water': 'ok', 'levels': 'ok', 'storage': 'ok'}
+                           name  survey_year  survey_live_now_mcm  satellite_live_mcm  measured_share  difference_pct  history_median_err_m  history_matched_days
+                        Almatti          NaN                  NaN              3288.8           0.947             NaN                   NaN                   NaN
+                       Balimela       2023.0               2429.3              2605.1           0.876             7.2                   NaN                   NaN
+            Bhakra Dam (Govind)       2022.0               6061.3              6068.2           0.844             0.1                   NaN                   NaN
+                    Mulshi Lake          NaN                  NaN               513.2           0.895             NaN                   NaN                   NaN
+          Gandhi Sagar (Gandhi)          NaN                  NaN              6767.1           1.000             NaN                   NaN                   NaN
+                        Hirakud       2024.0               4801.3              4906.1           0.826             2.2                  0.54                 590.0
+                     Idamalayar       2023.0               1107.8              1064.0           0.753            -3.9                  1.85                 290.0
+                         Idukki       2023.0               1400.5              1247.2           0.728           -10.9                   NaN                   NaN
+                        Periyar          NaN                  NaN               198.6           0.672             NaN                   NaN                   NaN
+                    Indirasagar          NaN                  NaN              9695.8           0.835             NaN                   NaN                   NaN
+                Upper Indrawati          NaN                  NaN              1446.3           0.814             NaN                   NaN                   NaN
+                           Supa          NaN                  NaN              3433.5           0.820             NaN                   NaN                   NaN
+                          Koyna       2012.0               2721.5              2447.4           0.914           -10.1                   NaN                   NaN
+                        Jalaput          NaN                  NaN                 NaN             NaN             NaN                   NaN                   NaN
+                         Mettur       2021.0               2206.6              2218.1           0.990             0.5                  0.28                 871.0
+    Nagarjuna Sagar (Nagarjuna)       2009.0               6042.5              6329.6           0.922             4.8                   NaN                   NaN
+                Pong Dam (Beas)       2018.0               6504.7              6532.3           0.835             0.4                   NaN                   NaN
+Rana Pratap Sagar (Rana Pratap)          NaN                  NaN              1572.3           0.780             NaN                   NaN                   NaN
+                       Ramganga       2023.0               2145.1              2028.8           0.915            -5.4                   NaN                   NaN
+                      Thein Dam          NaN                  NaN              2049.3           0.823             NaN                   NaN                   NaN
+                        Rengali       2023.0               3275.1              3235.7           0.966            -1.2                   NaN                   NaN
+  Rihand (Govind Ballabah Pant)       2003.0               7633.6              5168.1           0.639           -32.3                   NaN                   NaN
+                 Sardar Sarovar       2024.0               5470.9              5661.3           0.997             3.5                   NaN                   NaN
+                   Linganamakki          NaN                  NaN              3521.4           0.912             NaN                   NaN                   NaN
+Srisailam (Srisailam Reservoir)          NaN                  NaN              5852.7           0.995             NaN                   NaN                   NaN
+                          Tehri       2008.0               2616.8              2575.2           0.994            -1.6                   NaN                   NaN
+                    Ukai (Ukal)       2003.0               6729.9              6276.8           0.962            -6.7                   NaN                   NaN
+                    Upper Kolab          NaN                  NaN               888.3           0.874             NaN                   NaN                   NaN
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 326, 'name': 'Rihand (Govind Ballabah Pant)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Weak; Storage at each day's level: Weak; Area at each level (storage curve): Fair; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 955}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 344, 'name': 'Balimela', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Fair; Storage at each day's level: Good; Area at each level (storage curve): Fair; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Good; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 506}

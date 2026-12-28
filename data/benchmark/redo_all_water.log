@@ -1,0 +1,1031 @@
+== REDO-ALL-WATER 2026-12-13 00:35:55: 221 reservoirs
+== gdw-1643 2026-12-13 00:35:55
+  levels     ok       64.7s  {"levels": 3518, "pairs": 552, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target f
+  storage    ok       14.0s  {"eras": ["2016-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1643 Thein Dam: 0 images re-measured; now 49.9 -> 48.1 km2 (2026-11-27)
+{'gdw_id': 1643, 'name': 'Thein Dam', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Not checked; Storage at each day's level: Fair; Area at each level (storage curve): Weak; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak", 'status': 'done', 'seconds': 318}
+REDONE gdw-1643 2026-12-13 00:57:06
+== gdw-1666 2026-12-13 00:57:08
+  levels     ok       49.8s  {"levels": 3532, "pairs": 854, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "ok", "dahiti_id": 
+  storage    ok       13.6s  {"eras": ["2016-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1666 Bhakra Dam (Govind): 0 images re-measured; now 120.4 -> 117.7 km2 (2026-12-09)
+{'gdw_id': 1666, 'name': 'Bhakra Dam (Govind)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Good; Storage at each day's level: Good; Area at each level (storage curve): Fair; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Good; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 293}
+REDONE gdw-1666 2026-12-13 01:48:01
+== gdw-1687 2026-12-13 04:32:21
+  levels     ok       44.5s  {"levels": 3586, "pairs": 610, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target f
+  storage    ok       13.9s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1687 Tehri: 0 images re-measured; now 36.9 -> 36.9 km2 (2026-12-09)
+{'gdw_id': 1687, 'name': 'Tehri', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Good; Storage at each day's level: Good; Area at each level (storage curve): Fair; Bed shape (depth map): Weak; Deep part (always under water): Fair; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 446}
+REDONE gdw-1687 2026-12-13 05:12:31
+== gdw-1705 2026-12-13 05:12:32
+  levels     ok       56.4s  {"levels": 3601, "pairs": 648, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "ok", "dahiti_id": 
+  storage    ok       14.2s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1705 Ramganga: 0 images re-measured; now 69.8 -> 69.8 km2 (2026-12-08)
+{'gdw_id': 1705, 'name': 'Ramganga', 'dam_wall': 'ok', 'catchment': 'error', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Fair; Storage at each day's level: Good; Area at each level (storage curve): Weak; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Good; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 324}
+REDONE gdw-1705 2026-12-13 05:49:09
+== gdw-1753 2026-12-13 05:49:10
+  levels     ok       43.5s  {"levels": 272, "pairs": 231, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "ok", "dahiti_id": 1
+  storage    ok       6.7s  {"eras": ["2019-2025"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1753 Bisalpur: 0 images re-measured; now 134.1 -> 134.1 km2 (2026-12-01)
+{'gdw_id': 1753, 'name': 'Bisalpur', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 448}
+REDONE gdw-1753 2026-12-13 07:23:00
+== gdw-1761 2026-12-13 07:23:01
+  levels     ok       3.9s  {"levels": 139, "pairs": 113, "sources": {"SWOT": {"status": "ok", "lake_id": 4520367083, "points": 54}, "DAHITI": {"status": "no DAHITI target for th
+  storage    ok       7.3s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1761 Umrong: 0 images re-measured; now 15.6 -> 15.5 km2 (2026-12-11)
+{'gdw_id': 1761, 'name': 'Umrong', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 164}
+REDONE gdw-1761 2026-12-13 07:38:30
+== gdw-1771 2026-12-13 07:38:31
+    gee.init()
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\ris\gee.py", line 58, in init
+    raise GEENotReady(
+ris.gee.GEENotReady: Could not connect to Google Earth Engine: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode. Run `earthengine authenticate` once and set GEE_PROJECT in .env (see README).
+gdw-1771 Matatila: 0 images re-measured; now 102.1 -> 102.1 km2 (2026-12-08)
+{'gdw_id': 1771, 'name': 'Matatila', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 393}
+REDONE gdw-1771 2026-12-13 07:47:59
+== gdw-1778 2026-12-13 07:47:59
+  levels     ok       45.0s  {"levels": 222, "pairs": 175, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.7s  {"eras": ["2020-2025"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1778 Sirsi: 0 images re-measured; now 27.4 -> 27.4 km2 (2026-12-10)
+{'gdw_id': 1778, 'name': 'Sirsi', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 160}
+REDONE gdw-1778 2026-12-13 08:05:43
+== gdw-1780 2026-12-13 08:05:43
+  levels     ok       40.4s  {"levels": 163, "pairs": 139, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.7s  {"eras": ["2022-2025"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1780 Rajghat: 0 images re-measured; now 209.7 -> 209.5 km2 (2026-12-08)
+{'gdw_id': 1780, 'name': 'Rajghat', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 285}
+REDONE gdw-1780 2026-12-13 08:28:09
+== gdw-1788 2026-12-13 08:28:10
+  levels     ok       47.2s  {"levels": 589, "pairs": 282, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "ok", "dahiti_id": 1
+  storage    ok       7.3s  {"eras": ["2003-2015", "2016-2025"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1788 Tilaiya: 0 images re-measured; now 17.1 -> 18.5 km2 (2026-06-25)
+{'gdw_id': 1788, 'name': 'Tilaiya', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 196}
+REDONE gdw-1788 2026-12-13 08:47:42
+== gdw-1789 2026-12-13 08:47:43
+  levels     ok       53.3s  {"levels": 149, "pairs": 143, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.7s  {"eras": ["2022-2025"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1789 Jai Samand: 0 images re-measured; now 35.5 -> 35.8 km2 (2026-12-07)
+{'gdw_id': 1789, 'name': 'Jai Samand', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 163}
+REDONE gdw-1789 2026-12-13 09:02:05
+== gdw-1790 2026-12-13 09:02:05
+  levels     ok       42.9s  {"levels": 499, "pairs": 442, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.9s  {"eras": ["2015-2025"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1790 Massanjore: 0 images re-measured; now 46.7 -> 46.1 km2 (2026-12-09)
+{'gdw_id': 1790, 'name': 'Massanjore', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 237}
+REDONE gdw-1790 2026-12-13 09:22:40
+== gdw-1794 2026-12-13 09:22:41
+  levels     ok       41.1s  {"levels": 501, "pairs": 295, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.9s  {"eras": ["2015-2025"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1794 Konar: 0 images re-measured; now 20.3 -> 20.2 km2 (2026-12-09)
+{'gdw_id': 1794, 'name': 'Konar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 61}
+REDONE gdw-1794 2026-12-13 09:31:19
+== gdw-1799 2026-12-13 09:31:20
+  levels     ok       40.6s  {"levels": 501, "pairs": 322, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       7.2s  {"eras": ["2015-2015", "2016-2025"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1799 Tenughat: 0 images re-measured; now 31.9 -> 31.4 km2 (2026-12-09)
+{'gdw_id': 1799, 'name': 'Tenughat', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 165}
+REDONE gdw-1799 2026-12-13 09:48:21
+== gdw-1802 2026-12-13 09:48:22
+  levels     ok       49.2s  {"levels": 499, "pairs": 508, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.7s  {"eras": ["2015-2025"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1802 Mahi (Mahi Bajaj Sagar Reservoir): 0 images re-measured; now 84.4 -> 85.0 km2 (2026-12-09)
+{'gdw_id': 1802, 'name': 'Mahi (Mahi Bajaj Sagar Reservoir)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 304}
+REDONE gdw-1802 2026-12-13 10:13:41
+== gdw-1805 2026-12-13 10:13:42
+  levels     ok       35.3s  {"levels": 475, "pairs": 355, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.8s  {"eras": ["2015-2025"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1805 Gumti: 0 images re-measured; now 42.2 -> 43.7 km2 (2026-12-10)
+{'gdw_id': 1805, 'name': 'Gumti', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 295}
+REDONE gdw-1805 2026-12-13 10:33:52
+== gdw-1806 2026-12-13 10:33:52
+  levels     ok       46.0s  {"levels": 223, "pairs": 167, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.8s  {"eras": ["2020-2025"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1806 Rukka (Getalsud Reservoir): 0 images re-measured; now 24.7 -> 24.8 km2 (2026-12-09)
+{'gdw_id': 1806, 'name': 'Rukka (Getalsud Reservoir)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 193}
+REDONE gdw-1806 2026-12-13 10:47:33
+== gdw-1808 2026-12-13 10:47:33
+  levels     ok       54.1s  {"levels": 501, "pairs": 314, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.8s  {"eras": ["2015-2025"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1808 Kadana: 0 images re-measured; now 97.9 -> 95.2 km2 (2026-12-07)
+{'gdw_id': 1808, 'name': 'Kadana', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 281}
+REDONE gdw-1808 2026-12-13 11:45:35
+== gdw-1813 2026-12-13 11:45:36
+  levels     ok       42.5s  {"levels": 494, "pairs": 357, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "ok", "dahiti_id": 7
+  storage    ok       6.7s  {"eras": ["2015-2025"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1813 Barna: 0 images re-measured; now 49.3 -> 47.9 km2 (2026-12-08)
+{'gdw_id': 1813, 'name': 'Barna', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 225}
+REDONE gdw-1813 2026-12-13 12:03:58
+== gdw-1815 2026-12-13 12:03:59
+  levels     ok       43.2s  {"levels": 285, "pairs": 280, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.8s  {"eras": ["2019-2025"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1815 Kolar: 0 images re-measured; now 18.8 -> 18.8 km2 (2026-12-08)
+{'gdw_id': 1815, 'name': 'Kolar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Weak', 'status': 'done', 'seconds': 133}
+REDONE gdw-1815 2026-12-13 12:20:11
+== gdw-1826 2026-12-13 12:20:12
+  levels     ok       46.6s  {"levels": 202, "pairs": 162, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.9s  {"eras": ["2021-2025"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1826 Mandira: 0 images re-measured; now 29.5 -> 26.8 km2 (2026-12-09)
+{'gdw_id': 1826, 'name': 'Mandira', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 228}
+REDONE gdw-1826 2026-12-13 12:42:36
+== gdw-1835 2026-12-13 12:42:36
+  levels     ok       52.8s  {"levels": 501, "pairs": 296, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.8s  {"eras": ["2015-2025"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1835 Lower Karjan: 0 images re-measured; now 24.8 -> 24.9 km2 (2026-12-07)
+{'gdw_id': 1835, 'name': 'Lower Karjan', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 196}
+REDONE gdw-1835 2026-12-13 12:56:56
+== gdw-1854 2026-12-13 12:56:56
+  levels     ok       42.9s  {"levels": 341, "pairs": 335, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       7.7s  {"eras": ["1999-2006", "2007-2016", "2017-2026"], "comparisons": 2}
+
+Level 1 - Satellite monitoring
+gdw-1854 Sikasar: 0 images re-measured; now 15.8 -> 15.6 km2 (2026-12-10)
+{'gdw_id': 1854, 'name': 'Sikasar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 150}
+REDONE gdw-1854 2026-12-13 13:08:49
+== gdw-1856 2026-12-13 13:08:50
+  levels     ok       57.7s  {"levels": 501, "pairs": 309, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       18.3s  {"eras": ["2015-2025"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1856 Girna: 0 images re-measured; now 51.3 -> 51.3 km2 (2026-12-10)
+{'gdw_id': 1856, 'name': 'Girna', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 191}
+REDONE gdw-1856 2026-12-13 13:24:48
+== gdw-1858 2026-12-13 13:24:49
+  levels     ok       176.2s  {"levels": 584, "pairs": 578, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       13.6s  {"eras": ["1997-2006", "2007-2016", "2017-2026"], "comparisons": 2}
+
+Level 1 - Satellite monitoring
+gdw-1858 Sondur: 0 images re-measured; now 12.1 -> 12.1 km2 (2026-12-10)
+{'gdw_id': 1858, 'name': 'Sondur', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 124}
+REDONE gdw-1858 2026-12-13 13:38:46
+== gdw-1863 2026-12-13 13:38:47
+  levels     ok       60.8s  {"levels": 17, "pairs": 24, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target for 
+  storage    ok       6.9s  {"eras": ["2019-2020"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1863 Alwandi: 0 images re-measured; now 34.3 -> 34.3 km2 (2026-12-10)
+{'gdw_id': 1863, 'name': 'Alwandi', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 190}
+REDONE gdw-1863 2026-12-13 13:58:39
+== gdw-1864 2026-12-13 13:58:39
+  levels     ok       76.4s  {"levels": 186, "pairs": 147, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       18.0s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1864 Darna: 0 images re-measured; now 23.4 -> 23.3 km2 (2026-12-04)
+{'gdw_id': 1864, 'name': 'Darna', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 201}
+REDONE gdw-1864 2026-12-13 14:17:34
+== gdw-1865 2026-12-13 14:17:35
+  levels     ok       69.7s  {"levels": 578, "pairs": 400, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       18.9s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1865 Isapur: 0 images re-measured; now 65.4 -> 65.5 km2 (2026-12-08)
+{'gdw_id': 1865, 'name': 'Isapur', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 247}
+REDONE gdw-1865 2026-12-13 14:36:23
+== gdw-1868 2026-12-13 14:36:25
+  levels     ok       103.7s  {"levels": 574, "pairs": 354, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       7.5s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1868 Mula: 0 images re-measured; now 36.2 -> 36.2 km2 (2026-12-10)
+{'gdw_id': 1868, 'name': 'Mula', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 181}
+REDONE gdw-1868 2026-12-13 14:54:49
+== gdw-1871 2026-12-13 14:54:51
+  levels     ok       98.9s  {"levels": 572, "pairs": 370, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       7.8s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1871 Manikdoh: 0 images re-measured; now 12.9 -> 12.9 km2 (2026-12-04)
+{'gdw_id': 1871, 'name': 'Manikdoh', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 98}
+REDONE gdw-1871 2026-12-13 15:06:13
+== gdw-1878 2026-12-13 15:06:14
+  levels     ok       77.5s  {"levels": 359, "pairs": 250, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       7.5s  {"eras": ["2019-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1878 Thokarwadi: 0 images re-measured; now 22.7 -> 22.7 km2 (2026-12-10)
+{'gdw_id': 1878, 'name': 'Thokarwadi', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 229}
+REDONE gdw-1878 2026-12-13 15:22:18
+== gdw-1880 2026-12-13 15:22:19
+  levels     ok       15.2s  {"levels": 3622, "pairs": 440, "sources": {"SWOT": {"status": "ok", "lake_id": 4530368393, "points": 111}, "DAHITI": {"status": "no DAHITI target for 
+  storage    ok       30.6s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1880 Upper Kolab: 0 images re-measured; now 94.1 -> 93.2 km2 (2026-12-10)
+{'gdw_id': 1880, 'name': 'Upper Kolab', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Total storage today: Fair; Storage at each day's level: Good; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Fair; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 268}
+REDONE gdw-1880 2026-12-13 15:51:06
+== gdw-1883 2026-12-13 15:51:06
+  levels     ok       87.5s  {"levels": 3534, "pairs": 497, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target f
+  storage    ok       27.1s  {"eras": ["2016-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1883 Mulshi Lake: 0 images re-measured; now 37.5 -> 37.5 km2 (2026-12-10)
+{'gdw_id': 1883, 'name': 'Mulshi Lake', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': "Live storage today: Not checked; Storage at each day's level: Good; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak", 'status': 'done', 'seconds': 247}
+REDONE gdw-1883 2026-12-13 16:10:39
+== gdw-1885 2026-12-13 16:10:41
+  levels     ok       15.1s  {"levels": 3608, "pairs": 467, "sources": {"SWOT": {"status": "ok", "lake_id": 4530362263, "points": 111}, "DAHITI": {"status": "no DAHITI target for 
+  storage    ok       27.7s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1885 Jalaput: 0 images re-measured; now 66.0 -> 65.9 km2 (2026-12-10)
+{'gdw_id': 1885, 'name': 'Jalaput', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': "Live storage today: Not checked; Storage at each day's level: Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak", 'status': 'done', 'seconds': 298}
+REDONE gdw-1885 2026-12-13 16:48:01
+== gdw-1888 2026-12-13 16:48:03
+  levels     ok       106.2s  {"levels": 366, "pairs": 274, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       23.7s  {"eras": ["2019-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1888 Bhatghar: 0 images re-measured; now 29.3 -> 29.3 km2 (2026-12-10)
+{'gdw_id': 1888, 'name': 'Bhatghar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Fair; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 180}
+REDONE gdw-1888 2026-12-13 17:03:17
+== gdw-1889 2026-12-13 17:03:17
+  levels     ok       195.0s  {"levels": 241, "pairs": 206, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       7.1s  {"eras": ["2022-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+Traceback (most recent call last):
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\urllib3\connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhik\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 962, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\urllib3\connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\urllib3\connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\urllib3\connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\urllib3\connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\urllib3\connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\urllib3\connection.py", line 246, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\google\auth\transport\requests.py", line 287, in __call__
+    response = self.session.request(
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\requests\adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\ris\gee.py", line 54, in init
+    _initialize_retry(lambda: ee.Initialize(project=GEE_PROJECT))
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\ris\gee.py", line 31, in _initialize_retry
+    return fn()
+           ^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\ris\gee.py", line 54, in <lambda>
+    _initialize_retry(lambda: ee.Initialize(project=GEE_PROJECT))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\_utils.py", line 39, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\__init__.py", line 227, in Initialize
+    credentials = data.get_persistent_credentials()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py", line 238, in get_persistent_credentials
+    if oauth.is_valid_credentials(credentials):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\oauth.py", line 158, in is_valid_credentials
+    credentials.refresh(google.auth.transport.requests.Request())
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\google\auth\credentials.py", line 547, in refresh
+    self._perform_refresh_token(request)
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\google\oauth2\credentials.py", line 435, in _perform_refresh_token
+    ) = reauth.refresh_grant(
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\google\oauth2\reauth.py", line 334, in refresh_grant
+    ) = _client._token_endpoint_request_no_throw(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\google\oauth2\_client.py", line 198, in _token_endpoint_request_no_throw
+    response = request(
+               ^^^^^^^^
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\google\auth\transport\requests.py", line 294, in __call__
+    raise new_exc from caught_exc
+google.auth.exceptions.TransportError: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\scripts\redo_recent_water.py", line 28, in <module>
+    gee.init()
+  File "C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\ris\gee.py", line 58, in init
+    raise GEENotReady(
+ris.gee.GEENotReady: Could not connect to Google Earth Engine: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)")). Run `earthengine authenticate` once and set GEE_PROJECT in .env (see README).
+{'gdw_id': 1889, 'name': 'Vir Baji Pasalkar', 'dam_wall': 'ok', 'catchment': "error GEENotReady: Could not connect to Google Earth Engine: HTTPSConnectionPool(host='oauth2.googleapis.com'", 'forecast': "error GEENotReady: Could not connect to Google Earth Engine: HTTPSConnectionPool(host='oauth2.googleapis.com'", 'depthmap': "error GEENotReady: Could not connect to Google Earth Engine: HTTPSConnectionPool(host='oauth2.googleapis.com'", 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 154}
+REDONE gdw-1889 2026-12-13 21:20:55
+== gdw-1890 2026-12-13 21:45:58
+  levels     ok       131.9s  {"levels": 576, "pairs": 383, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       8.2s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1890 Dhom: 0 images re-measured; now 19.9 -> 19.9 km2 (2026-12-10)
+{'gdw_id': 1890, 'name': 'Dhom', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 142}
+REDONE gdw-1890 2026-12-13 21:59:26
+== gdw-1895 2026-12-13 21:59:27
+  levels     ok       104.4s  {"levels": 3623, "pairs": 524, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "ok", "dahiti_id": 
+  storage    ok       10.1s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1895 Koyna: 0 images re-measured; now 97.0 -> 97.0 km2 (2026-12-10)
+{'gdw_id': 1895, 'name': 'Koyna', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': "Live storage today: Good; Storage at each day's level: Good; Area at each level (storage curve): Good; Bed shape (depth map): Fair; Deep part (always under water): Good; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 188}
+REDONE gdw-1895 2026-12-13 22:23:24
+== gdw-1901 2026-12-13 22:23:26
+  levels     ok       104.4s  {"levels": 167, "pairs": 139, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.1s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1901 Musi: 0 images re-measured; now 23.3 -> 22.5 km2 (2026-12-08)
+{'gdw_id': 1901, 'name': 'Musi', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 66}
+REDONE gdw-1901 2026-12-13 22:33:58
+== gdw-1914 2026-12-13 22:34:00
+  levels     ok       114.4s  {"levels": 580, "pairs": 309, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       9.9s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1914 Hidkal: 0 images re-measured; now 62.8 -> 62.6 km2 (2026-12-09)
+{'gdw_id': 1914, 'name': 'Hidkal', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Weak; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 212}
+REDONE gdw-1914 2026-12-13 22:52:22
+== gdw-1921 2026-12-13 22:52:23
+  levels     ok       120.1s  {"levels": 3606, "pairs": 468, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target f
+  storage    ok       11.4s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1921 Supa: 0 images re-measured; now 79.5 -> 80.3 km2 (2026-12-09)
+{'gdw_id': 1921, 'name': 'Supa', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Not checked; Storage at each day's level: Good; Area at each level (storage curve): Fair; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak", 'status': 'done', 'seconds': 297}
+REDONE gdw-1921 2026-12-13 23:12:41
+== gdw-1922 2026-12-13 23:12:42
+  levels     ok       79.1s  {"levels": 346, "pairs": 346, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       9.0s  {"eras": ["1993-2003", "2013-2016", "2017-2026"], "comparisons": 2}
+
+Level 1 - Satellite monitoring
+gdw-1922 Saluli: 0 images re-measured; now 17.8 -> 17.9 km2 (2026-12-09)
+{'gdw_id': 1922, 'name': 'Saluli', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 102}
+REDONE gdw-1922 2026-12-13 23:27:07
+== gdw-1932 2026-12-13 23:27:08
+  levels     ok       89.0s  {"levels": 580, "pairs": 309, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       18.2s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1932 Bhadra: 0 images re-measured; now 99.4 -> 99.4 km2 (2026-12-04)
+{'gdw_id': 1932, 'name': 'Bhadra', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Fair; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 218}
+REDONE gdw-1932 2026-12-13 23:45:36
+== gdw-1940 2026-12-13 23:45:38
+  levels     ok       56.8s  {"levels": 580, "pairs": 242, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       18.4s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1940 Hemavathy: 0 images re-measured; now 45.7 -> 45.7 km2 (2026-12-01)
+{'gdw_id': 1940, 'name': 'Hemavathy', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 273}
+REDONE gdw-1940 2026-12-14 00:20:24
+== gdw-1946 2026-12-14 00:20:25
+  levels     ok       71.7s  {"levels": 580, "pairs": 253, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       19.8s  {"eras": ["2015-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1946 Krisharaja Sagar (Khrishnaraja): 0 images re-measured; now 72.7 -> 71.7 km2 (2026-11-21)
+{'gdw_id': 1946, 'name': 'Krisharaja Sagar (Khrishnaraja)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 240}
+REDONE gdw-1946 2026-12-14 00:47:38
+== gdw-1950 2026-12-14 00:47:40
+  levels     ok       62.3s  {"levels": 392, "pairs": 240, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       8.5s  {"eras": ["2015-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1950 Kabini: 0 images re-measured; now 44.9 -> 44.3 km2 (2026-12-01)
+{'gdw_id': 1950, 'name': 'Kabini', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 203}
+REDONE gdw-1950 2026-12-14 01:08:34
+== gdw-1952 2026-12-14 01:08:35
+  levels     ok       56.0s  {"levels": 580, "pairs": 293, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       7.3s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1952 Bhavanisagar: 0 images re-measured; now 45.0 -> 44.5 km2 (2026-11-23)
+{'gdw_id': 1952, 'name': 'Bhavanisagar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Fair; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 222}
+REDONE gdw-1952 2026-12-14 01:25:25
+== gdw-1959 2026-12-14 01:25:26
+  levels     ok       8.0s  {"levels": 3632, "pairs": 281, "sources": {"SWOT": {"status": "ok", "lake_id": 4540004813, "points": 68}, "DAHITI": {"status": "no DAHITI target for t
+  storage    ok       10.0s  {"eras": ["2015-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1959 Idukki: 0 images re-measured; now 40.9 -> 41.5 km2 (2026-11-23)
+{'gdw_id': 1959, 'name': 'Idukki', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': "Live storage today: Fair; Storage at each day's level: Fair; Area at each level (storage curve): Fair; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Good; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 172}
+REDONE gdw-1959 2026-12-14 01:40:21
+== gdw-1961 2026-12-14 01:40:21
+  levels     ok       7.3s  {"levels": 3622, "pairs": 269, "sources": {"SWOT": {"status": "ok", "lake_id": 4540007093, "points": 45}, "DAHITI": {"status": "no DAHITI target for t
+  storage    ok       9.5s  {"eras": ["2015-2026"], "comparisons": 0}
+
+Level 2 - Hydrological assessment
+gdw-1961 Periyar: 0 images re-measured; now 12.9 -> 14.0 km2 (2026-12-05)
+{'gdw_id': 1961, 'name': 'Periyar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Not checked; Storage at each day's level: Weak; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak", 'status': 'done', 'seconds': 135}
+REDONE gdw-1961 2026-12-14 01:57:16
+== gdw-21959 2026-12-14 04:31:35
+  levels     ok       49.6s  {"levels": 367, "pairs": 284, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.8s  {"eras": ["2019-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-21959 Yeleru: 0 images re-measured; now 48.0 -> 47.8 km2 (2026-12-10)
+{'gdw_id': 21959, 'name': 'Yeleru', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak', 'status': 'done', 'seconds': 139}
+REDONE gdw-21959 2026-12-14 04:47:37
+== gdw-27093 2026-12-14 04:47:38
+  levels     ok       30.1s  {"levels": 364, "pairs": 248, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       4.4s  {"eras": ["2019-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-27093 Doyang HEP Dam: 0 images re-measured; now 13.4 -> 12.9 km2 (2026-12-10)
+{'gdw_id': 27093, 'name': 'Doyang HEP Dam', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 117}
+REDONE gdw-27093 2026-12-14 04:58:24
+== gdw-315 2026-12-14 04:58:25
+  levels     ok       47.8s  {"levels": 3626, "pairs": 520, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target f
+  storage    ok       9.7s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-315 Pong Dam (Beas): 0 images re-measured; now 190.6 -> 188.0 km2 (2026-12-01)
+{'gdw_id': 315, 'name': 'Pong Dam (Beas)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Good; Storage at each day's level: Good; Area at each level (storage curve): Good; Gauge height reference: Fair; Bed shape (depth map): Fair; Deep part (always under water): Good; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 249}
+REDONE gdw-315 2026-12-14 05:31:54
+== gdw-323 2026-12-14 05:31:55
+  levels     ok       45.9s  {"levels": 3649, "pairs": 651, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "ok", "dahiti_id": 
+  storage    ok       9.8s  {"eras": ["2011-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-323 Rana Pratap Sagar (Rana Pratap): 0 images re-measured; now 176.3 -> 176.3 km2 (2026-12-10)
+{'gdw_id': 323, 'name': 'Rana Pratap Sagar (Rana Pratap)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Not checked; Storage at each day's level: Fair; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak", 'status': 'done', 'seconds': 176}
+REDONE gdw-323 2026-12-14 05:55:09
+== gdw-325 2026-12-14 05:55:10
+  levels     ok       49.2s  {"levels": 3944, "pairs": 654, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "ok", "dahiti_id": 
+  storage    ok       9.6s  {"eras": ["2008-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-325 Gandhi Sagar (Gandhi): 0 images re-measured; now 465.0 -> 466.2 km2 (2026-12-09)
+{'gdw_id': 325, 'name': 'Gandhi Sagar (Gandhi)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Total storage today: Weak; Storage at each day's level: Good; Area at each level (storage curve): Fair; Gauge height reference: Fair; Bed shape (depth map): Good; Deep part (always under water): Fair; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 242}
+REDONE gdw-325 2026-12-14 06:55:49
+== gdw-326 2026-12-14 06:55:50
+  levels     ok       50.6s  {"levels": 3679, "pairs": 617, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "ok", "dahiti_id": 
+  storage    ok       10.1s  {"eras": ["2003-2006", "2007-2016", "2017-2026"], "comparisons": 2}
+
+Level 1 - Satellite monitoring
+gdw-326 Rihand (Govind Ballabah Pant): 0 images re-measured; now 391.7 -> 388.3 km2 (2026-12-10)
+{'gdw_id': 326, 'name': 'Rihand (Govind Ballabah Pant)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Weak; Storage at each day's level: Weak; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Good; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 244}
+REDONE gdw-326 2026-12-14 07:29:25
+== gdw-334 2026-12-14 07:29:26
+  levels     ok       54.2s  {"levels": 3341, "pairs": 460, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target f
+  storage    ok       9.1s  {"eras": ["2017-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-334 Sardar Sarovar: 0 images re-measured; now 266.3 -> 272.5 km2 (2026-12-09)
+{'gdw_id': 334, 'name': 'Sardar Sarovar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Fair; Storage at each day's level: Good; Area at each level (storage curve): Weak; Bed shape (depth map): Weak; Deep part (always under water): Good; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 220}
+REDONE gdw-334 2026-12-14 11:20:04
+== gdw-336 2026-12-14 11:20:05
+  levels     ok       9.9s  {"levels": 3935, "pairs": 740, "sources": {"SWOT": {"status": "ok", "lake_id": 4530612523, "points": 147}, "DAHITI": {"status": "ok", "dahiti_id": 992
+  storage    ok       12.3s  {"eras": ["1988-1996", "1997-2006", "2007-2016", "2017-2026"], "comparisons": 3}
+
+Level 1 - Satellite monitoring
+gdw-336 Hirakud: 0 images re-measured; now 658.0 -> 646.0 km2 (2026-12-10)
+{'gdw_id': 336, 'name': 'Hirakud', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Fair; Storage at each day's level: Fair; Water levels before gauges (1988 on): Good; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Fair; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 260}
+REDONE gdw-336 2026-12-14 13:13:09
+== gdw-337 2026-12-14 13:13:10
+  levels     ok       57.7s  {"levels": 3684, "pairs": 827, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "ok", "dahiti_id": 
+  storage    ok       10.1s  {"eras": ["2003-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-337 Ukai (Ukal): 0 images re-measured; now 425.4 -> 411.7 km2 (2026-11-24)
+{'gdw_id': 337, 'name': 'Ukai (Ukal)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Fair; Storage at each day's level: Fair; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Good; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 234}
+REDONE gdw-337 2026-12-14 14:15:23
+== gdw-340 2026-12-14 14:15:24
+  levels     ok       9.0s  {"levels": 3798, "pairs": 484, "sources": {"SWOT": {"status": "ok", "lake_id": 4530365123, "points": 81}, "DAHITI": {"status": "ok", "dahiti_id": 1143
+  storage    ok       10.2s  {"eras": ["2005-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-340 Upper Indrawati: 0 images re-measured; now 103.9 -> 103.2 km2 (2026-12-10)
+{'gdw_id': 340, 'name': 'Upper Indrawati', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Not checked; Storage at each day's level: Good; Area at each level (storage curve): Fair; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak", 'status': 'done', 'seconds': 174}
+REDONE gdw-340 2026-12-14 14:38:12
+== gdw-343 2026-12-14 14:38:12
+  levels     ok       46.5s  {"levels": 363, "pairs": 263, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       7.0s  {"eras": ["2019-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-343 Nizam Sagar: 0 images re-measured; now 89.4 -> 87.4 km2 (2026-12-08)
+{'gdw_id': 343, 'name': 'Nizam Sagar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 290}
+REDONE gdw-343 2026-12-14 15:04:34
+== gdw-344 2026-12-14 15:04:35
+  levels     ok       53.6s  {"levels": 3609, "pairs": 538, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target f
+  storage    ok       10.4s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-344 Balimela: 0 images re-measured; now 145.9 -> 145.3 km2 (2026-12-10)
+{'gdw_id': 344, 'name': 'Balimela', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Fair; Storage at each day's level: Good; Area at each level (storage curve): Fair; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Fair; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 303}
+REDONE gdw-344 2026-12-14 15:45:40
+== gdw-351 2026-12-14 15:45:41
+  levels     ok       53.1s  {"levels": 3492, "pairs": 425, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "ok", "dahiti_id": 
+  storage    ok       11.5s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-351 Nagarjuna Sagar (Nagarjuna): 0 images re-measured; now 201.8 -> 206.0 km2 (2026-12-13)
+{'gdw_id': 351, 'name': 'Nagarjuna Sagar (Nagarjuna)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Fair; Storage at each day's level: Good; Area at each level (storage curve): Fair; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Fair; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 266}
+REDONE gdw-351 2026-12-14 16:35:40
+== gdw-352 2026-12-14 16:35:41
+  levels     ok       9.5s  {"levels": 3571, "pairs": 351, "sources": {"SWOT": {"status": "ok", "lake_id": 4530154953, "points": 202}, "DAHITI": {"status": "ok", "dahiti_id": 149
+  storage    ok       9.7s  {"eras": ["2017-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-352 Almatti: 0 images re-measured; now 222.9 -> 225.7 km2 (2026-12-08)
+{'gdw_id': 352, 'name': 'Almatti', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Total storage today: Fair; Storage at each day's level: Weak; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Fair; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 212}
+REDONE gdw-352 2026-12-14 17:30:58
+== gdw-355 2026-12-14 17:30:59
+  levels     ok       9.7s  {"levels": 3602, "pairs": 408, "sources": {"SWOT": {"status": "ok", "lake_id": 4530154843, "points": 125}, "DAHITI": {"status": "ok", "dahiti_id": 389
+  storage    ok       10.8s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-355 Srisailam (Srisailam Reservoir): 0 images re-measured; now 99.7 -> 97.9 km2 (2026-11-28)
+{'gdw_id': 355, 'name': 'Srisailam (Srisailam Reservoir)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Total storage today: Good; Storage at each day's level: Weak; Area at each level (storage curve): Fair; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Fair; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 306}
+REDONE gdw-355 2026-12-14 19:28:34
+== gdw-363 2026-12-14 19:28:35
+  levels     ok       8.0s  {"levels": 3619, "pairs": 406, "sources": {"SWOT": {"status": "ok", "lake_id": 4540010073, "points": 69}, "DAHITI": {"status": "no DAHITI target for t
+  storage    ok       10.8s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-363 Linganamakki: 0 images re-measured; now 166.4 -> 163.9 km2 (2026-12-01)
+{'gdw_id': 363, 'name': 'Linganamakki', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Not checked; Storage at each day's level: Fair; Area at each level (storage curve): Fair; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak", 'status': 'done', 'seconds': 410}
+REDONE gdw-363 2026-12-14 20:22:04
+== gdw-367 2026-12-14 20:22:04
+  levels     ok       8.2s  {"levels": 4178, "pairs": 625, "sources": {"SWOT": {"status": "ok", "lake_id": 4530106713, "points": 127}, "DAHITI": {"status": "no DAHITI target for 
+  storage    ok       11.2s  {"eras": ["1990-1996", "1997-2006", "2007-2016", "2017-2026"], "comparisons": 3}
+
+Level 2 - Hydrological assessment
+gdw-367 Mettur: 0 images re-measured; now 65.0 -> 64.1 km2 (2026-12-13)
+{'gdw_id': 367, 'name': 'Mettur', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'model_check': 'pattern does not match the measurement', 'trust': "Live storage today: Good; Storage at each day's level: Fair; Water levels before gauges (1988 on): Good; Area at each level (storage curve): Good; Gauge height reference: Fair; Bed shape (depth map): Good; Deep part (always under water): Good; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 297}
+REDONE gdw-367 2026-12-14 20:54:43
+== gdw-40143 2026-12-14 20:54:44
+  levels     ok       113.7s  {"levels": 369, "pairs": 269, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       4.8s  {"eras": ["2019-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-40143 Urmodi Project: 0 images re-measured; now 13.8 -> 14.1 km2 (2026-12-14)
+{'gdw_id': 40143, 'name': 'Urmodi Project', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 70}
+REDONE gdw-40143 2026-12-14 21:05:07
+== gdw-6948 2026-12-14 21:05:08
+  levels     ok       142.6s  {"levels": 188, "pairs": 139, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       4.8s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-6948 Bhama Asakhed: 0 images re-measured; now 13.2 -> 13.2 km2 (2026-12-10)
+{'gdw_id': 6948, 'name': 'Bhama Asakhed', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 127}
+REDONE gdw-6948 2026-12-14 21:24:24
+== gdw-6951 2026-12-14 21:24:26
+  levels     ok       27.8s  {"levels": 3640, "pairs": 700, "sources": {"SWOT": {"status": "ok", "lake_id": 4540042373, "points": 173}, "DAHITI": {"status": "no DAHITI target for 
+  storage    ok       5.8s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-6951 Indirasagar: 0 images re-measured; now 741.0 -> 733.4 km2 (2026-12-08)
+{'gdw_id': 6951, 'name': 'Indirasagar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Not checked; Storage at each day's level: Good; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak", 'status': 'done', 'seconds': 471}
+REDONE gdw-6951 2026-12-15 10:24:26
+== gdw-6953 2026-12-15 10:24:27
+  levels     ok       53.0s  {"levels": 367, "pairs": 277, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       4.5s  {"eras": ["2019-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-6953 Niradevghar: 0 images re-measured; now 11.2 -> 11.3 km2 (2026-12-14)
+{'gdw_id': 6953, 'name': 'Niradevghar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 109}
+REDONE gdw-6953 2026-12-15 10:36:26
+== gdw-7277 2026-12-15 10:36:27
+  levels     ok       40.6s  {"levels": 225, "pairs": 245, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       4.6s  {"eras": ["2022-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-7277 Madikheda: 0 images re-measured; now 48.0 -> 48.3 km2 (2026-12-08)
+{'gdw_id': 7277, 'name': 'Madikheda', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Fair; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 267}
+REDONE gdw-7277 2026-12-15 11:02:59
+== gdw-7392 2026-12-15 11:03:00
+  levels     ok       37.6s  {"levels": 85, "pairs": 74, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target for 
+  storage    ok       4.5s  {"eras": ["2025-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-7392 Tuirial: 0 images re-measured; now 26.9 -> 25.9 km2 (2026-12-06)
+{'gdw_id': 7392, 'name': 'Tuirial', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Weak; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 140}
+REDONE gdw-7392 2026-12-15 11:30:55
+== gdw-7434 2026-12-15 11:30:56
+  levels     ok       49.9s  {"levels": 3638, "pairs": 515, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "ok", "dahiti_id": 
+  storage    ok       14.3s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-7434 Rengali: 0 images re-measured; now 326.3 -> 323.9 km2 (2026-12-09)
+{'gdw_id': 7434, 'name': 'Rengali', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': "Live storage today: Good; Storage at each day's level: Good; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Good; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 413}
+REDONE gdw-7434 2026-12-15 12:14:52
+== gdw-7623 2026-12-15 12:14:52
+  levels     ok       54.8s  {"levels": 580, "pairs": 538, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       7.8s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-7623 Dharoi Dam: 0 images re-measured; now 54.0 -> 54.0 km2 (2026-12-14)
+{'gdw_id': 7623, 'name': 'Dharoi Dam', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 294}
+REDONE gdw-7623 2026-12-15 12:42:58
+== gdw-7641 2026-12-15 12:42:58
+  levels     ok       94.5s  {"levels": 577, "pairs": 570, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       8.6s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-7641 Bhatsa Dam: 0 images re-measured; now 20.7 -> 20.0 km2 (2026-12-14)
+{'gdw_id': 7641, 'name': 'Bhatsa Dam', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Fair; Gauge height reference: Fair; Bed shape (depth map): Weak; Deep part (always under water): Weak', 'status': 'done', 'seconds': 211}
+REDONE gdw-7641 2026-12-15 18:28:41
+== gdw-7643 2026-12-15 18:28:42
+  levels     ok       124.8s  {"levels": 242, "pairs": 307, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       7.2s  {"eras": ["2022-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-7643 Baravi Dam: 0 images re-measured; now 20.6 -> 20.3 km2 (2026-12-14)
+{'gdw_id': 7643, 'name': 'Baravi Dam', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Fair; Deep part (always under water): Weak', 'status': 'done', 'seconds': 193}
+REDONE gdw-7643 2026-12-15 18:54:44
+== gdw-7657 2026-12-15 18:54:44
+  levels     ok       92.3s  {"levels": 229, "pairs": 186, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.9s  {"eras": ["2022-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-7657 Donkarayi Dam: 0 images re-measured; now 21.8 -> 21.6 km2 (2026-12-10)
+{'gdw_id': 7657, 'name': 'Donkarayi Dam', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Weak; Gauge height reference: Fair; Bed shape (depth map): Weak; Deep part (always under water): Weak', 'status': 'done', 'seconds': 282}
+REDONE gdw-7657 2026-12-15 19:19:51
+== gdw-7658 2026-12-15 19:19:51
+  levels     ok       85.1s  {"levels": 361, "pairs": 274, "sources": {"SWOT": {"status": "no SWOT prior lake found for this reservoir"}, "DAHITI": {"status": "no DAHITI target fo
+  storage    ok       6.7s  {"eras": ["2019-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-7658 KANHER: 0 images re-measured; now 15.6 -> 15.6 km2 (2026-12-10)
+{'gdw_id': 7658, 'name': 'KANHER', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Weak; Deep part (always under water): Weak', 'status': 'done', 'seconds': 168}
+REDONE gdw-7658 2026-12-15 19:41:01
+== gdw-7673 2026-12-15 19:41:02
+  levels     ok       9.7s  {"levels": 3645, "pairs": 421, "sources": {"SWOT": {"status": "ok", "lake_id": 4540003332, "points": 45}, "DAHITI": {"status": "no DAHITI target for t
+  storage    ok       14.7s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-7673 Idamalayar: 0 images re-measured; now 26.4 -> 26.8 km2 (2026-12-13)
+{'gdw_id': 7673, 'name': 'Idamalayar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': "Live storage today: Good; Storage at each day's level: Fair; Water levels before gauges (1988 on): Weak; Area at each level (storage curve): Fair; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Fair; Sediment amount: Good; Where sediment settles: Weak", 'status': 'done', 'seconds': 221}
+REDONE gdw-7673 2026-12-15 19:56:26
+== gdw-10346 2026-12-15 19:56:28
+  levels     ok       4.4s  {"levels": 728, "pairs": 728, "sources": {"SWOT": {"status": "ok", "lake_id": 4530284322, "points": 0}, "DAHITI": {"status": "no DAHITI target for thi
+  storage    ok       5.0s  {"eras": ["1988-1996", "1997-2006"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-10346 Dam near Dargamitta: 0 images re-measured; now 8.2 -> 8.5 km2 (2026-11-30)
+{'gdw_id': 10346, 'name': 'Dam near Dargamitta', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'no depth map (too few level-area pairs)', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak', 'status': 'done', 'seconds': 24}
+REDONE gdw-10346 2026-12-15 20:16:08
+== gdw-10557 2026-12-15 20:16:14
+  levels     ok       4.2s  {"levels": 425, "pairs": 411, "sources": {"SWOT": {"status": "ok", "lake_id": 4540000512, "points": 14}, "DAHITI": {"status": "no DAHITI target for th
+  storage    ok       8.0s  {"eras": ["1991-2006", "2007-2016", "2017-2026"], "comparisons": 2}
+
+Level 2 - Hydrological assessment
+gdw-10557 Neyyar Dam: 0 images re-measured; now 5.9 -> 6.0 km2 (2026-12-13)
+{'gdw_id': 10557, 'name': 'Neyyar Dam', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 228}
+REDONE gdw-10557 2026-12-15 20:29:47
+== gdw-1706 2026-12-15 20:29:49
+  levels     ok       7.0s  {"levels": 95, "pairs": 65, "sources": {"SWOT": {"status": "ok", "lake_id": 4520317103, "points": 95}, "DAHITI": {"status": "no DAHITI target for this
+  storage    ok       20.2s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1706 Tumaria: 0 images re-measured; now 13.4 -> 12.9 km2 (2026-12-08)
+{'gdw_id': 1706, 'name': 'Tumaria', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 133}
+REDONE gdw-1706 2026-12-15 20:42:07
+== gdw-1712 2026-12-15 20:42:08
+  levels     ok       7.0s  {"levels": 182, "pairs": 102, "sources": {"SWOT": {"status": "ok", "lake_id": 4520315723, "points": 182}, "DAHITI": {"status": "no DAHITI target for t
+  storage    ok       20.8s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1712 Haripura: 0 images re-measured; now 14.2 -> 13.7 km2 (2026-12-06)
+{'gdw_id': 1712, 'name': 'Haripura', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 220}
+REDONE gdw-1712 2026-12-15 20:55:36
+== gdw-1714 2026-12-15 20:55:37
+  levels     ok       4.4s  {"levels": 296, "pairs": 238, "sources": {"SWOT": {"status": "ok", "lake_id": 4520317393, "points": 52}, "DAHITI": {"status": "no DAHITI target for th
+  storage    ok       7.5s  {"eras": ["2021-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1714 Nanak Sagar: 0 images re-measured; now 23.5 -> 22.5 km2 (2026-12-06)
+{'gdw_id': 1714, 'name': 'Nanak Sagar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 121}
+REDONE gdw-1714 2026-12-15 21:08:52
+== gdw-1715 2026-12-15 21:08:55
+  levels     ok       4.1s  {"levels": 83, "pairs": 61, "sources": {"SWOT": {"status": "ok", "lake_id": 4520316893, "points": 83}, "DAHITI": {"status": "no DAHITI target for this
+  storage    ok       7.5s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1715 Baigul: 0 images re-measured; now 10.2 -> 9.9 km2 (2026-12-08)
+{'gdw_id': 1715, 'name': 'Baigul', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 152}
+REDONE gdw-1715 2026-12-15 21:18:51
+== gdw-1717 2026-12-15 21:18:55
+  levels     ok       8.8s  {"levels": 418, "pairs": 371, "sources": {"SWOT": {"status": "ok", "lake_id": 4520315163, "points": 68}, "DAHITI": {"status": "no DAHITI target for th
+  storage    ok       8.1s  {"eras": ["2019-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1717 Sarda Sagar: 0 images re-measured; now 43.9 -> 43.0 km2 (2026-12-08)
+{'gdw_id': 1717, 'name': 'Sarda Sagar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 333}
+REDONE gdw-1717 2026-12-15 21:48:43
+== gdw-1748 2026-12-15 21:48:44
+  levels     ok       6.2s  {"levels": 104, "pairs": 71, "sources": {"SWOT": {"status": "ok", "lake_id": 4520024603, "points": 104}, "DAHITI": {"status": "no DAHITI target for th
+  storage    ok       8.7s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1748 Tigra: 0 images re-measured; now 16.4 -> 16.5 km2 (2026-12-08)
+{'gdw_id': 1748, 'name': 'Tigra', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 147}
+REDONE gdw-1748 2026-12-15 22:07:01
+== gdw-1756 2026-12-15 22:07:03
+  levels     ok       8.3s  {"levels": 108, "pairs": 75, "sources": {"SWOT": {"status": "ok", "lake_id": 4520024383, "points": 108}, "DAHITI": {"status": "no DAHITI target for th
+  storage    ok       18.2s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1756 Harsi: 0 images re-measured; now 18.9 -> 18.9 km2 (2026-12-08)
+{'gdw_id': 1756, 'name': 'Harsi', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 1495}
+REDONE gdw-1756 2026-12-15 23:12:05
+== gdw-1757 2026-12-15 23:12:10
+  levels     ok       10.8s  {"levels": 53, "pairs": 61, "sources": {"SWOT": {"status": "ok", "lake_id": 4550097993, "points": 53}, "DAHITI": {"status": "no DAHITI target for this
+  storage    ok       21.4s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1757 Hemawas: 0 images re-measured; now 1.1 -> 1.1 km2 (2026-12-09)
+{'gdw_id': 1757, 'name': 'Hemawas', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 79}
+REDONE gdw-1757 2026-12-15 23:25:32
+== gdw-1759 2026-12-15 23:25:35
+  levels     ok       9.3s  {"levels": 377, "pairs": 273, "sources": {"SWOT": {"status": "ok", "lake_id": 4520173803, "points": 94}, "DAHITI": {"status": "no DAHITI target for th
+  storage    ok       24.1s  {"eras": ["2020-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1759 Maudaha: 0 images re-measured; now 32.9 -> 32.3 km2 (2026-12-08)
+{'gdw_id': 1759, 'name': 'Maudaha', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 236}
+REDONE gdw-1759 2026-12-15 23:52:35
+== gdw-1762 2026-12-15 23:52:38
+  levels     ok       5.9s  {"levels": 151, "pairs": 96, "sources": {"SWOT": {"status": "ok", "lake_id": 4520003583, "points": 151}, "DAHITI": {"status": "no DAHITI target for th
+  storage    ok       7.8s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1762 Paricha: 0 images re-measured; now 10.3 -> 10.5 km2 (2026-12-08)
+{'gdw_id': 1762, 'name': 'Paricha', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 325}
+REDONE gdw-1762 2026-12-16 00:28:40
+== gdw-1768 2026-12-16 00:28:41
+  levels     ok       7.5s  {"levels": 190, "pairs": 104, "sources": {"SWOT": {"status": "ok", "lake_id": 4520009983, "points": 190}, "DAHITI": {"status": "no DAHITI target for t
+  storage    ok       7.8s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1768 Dhekwan: 0 images re-measured; now 12.3 -> 12.1 km2 (2026-12-08)
+{'gdw_id': 1768, 'name': 'Dhekwan', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 1475}
+REDONE gdw-1768 2026-12-16 01:09:20
+== gdw-1770 2026-12-16 01:14:36
+  levels     ok       17.5s  {"levels": 101, "pairs": 136, "sources": {"SWOT": {"status": "ok", "lake_id": 4520162363, "points": 101}, "DAHITI": {"status": "no DAHITI target for t
+  storage    ok       7.1s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1770 Urmil: 0 images re-measured; now 18.6 -> 18.4 km2 (2026-12-13)
+{'gdw_id': 1770, 'name': 'Urmil', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 165}
+REDONE gdw-1770 2026-12-16 01:27:28
+== gdw-1772 2026-12-16 01:27:37
+  levels     ok       8.8s  {"levels": 110, "pairs": 108, "sources": {"SWOT": {"status": "ok", "lake_id": 4520074993, "points": 110}, "DAHITI": {"status": "no DAHITI target for t
+  storage    ok       7.3s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1772 Rajsamand: 0 images re-measured; now 10.1 -> 9.8 km2 (2026-12-14)
+{'gdw_id': 1772, 'name': 'Rajsamand', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 123}
+REDONE gdw-1772 2026-12-16 01:40:21
+== gdw-1773 2026-12-16 01:40:21
+  levels     ok       6.5s  {"levels": 461, "pairs": 314, "sources": {"SWOT": {"status": "ok", "lake_id": 4520098763, "points": 130}, "DAHITI": {"status": "no DAHITI target for t
+  storage    ok       4.8s  {"eras": [], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1773 Jirgo: 0 images re-measured; now 23.3 -> 23.8 km2 (2026-12-15)
+{'gdw_id': 1773, 'name': 'Jirgo', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'no depth map (too few level-area pairs)', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Not checked; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 64}
+REDONE gdw-1773 2026-12-16 01:52:49
+== gdw-1775 2026-12-16 04:32:10
+  levels     ok       24.8s  {"levels": 843, "pairs": 425, "sources": {"SWOT": {"status": "ok", "lake_id": 4520007673, "points": 188}, "DAHITI": {"status": "ok", "dahiti_id": 1303
+  storage    ok       7.6s  {"eras": ["2008-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1775 Shahjad: 0 images re-measured; now 18.7 -> 19.6 km2 (2026-12-12)
+{'gdw_id': 1775, 'name': 'Shahjad', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 145}
+REDONE gdw-1775 2026-12-16 04:45:07
+== gdw-1777 2026-12-16 04:45:15
+  levels     ok       7.2s  {"levels": 168, "pairs": 88, "sources": {"SWOT": {"status": "ok", "lake_id": 4520095193, "points": 168}, "DAHITI": {"status": "no DAHITI target for th
+  storage    ok       7.3s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1777 Naugarh: 0 images re-measured; now 16.0 -> 15.4 km2 (2026-12-15)
+{'gdw_id': 1777, 'name': 'Naugarh', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 95}
+REDONE gdw-1777 2026-12-16 04:57:54
+== gdw-1781 2026-12-16 04:57:55
+  levels     ok       6.3s  {"levels": 145, "pairs": 80, "sources": {"SWOT": {"status": "ok", "lake_id": 4520103113, "points": 145}, "DAHITI": {"status": "no DAHITI target for th
+  storage    ok       7.1s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1781 Kanheinalla: 0 images re-measured; now 12.5 -> 12.5 km2 (2026-12-15)
+{'gdw_id': 1781, 'name': 'Kanheinalla', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 176}
+REDONE gdw-1781 2026-12-16 05:08:08
+== gdw-1784 2026-12-16 05:08:09
+  levels     ok       14.6s  {"levels": 93, "pairs": 122, "sources": {"SWOT": {"status": "ok", "lake_id": 4520160353, "points": 93}, "DAHITI": {"status": "no DAHITI target for thi
+  storage    ok       7.1s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1784 Gangau: 0 images re-measured; now 7.3 -> 7.8 km2 (2026-12-13)
+{'gdw_id': 1784, 'name': 'Gangau', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 241}
+REDONE gdw-1784 2026-12-16 05:38:24
+== gdw-1786 2026-12-16 05:38:24
+  levels     ok       63.7s  {"levels": 354, "pairs": 354, "sources": {"SWOT": {"status": "error", "reason": "('Connection aborted.', RemoteDisconnected('Remote end closed connect
+  storage    ok       8.4s  {"eras": ["1990-1996", "1997-2006", "2008-2016", "2017-2026"], "comparisons": 3}
+
+Level 1 - Satellite monitoring
+gdw-1786 Sajnam: 0 images re-measured; now 16.3 -> 15.9 km2 (2026-12-11)
+{'gdw_id': 1786, 'name': 'Sajnam', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 131}
+REDONE gdw-1786 2026-12-16 06:05:03
+== gdw-1798 2026-12-16 06:05:08
+  levels     ok       9.5s  {"levels": 258, "pairs": 162, "sources": {"SWOT": {"status": "ok", "lake_id": 4530662203, "points": 48}, "DAHITI": {"status": "ok", "dahiti_id": 13067
+  storage    ok       8.0s  {"eras": ["2002-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1798 Maithon (Maithon Reservoir): 0 images re-measured; now 74.8 -> 74.8 km2 (2026-12-10)
+{'gdw_id': 1798, 'name': 'Maithon (Maithon Reservoir)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 327}
+REDONE gdw-1798 2026-12-16 06:49:31
+== gdw-1801 2026-12-16 06:49:33
+  levels     ok       8.7s  {"levels": 1229, "pairs": 574, "sources": {"SWOT": {"status": "ok", "lake_id": 4530662383, "points": 56}, "DAHITI": {"status": "ok", "dahiti_id": 1306
+  storage    ok       8.1s  {"eras": ["2002-2006", "2007-2016", "2017-2026"], "comparisons": 2}
+
+Level 1 - Satellite monitoring
+gdw-1801 Panchet Hill (Panchet Hill Reservoir): 0 images re-measured; now 64.9 -> 64.4 km2 (2026-12-09)
+{'gdw_id': 1801, 'name': 'Panchet Hill (Panchet Hill Reservoir)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 242}
+REDONE gdw-1801 2026-12-16 07:34:09
+== gdw-1804 2026-12-16 07:34:10
+  levels     ok       14.2s  {"levels": 262, "pairs": 167, "sources": {"SWOT": {"status": "ok", "lake_id": 4520075483, "points": 134}, "DAHITI": {"status": "ok", "dahiti_id": 1307
+  storage    ok       7.4s  {"eras": ["2016-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1804 Halali: 0 images re-measured; now 43.1 -> 43.1 km2 (2026-12-12)
+{'gdw_id': 1804, 'name': 'Halali', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 1516}
+REDONE gdw-1804 2026-12-16 08:24:12
+== gdw-1814 2026-12-16 08:29:31
+  levels     ok       9.7s  {"levels": 64, "pairs": 54, "sources": {"SWOT": {"status": "ok", "lake_id": 4530662143, "points": 64}, "DAHITI": {"status": "no DAHITI target for this
+  storage    ok       7.1s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1814 Chandil: 0 images re-measured; now 70.2 -> 71.0 km2 (2026-12-12)
+{'gdw_id': 1814, 'name': 'Chandil', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 997}
+REDONE gdw-1814 2026-12-16 09:04:33
+== gdw-1816 2026-12-16 09:04:35
+  levels     ok       4.9s  {"levels": 99, "pairs": 131, "sources": {"SWOT": {"status": "ok", "lake_id": 4530687083, "points": 99}, "DAHITI": {"status": "no DAHITI target for thi
+  storage    ok       7.2s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1816 Kangsabati Kumari: 0 images re-measured; now 78.6 -> 78.3 km2 (2026-12-14)
+{'gdw_id': 1816, 'name': 'Kangsabati Kumari', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 563}
+REDONE gdw-1816 2026-12-16 09:57:28
+== gdw-1819 2026-12-16 09:57:32
+  levels     ok       8.3s  {"levels": 79, "pairs": 66, "sources": {"SWOT": {"status": "ok", "lake_id": 4530661073, "points": 79}, "DAHITI": {"status": "no DAHITI target for this
+  storage    ok       7.3s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1819 Thanwar: 0 images re-measured; now 19.6 -> 19.7 km2 (2026-12-03)
+{'gdw_id': 1819, 'name': 'Thanwar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 200}
+REDONE gdw-1819 2026-12-16 10:20:08
+== gdw-1821 2026-12-16 10:20:14
+  levels     ok       8.7s  {"levels": 90, "pairs": 96, "sources": {"SWOT": {"status": "ok", "lake_id": 4530611973, "points": 90}, "DAHITI": {"status": "no DAHITI target for this
+  storage    ok       4.9s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1821 Maniyari: 0 images re-measured; now 15.0 -> 14.7 km2 (2026-12-15)
+{'gdw_id': 1821, 'name': 'Maniyari', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 89}
+REDONE gdw-1821 2026-12-16 10:34:35
+== gdw-1822 2026-12-16 10:34:43
+  levels     ok       8.1s  {"levels": 242, "pairs": 146, "sources": {"SWOT": {"status": "ok", "lake_id": 4530487643, "points": 108}, "DAHITI": {"status": "ok", "dahiti_id": 4162
+  storage    ok       7.3s  {"eras": ["2016-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1822 Upper Wain Ganga (Bhimgarh Reservoir): 0 images re-measured; now 43.1 -> 43.9 km2 (2026-11-28)
+{'gdw_id': 1822, 'name': 'Upper Wain Ganga (Bhimgarh Reservoir)', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Weak; Deep part (always under water): Weak', 'status': 'done', 'seconds': 313}
+REDONE gdw-1822 2026-12-16 10:54:30
+== gdw-1825 2026-12-16 10:54:45
+  levels     ok       13.1s  {"levels": 75, "pairs": 60, "sources": {"SWOT": {"status": "ok", "lake_id": 4530585733, "points": 75}, "DAHITI": {"status": "no DAHITI target for this
+  storage    ok       7.2s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1825 Kharung: 0 images re-measured; now 28.4 -> 28.0 km2 (2026-12-15)
+{'gdw_id': 1825, 'name': 'Kharung', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 255}
+REDONE gdw-1825 2026-12-16 11:12:30
+== gdw-1834 2026-12-16 11:12:30
+  levels     ok       12.0s  {"levels": 718, "pairs": 562, "sources": {"SWOT": {"status": "ok", "lake_id": 4550007133, "points": 154}, "DAHITI": {"status": "no DAHITI target for t
+  storage    ok       8.8s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1834 Bhadar: 0 images re-measured; now 12.4 -> 11.5 km2 (2026-12-15)
+{'gdw_id': 1834, 'name': 'Bhadar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Fair; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 746}
+REDONE gdw-1834 2026-12-16 12:02:27
+== gdw-1838 2026-12-16 12:02:41
+  levels     ok       15.2s  {"levels": 101, "pairs": 58, "sources": {"SWOT": {"status": "ok", "lake_id": 4530497403, "points": 101}, "DAHITI": {"status": "no DAHITI target for th
+  storage    ok       8.2s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1838 Totladoh: 0 images re-measured; now 29.7 -> 30.5 km2 (2026-12-13)
+{'gdw_id': 1838, 'name': 'Totladoh', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 974}
+REDONE gdw-1838 2026-12-16 12:40:23
+== gdw-1839 2026-12-16 12:40:30
+  levels     ok       6.6s  {"levels": 104, "pairs": 85, "sources": {"SWOT": {"status": "ok", "lake_id": 4530487833, "points": 104}, "DAHITI": {"status": "no DAHITI target for th
+  storage    ok       7.3s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1839 Ramtek: 0 images re-measured; now 15.4 -> 15.4 km2 (2026-12-15)
+{'gdw_id': 1839, 'name': 'Ramtek', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 129}
+REDONE gdw-1839 2026-12-16 12:51:52
+== gdw-1840 2026-12-16 12:51:53
+  levels     ok       7.1s  {"levels": 599, "pairs": 505, "sources": {"SWOT": {"status": "ok", "lake_id": 4530651953, "points": 35}, "DAHITI": {"status": "no DAHITI target for th
+  storage    ok       7.2s  {"eras": ["2015-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1840 Salandi: 0 images re-measured; now 22.1 -> 22.2 km2 (2026-12-12)
+{'gdw_id': 1840, 'name': 'Salandi', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'no dry-bed points', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Weak; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 256}
+REDONE gdw-1840 2026-12-16 13:19:07
+== gdw-1841 2026-12-16 13:19:14
+  levels     ok       7.7s  {"levels": 722, "pairs": 400, "sources": {"SWOT": {"status": "ok", "lake_id": 4530247173, "points": 164}, "DAHITI": {"status": "no DAHITI target for t
+  storage    ok       7.9s  {"eras": ["2015-2016", "2017-2026"], "comparisons": 1}
+
+Level 1 - Satellite monitoring
+gdw-1841 Upper Wardha: 0 images re-measured; now 57.2 -> 57.2 km2 (2026-12-12)
+{'gdw_id': 1841, 'name': 'Upper Wardha', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'ok', 'laser_fix': 'applied', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Area at each level (storage curve): Good; Gauge height reference: Good; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Good; Where sediment settles: Weak', 'status': 'done', 'seconds': 529}
+REDONE gdw-1841 2026-12-16 13:50:35
+== gdw-1842 2026-12-16 13:50:36
+  levels     ok       5.3s  {"levels": 106, "pairs": 58, "sources": {"SWOT": {"status": "ok", "lake_id": 4540068173, "points": 106}, "DAHITI": {"status": "no DAHITI target for th
+  storage    ok       7.1s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring
+gdw-1842 Kakrapar: 0 images re-measured; now 8.3 -> 8.3 km2 (2026-12-14)
+{'gdw_id': 1842, 'name': 'Kakrapar', 'dam_wall': 'ok', 'catchment': 'ok', 'forecast': 'ok', 'depthmap': 'ok', 'laser_curve': 'no laser data yet', 'laser_fix': 'not needed / no data', 'laser_bed': 'ok', 'sediment': 'ok', 'trust': 'Live storage today: Not checked; Bed shape (depth map): Good; Deep part (always under water): Weak; Sediment amount: Weak; Where sediment settles: Weak', 'status': 'done', 'seconds': 202}
+REDONE gdw-1842 2026-12-16 14:05:30
+== gdw-1843 2026-12-16 14:05:32
+  levels     ok       6.1s  {"levels": 78, "pairs": 57, "sources": {"SWOT": {"status": "ok", "lake_id": 4530570193, "points": 78}, "DAHITI": {"status": "no DAHITI target for this
+  storage    ok       7.9s  {"eras": ["2023-2026"], "comparisons": 0}
+
+Level 1 - Satellite monitoring

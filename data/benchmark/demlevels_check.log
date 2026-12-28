@@ -1,0 +1,201 @@
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1643, 'name': 'Thein Dam', 'status': 'ok', 'h0_m': 465, 'n': 553, 'bias_m': np.float64(-5.53), 'rmse_m': np.float64(6.26), 'rmse_after_bias_m': np.float64(2.2), 'unc_med_m': np.float64(2.18), 'within_unc': np.float64(0.81), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1666, 'name': 'Bhakra Dam (Govind)', 'status': 'ok', 'h0_m': 481, 'n': 585, 'bias_m': np.float64(-4.63), 'rmse_m': np.float64(6.18), 'rmse_after_bias_m': np.float64(3.5), 'unc_med_m': np.float64(2.22), 'within_unc': np.float64(0.52), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1687, 'name': 'Tehri', 'status': 'ok', 'h0_m': None, 'n': 572, 'bias_m': np.float64(-18.86), 'rmse_m': np.float64(21.18), 'rmse_after_bias_m': np.float64(8.46), 'unc_med_m': np.float64(3.74), 'within_unc': np.float64(0.26), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1705, 'name': 'Ramganga', 'status': 'ok', 'h0_m': 346, 'n': 503, 'bias_m': np.float64(0.59), 'rmse_m': np.float64(1.97), 'rmse_after_bias_m': np.float64(1.89), 'unc_med_m': np.float64(2.16), 'within_unc': np.float64(0.77), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1717, 'name': 'Sarda Sagar', 'status': 'ok', 'h0_m': 186, 'n': 15, 'bias_m': np.float64(0.44), 'rmse_m': np.float64(9.23), 'rmse_after_bias_m': np.float64(9.09), 'unc_med_m': np.float64(2.02), 'within_unc': np.float64(0.87), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1798, 'name': 'Maithon (Maithon Reservoir)', 'status': 'ok', 'h0_m': 139, 'n': 43, 'bias_m': np.float64(-0.95), 'rmse_m': np.float64(1.14), 'rmse_after_bias_m': np.float64(0.49), 'unc_med_m': np.float64(2.05), 'within_unc': np.float64(1.0), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1801, 'name': 'Panchet Hill (Panchet Hill Reservoir)', 'status': 'ok', 'h0_m': 123, 'n': 33, 'bias_m': np.float64(-0.78), 'rmse_m': np.float64(0.99), 'rmse_after_bias_m': np.float64(0.58), 'unc_med_m': np.float64(2.03), 'within_unc': np.float64(1.0), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1814, 'name': 'Chandil', 'status': 'ok', 'h0_m': 172, 'n': 51, 'bias_m': np.float64(-0.63), 'rmse_m': np.float64(1.11), 'rmse_after_bias_m': np.float64(0.76), 'unc_med_m': np.float64(2.1), 'within_unc': np.float64(0.96), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1816, 'name': 'Kangsabati Kumari', 'status': 'ok', 'h0_m': 126, 'n': 71, 'bias_m': np.float64(-0.8), 'rmse_m': np.float64(0.85), 'rmse_after_bias_m': np.float64(0.27), 'unc_med_m': np.float64(2.03), 'within_unc': np.float64(1.0), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1838, 'name': 'Totladoh', 'status': 'ok', 'h0_m': 481, 'n': 24, 'bias_m': np.float64(-0.68), 'rmse_m': np.float64(0.94), 'rmse_after_bias_m': np.float64(0.57), 'unc_med_m': np.float64(2.13), 'within_unc': np.float64(1.0), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1840, 'name': 'Salandi', 'status': 'ok', 'h0_m': 75, 'n': 3}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1841, 'name': 'Upper Wardha', 'status': 'ok', 'h0_m': 336.00000000000006, 'n': 86, 'bias_m': np.float64(-0.36), 'rmse_m': np.float64(0.8), 'rmse_after_bias_m': np.float64(0.62), 'unc_med_m': np.float64(2.04), 'within_unc': np.float64(1.0), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1852, 'name': 'Ravishankar Sagar', 'status': 'ok', 'h0_m': 345, 'n': 21, 'bias_m': np.float64(0.55), 'rmse_m': np.float64(0.88), 'rmse_after_bias_m': np.float64(0.63), 'unc_med_m': np.float64(2.05), 'within_unc': np.float64(1.0), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1873, 'name': 'Majalgaon', 'status': 'ok', 'h0_m': 427, 'n': 54, 'bias_m': np.float64(-0.2), 'rmse_m': np.float64(0.39), 'rmse_after_bias_m': np.float64(0.31), 'unc_med_m': np.float64(2.02), 'within_unc': np.float64(1.0), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1880, 'name': 'Upper Kolab', 'status': 'ok', 'h0_m': 849, 'n': 290, 'bias_m': np.float64(0.87), 'rmse_m': np.float64(1.34), 'rmse_after_bias_m': np.float64(0.95), 'unc_med_m': np.float64(2.02), 'within_unc': np.float64(0.96), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1883, 'name': 'Mulshi Lake', 'status': 'ok', 'h0_m': 599, 'n': 379, 'bias_m': np.float64(3.9), 'rmse_m': np.float64(3.8), 'rmse_after_bias_m': np.float64(1.82), 'unc_med_m': np.float64(2.33), 'within_unc': np.float64(0.91), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1885, 'name': 'Jalaput', 'status': 'ok', 'h0_m': 845, 'n': 6, 'bias_m': np.float64(21.0), 'rmse_m': np.float64(20.84), 'rmse_after_bias_m': np.float64(0.41), 'unc_med_m': np.float64(32.57), 'within_unc': np.float64(1.0), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1895, 'name': 'Koyna', 'status': 'ok', 'h0_m': 641, 'n': 283, 'bias_m': np.float64(-7.7), 'rmse_m': np.float64(8.06), 'rmse_after_bias_m': np.float64(1.39), 'unc_med_m': np.float64(2.26), 'within_unc': np.float64(0.94), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1915, 'name': 'Malaprabha', 'status': 'ok', 'h0_m': 619, 'n': 53, 'bias_m': np.float64(-0.24), 'rmse_m': np.float64(1.64), 'rmse_after_bias_m': np.float64(1.68), 'unc_med_m': np.float64(2.03), 'within_unc': np.float64(0.94), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1918, 'name': 'Gajuladinne', 'status': 'ok', 'h0_m': None, 'n': 70, 'bias_m': np.float64(-0.32), 'rmse_m': np.float64(1.1), 'rmse_after_bias_m': np.float64(1.03), 'unc_med_m': np.float64(2.03), 'within_unc': np.float64(0.99), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1921, 'name': 'Supa', 'status': 'ok', 'h0_m': 544, 'n': 132, 'bias_m': np.float64(1.19), 'rmse_m': np.float64(2.23), 'rmse_after_bias_m': np.float64(2.19), 'unc_med_m': np.float64(2.67), 'within_unc': np.float64(0.89), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1959, 'name': 'Idukki', 'status': 'ok', 'h0_m': 722, 'n': 123, 'bias_m': np.float64(3.69), 'rmse_m': np.float64(3.74), 'rmse_after_bias_m': np.float64(1.53), 'unc_med_m': np.float64(2.68), 'within_unc': np.float64(0.91), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1961, 'name': 'Periyar', 'status': 'ok', 'h0_m': 861, 'n': 163, 'bias_m': np.float64(827.65), 'rmse_m': np.float64(827.7), 'rmse_after_bias_m': np.float64(1.2), 'unc_med_m': np.float64(2.81), 'within_unc': np.float64(0.97), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 1963, 'name': 'Kallada', 'status': 'ok', 'h0_m': 105, 'n': 31, 'bias_m': np.float64(4.5), 'rmse_m': np.float64(5.02), 'rmse_after_bias_m': np.float64(1.94), 'unc_med_m': np.float64(5.85), 'within_unc': np.float64(1.0), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 26725, 'name': 'Unnamed dam', 'status': 'ok', 'h0_m': None, 'n': 89, 'bias_m': np.float64(-1.22), 'rmse_m': np.float64(1.4), 'rmse_after_bias_m': np.float64(0.45), 'unc_med_m': np.float64(2.1), 'within_unc': np.float64(1.0), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 315, 'name': 'Pong Dam (Beas)', 'status': 'ok', 'h0_m': 408, 'n': 224, 'bias_m': np.float64(-2.14), 'rmse_m': np.float64(3.3), 'rmse_after_bias_m': np.float64(1.99), 'unc_med_m': np.float64(2.07), 'within_unc': np.float64(0.88), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 323, 'name': 'Rana Pratap Sagar (Rana Pratap)', 'status': 'ok', 'h0_m': 345, 'n': 243, 'bias_m': np.float64(-0.03), 'rmse_m': np.float64(0.77), 'rmse_after_bias_m': np.float64(0.77), 'unc_med_m': np.float64(2.06), 'within_unc': np.float64(0.96), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 325, 'name': 'Gandhi Sagar (Gandhi)', 'status': 'ok', 'h0_m': 386, 'n': 501, 'bias_m': np.float64(-0.7), 'rmse_m': np.float64(0.98), 'rmse_after_bias_m': np.float64(0.56), 'unc_med_m': np.float64(2.01), 'within_unc': np.float64(0.99), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 326, 'name': 'Rihand (Govind Ballabah Pant)', 'status': 'ok', 'h0_m': 263.9999999999999, 'n': 30, 'bias_m': np.float64(3.13), 'rmse_m': np.float64(3.17), 'rmse_after_bias_m': np.float64(0.23), 'unc_med_m': np.float64(2.07), 'within_unc': np.float64(1.0), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 327, 'name': 'Bansagar Dam (Bansagar Lake)', 'status': 'ok', 'h0_m': None, 'n': 104, 'bias_m': np.float64(-1.38), 'rmse_m': np.float64(1.64), 'rmse_after_bias_m': np.float64(0.73), 'unc_med_m': np.float64(2.01), 'within_unc': np.float64(0.99), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 334, 'name': 'Sardar Sarovar', 'status': 'ok', 'h0_m': 108, 'n': 223, 'bias_m': np.float64(8.79), 'rmse_m': np.float64(19.08), 'rmse_after_bias_m': np.float64(15.06), 'unc_med_m': np.float64(2.08), 'within_unc': np.float64(0.71), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 336, 'name': 'Hirakud', 'status': 'ok', 'h0_m': 186, 'n': 333, 'bias_m': np.float64(-0.06), 'rmse_m': np.float64(1.47), 'rmse_after_bias_m': np.float64(1.47), 'unc_med_m': np.float64(2.01), 'within_unc': np.float64(0.92), 'sources': 'CEA official,Satellite shoreline'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 337, 'name': 'Ukai (Ukal)', 'status': 'ok', 'h0_m': 97, 'n': 549, 'bias_m': np.float64(0.25), 'rmse_m': np.float64(0.64), 'rmse_after_bias_m': np.float64(0.65), 'unc_med_m': np.float64(2.01), 'within_unc': np.float64(0.98), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 339, 'name': 'Jayakwadi Stage 1 (Jayakwadi)', 'status': 'ok', 'h0_m': 458.5, 'n': 70, 'bias_m': np.float64(-0.15), 'rmse_m': np.float64(0.39), 'rmse_after_bias_m': np.float64(0.33), 'unc_med_m': np.float64(2.01), 'within_unc': np.float64(1.0), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 340, 'name': 'Upper Indrawati', 'status': 'ok', 'h0_m': 639, 'n': 391, 'bias_m': np.float64(12.75), 'rmse_m': np.float64(16.36), 'rmse_after_bias_m': np.float64(7.51), 'unc_med_m': np.float64(2.16), 'within_unc': np.float64(0.91), 'sources': 'CEA official,SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 341, 'name': 'Sriram Sagar', 'status': 'ok', 'h0_m': 327, 'n': 22, 'bias_m': np.float64(-3.93), 'rmse_m': np.float64(4.66), 'rmse_after_bias_m': np.float64(1.66), 'unc_med_m': np.float64(2.01), 'within_unc': np.float64(0.73), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 344, 'name': 'Balimela', 'status': 'ok', 'h0_m': 449, 'n': 364, 'bias_m': np.float64(1.55), 'rmse_m': np.float64(1.94), 'rmse_after_bias_m': np.float64(1.07), 'unc_med_m': np.float64(2.07), 'within_unc': np.float64(0.91), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 345, 'name': 'Ujani', 'status': 'ok', 'h0_m': 492.50000000000006, 'n': 82, 'bias_m': np.float64(-0.14), 'rmse_m': np.float64(0.6), 'rmse_after_bias_m': np.float64(0.57), 'unc_med_m': np.float64(2.03), 'within_unc': np.float64(1.0), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 347, 'name': 'Singur', 'status': 'ok', 'h0_m': 520, 'n': 14, 'bias_m': np.float64(1.26), 'rmse_m': np.float64(2.34), 'rmse_after_bias_m': np.float64(1.62), 'unc_med_m': np.float64(2.03), 'within_unc': np.float64(1.0), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 351, 'name': 'Nagarjuna Sagar (Nagarjuna)', 'status': 'ok', 'h0_m': 158.99999999999997, 'n': 206, 'bias_m': np.float64(-0.18), 'rmse_m': np.float64(2.29), 'rmse_after_bias_m': np.float64(2.25), 'unc_med_m': np.float64(2.17), 'within_unc': np.float64(0.79), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 352, 'name': 'Almatti', 'status': 'ok', 'h0_m': 507, 'n': 340, 'bias_m': np.float64(1.32), 'rmse_m': np.float64(1.44), 'rmse_after_bias_m': np.float64(0.82), 'unc_med_m': np.float64(2.0), 'within_unc': np.float64(0.96), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 355, 'name': 'Srisailam (Srisailam Reservoir)', 'status': 'ok', 'h0_m': 261, 'n': 106, 'bias_m': np.float64(0.35), 'rmse_m': np.float64(0.7), 'rmse_after_bias_m': np.float64(0.58), 'unc_med_m': np.float64(2.01), 'within_unc': np.float64(0.99), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 363, 'name': 'Linganamakki', 'status': 'ok', 'h0_m': 551, 'n': 273, 'bias_m': np.float64(8.72), 'rmse_m': np.float64(8.94), 'rmse_after_bias_m': np.float64(1.46), 'unc_med_m': np.float64(2.02), 'within_unc': np.float64(0.9), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 367, 'name': 'Mettur', 'status': 'ok', 'h0_m': 235, 'n': 121, 'bias_m': np.float64(0.88), 'rmse_m': np.float64(1.26), 'rmse_after_bias_m': np.float64(1.07), 'unc_med_m': np.float64(2.31), 'within_unc': np.float64(0.95), 'sources': 'CEA official,Satellite shoreline'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 40154, 'name': 'Unnamed dam', 'status': 'ok', 'h0_m': None, 'n': 99, 'bias_m': np.float64(-0.52), 'rmse_m': np.float64(0.59), 'rmse_after_bias_m': np.float64(0.3), 'unc_med_m': np.float64(2.02), 'within_unc': np.float64(1.0), 'sources': 'SWOT'}
+{'gdw_id': 40181, 'name': 'Unnamed dam', 'status': 'ok', 'h0_m': None, 'n': 874, 'bias_m': np.float64(0.0), 'rmse_m': np.float64(0.0), 'rmse_after_bias_m': np.float64(0.0), 'unc_med_m': np.float64(2.08), 'within_unc': np.float64(1.0), 'sources': 'Terrain shoreline (Copernicus DEM + NASADEM)'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 5189, 'name': 'Pothundy', 'status': 'ok', 'h0_m': 88, 'n': 30, 'bias_m': np.float64(-2.23), 'rmse_m': np.float64(3.54), 'rmse_after_bias_m': np.float64(2.48), 'unc_med_m': np.float64(3.93), 'within_unc': np.float64(0.93), 'sources': 'SWOT'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 6951, 'name': 'Indirasagar', 'status': 'ok', 'h0_m': 257, 'n': 0}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 7434, 'name': 'Rengali', 'status': 'ok', 'h0_m': 116.9999999999999, 'n': 168, 'bias_m': np.float64(-0.24), 'rmse_m': np.float64(1.35), 'rmse_after_bias_m': np.float64(1.36), 'unc_med_m': np.float64(2.04), 'within_unc': np.float64(0.91), 'sources': 'CEA official'}
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\ee\data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+{'gdw_id': 7673, 'name': 'Idamalayar', 'status': 'ok', 'h0_m': 156, 'n': 68, 'bias_m': np.float64(1.56), 'rmse_m': np.float64(2.3), 'rmse_after_bias_m': np.float64(1.77), 'unc_med_m': np.float64(5.44), 'within_unc': np.float64(0.99), 'sources': 'CEA official'}
+    gdw_id                                   name status   h0_m    n  bias_m  rmse_m  rmse_after_bias_m  unc_med_m  within_unc                                       sources
+0     1643                              Thein Dam     ok  465.0  553   -5.53    6.26               2.20       2.18        0.81                                  CEA official
+1     1666                    Bhakra Dam (Govind)     ok  481.0  585   -4.63    6.18               3.50       2.22        0.52                                  CEA official
+2     1687                                  Tehri     ok    NaN  572  -18.86   21.18               8.46       3.74        0.26                                  CEA official
+3     1705                               Ramganga     ok  346.0  503    0.59    1.97               1.89       2.16        0.77                                  CEA official
+4     1717                            Sarda Sagar     ok  186.0   15    0.44    9.23               9.09       2.02        0.87                                          SWOT
+5     1798            Maithon (Maithon Reservoir)     ok  139.0   43   -0.95    1.14               0.49       2.05        1.00                                          SWOT
+6     1801  Panchet Hill (Panchet Hill Reservoir)     ok  123.0   33   -0.78    0.99               0.58       2.03        1.00                                          SWOT
+7     1814                                Chandil     ok  172.0   51   -0.63    1.11               0.76       2.10        0.96                                          SWOT
+8     1816                      Kangsabati Kumari     ok  126.0   71   -0.80    0.85               0.27       2.03        1.00                                          SWOT
+9     1838                               Totladoh     ok  481.0   24   -0.68    0.94               0.57       2.13        1.00                                          SWOT
+10    1840                                Salandi     ok   75.0    3     NaN     NaN                NaN        NaN         NaN                                           NaN
+11    1841                           Upper Wardha     ok  336.0   86   -0.36    0.80               0.62       2.04        1.00                                          SWOT
+12    1852                      Ravishankar Sagar     ok  345.0   21    0.55    0.88               0.63       2.05        1.00                                          SWOT
+13    1873                              Majalgaon     ok  427.0   54   -0.20    0.39               0.31       2.02        1.00                                          SWOT
+14    1880                            Upper Kolab     ok  849.0  290    0.87    1.34               0.95       2.02        0.96                                  CEA official
+15    1883                            Mulshi Lake     ok  599.0  379    3.90    3.80               1.82       2.33        0.91                                  CEA official
+16    1885                                Jalaput     ok  845.0    6   21.00   20.84               0.41      32.57        1.00                                  CEA official
+17    1895                                  Koyna     ok  641.0  283   -7.70    8.06               1.39       2.26        0.94                                  CEA official
+18    1915                             Malaprabha     ok  619.0   53   -0.24    1.64               1.68       2.03        0.94                                          SWOT
+19    1918                            Gajuladinne     ok    NaN   70   -0.32    1.10               1.03       2.03        0.99                                          SWOT
+20    1921                                   Supa     ok  544.0  132    1.19    2.23               2.19       2.67        0.89                                  CEA official
+21    1959                                 Idukki     ok  722.0  123    3.69    3.74               1.53       2.68        0.91                                  CEA official
+22    1961                                Periyar     ok  861.0  163  827.65  827.70               1.20       2.81        0.97                                  CEA official
+23    1963                                Kallada     ok  105.0   31    4.50    5.02               1.94       5.85        1.00                                          SWOT
+24   26725                            Unnamed dam     ok    NaN   89   -1.22    1.40               0.45       2.10        1.00                                          SWOT
+25     315                        Pong Dam (Beas)     ok  408.0  224   -2.14    3.30               1.99       2.07        0.88                                  CEA official
+26     323        Rana Pratap Sagar (Rana Pratap)     ok  345.0  243   -0.03    0.77               0.77       2.06        0.96                                  CEA official
+27     325                  Gandhi Sagar (Gandhi)     ok  386.0  501   -0.70    0.98               0.56       2.01        0.99                                  CEA official
+28     326          Rihand (Govind Ballabah Pant)     ok  264.0   30    3.13    3.17               0.23       2.07        1.00                                  CEA official
+29     327           Bansagar Dam (Bansagar Lake)     ok    NaN  104   -1.38    1.64               0.73       2.01        0.99                                          SWOT
+30     334                         Sardar Sarovar     ok  108.0  223    8.79   19.08              15.06       2.08        0.71                                  CEA official
+31     336                                Hirakud     ok  186.0  333   -0.06    1.47               1.47       2.01        0.92              CEA official,Satellite shoreline
+32     337                            Ukai (Ukal)     ok   97.0  549    0.25    0.64               0.65       2.01        0.98                                  CEA official
+33     339          Jayakwadi Stage 1 (Jayakwadi)     ok  458.5   70   -0.15    0.39               0.33       2.01        1.00                                          SWOT
+34     340                        Upper Indrawati     ok  639.0  391   12.75   16.36               7.51       2.16        0.91                             CEA official,SWOT
+35     341                           Sriram Sagar     ok  327.0   22   -3.93    4.66               1.66       2.01        0.73                                          SWOT
+36     344                               Balimela     ok  449.0  364    1.55    1.94               1.07       2.07        0.91                                  CEA official
+37     345                                  Ujani     ok  492.5   82   -0.14    0.60               0.57       2.03        1.00                                          SWOT
+38     347                                 Singur     ok  520.0   14    1.26    2.34               1.62       2.03        1.00                                          SWOT
+39     351            Nagarjuna Sagar (Nagarjuna)     ok  159.0  206   -0.18    2.29               2.25       2.17        0.79                                  CEA official
+40     352                                Almatti     ok  507.0  340    1.32    1.44               0.82       2.00        0.96                                  CEA official
+41     355        Srisailam (Srisailam Reservoir)     ok  261.0  106    0.35    0.70               0.58       2.01        0.99                                  CEA official
+42     363                           Linganamakki     ok  551.0  273    8.72    8.94               1.46       2.02        0.90                                  CEA official
+43     367                                 Mettur     ok  235.0  121    0.88    1.26               1.07       2.31        0.95              CEA official,Satellite shoreline
+44   40154                            Unnamed dam     ok    NaN   99   -0.52    0.59               0.30       2.02        1.00                                          SWOT
+45   40181                            Unnamed dam     ok    NaN  874    0.00    0.00               0.00       2.08        1.00  Terrain shoreline (Copernicus DEM + NASADEM)
+46    5189                               Pothundy     ok   88.0   30   -2.23    3.54               2.48       3.93        0.93                                          SWOT
+47    6951                            Indirasagar     ok  257.0    0     NaN     NaN                NaN        NaN         NaN                                           NaN
+48    7434                                Rengali     ok  117.0  168   -0.24    1.35               1.36       2.04        0.91                                  CEA official
+49    7673                             Idamalayar     ok  156.0   68    1.56    2.30               1.77       5.44        0.99                                  CEA official

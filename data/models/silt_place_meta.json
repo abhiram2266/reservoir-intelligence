@@ -1,0 +1,10 @@
+{
+ "trained_lakes": 71,
+ "cells": 3782,
+ "truth": "ICESat-2 2018-26 minus SRTM 2000 bed rise, 1 km cells, lakes built before 2000",
+ "locked_test": "21 CONFIRM lakes: per-lake Spearman +0.151 vs USBR curves +0.159 (9/21 better, p = 0.25): as good as the standard curves, not better",
+ "contrast": {
+  "full": 0.8125977479775768,
+  "noocc": 0.6119199668064847
+ }
+}

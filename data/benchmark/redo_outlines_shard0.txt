@@ -1,0 +1,52 @@
+REDONE gdw-1771 Matatila: 2026-12-08 seen 101.62 km2, hidden 0.0 km2, 884 s
+REDONE gdw-1777 Naugarh: 2026-12-15 seen 15.26 km2, hidden 0.0 km2, 524 s
+REDONE gdw-1784 Gangau: 2026-12-18 seen 7.07 km2, hidden 0.07 km2, 554 s
+REDONE gdw-1790 Massanjore: 2026-12-17 seen 47.41 km2, hidden 0.0 km2, 669 s
+REDONE gdw-1801 Panchet Hill (Panchet Hill Reservoir): 2026-12-17 seen 67.27 km2, hidden 0.02 km2, 1401 s
+REDONE gdw-1806 Rukka (Getalsud Reservoir): 2026-12-17 seen 24.97 km2, hidden 0.0 km2, 322 s
+FAIL gdw-1815 LookupError: no L9 image on 2026-12-12 in Planetary Computer
+REDONE gdw-1822 Upper Wain Ganga (Bhimgarh Reservoir): 2026-12-18 seen 35.27 km2, hidden 5.5 km2, 428 s
+REDONE gdw-1835 Lower Karjan: 2026-12-17 seen 0.01 km2, hidden 28.75 km2, 337 s
+REDONE gdw-1841 Upper Wardha: 2026-12-12 seen 56.51 km2, hidden 0.01 km2, 694 s
+REDONE gdw-1846 Hatnur: 2026-12-09 seen 28.49 km2, hidden 0.0 km2, 2458 s
+REDONE gdw-1852 Ravishankar Sagar: 2026-12-10 seen 84.98 km2, hidden 0.0 km2, 736 s
+REDONE gdw-1856 Girna: 2026-12-10 seen 50.53 km2, hidden 1.54 km2, 299 s; 6m LookupError: no S2 image on 2026-06-04 in Planetary Computer
+FAIL gdw-1861 LookupError: no L9 image on 2026-12-12 in Planetary Computer
+REDONE gdw-1865 Isapur: 2026-12-08 seen 65.41 km2, hidden 0.0 km2, 626 s
+REDONE gdw-1870 Pimpalgaon Joga: 2026-12-10 seen 23.52 km2, hidden 0.0 km2, 155 s; 6m LookupError: no S2 image on 2026-06-04 in Planetary Computer; 24m ValueError: no water seen on 2024-12-09
+REDONE gdw-1878 Thokarwadi: 2026-12-10 seen 22.06 km2, hidden 0.01 km2, 281 s
+REDONE gdw-1883 Mulshi Lake: 2026-12-10 seen 37.19 km2, hidden 0.0 km2, 301 s
+REDONE gdw-1888 Bhatghar: 2026-12-10 seen 28.86 km2, hidden 0.0 km2, 258 s; 6m LookupError: no S2 image on 2026-05-18 in Planetary Computer
+REDONE gdw-1892 Kinnersani: 2026-12-03 seen 17.55 km2, hidden 0.27 km2, 146 s; 6m LookupError: no S2 image on 2026-06-05 in Planetary Computer
+REDONE gdw-1896 Osman Sagar: 2026-12-18 seen 14.76 km2, hidden 0.0 km2, 219 s
+REDONE gdw-1905 Yerrakalva: 2026-12-10 seen 20.13 km2, hidden 0.02 km2, 251 s
+REDONE gdw-1911 Kalamwadi: 2026-12-10 seen 32.17 km2, hidden 0.0 km2, 215 s
+REDONE gdw-1915 Malaprabha: 2026-12-03 seen 71.85 km2, hidden 2.45 km2, 1022 s
+REDONE gdw-1925 Kadra: 2026-11-11 seen 16.69 km2, hidden 0.0 km2, 51 s
+REDONE gdw-1933 Mani: 2026-12-01 seen 35.83 km2, hidden 0.0 km2, 400 s
+REDONE gdw-1952 Bhavanisagar: 2026-11-23 seen 44.16 km2, hidden 0.0 km2, 545 s; 6m ValueError: no water seen on 2026-05-02
+REDONE gdw-1963 Kallada: 2026-12-05 seen 15.65 km2, hidden 0.0 km2, 252 s; 3m ValueError: no water seen on 2026-09-14
+REDONE gdw-26037 Chitravathi Balancing Reservoir Dam: 2026-12-08 seen 2.48 km2, hidden 28.98 km2, 258 s
+REDONE gdw-27059 Dam near Baga Ka Khera: 2026-12-07 seen 1.07 km2, hidden 0.0 km2, 112 s
+REDONE gdw-27093 Doyang HEP Dam: 2026-12-18 seen 12.41 km2, hidden 0.0 km2, 218 s
+REDONE gdw-325 Gandhi Sagar (Gandhi): 2026-12-09 seen 462.5 km2, hidden 0.01 km2, 4333 s
+REDONE gdw-331 Bango (Bango Reservoir): 2026-12-10 seen 149.5 km2, hidden 0.0 km2, 2114 s
+REDONE gdw-337 Ukai (Ukal): 2026-11-24 seen 409.66 km2, hidden 0.01 km2, 2616 s
+REDONE gdw-343 Nizam Sagar: 2026-12-08 seen 87.11 km2, hidden 0.0 km2, 1145 s
+REDONE gdw-351 Nagarjuna Sagar (Nagarjuna): 2026-12-18 seen 173.91 km2, hidden 32.74 km2, 3775 s
+REDONE gdw-363 Linganamakki: 2026-12-01 seen 110.76 km2, hidden 63.99 km2, 3043 s
+FAIL gdw-39578 KeyError: 'sensor'
+FAIL gdw-40143 ValueError: no water seen on 2026-12-14
+REDONE gdw-5189 Pothundy: 2026-12-08 seen 1.43 km2, hidden 1.1 km2, 485 s
+REDONE gdw-6952 Mahi: 2026-12-04 seen 7.6 km2, hidden 0.0 km2, 1157 s; 18m ValueError: no water seen on 2025-06-12
+REDONE gdw-7277 Madikheda: 2026-12-08 seen 48.01 km2, hidden 0.0 km2, 1167 s
+REDONE gdw-7434 Rengali: 2026-12-17 seen 319.34 km2, hidden 0.32 km2, 7597 s
+REDONE gdw-7626 Dam near Pali: 2026-12-18 seen 14.65 km2, hidden 0.0 km2, 658 s
+REDONE gdw-7635 Dam near Manori: 2026-12-18 seen 0.73 km2, hidden 15.59 km2, 583 s
+REDONE gdw-7640 Tansa Dam: 2026-12-17 seen 7.07 km2, hidden 9.02 km2, 343 s; 6m LookupError: no S2 image on 2026-05-13 in Planetary Computer
+REDONE gdw-7647 Pavana Dam: 2026-12-10 seen 20.59 km2, hidden 0.01 km2, 328 s; 6m LookupError: no S2 image on 2026-05-28 in Planetary Computer
+REDONE gdw-7658 KANHER: 2026-12-10 seen 15.46 km2, hidden 0.0 km2, 352 s
+REDONE gdw-7664 Kanigiri Reservoir: 2026-11-21 seen 28.15 km2, hidden 0.67 km2, 265 s; 3m ValueError: no water seen on 2026-09-06
+REDONE gdw-7669 Sathanur Dam: 2026-12-08 seen 4.23 km2, hidden 13.51 km2, 616 s
+REDONE gdw-9875 Itiadoh: 2026-12-08 seen 53.26 km2, hidden 0.0 km2, 1151 s
+REDO-OUTLINES DONE

@@ -1,0 +1,4 @@
+  retry 1: ATL08_20210612000007_12091107_007_01_subsetted.h5 (ProtocolError)
+  retry 1: ATL08_20200618050642_12780701_007_01_subsetted.h5 (ProtocolError)
+  retry 1: ATL08_20230314052504_12781801_007_01_subsetted.h5 (ProtocolError)
+gdw-1959: 19 low-water passes, 19 fetched now (134 MB), 1,667 ground points
