@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reservoir Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
+<link rel="stylesheet" href="/static/styles.css">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.169.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.169.0/examples/jsm/"}}</script>
+<script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+</head>
+<body>
+<header class="bar">
+  <a class="mark" href="#/">Reservoir&nbsp;Intelligence</a>
+  <div class="search">
+    <input id="q" type="search" placeholder="Find a reservoir or dam" autocomplete="off" aria-label="Find a reservoir or dam">
+    <ul id="hits" role="listbox" hidden></ul>
+  </div>
+  <span id="sync" class="sync" role="status" aria-live="polite" hidden></span>
+  <nav class="links"><a href="#/map">Map</a><a href="#/india">India</a><a href="#/all">All reservoirs</a></nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<script type="module">
+  // Debug: show router state and app content
+  console.log('[debug] Hash: ' + location.hash);
+  console.log('[debug] a value: ' + (location.hash.split('/')[1] || 'undefined'));
+  // Wait a moment then check app content
+  setTimeout(() => {
+    const app = document.getElementById('app');
+    console.log('[debug] app innerHTML: ' + (app ? app.innerHTML.substring(0, 200) : 'no app'));
+  }, 500);
+</script>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>

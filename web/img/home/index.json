@@ -1,0 +1,98 @@
+[
+ {
+  "rid": "gdw-1838",
+  "name": "Totladoh",
+  "lat": 21.662,
+  "lon": 79.224,
+  "w": 998,
+  "h": 1100
+ },
+ {
+  "rid": "gdw-1753",
+  "name": "Bisalpur",
+  "lat": 25.925,
+  "lon": 75.459,
+  "w": 758,
+  "h": 1100
+ },
+ {
+  "rid": "gdw-1816",
+  "name": "Kangsabati Kumari",
+  "lat": 22.958,
+  "lon": 86.754,
+  "w": 1050,
+  "h": 1100
+ },
+ {
+  "rid": "gdw-1883",
+  "name": "Mulshi Lake",
+  "lat": 18.53,
+  "lon": 73.509,
+  "w": 1010,
+  "h": 1100
+ },
+ {
+  "rid": "gdw-39582",
+  "name": "Rajiv Sagar Dam",
+  "lat": 21.544,
+  "lon": 79.546,
+  "w": 717,
+  "h": 1100
+ },
+ {
+  "rid": "gdw-315",
+  "name": "Pong Dam",
+  "lat": 31.973,
+  "lon": 75.949,
+  "w": 1100,
+  "h": 1029
+ },
+ {
+  "rid": "gdw-7434",
+  "name": "Rengali",
+  "lat": 21.279,
+  "lon": 85.03,
+  "w": 900,
+  "h": 1100
+ },
+ {
+  "rid": "gdw-1880",
+  "name": "Upper Kolab",
+  "lat": 18.788,
+  "lon": 82.603,
+  "w": 1100,
+  "h": 1066
+ },
+ {
+  "rid": "gdw-1921",
+  "name": "Supa",
+  "lat": 15.276,
+  "lon": 74.526,
+  "w": 924,
+  "h": 1100
+ },
+ {
+  "rid": "gdw-5205",
+  "name": "Vaigai",
+  "lat": 10.05,
+  "lon": 77.584,
+  "w": 1100,
+  "h": 1027
+ },
+ {
+  "rid": "gdw-1814",
+  "name": "Chandil",
+  "lat": 22.977,
+  "lon": 86.023,
+  "w": 1100,
+  "h": 957
+ },
+ {
+  "rid": "gdw-323",
+  "name": "Rana Pratap Sagar",
+  "lat": 24.917,
+  "lon": 75.58,
+  "w": 1100,
+  "h": 780
+ }
+]

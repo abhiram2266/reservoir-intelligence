@@ -1,0 +1,14 @@
+{
+ "rid": "gdw-1873",
+ "name": "Majalgaon",
+ "lat": 19.162,
+ "lon": 76.188,
+ "aspect": 1.8433,
+ "max_depth_m": 11.4,
+ "contour_m": 1,
+ "silt_kind": "observed",
+ "silt_source": "CWC survey 2010: 46 MCM lost since 1987",
+ "loss_now_mcm": 77.9,
+ "original_mcm": 454.0,
+ "year_built": 1987.0
+}
