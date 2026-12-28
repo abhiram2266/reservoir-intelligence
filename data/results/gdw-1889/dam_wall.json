@@ -1,0 +1,62 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       74.0954551,
+       18.1402496
+      ],
+      [
+       74.0958588,
+       18.1363106
+      ],
+      [
+       74.096101,
+       18.1357478
+      ],
+      [
+       74.0973392,
+       18.1329853
+      ],
+      [
+       74.0973392,
+       18.1321668
+      ],
+      [
+       74.0969762,
+       18.1234899
+      ],
+      [
+       74.0968563,
+       18.1226369
+      ],
+      [
+       74.096586,
+       18.1207134
+      ],
+      [
+       74.0966051,
+       18.1203787
+      ],
+      [
+       74.097157,
+       18.1187056
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Veer Dam",
+     "length_m": 2428,
+     "dist_m": 61
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)",
+ "trimmed": "1 line(s) away from the lake dropped (scene.wall_on_lake)"
+}

@@ -1,0 +1,139 @@
+{
+ "reservoir_id": "gdw-1895",
+ "name": "Koyna",
+ "updated": "2026-12-13T16:50:41",
+ "steps": {
+  "water": {
+   "status": "ok",
+   "info": {
+    "usable_dates": 784,
+    "all_dates": 1271,
+    "first_year": 1989,
+    "last_year": 2026
+   },
+   "seconds": 1022.8
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 3623,
+    "pairs": 524,
+    "sources": {
+     "SWOT": {
+      "status": "no SWOT prior lake found for this reservoir"
+     },
+     "DAHITI": {
+      "status": "ok",
+      "dahiti_id": 39566,
+      "target": "Shivajisagar, Reservoir",
+      "points": 224
+     },
+     "CEA official": {
+      "status": "ok",
+      "name": "KOYNA",
+      "points": 3511,
+      "first": "2016-10-01",
+      "last": "2026-12-10",
+      "frl_m": 657.91,
+      "mddl_m": 609.6
+     },
+     "CWC weekly bulletin": {
+      "status": "ok",
+      "name": "KOYANA",
+      "points": 578,
+      "first": "2015-04-16",
+      "last": "2026-12-10",
+      "frl_m": 657.9
+     }
+    }
+   },
+   "seconds": 104.4
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "2015-2016",
+     "2017-2026"
+    ],
+    "comparisons": 1
+   },
+   "seconds": 10.1
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 909,
+    "inlets": 3,
+    "upstream_dams": 0
+   },
+   "seconds": 13.6
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": [
+     "satellite"
+    ]
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "available",
+    "detail": "784 usable dates, 1989-2026"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: ok, CEA official: ok, CWC weekly bulletin: ok"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "524 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "missing",
+    "detail": "0 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "909 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "2800.0 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 1,
+  "level_name": "Level 1 - Satellite monitoring"
+ },
+ "recommendations": [
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

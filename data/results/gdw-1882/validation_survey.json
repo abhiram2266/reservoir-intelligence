@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Manjara Manjara",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1980,
+   "year_survey": 2023,
+   "initial_mcm": 270.28,
+   "loss_mcm": 38.12,
+   "loss_pct": 14.1
+  },
+  "live": {
+   "year_built": 1980,
+   "year_survey": 2023,
+   "initial_mcm": 192.9,
+   "loss_mcm": 14.28,
+   "loss_pct": 7.4
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    636.55,
+    642.89
+   ],
+   "area_diff_pct": -5.0,
+   "area_rmse_km2": 1.55,
+   "best_shift_m": 0.4,
+   "rmse_at_best_shift_km2": 0.67
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530430393,
+   "points": 102
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "KADDAM",
+   "points": 167,
+   "first": "2023-08-31",
+   "last": "2026-12-10",
+   "frl_m": 213.36
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 167
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": 0.227,
+   "agreement_m": 0.135,
+   "common_days": 41,
+   "points": 102
+  }
+ ],
+ "updated": "2026-12-18T21:28:31"
+}

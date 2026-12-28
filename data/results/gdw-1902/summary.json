@@ -1,0 +1,124 @@
+{
+ "reservoir_id": "gdw-1902",
+ "name": "Wyra",
+ "updated": "2026-12-23T08:56:33",
+ "steps": {
+  "water": {
+   "status": "ok",
+   "info": {
+    "usable_dates": 674,
+    "all_dates": 1880,
+    "first_year": 2015,
+    "last_year": 2026
+   },
+   "seconds": 218.7
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 61,
+    "pairs": 60,
+    "sources": {
+     "SWOT": {
+      "status": "ok",
+      "lake_id": 4530419843,
+      "points": 61
+     },
+     "DAHITI": {
+      "status": "no DAHITI target for this reservoir"
+     },
+     "CEA official": {
+      "status": "not in CEA daily hydro reports"
+     },
+     "CWC weekly bulletin": {
+      "status": "not in CWC weekly bulletins"
+     }
+    }
+   },
+   "seconds": 7.4
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "2023-2026"
+    ],
+    "comparisons": 0
+   },
+   "seconds": 12.3
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 770,
+    "inlets": 2,
+    "upstream_dams": 0
+   },
+   "seconds": 24.1
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": []
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "available",
+    "detail": "674 usable dates, 2015-2026"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "60 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "missing",
+    "detail": "0 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "642 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "70.0 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 1,
+  "level_name": "Level 1 - Satellite monitoring"
+ },
+ "recommendations": [
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

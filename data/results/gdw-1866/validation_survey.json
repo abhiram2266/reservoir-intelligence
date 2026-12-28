@@ -1,0 +1,23 @@
+{
+ "survey": {
+  "name": "Yeldari Puma",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1968,
+   "year_survey": 2011,
+   "initial_mcm": 934.44,
+   "loss_mcm": 134.34,
+   "loss_pct": 14.38
+  },
+  "live": {
+   "year_built": 1968,
+   "year_survey": 2011,
+   "initial_mcm": 809.77,
+   "loss_mcm": 66.01,
+   "loss_pct": 8.15
+  }
+ },
+ "deep": {
+  "check_L1": null
+ }
+}

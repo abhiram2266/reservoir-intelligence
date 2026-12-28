@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Siddheshwar Purna",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1963,
+   "year_survey": 2007,
+   "initial_mcm": 250.71,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1963,
+   "year_survey": 2007,
+   "initial_mcm": 80.82,
+   "loss_mcm": 1.69,
+   "loss_pct": 2.09
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    412.23,
+    413.31
+   ],
+   "area_diff_pct": -4.9,
+   "area_rmse_km2": 1.44,
+   "best_shift_m": 0.7,
+   "rmse_at_best_shift_km2": 0.24
+  }
+ }
+}

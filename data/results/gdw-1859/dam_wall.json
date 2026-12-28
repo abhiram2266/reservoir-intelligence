@@ -1,0 +1,49 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       73.0612381,
+       20.1854298
+      ],
+      [
+       73.0606592,
+       20.1918562
+      ],
+      [
+       73.0600142,
+       20.1959074
+      ],
+      [
+       73.059518,
+       20.20134
+      ],
+      [
+       73.0587738,
+       20.2036527
+      ],
+      [
+       73.0566734,
+       20.207626
+      ],
+      [
+       73.0556645,
+       20.2088522
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Madhuban Dam",
+     "length_m": 2698,
+     "dist_m": 247
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

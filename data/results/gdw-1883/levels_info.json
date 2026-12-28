@@ -1,0 +1,43 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "BHIRA",
+   "points": 3511,
+   "first": "2016-10-01",
+   "last": "2026-12-10",
+   "frl_m": 606.03,
+   "mddl_m": 590.09
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "MULSHI",
+   "points": 358,
+   "first": "2019-10-03",
+   "last": "2026-12-10",
+   "frl_m": 607.1
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3511
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": -0.05,
+   "agreement_m": 0.05,
+   "common_days": 346,
+   "points": 358
+  }
+ ],
+ "updated": "2026-12-13T10:34:17"
+}

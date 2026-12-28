@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Pimpalgaon Joge Pushpavati-Aar",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 2000,
+   "year_survey": 2023,
+   "initial_mcm": 235.53,
+   "loss_mcm": 2.04,
+   "loss_pct": 0.87
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    684.64,
+    687.16
+   ],
+   "area_diff_pct": -13.7,
+   "area_rmse_km2": 3.34,
+   "best_shift_m": 1.9,
+   "rmse_at_best_shift_km2": 0.49
+  }
+ }
+}

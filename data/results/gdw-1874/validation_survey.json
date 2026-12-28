@@ -1,0 +1,14 @@
+{
+ "survey": {
+  "name": "Kaddam Kaddam",
+  "state": "Telangana",
+  "gross": {
+   "year_built": 1958,
+   "year_survey": 1977,
+   "initial_mcm": 124.43,
+   "loss_mcm": 46.25,
+   "loss_pct": 37.17
+  }
+ },
+ "deep": null
+}

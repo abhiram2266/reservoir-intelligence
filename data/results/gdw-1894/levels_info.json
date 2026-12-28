@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530234543,
+   "points": 169
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "BENNITHORA",
+   "points": 51,
+   "first": "2025-11-27",
+   "last": "2026-12-10",
+   "frl_m": 438.89
+  }
+ },
+ "alignment": [
+  {
+   "source": "SWOT",
+   "role": "reference datum",
+   "points": 169
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 1.265,
+   "agreement_m": 0.037,
+   "common_days": 11,
+   "points": 51
+  }
+ ],
+ "updated": "2026-12-23T08:54:58"
+}

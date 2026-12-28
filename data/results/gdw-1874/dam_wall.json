@@ -1,0 +1,37 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       78.7966663,
+       19.1115947
+      ],
+      [
+       78.7918201,
+       19.1082277
+      ],
+      [
+       78.7802748,
+       19.1028852
+      ],
+      [
+       78.7778992,
+       19.1013587
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Dam",
+     "length_m": 2283,
+     "dist_m": 307
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

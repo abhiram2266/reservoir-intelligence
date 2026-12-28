@@ -1,0 +1,41 @@
+[
+ {
+  "index": 1,
+  "name": "Buggavagu",
+  "share": 0.174,
+  "upstream_km2": 23.5,
+  "inlet": [
+   79.48542,
+   16.49583
+  ],
+  "cell": [
+   79.48542,
+   16.49583
+  ],
+  "geometry": {
+   "type": "LineString",
+   "coordinates": [
+    [
+     79.4854166666664,
+     16.495833333333103
+    ],
+    [
+     79.4854166666664,
+     16.51041666666645
+    ],
+    [
+     79.49791666666627,
+     16.522916666666426
+    ],
+    [
+     79.49791666666627,
+     16.53958333333305
+    ]
+   ]
+  },
+  "source": "HydroRIVERS v1.0",
+  "name_source": "dam catalogue",
+  "line_source": "HydroRIVERS v1.0, main stem to the catchment edge",
+  "branches": []
+ }
+]

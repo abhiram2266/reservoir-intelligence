@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Bennithora Bennithora",
+  "state": "Karnataka",
+  "gross": {
+   "year_built": 2001,
+   "year_survey": 2017,
+   "initial_mcm": 149.98,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 2001,
+   "year_survey": 2017,
+   "initial_mcm": 140.7,
+   "loss_mcm": 26.69,
+   "loss_pct": 18.97
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    437.72,
+    439.14
+   ],
+   "area_diff_pct": -7.4,
+   "area_rmse_km2": 2.01,
+   "best_shift_m": 0.5,
+   "rmse_at_best_shift_km2": 0.84
+  }
+ }
+}

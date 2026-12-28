@@ -1,0 +1,29 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "DARNA DAM",
+   "points": 186,
+   "first": "2023-03-30",
+   "last": "2026-12-10",
+   "frl_m": 571.5
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 186
+  }
+ ],
+ "updated": "2026-12-13T08:42:16"
+}

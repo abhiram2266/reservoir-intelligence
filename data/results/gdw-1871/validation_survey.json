@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Manikdoh Dam Kukadi",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1984,
+   "year_survey": 2023,
+   "initial_mcm": 308.0,
+   "loss_mcm": 30.0,
+   "loss_pct": 9.74
+  },
+  "live": {
+   "year_built": 1984,
+   "year_survey": 2023,
+   "initial_mcm": 288.18,
+   "loss_mcm": 22.63,
+   "loss_pct": 7.85
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    694.86,
+    710.08
+   ],
+   "area_diff_pct": 0.9,
+   "area_rmse_km2": 0.46,
+   "best_shift_m": -0.6,
+   "rmse_at_best_shift_km2": 0.39
+  }
+ }
+}

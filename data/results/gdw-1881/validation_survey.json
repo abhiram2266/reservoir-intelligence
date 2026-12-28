@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Ghod Ghod",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1965,
+   "year_survey": 2023,
+   "initial_mcm": 216.31,
+   "loss_mcm": 42.57,
+   "loss_pct": 19.68
+  },
+  "live": {
+   "year_built": 1965,
+   "year_survey": 2023,
+   "initial_mcm": 154.8,
+   "loss_mcm": 11.2,
+   "loss_pct": 7.24
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    541.55,
+    549.59
+   ],
+   "area_diff_pct": -34.1,
+   "area_rmse_km2": 7.08,
+   "best_shift_m": 3.5,
+   "rmse_at_best_shift_km2": 1.06
+  }
+ }
+}

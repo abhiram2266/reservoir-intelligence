@@ -1,0 +1,16 @@
+{
+ "full_level_m": 657.91,
+ "deep_source": "power-law shape to the riverbed (exponent 3.4)",
+ "max_depth_m": 97.5,
+ "mean_depth_m": 25.4,
+ "measured_share": 0.613,
+ "volume_mcm": 2882.4,
+ "lowest_seen_m": 627.5092,
+ "highest_seen_m": 657.91,
+ "curve_volume_above_lowest_mcm": 2218.8,
+ "laser_fix": {
+  "applied": false,
+  "points": 0,
+  "reason": "too few dry laser points on the modelled bed"
+ }
+}

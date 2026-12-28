@@ -1,0 +1,29 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       73.5044099,
+       19.8183006
+      ],
+      [
+       73.5066601,
+       19.8179019
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Upper Vaitarana Dam",
+     "length_m": 240,
+     "dist_m": 211
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

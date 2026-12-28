@@ -1,0 +1,50 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530433353,
+   "points": 48
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 41554,
+   "target": "Lower Manair, Reservoir",
+   "points": 95
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "LOWER MANAIR",
+   "points": 573,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 280.42
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 573
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.565,
+   "agreement_m": 0.104,
+   "common_days": 36,
+   "points": 95
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.581,
+   "agreement_m": 0.046,
+   "common_days": 16,
+   "points": 48
+  }
+ ],
+ "updated": "2026-12-24T04:01:18"
+}

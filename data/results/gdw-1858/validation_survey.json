@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Sondur Sondur",
+  "state": "Chhattisgarh",
+  "gross": {
+   "year_built": 1988,
+   "year_survey": 2021,
+   "initial_mcm": 198.1,
+   "loss_mcm": 53.08,
+   "loss_pct": 26.79
+  },
+  "live": {
+   "year_built": 1988,
+   "year_survey": 2021,
+   "initial_mcm": 179.61,
+   "loss_mcm": 48.45,
+   "loss_pct": 26.98
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    467.82,
+    469.1
+   ],
+   "area_diff_pct": 3.2,
+   "area_rmse_km2": 0.64,
+   "best_shift_m": -0.3,
+   "rmse_at_best_shift_km2": 0.39
+  }
+ }
+}

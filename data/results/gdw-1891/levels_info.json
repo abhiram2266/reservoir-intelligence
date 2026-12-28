@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530236973,
+   "points": 100
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "KARANJA",
+   "points": 51,
+   "first": "2025-11-27",
+   "last": "2026-12-10",
+   "frl_m": 584.15
+  }
+ },
+ "alignment": [
+  {
+   "source": "SWOT",
+   "role": "reference datum",
+   "points": 100
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": -0.589,
+   "agreement_m": 0.042,
+   "common_days": 14,
+   "points": 51
+  }
+ ],
+ "updated": "2026-12-24T04:02:36"
+}

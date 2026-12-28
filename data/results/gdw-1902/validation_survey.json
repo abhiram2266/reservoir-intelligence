@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Wyra Wyra",
+  "state": "Telangana",
+  "gross": {
+   "year_built": 1929,
+   "year_survey": 1977,
+   "initial_mcm": 24.66,
+   "loss_mcm": 9.78,
+   "loss_pct": 39.66
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    92.53,
+    94.24
+   ],
+   "area_diff_pct": -15.1,
+   "area_rmse_km2": 1.88,
+   "best_shift_m": 1.4,
+   "rmse_at_best_shift_km2": 0.95
+  }
+ }
+}

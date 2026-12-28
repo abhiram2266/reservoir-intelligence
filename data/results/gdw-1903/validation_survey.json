@@ -1,0 +1,16 @@
+{
+ "survey": {
+  "name": "Palair Palair",
+  "state": "Telangana",
+  "gross": {
+   "year_built": 1928,
+   "year_survey": 1977,
+   "initial_mcm": 56.56,
+   "loss_mcm": 1.21,
+   "loss_pct": 2.14
+  }
+ },
+ "deep": {
+  "check_L1": null
+ }
+}

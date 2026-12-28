@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Kinnersani Kinnerasani",
+  "state": "Telangana",
+  "gross": {
+   "year_built": 1966,
+   "year_survey": 2010,
+   "initial_mcm": 237.82,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1966,
+   "year_survey": 2010,
+   "initial_mcm": 196.76,
+   "loss_mcm": 30.71,
+   "loss_pct": 15.61
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    121.27,
+    123.05
+   ],
+   "area_diff_pct": -3.8,
+   "area_rmse_km2": 1.32,
+   "best_shift_m": 0.6,
+   "rmse_at_best_shift_km2": 0.78
+  }
+ }
+}

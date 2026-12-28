@@ -1,0 +1,11 @@
+{
+ "full_level_m": 838.2,
+ "deep_source": "power-law shape to the riverbed (exponent 7.8)",
+ "max_depth_m": 47.6,
+ "mean_depth_m": 13.2,
+ "measured_share": 0.605,
+ "volume_mcm": 904.8,
+ "lowest_seen_m": 822.6608,
+ "highest_seen_m": 837.8184,
+ "curve_volume_above_lowest_mcm": 774.4
+}

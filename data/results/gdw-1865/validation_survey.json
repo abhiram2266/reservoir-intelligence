@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Isapur Penganga",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1983,
+   "year_survey": 2021,
+   "initial_mcm": 1241.26,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1983,
+   "year_survey": 2021,
+   "initial_mcm": 928.26,
+   "loss_mcm": 87.61,
+   "loss_pct": 9.44
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    438.73,
+    439.97
+   ],
+   "area_diff_pct": -3.5,
+   "area_rmse_km2": 3.16,
+   "best_shift_m": 0.5,
+   "rmse_at_best_shift_km2": 1.23
+  }
+ }
+}

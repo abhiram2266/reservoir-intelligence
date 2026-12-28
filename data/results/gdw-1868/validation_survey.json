@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Mula Mula",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1972,
+   "year_survey": 2008,
+   "initial_mcm": 738.02,
+   "loss_mcm": 41.57,
+   "loss_pct": 5.63
+  },
+  "live": {
+   "year_built": 1972,
+   "year_survey": 2008,
+   "initial_mcm": 609.34,
+   "loss_mcm": 24.25,
+   "loss_pct": 3.98
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    545.41,
+    552.23
+   ],
+   "area_diff_pct": -4.5,
+   "area_rmse_km2": 2.18,
+   "best_shift_m": 1.1,
+   "rmse_at_best_shift_km2": 1.06
+  }
+ }
+}

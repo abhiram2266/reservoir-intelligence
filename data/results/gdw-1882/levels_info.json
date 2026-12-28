@@ -1,0 +1,37 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530238733,
+   "points": 186
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "MANJARA",
+   "points": 51,
+   "first": "2025-11-27",
+   "last": "2026-12-10",
+   "frl_m": 642.37
+  }
+ },
+ "alignment": [
+  {
+   "source": "SWOT",
+   "role": "reference datum",
+   "points": 186
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "not used (too few common days to align datums)",
+   "common_days": 4,
+   "points": 51
+  }
+ ],
+ "updated": "2026-12-23T08:47:23"
+}

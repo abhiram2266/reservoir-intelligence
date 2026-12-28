@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Darna Godavari",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1916,
+   "year_survey": 2015,
+   "initial_mcm": 226.96,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1916,
+   "year_survey": 2015,
+   "initial_mcm": 219.91,
+   "loss_mcm": 31.25,
+   "loss_pct": 14.21
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    566.55,
+    571.5
+   ],
+   "area_diff_pct": -20.1,
+   "area_rmse_km2": 4.6,
+   "best_shift_m": 2.2,
+   "rmse_at_best_shift_km2": 0.91
+  }
+ }
+}

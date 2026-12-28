@@ -1,0 +1,22 @@
+{
+ "dahiti_id": 39566,
+ "target_name": "Shivajisagar, Reservoir",
+ "location": null,
+ "continent": "Asia",
+ "country": "India",
+ "longitude": 73.7642,
+ "latitude": 17.4057,
+ "type": "Reservoir",
+ "data_access": {
+  "water_level_altimetry": "public",
+  "surface_area": null,
+  "water_occurrence_mask": null,
+  "land_water_mask": null,
+  "volume_variation": "public",
+  "hypsometry": null,
+  "bathymetry": null,
+  "water_level_hypsometry": null,
+  "discharge": null,
+  "water_surface_slope": null
+ }
+}

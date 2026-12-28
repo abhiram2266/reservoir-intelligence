@@ -1,0 +1,15 @@
+{
+ "usable": true,
+ "passes": 3,
+ "points": 282,
+ "datum": null,
+ "bias_m": -1.76,
+ "median_abs_error_m": 1.79,
+ "share_within_1m": 0.248,
+ "levels_m": [
+  621.33,
+  635.05
+ ],
+ "range_m": 32.61,
+ "note": "laser bed height minus the height the area-level curve predicts, exposed bed only (positive = curve puts the bed too low)"
+}

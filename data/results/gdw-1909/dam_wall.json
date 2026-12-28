@@ -1,0 +1,33 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       79.5193206,
+       16.478144
+      ],
+      [
+       79.5197581,
+       16.4783686
+      ],
+      [
+       79.5200595,
+       16.4785233
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Manchikallu Buggavaagu Dam",
+     "length_m": 89,
+     "dist_m": 1671
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

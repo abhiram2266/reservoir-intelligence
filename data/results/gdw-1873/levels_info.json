@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530240173,
+   "points": 154
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "MAJALGAON",
+   "points": 51,
+   "first": "2025-11-27",
+   "last": "2026-12-10",
+   "frl_m": 431.8
+  }
+ },
+ "alignment": [
+  {
+   "source": "SWOT",
+   "role": "reference datum",
+   "points": 154
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.643,
+   "agreement_m": 0.101,
+   "common_days": 8,
+   "points": 51
+  }
+ ],
+ "updated": "2026-12-13T09:29:56"
+}

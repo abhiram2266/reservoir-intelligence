@@ -1,0 +1,71 @@
+{
+ "survey": {
+  "name": "Koyna Koyna",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1962,
+   "year_survey": 2012,
+   "initial_mcm": 2980.68,
+   "loss_mcm": 173.79,
+   "loss_pct": 5.83
+  },
+  "live": {
+   "year_built": 1962,
+   "year_survey": 2012,
+   "initial_mcm": 2860.89,
+   "loss_mcm": 139.43,
+   "loss_pct": 4.87
+  }
+ },
+ "satellite": {
+  "level_lo_m": 609.6,
+  "level_hi_m": 657.91,
+  "live_mcm": 2631.0,
+  "live_p05_mcm": 2551.7,
+  "live_p95_mcm": 2706.8,
+  "measured_mcm": 2362.8,
+  "extended_mcm": 268.2,
+  "measured_share": 0.898,
+  "observed_levels_m": [
+   623.61,
+   657.91
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 498
+ },
+ "comparison": {
+  "survey_live_now_mcm": 2721.5,
+  "survey_year": 2012,
+  "satellite_live_mcm": 2631.0,
+  "difference_pct": -3.3,
+  "satellite_loss_since_built_mcm": 229.9,
+  "survey_loss_mcm": 139.43,
+  "satellite_loss_rate_mcm_yr": 3.59
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    639.88,
+    649.59
+   ],
+   "area_diff_pct": 13.8,
+   "area_rmse_km2": 12.34,
+   "best_shift_m": -5.7,
+   "rmse_at_best_shift_km2": 8.71
+  },
+  "source": "power-law shape to the riverbed (exponent 4.0)",
+  "bottom_level_m": 557.91,
+  "dead_mcm": 133.8,
+  "live_below_seen_mcm": 305.0,
+  "satellite_gross_mcm": 2764.8,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 2806.9,
+   "survey_year": 2012,
+   "difference_pct": -1.5
+  },
+  "lakes3d_live_difference_pct": -38.4
+ }
+}

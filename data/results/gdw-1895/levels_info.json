@@ -1,0 +1,54 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 39566,
+   "target": "Shivajisagar, Reservoir",
+   "points": 224
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "KOYNA",
+   "points": 3511,
+   "first": "2016-10-01",
+   "last": "2026-12-10",
+   "frl_m": 657.91,
+   "mddl_m": 609.6
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "KOYANA",
+   "points": 578,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 657.9
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3511
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": -0.15,
+   "agreement_m": 0.15,
+   "common_days": 492,
+   "points": 578
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": 9.049,
+   "agreement_m": 0.183,
+   "common_days": 216,
+   "points": 224
+  }
+ ],
+ "updated": "2026-12-13T16:48:25"
+}

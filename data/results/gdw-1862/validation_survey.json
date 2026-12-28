@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Gangapur Godavari",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1965,
+   "year_survey": 1997,
+   "initial_mcm": 212.51,
+   "loss_mcm": 48.89,
+   "loss_pct": 23.01
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    607.25,
+    611.38
+   ],
+   "area_diff_pct": -3.3,
+   "area_rmse_km2": 1.42,
+   "best_shift_m": 0.4,
+   "rmse_at_best_shift_km2": 1.11
+  }
+ }
+}

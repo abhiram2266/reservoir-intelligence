@@ -1,0 +1,21 @@
+{
+ "survey": {
+  "name": "Machhkund Machhkund",
+  "state": "Odisha",
+  "gross": {
+   "year_built": 1955,
+   "year_survey": 2002,
+   "initial_mcm": 970.5,
+   "loss_mcm": null,
+   "loss_pct": null
+  }
+ },
+ "satellite": null,
+ "deep": {
+  "check_L1": null,
+  "source": "power-law shape to the riverbed (exponent 8.6)",
+  "bottom_level_m": 780.2,
+  "dead_mcm": 0.0,
+  "live_below_seen_mcm": 95.3
+ }
+}

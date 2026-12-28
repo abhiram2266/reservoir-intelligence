@@ -1,0 +1,16 @@
+{
+ "full_level_m": 546.39686,
+ "deep_source": "3D-LAKES L2 (shift +0.0 m)",
+ "max_depth_m": 14.0,
+ "mean_depth_m": 7.0,
+ "measured_share": 0.232,
+ "volume_mcm": 146.3,
+ "lowest_seen_m": 543.644,
+ "highest_seen_m": 546.39686,
+ "curve_volume_above_lowest_mcm": 50.4,
+ "laser_fix": {
+  "applied": false,
+  "points": 2,
+  "reason": "too few dry laser points on the modelled bed"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Dhom Krishna",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1977,
+   "year_survey": 2022,
+   "initial_mcm": 382.22,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1977,
+   "year_survey": 2022,
+   "initial_mcm": 331.05,
+   "loss_mcm": 28.69,
+   "loss_pct": 8.67
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    739.35,
+    747.83
+   ],
+   "area_diff_pct": -8.0,
+   "area_rmse_km2": 1.67,
+   "best_shift_m": 2.1,
+   "rmse_at_best_shift_km2": 0.56
+  }
+ }
+}

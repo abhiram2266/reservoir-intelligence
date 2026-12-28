@@ -1,0 +1,40 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 38449,
+   "target": "Yeldari, Reservoir",
+   "points": 73
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "YELDARI",
+   "points": 577,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 461.77
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 577
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -2.792,
+   "agreement_m": 0.051,
+   "common_days": 30,
+   "points": 73
+  }
+ ],
+ "updated": "2026-12-15T04:44:04"
+}

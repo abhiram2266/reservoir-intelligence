@@ -1,0 +1,16 @@
+[
+ {
+  "lon": 73.52331,
+  "lat": 19.86081,
+  "upstream_km2": 31.7,
+  "share_of_dam_catchment": 0.178,
+  "hyriv_id": 41193966
+ },
+ {
+  "lon": 73.44079,
+  "lat": 19.83663,
+  "upstream_km2": 14.3,
+  "share_of_dam_catchment": 0.08,
+  "hyriv_id": 41195086
+ }
+]

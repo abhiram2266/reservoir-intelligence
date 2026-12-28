@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Musi Musi",
+  "state": "Telangana",
+  "gross": {
+   "year_built": 1963,
+   "year_survey": 2013,
+   "initial_mcm": 136.94,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1963,
+   "year_survey": 2013,
+   "initial_mcm": 130.31,
+   "loss_mcm": 10.49,
+   "loss_pct": 8.05
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    193.95,
+    196.54
+   ],
+   "area_diff_pct": -9.1,
+   "area_rmse_km2": 2.2,
+   "best_shift_m": 1.2,
+   "rmse_at_best_shift_km2": 1.23
+  }
+ }
+}

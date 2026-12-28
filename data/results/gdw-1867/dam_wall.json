@@ -1,0 +1,33 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       76.9575011,
+       19.5914302
+      ],
+      [
+       76.955889,
+       19.5906992
+      ],
+      [
+       76.9537,
+       19.5897067
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Siddheshwar Dam",
+     "length_m": 442,
+     "dist_m": 109
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

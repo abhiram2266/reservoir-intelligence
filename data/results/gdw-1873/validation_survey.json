@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Majalgaon Sindfana",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1987,
+   "year_survey": 2010,
+   "initial_mcm": 454.0,
+   "loss_mcm": 45.92,
+   "loss_pct": 10.11
+  },
+  "live": {
+   "year_built": 1987,
+   "year_survey": 2010,
+   "initial_mcm": 312.0,
+   "loss_mcm": 19.24,
+   "loss_pct": 6.17
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    425.62,
+    432.09
+   ],
+   "area_diff_pct": -1.3,
+   "area_rmse_km2": 1.59,
+   "best_shift_m": 0.1,
+   "rmse_at_best_shift_km2": 1.43
+  }
+ }
+}

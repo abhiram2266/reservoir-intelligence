@@ -1,0 +1,90 @@
+{
+ "updated": "2026-12-16",
+ "cells": [
+  {
+   "lon": 79.425,
+   "lat": 17.325,
+   "mean_flow_m3s": 11.44,
+   "share": 0.969,
+   "inlet_lon": 79.47314716448707,
+   "inlet_lat": 17.333131157510465,
+   "upstream_km2": 9279.6
+  }
+ ],
+ "rain_points": 5,
+ "inflow_mcm_yr": 2005.0,
+ "trap_efficiency": 0.792,
+ "rating_b": 1.8,
+ "rating_a": 0.38054282901032505,
+ "loss_mcm_yr": 0.6365079365079366,
+ "loss_source": "no survey: typical Indian sediment yield, 5.7 ha-m per 100 km2 of catchment a year (median of 399 CWC surveys) x 9,520 km2",
+ "loss_kind": "modelled",
+ "events": [
+  {
+   "start": "2024-09-01",
+   "end": "2024-09-18",
+   "mud_t": 585702.7256318147,
+   "peak_flow_m3s": 848.18,
+   "rain_mm": null
+  },
+  {
+   "start": "2024-09-23",
+   "end": "2024-09-27",
+   "mud_t": 80531.66570662173,
+   "peak_flow_m3s": 387.15,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-09-14",
+   "end": "2025-09-18",
+   "mud_t": 79690.76032317034,
+   "peak_flow_m3s": 407.32,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-09-27",
+   "end": "2025-09-29",
+   "mud_t": 51086.1356908505,
+   "peak_flow_m3s": 400.79,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-08-30",
+   "end": "2025-08-30",
+   "mud_t": 16894.648261815084,
+   "peak_flow_m3s": 381.82,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-10-30",
+   "end": "2025-10-30",
+   "mud_t": 16824.624564878646,
+   "peak_flow_m3s": 380.94,
+   "rain_mm": null
+  }
+ ],
+ "years": [
+  {
+   "year": 2024,
+   "rain_mm": null,
+   "mud_t": 1218677.343096261,
+   "space_lost_m3": 804821.0289681236,
+   "days": 366.0
+  },
+  {
+   "year": 2025,
+   "rain_mm": null,
+   "mud_t": 708950.7207919622,
+   "space_lost_m3": 468194.8440477499,
+   "days": 365.0
+  },
+  {
+   "year": 2026,
+   "rain_mm": 74.7,
+   "mud_t": 25349.38616140319,
+   "space_lost_m3": 16740.870066802694,
+   "days": 349.0
+  }
+ ],
+ "last_day": "2026-12-15"
+}

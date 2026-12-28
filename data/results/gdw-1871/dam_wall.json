@@ -1,0 +1,53 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       73.8153349,
+       19.2389601
+      ],
+      [
+       73.8152437,
+       19.2386106
+      ],
+      [
+       73.8148266,
+       19.2371849
+      ],
+      [
+       73.8144873,
+       19.2360263
+      ],
+      [
+       73.8140568,
+       19.2346056
+      ],
+      [
+       73.8138583,
+       19.2339167
+      ],
+      [
+       73.8136129,
+       19.2331101
+      ],
+      [
+       73.8130098,
+       19.2312082
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Manikdoh Dam",
+     "length_m": 891,
+     "dist_m": 138
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}

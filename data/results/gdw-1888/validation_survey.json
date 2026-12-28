@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Bhatghar Yelwandi",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1927,
+   "year_survey": 2007,
+   "initial_mcm": 672.65,
+   "loss_mcm": 108.59,
+   "loss_pct": 16.14
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    612.12,
+    622.86
+   ],
+   "area_diff_pct": -2.2,
+   "area_rmse_km2": 1.28,
+   "best_shift_m": 0.9,
+   "rmse_at_best_shift_km2": 1.04
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "survey": {
+  "name": "Mhaswad Man",
+  "state": "Maharashtra",
+  "gross": {
+   "year_built": 1888,
+   "year_survey": 1990,
+   "initial_mcm": 86.94,
+   "loss_mcm": 45.24,
+   "loss_pct": 52.04
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    589.12,
+    591.55
+   ],
+   "area_diff_pct": 5.4,
+   "area_rmse_km2": 1.43,
+   "best_shift_m": 0.3,
+   "rmse_at_best_shift_km2": 1.38
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "survey": {
+  "name": "Upper Kolab Kolab",
+  "state": "Odisha",
+  "gross": {
+   "year_built": 1986,
+   "year_survey": 2023,
+   "initial_mcm": 1215.0,
+   "loss_mcm": 183.45,
+   "loss_pct": 15.1
+  }
+ },
+ "satellite": {
+  "level_lo_m": 843.78,
+  "level_hi_m": 857.78,
+  "live_mcm": 905.1,
+  "live_p05_mcm": 873.5,
+  "live_p95_mcm": 935.6,
+  "measured_mcm": 787.2,
+  "extended_mcm": 117.9,
+  "measured_share": 0.87,
+  "observed_levels_m": [
+   845.4,
+   857.15
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 431
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    848.71,
+    856.39
+   ],
+   "area_diff_pct": -5.0,
+   "area_rmse_km2": 4.0,
+   "best_shift_m": 0.7,
+   "rmse_at_best_shift_km2": 1.89
+  },
+  "source": "power-law shape to the riverbed (exponent 5.2)",
+  "bottom_level_m": 805.78,
+  "dead_mcm": 179.4,
+  "live_below_seen_mcm": 52.5,
+  "satellite_gross_mcm": 1084.5,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 1031.5,
+   "survey_year": 2023,
+   "difference_pct": 5.1
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Yerracalva Yerracalva",
+  "state": "Andhra Pradesh",
+  "gross": {
+   "year_built": 1988,
+   "year_survey": 2013,
+   "initial_mcm": 70.36,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1988,
+   "year_survey": 2013,
+   "initial_mcm": 59.68,
+   "loss_mcm": 3.16,
+   "loss_pct": 5.29
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    78.93,
+    82.7
+   ],
+   "area_diff_pct": -11.1,
+   "area_rmse_km2": 1.82,
+   "best_shift_m": 0.8,
+   "rmse_at_best_shift_km2": 0.48
+  }
+ }
+}

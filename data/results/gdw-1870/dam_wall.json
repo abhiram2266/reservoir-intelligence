@@ -1,0 +1,37 @@
+{
+ "geojson": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       73.8795504,
+       19.3020226
+      ],
+      [
+       73.8800671,
+       19.304177
+      ],
+      [
+       73.8808776,
+       19.3076809
+      ],
+      [
+       73.8832206,
+       19.3177711
+      ]
+     ]
+    },
+    "properties": {
+     "name": "Pimpalgaon Joge Dam",
+     "length_m": 1783,
+     "dist_m": 350
+    }
+   }
+  ]
+ },
+ "source": "OpenStreetMap (waterway=dam, man_made=dam)"
+}
