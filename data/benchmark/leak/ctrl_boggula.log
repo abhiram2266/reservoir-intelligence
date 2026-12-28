@@ -1,0 +1,13 @@
+ctrl_boggula: lake side from map: POINT (79.86463956931696 18.549172552329093)
+ctrl_boggula: 314 scenes, 156 used, skipped: {'wet season': 116, 'size mismatch': 0, 'too few clear pixels': 42}
+ctrl_boggula: event 2023-07-01; dry-season toe-minus-control by year:
+      d_ndvi  d_ndmi  scenes
+date                        
+2016  -0.005   0.017       5
+2017  -0.029   0.007       4
+2018  -0.011   0.013      23
+2019  -0.008   0.018      25
+2020  -0.020   0.011      18
+2021   0.001   0.031      16
+2022   0.006   0.022      32
+2023  -0.002   0.013      33

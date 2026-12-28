@@ -1,0 +1,27 @@
+gorakallu: dam 7.55 km (approx), lake point 15.57480,78.39541 (OSM water 12.8 km2)
+  S1: {'descending': np.int64(97)} dry-season scenes; using descending (97)
+gorakallu (event 2023-07-31): S1 toe minus control, dB (higher = wetter):
+      diff_vv  diff_vh  scenes
+date                          
+2016    1.923    2.734       6
+2017    1.545    1.646       9
+2018    1.211    0.926      13
+2019    1.442    1.830      13
+2020    1.507    1.575      14
+2021    1.557    1.806      12
+2022    1.522    2.083      11
+2023    1.447    2.050      13
+  Landsat: 84 dry-season scenes
+C:\Users\abhik\Desktop\ASCII\reservoir-intelligence\.venv\Lib\site-packages\rasterio\features.py:382: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  _rasterize(valid_shapes, out, transform, all_touched, merge_alg)
+gorakallu (event 2023-07-31): Landsat toe minus control, K (lower = cooler/wetter):
+       diff  scenes
+date               
+2016  3.791       8
+2017  5.271       9
+2018  6.181       9
+2019  5.845       7
+2020  5.756       6
+2021  4.898       6
+2022  5.308      10
+2023  4.177      13

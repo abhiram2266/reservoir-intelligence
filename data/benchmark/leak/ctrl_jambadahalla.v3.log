@@ -1,0 +1,14 @@
+ctrl_jambadahalla: lake side from map: POINT (75.76087102231178 13.672329023505664)
+ctrl_jambadahalla: dam mapped as a closed loop: using its downstream face (0.76 km approx)
+ctrl_jambadahalla: 283 scenes, 171 used, skipped: {'wet season': 94, 'size mismatch': 0, 'too few clear pixels': 18}
+ctrl_jambadahalla: event 2023-07-01; dry-season toe-minus-control by year:
+      d_ndvi  d_ndmi  scenes
+date                        
+2016  -0.019   0.050      10
+2017   0.013   0.101       5
+2018   0.009   0.081      21
+2019  -0.085   0.020      28
+2020  -0.131  -0.049      20
+2021  -0.033   0.009      23
+2022  -0.035  -0.008      26
+2023   0.007   0.024      38

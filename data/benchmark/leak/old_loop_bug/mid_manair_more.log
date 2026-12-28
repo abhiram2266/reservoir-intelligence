@@ -1,0 +1,18 @@
+mid_manair: lake side from Sentinel-2 water pixels
+mid_manair: dam 22.64 km (approx), lake point 18.41035,78.92911 (OSM water 0.0 km2)
+  S1: {'descending': np.int64(64)} dry-season scenes; using descending (64)
+mid_manair (event 2019-08-15): S1 toe minus control, dB (higher = wetter):
+      diff_vv  diff_vh  scenes
+date                          
+2016   -0.185   -0.336       6
+2017   -0.032   -0.562      10
+2018    0.068   -0.215      13
+2019   -0.014   -0.034      13
+  Landsat: 37 dry-season scenes
+mid_manair (event 2019-08-15): Landsat toe minus control, K (lower = cooler/wetter):
+       diff  scenes
+date               
+2016  0.031       8
+2017  1.715       8
+2018  0.410       8
+2019 -0.486       6

@@ -1,0 +1,12 @@
+mahim_kelwa: lake side from map: POINT (72.82046288366593 19.632687258482214)
+mahim_kelwa: 407 scenes, 188 used, skipped: {'wet season': 166, 'size mismatch': 0, 'too few clear pixels': 53}
+mahim_kelwa: event 2022-01-08; dry-season toe-minus-control by year:
+      d_ndvi  d_ndmi  scenes
+date                        
+2016   0.028   0.038       4
+2017   0.012   0.027      16
+2018   0.022   0.020      37
+2019   0.029   0.020      46
+2020   0.009   0.013      44
+2021   0.017   0.015      39
+2022   0.025  -0.007       2

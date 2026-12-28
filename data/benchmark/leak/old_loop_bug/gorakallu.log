@@ -1,0 +1,14 @@
+  map server: Overpass: no answer from any mirror
+gorakallu: lake side from Sentinel-2 water: POINT (78.3938715532037 15.574933644038527)
+gorakallu: 572 scenes, 318 used, skipped: {'wet season': 192, 'size mismatch': 0, 'too few clear pixels': 62}
+gorakallu: event 2023-07-31; dry-season toe-minus-control by year:
+      d_ndvi  d_ndmi  scenes
+date                        
+2016  -0.168  -0.041       9
+2017  -0.246  -0.093      13
+2018  -0.275  -0.169      36
+2019  -0.267  -0.120      46
+2020  -0.117  -0.047      50
+2021  -0.220  -0.230      41
+2022  -0.187  -0.188      54
+2023  -0.113  -0.137      69

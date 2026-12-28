@@ -1,0 +1,9 @@
+mid_manair: lake side from Sentinel-2 water: POINT (78.93324124248196 18.4033355240015)
+mid_manair: 119 scenes, 55 used, skipped: {'wet season': 43, 'size mismatch': 0, 'too few clear pixels': 21}
+mid_manair: event 2019-08-15; dry-season toe-minus-control by year:
+      d_ndvi  d_ndmi  scenes
+date                        
+2016  -0.009   0.009       5
+2017  -0.064  -0.029       5
+2018  -0.044   0.011      21
+2019  -0.014   0.027      24

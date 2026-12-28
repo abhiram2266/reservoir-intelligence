@@ -1,0 +1,14 @@
+ctrl_tapaspally: lake side from map: POINT (78.86510825396527 17.897394905829437)
+ctrl_tapaspally: dam mapped as a closed loop: using its downstream face (1.66 km approx)
+ctrl_tapaspally: 638 scenes, 147 used, skipped: {'wet season': 225, 'size mismatch': 0, 'too few clear pixels': 266}
+ctrl_tapaspally: event 2023-07-01; dry-season toe-minus-control by year:
+      d_ndvi  d_ndmi  scenes
+date                        
+2016   0.020   0.057       5
+2017   0.010   0.041      10
+2018   0.008   0.028      18
+2019   0.093   0.111      20
+2020  -0.001   0.033      13
+2021   0.098   0.138       9
+2022   0.034   0.057      32
+2023   0.025   0.076      40

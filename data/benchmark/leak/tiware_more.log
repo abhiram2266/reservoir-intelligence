@@ -1,0 +1,17 @@
+tiware: dam 0.30 km (approx), lake point 17.60181,73.69757 (OSM water 0.1 km2)
+  S1: {'descending': np.int64(40)} dry-season scenes; using descending (40)
+tiware (event 2019-07-02): S1 toe minus control, dB (higher = wetter):
+      diff_vv  diff_vh  scenes
+date                          
+2016   -1.043   -0.312       1
+2017   -0.407   -0.994      11
+2018   -0.850   -0.790       8
+2019   -0.774   -1.171       6
+  Landsat: 34 dry-season scenes
+tiware (event 2019-07-02): Landsat toe minus control, K (lower = cooler/wetter):
+       diff  scenes
+date               
+2016  1.463       7
+2017  0.014       8
+2018  0.205       7
+2019  1.244       9

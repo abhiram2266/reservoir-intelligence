@@ -1,0 +1,12 @@
+  map server: Overpass: no answer from any mirror
+mid_manair: lake side from Sentinel-2 water: POINT (78.93324124248196 18.4033355240015)
+mid_manair: dam mapped as a closed loop: using its downstream face (11.43 km approx)
+  S2A_MSIL2A_20170404T050651_R019_T44QKF_20210209T043230 ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without
+mid_manair: 119 scenes, 53 used, skipped: {'wet season': 43, 'size mismatch': 0, 'too few clear pixels': 22}
+mid_manair: event 2019-08-15; dry-season toe-minus-control by year:
+      d_ndvi  d_ndmi  scenes
+date                        
+2016  -0.009   0.007       5
+2017  -0.056  -0.023       4
+2018  -0.044   0.009      21
+2019  -0.010   0.026      23

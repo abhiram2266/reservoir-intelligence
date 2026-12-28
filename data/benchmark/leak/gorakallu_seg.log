@@ -1,0 +1,16 @@
+gorakallu: lake side from map: POINT (78.39540986289025 15.574799948374405)
+gorakallu: dam mapped as a closed loop: using its downstream face (3.86 km approx)
+  S2B_MSIL2A_20210128T051049_R019_T43PHT_20210201T111436 ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without
+  S2B_MSIL2A_20230408T050659_R019_T44PKC_20230408T123441 ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without
+gorakallu: 572 scenes, 315 used, skipped: {'wet season': 192, 'size mismatch': 0, 'too few clear pixels': 63}
+gorakallu: event 2023-07-31; dry-season toe-minus-control by year:
+      d_ndvi  d_ndmi  scenes
+date                        
+2016  -0.088  -0.021       9
+2017  -0.216  -0.094      13
+2018  -0.232  -0.103      36
+2019  -0.244  -0.118      46
+2020  -0.055  -0.009      50
+2021  -0.220  -0.275      39
+2022  -0.180  -0.176      54
+2023  -0.124  -0.147      68

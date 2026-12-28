@@ -1,0 +1,5 @@
+ctrl_ntr: lake side from map: POINT (78.74829163903438 14.833012054496907)
+  S2B_MSIL2A_20210309T050649_R019_T44PKB_20210309T164528 ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without
+  S2B_MSIL2A_20220314T050649_R019_T43PHS_20240525T150546 ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without
+ctrl_ntr: 526 scenes, 0 used, skipped: {'wet season': 153, 'size mismatch': 0, 'too few clear pixels': 371}
+ctrl_ntr no usable scenes

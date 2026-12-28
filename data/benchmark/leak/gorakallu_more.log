@@ -1,0 +1,26 @@
+gorakallu: dam 3.86 km (approx), lake point 15.57480,78.39541 (OSM water 12.8 km2)
+  toe cut into 26 pieces of ~150 m
+  S1: {'descending': np.int64(97)} dry-season scenes; using descending (97)
+gorakallu (event 2023-07-31): S1 toe minus control, dB (higher = wetter):
+      diff_vv  diff_vh  scenes
+date                          
+2016    1.982    3.023       6
+2017    1.633    1.375      10
+2018    1.426    1.148      13
+2019    1.645    2.393      13
+2020    1.738    2.092      14
+2021    1.946    2.306      12
+2022    1.852    2.573      11
+2023    1.820    2.413      13
+  Landsat: 84 dry-season scenes
+gorakallu (event 2023-07-31): Landsat toe minus control, K (lower = cooler/wetter):
+       diff  scenes
+date               
+2016  3.328       8
+2017  5.488       9
+2018  5.985       9
+2019  5.674       7
+2020  5.364       6
+2021  4.627       6
+2022  4.741      11
+2023  3.900      13

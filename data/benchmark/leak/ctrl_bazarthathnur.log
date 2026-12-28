@@ -1,0 +1,15 @@
+ctrl_bazarthathnur: lake side from map: POINT (78.36851627463317 19.468965610312104)
+  S2A_MSIL2A_20180529T050651_R019_T44QKG_20201012T151956 SSLError HTTPSConnectionPool(host='planetarycomputer.microsoft.com', port=443): Max retri
+  S2A_MSIL2A_20190124T051111_R019_T43QHB_20201008T040915 ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without
+ctrl_bazarthathnur: 1263 scenes, 604 used, skipped: {'wet season': 493, 'size mismatch': 0, 'too few clear pixels': 164}
+ctrl_bazarthathnur: event 2023-07-01; dry-season toe-minus-control by year:
+      d_ndvi  d_ndmi  scenes
+date                        
+2016   0.012   0.023      16
+2017  -0.003   0.002      25
+2018   0.009   0.028      56
+2019   0.013   0.027      96
+2020   0.027   0.044      64
+2021   0.028   0.023      62
+2022   0.038   0.024     116
+2023   0.010   0.006     169

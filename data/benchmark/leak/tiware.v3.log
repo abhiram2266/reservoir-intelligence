@@ -1,0 +1,9 @@
+tiware: lake side from map: POINT (73.6975738300378 17.60180932729909)
+tiware: 97 scenes, 56 used, skipped: {'wet season': 35, 'size mismatch': 0, 'too few clear pixels': 6}
+tiware: event 2019-07-02; dry-season toe-minus-control by year:
+      d_ndvi  d_ndmi  scenes
+date                        
+2016  -0.132  -0.138       3
+2017  -0.042  -0.002       6
+2018  -0.023   0.004      17
+2019  -0.085  -0.033      30
