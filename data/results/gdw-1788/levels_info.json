@@ -1,0 +1,40 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 13069,
+   "target": "Unknown, Reservoir",
+   "points": 88
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "TILAIYA",
+   "points": 502,
+   "first": "2015-04-16",
+   "last": "2025-05-08",
+   "frl_m": 368.81
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 502
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -1.088,
+   "agreement_m": 0.139,
+   "common_days": 5,
+   "points": 88
+  }
+ ],
+ "updated": "2026-12-13T03:13:03"
+}

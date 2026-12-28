@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Sarda Sagar Sarda",
+  "state": "Uttrakhand",
+  "gross": {
+   "year_built": 1962,
+   "year_survey": 2009,
+   "initial_mcm": 493.16,
+   "loss_mcm": 116.03,
+   "loss_pct": 23.53
+  },
+  "live": {
+   "year_built": 1962,
+   "year_survey": 2009,
+   "initial_mcm": 364.67,
+   "loss_mcm": 57.03,
+   "loss_pct": 15.64
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    185.89,
+    190.07
+   ],
+   "area_diff_pct": -26.4,
+   "area_rmse_km2": 11.76,
+   "best_shift_m": 8.0,
+   "rmse_at_best_shift_km2": 3.57
+  }
+ }
+}

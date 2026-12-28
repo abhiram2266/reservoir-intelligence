@@ -1,0 +1,97 @@
+{
+ "updated": "2026-12-26",
+ "cells": [
+  {
+   "lon": 79.125,
+   "lat": 29.025,
+   "mean_flow_m3s": 3.14,
+   "share": 1.802,
+   "inlet_lon": 79.21847478143914,
+   "inlet_lat": 29.11516492943688,
+   "upstream_km2": 595.1
+  }
+ ],
+ "rain_points": 5,
+ "inflow_mcm_yr": 282.8,
+ "trap_efficiency": 0.903,
+ "rating_b": 1.8,
+ "rating_a": 5.910624670765642,
+ "loss_mcm_yr": 0.19049396635261995,
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); typical error about 48%",
+ "loss_kind": "modelled",
+ "events": [
+  {
+   "start": "2026-09-27",
+   "end": "2026-10-02",
+   "mud_t": 86852.2213861789,
+   "peak_flow_m3s": 120.62,
+   "rain_mm": 184.73999999999998
+  },
+  {
+   "start": "2024-09-13",
+   "end": "2024-09-22",
+   "mud_t": 86565.53096874939,
+   "peak_flow_m3s": 83.53,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-09-02",
+   "end": "2025-09-08",
+   "mud_t": 42603.851023883646,
+   "peak_flow_m3s": 59.53,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-09-19",
+   "end": "2025-09-22",
+   "mud_t": 22695.774889304234,
+   "peak_flow_m3s": 48.32,
+   "rain_mm": null
+  },
+  {
+   "start": "2024-07-07",
+   "end": "2024-07-09",
+   "mud_t": 22491.09827508807,
+   "peak_flow_m3s": 64.16,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-08-17",
+   "end": "2025-08-18",
+   "mud_t": 9190.338978867856,
+   "peak_flow_m3s": 40.88,
+   "rain_mm": null
+  },
+  {
+   "start": "2026-09-09",
+   "end": "2026-09-09",
+   "mud_t": 5118.5254789557985,
+   "peak_flow_m3s": 42.85,
+   "rain_mm": null
+  }
+ ],
+ "years": [
+  {
+   "year": 2024,
+   "rain_mm": null,
+   "mud_t": 258048.51007592413,
+   "space_lost_m3": 194135.1992014635,
+   "days": 366.0
+  },
+  {
+   "year": 2025,
+   "rain_mm": null,
+   "mud_t": 248368.50649750556,
+   "space_lost_m3": 186852.73350377637,
+   "days": 365.0
+  },
+  {
+   "year": 2026,
+   "rain_mm": 275.11999999999995,
+   "mud_t": 233391.4110210807,
+   "space_lost_m3": 175585.15667134442,
+   "days": 359.0
+  }
+ ],
+ "last_day": "2026-12-25"
+}

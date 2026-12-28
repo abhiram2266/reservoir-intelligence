@@ -1,0 +1,64 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4520318083,
+   "points": 122
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 13052,
+   "target": "Ramganga, Reservoir",
+   "points": 278
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "RAM GANGA",
+   "points": 3479,
+   "first": "2016-10-01",
+   "last": "2026-12-21",
+   "frl_m": 366.0,
+   "mddl_m": 323.0
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "RAMGANGA",
+   "points": 574,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 365.3
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3479
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.02,
+   "common_days": 489,
+   "points": 574
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.359,
+   "agreement_m": 0.131,
+   "common_days": 262,
+   "points": 278
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.461,
+   "agreement_m": 0.181,
+   "common_days": 122,
+   "points": 122
+  }
+ ],
+ "updated": "2026-12-23T07:53:49"
+}

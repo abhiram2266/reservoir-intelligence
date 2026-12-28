@@ -1,0 +1,44 @@
+[
+ {
+  "index": 1,
+  "name": "Bhakra Nadi",
+  "share": 0.41,
+  "upstream_km2": 203.1,
+  "inlet": [
+   79.26926,
+   29.16093
+  ],
+  "cell": [
+   79.26926,
+   29.16093
+  ],
+  "geometry": null,
+  "branches": [
+   {
+    "upstream_km2": 25.5,
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       79.34791666666635,
+       29.26749479964851
+      ],
+      [
+       79.34791666666635,
+       29.260416666666195
+      ],
+      [
+       79.32708333333304,
+       29.239583333332867
+      ],
+      [
+       79.321579135711,
+       29.239583333332867
+      ]
+     ]
+    }
+   }
+  ],
+  "line_source": "HydroRIVERS v1.0, inlets at the full-level lake edge (scripts/audit/fix_river_gaps.py)"
+ }
+]

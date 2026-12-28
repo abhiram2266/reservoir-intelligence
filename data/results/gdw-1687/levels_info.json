@@ -1,0 +1,53 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4520076683,
+   "points": 169
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "TEHRI",
+   "points": 3491,
+   "first": "2016-10-01",
+   "last": "2026-12-21",
+   "frl_m": 829.79,
+   "mddl_m": 740.04
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "TEHRI",
+   "points": 578,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 830.0
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3491
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": -0.05,
+   "agreement_m": 0.25,
+   "common_days": 489,
+   "points": 578
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -1.687,
+   "agreement_m": 2.627,
+   "common_days": 169,
+   "points": 169
+  }
+ ],
+ "updated": "2026-12-23T07:51:24"
+}

@@ -1,0 +1,41 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 40341,
+   "target": "Govind, Reservoir",
+   "points": 226
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "BHAKRA",
+   "points": 3527,
+   "first": "2016-10-01",
+   "last": "2026-12-10",
+   "frl_m": 513.59,
+   "mddl_m": 445.62
+  },
+  "CWC weekly bulletin": {
+   "status": "not in CWC weekly bulletins"
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3527
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": 1.635,
+   "agreement_m": 0.093,
+   "common_days": 224,
+   "points": 226
+  }
+ ],
+ "updated": "2026-12-14T08:37:23"
+}

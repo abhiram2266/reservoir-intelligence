@@ -1,0 +1,29 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "SIRSI",
+   "points": 222,
+   "first": "2020-10-12",
+   "last": "2025-05-08",
+   "frl_m": 217.93
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 222
+  }
+ ],
+ "updated": "2026-12-13T02:32:01"
+}

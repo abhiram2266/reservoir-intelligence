@@ -1,0 +1,29 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "RAJGHAT DAM",
+   "points": 163,
+   "first": "2022-01-06",
+   "last": "2025-05-08",
+   "frl_m": 370.89
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 163
+  }
+ ],
+ "updated": "2026-12-13T02:51:38"
+}

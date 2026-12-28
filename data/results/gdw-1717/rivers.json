@@ -1,0 +1,19 @@
+[
+ {
+  "index": 1,
+  "name": "Chauba",
+  "share": 0.019,
+  "upstream_km2": 299.4,
+  "inlet": [
+   80.08125,
+   28.81042
+  ],
+  "cell": [
+   80.08125,
+   28.81042
+  ],
+  "geometry": null,
+  "branches": [],
+  "line_source": "HydroRIVERS v1.0, inlets at the full-level lake edge (scripts/audit/fix_river_gaps.py)"
+ }
+]

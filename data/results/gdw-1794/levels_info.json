@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530681143,
+   "points": 57
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "KONAR",
+   "points": 579,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 425.81
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 579
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.334,
+   "agreement_m": 0.062,
+   "common_days": 21,
+   "points": 57
+  }
+ ],
+ "updated": "2026-12-18T20:49:46"
+}

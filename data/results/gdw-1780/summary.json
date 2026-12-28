@@ -1,0 +1,131 @@
+{
+ "reservoir_id": "gdw-1780",
+ "name": "Rajghat",
+ "updated": "2026-12-13T02:54:40",
+ "steps": {
+  "water": {
+   "status": "ok",
+   "info": {
+    "usable_dates": 918,
+    "all_dates": 1445,
+    "first_year": 1988,
+    "last_year": 2026
+   },
+   "seconds": 902.2
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 163,
+    "pairs": 139,
+    "sources": {
+     "SWOT": {
+      "status": "no SWOT prior lake found for this reservoir"
+     },
+     "DAHITI": {
+      "status": "no DAHITI target for this reservoir"
+     },
+     "CEA official": {
+      "status": "not in CEA daily hydro reports"
+     },
+     "CWC weekly bulletin": {
+      "status": "ok",
+      "name": "RAJGHAT DAM",
+      "points": 163,
+      "first": "2022-01-06",
+      "last": "2025-05-08",
+      "frl_m": 370.89
+     }
+    }
+   },
+   "seconds": 40.4
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "2022-2025"
+    ],
+    "comparisons": 0
+   },
+   "seconds": 6.7
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 16817,
+    "inlets": 2,
+    "upstream_dams": 29
+   },
+   "seconds": 14.0
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": []
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "available",
+    "detail": "918 usable dates, 1988-2026"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "139 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "missing",
+    "detail": "0 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "16,817 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "2172.0 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 1,
+  "level_name": "Level 1 - Satellite monitoring"
+ },
+ "recommendations": [
+  {
+   "text": "Account for upstream dams when estimating sediment inflow.",
+   "evidence": "29 dams lie upstream and trap part of the sediment before it arrives."
+  },
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

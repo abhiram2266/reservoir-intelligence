@@ -1,0 +1,138 @@
+{
+ "reservoir_id": "gdw-1705",
+ "name": "Ramganga",
+ "updated": "2026-12-23T07:54:15",
+ "steps": {
+  "water": {
+   "status": "error",
+   "reason": "EEException: Too many concurrent aggregations.",
+   "trace": ".fn(*self.args, **self.kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\gee.py\", line 143, in <lambda>\n    return list(pool.map(lambda it: getinfo_retry(fn(it)), items))\n                                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\gee.py\", line 121, in getinfo_retry\n    return call_retry(lambda: raw(obj), tries)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\gee.py\", line 129, in call_retry\n    return fn()\n           ^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\gee.py\", line 121, in <lambda>\n    return call_retry(lambda: raw(obj), tries)\n                              ^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\ee\\computedobject.py\", line 108, in getInfo\n    return data.computeValue(self)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\ee\\data.py\", line 1082, in computeValue\n    return _execute_cloud_call(\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\ee\\data.py\", line 363, in _execute_cloud_call\n    raise _translate_cloud_exception(e)  # pylint: disable=raise-missing-from\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nee.ee_exception.EEException: Too many concurrent aggregations.\n",
+   "seconds": 1692.5
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 3619,
+    "pairs": 650,
+    "sources": {
+     "SWOT": {
+      "status": "ok",
+      "lake_id": 4520318083,
+      "points": 122
+     },
+     "DAHITI": {
+      "status": "ok",
+      "dahiti_id": 13052,
+      "target": "Ramganga, Reservoir",
+      "points": 278
+     },
+     "CEA official": {
+      "status": "ok",
+      "name": "RAM GANGA",
+      "points": 3479,
+      "first": "2016-10-01",
+      "last": "2026-12-21",
+      "frl_m": 366.0,
+      "mddl_m": 323.0
+     },
+     "CWC weekly bulletin": {
+      "status": "ok",
+      "name": "RAMGANGA",
+      "points": 574,
+      "first": "2015-04-16",
+      "last": "2026-12-10",
+      "frl_m": 365.3
+     }
+    }
+   },
+   "seconds": 26.9
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "2015-2016",
+     "2017-2026"
+    ],
+    "comparisons": 1
+   },
+   "seconds": 25.7
+  },
+  "catchment": {
+   "status": "error",
+   "reason": "KeyError: 'cap_mcm'",
+   "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\pipeline.py\", line 378, in run\n    info = getattr(self, f\"step_{name}\")()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\pipeline.py\", line 265, in step_catchment\n    ups = catchment.upstream_dams(self.res, c[\"geojson\"])\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\catchment.py\", line 147, in upstream_dams\n    mask = np.array([poly.contains(Point(x, y)) for x, y in zip(box.lon, box.lat)], dtype=bool)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\pandas\\core\\frame.py\", line 9330, in sort_values\n    k = self._get_label_or_level_values(by[0], axis=axis)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\pandas\\core\\generic.py\", line 1708, in _get_label_or_level_values\n    raise KeyError(key)\nKeyError: 'cap_mcm'\n",
+   "seconds": 89.9
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": [
+     "satellite"
+    ]
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "missing",
+    "detail": "0 usable dates, ---"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: ok, CWC weekly bulletin: ok"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "650 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "missing",
+    "detail": "0 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "3,282 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "2450.0 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 1,
+  "level_name": "Level 1 - Satellite monitoring"
+ },
+ "recommendations": [
+  {
+   "text": "Storage is being lost in the satellite-observed level range; confirm with the next official capacity survey.",
+   "evidence": "Satellite trend: about 4.2 MCM per year lost (lower bound)."
+  },
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

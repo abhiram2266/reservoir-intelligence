@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4520098763,
+   "points": 130
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "JIRGO",
+   "points": 351,
+   "first": "2019-10-03",
+   "last": "2026-12-10",
+   "frl_m": 98.2
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 351
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": 0.08,
+   "agreement_m": 0.112,
+   "common_days": 56,
+   "points": 130
+  }
+ ],
+ "updated": "2026-12-15T20:19:03"
+}

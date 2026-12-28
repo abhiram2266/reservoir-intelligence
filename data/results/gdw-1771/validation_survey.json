@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Matatila Betwa",
+  "state": "Uttar Pradesh",
+  "gross": {
+   "year_built": 1956,
+   "year_survey": 2023,
+   "initial_mcm": 985.65,
+   "loss_mcm": 306.94,
+   "loss_pct": 31.14
+  },
+  "live": {
+   "year_built": 1956,
+   "year_survey": 2023,
+   "initial_mcm": 876.63,
+   "loss_mcm": 208.06,
+   "loss_pct": 23.73
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    302.82,
+    307.99
+   ],
+   "area_diff_pct": -4.7,
+   "area_rmse_km2": 7.8,
+   "best_shift_m": 0.6,
+   "rmse_at_best_shift_km2": 6.59
+  }
+ }
+}

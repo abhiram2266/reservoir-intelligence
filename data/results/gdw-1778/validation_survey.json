@@ -1,0 +1,23 @@
+{
+ "survey": {
+  "name": "Sirsi Sirsi",
+  "state": "Uttar Pradesh",
+  "gross": {
+   "year_built": 1958,
+   "year_survey": 2013,
+   "initial_mcm": 195.64,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1958,
+   "year_survey": 2013,
+   "initial_mcm": 178.64,
+   "loss_mcm": 29.17,
+   "loss_pct": 16.33
+  }
+ },
+ "deep": {
+  "check_L1": null
+ }
+}

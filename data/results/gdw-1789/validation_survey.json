@@ -1,0 +1,23 @@
+{
+ "survey": {
+  "name": "Jaisamand Gomti",
+  "state": "Rajasthan",
+  "gross": {
+   "year_built": 1973,
+   "year_survey": 2023,
+   "initial_mcm": 422.74,
+   "loss_mcm": 49.28,
+   "loss_pct": 11.66
+  },
+  "live": {
+   "year_built": 1973,
+   "year_survey": 2023,
+   "initial_mcm": 298.09,
+   "loss_mcm": 17.55,
+   "loss_pct": 5.89
+  }
+ },
+ "deep": {
+  "check_L1": null
+ }
+}

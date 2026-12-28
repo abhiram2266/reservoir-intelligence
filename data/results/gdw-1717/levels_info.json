@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4520315163,
+   "points": 68
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "SHARDA SAGAR",
+   "points": 360,
+   "first": "2019-09-05",
+   "last": "2026-12-10",
+   "frl_m": 190.5
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 360
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -1.012,
+   "agreement_m": 0.172,
+   "common_days": 26,
+   "points": 68
+  }
+ ],
+ "updated": "2026-12-24T03:52:40"
+}

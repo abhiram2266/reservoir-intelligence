@@ -1,0 +1,71 @@
+{
+ "survey": {
+  "name": "Ramganga Ramganga",
+  "state": "Uttrakhand",
+  "gross": {
+   "year_built": 1974,
+   "year_survey": 2023,
+   "initial_mcm": 2448.16,
+   "loss_mcm": 145.67,
+   "loss_pct": 5.95
+  },
+  "live": {
+   "year_built": 1974,
+   "year_survey": 2023,
+   "initial_mcm": 2192.81,
+   "loss_mcm": 47.75,
+   "loss_pct": 2.18
+  }
+ },
+ "satellite": {
+  "level_lo_m": 323.0,
+  "level_hi_m": 366.0,
+  "live_mcm": 2031.8,
+  "live_p05_mcm": 1931.2,
+  "live_p95_mcm": 2128.5,
+  "measured_mcm": 1669.5,
+  "extended_mcm": 362.4,
+  "measured_share": 0.822,
+  "observed_levels_m": [
+   332.22,
+   364.15
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 628
+ },
+ "comparison": {
+  "survey_live_now_mcm": 2145.1,
+  "survey_year": 2023,
+  "satellite_live_mcm": 2031.8,
+  "difference_pct": -5.3,
+  "satellite_loss_since_built_mcm": 161.0,
+  "survey_loss_mcm": 47.75,
+  "satellite_loss_rate_mcm_yr": 3.1
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    353.6,
+    359.99
+   ],
+   "area_diff_pct": -3.7,
+   "area_rmse_km2": 2.48,
+   "best_shift_m": 1.5,
+   "rmse_at_best_shift_km2": 1.84
+  },
+  "source": "power-law shape to the riverbed (exponent 4.1)",
+  "bottom_level_m": 241.0,
+  "dead_mcm": 320.3,
+  "live_below_seen_mcm": 232.7,
+  "satellite_gross_mcm": 2352.1,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 2302.5,
+   "survey_year": 2023,
+   "difference_pct": 2.2
+  },
+  "lakes3d_live_difference_pct": -27.1
+ }
+}

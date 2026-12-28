@@ -1,0 +1,119 @@
+{
+ "end_year": 2035,
+ "lines": {
+  "satellite": {
+   "method": "Satellite trend (capacity change between eras)",
+   "rate": {
+    "rate": -0.2876438383425705,
+    "rate_lo": -1.098275662037012,
+    "rate_hi": -0.052628745881945556,
+    "base_year": 2012.0,
+    "level_range_m": [
+     315.672,
+     322.681
+    ]
+   },
+   "history": [
+    {
+     "year": 2012.0,
+     "loss_mcm": 0.0
+    },
+    {
+     "year": 2021.5,
+     "loss_mcm": -2.73261646425442
+    }
+   ],
+   "normal": [
+    {
+     "year": 2022,
+     "loss_mcm": -2.8764383834257052,
+     "loss_lo_mcm": -3.281754295272926,
+     "loss_hi_mcm": -2.758930837195393
+    },
+    {
+     "year": 2023,
+     "loss_mcm": -3.164082221768276,
+     "loss_lo_mcm": -4.380029957309938,
+     "loss_hi_mcm": -2.8115595830773383
+    },
+    {
+     "year": 2024,
+     "loss_mcm": -3.4517260601108464,
+     "loss_lo_mcm": -5.4783056193469495,
+     "loss_hi_mcm": -2.8641883289592838
+    },
+    {
+     "year": 2025,
+     "loss_mcm": -3.7393698984534165,
+     "loss_lo_mcm": -6.576581281383962,
+     "loss_hi_mcm": -2.916817074841229
+    },
+    {
+     "year": 2026,
+     "loss_mcm": -4.027013736795987,
+     "loss_lo_mcm": -7.6748569434209735,
+     "loss_hi_mcm": -2.969445820723175
+    },
+    {
+     "year": 2027,
+     "loss_mcm": -4.314657575138558,
+     "loss_lo_mcm": -8.773132605457986,
+     "loss_hi_mcm": -3.0220745666051205
+    },
+    {
+     "year": 2028,
+     "loss_mcm": -4.602301413481128,
+     "loss_lo_mcm": -9.871408267494997,
+     "loss_hi_mcm": -3.074703312487066
+    },
+    {
+     "year": 2029,
+     "loss_mcm": -4.889945251823699,
+     "loss_lo_mcm": -10.96968392953201,
+     "loss_hi_mcm": -3.127332058369012
+    },
+    {
+     "year": 2030,
+     "loss_mcm": -5.177589090166269,
+     "loss_lo_mcm": -12.067959591569021,
+     "loss_hi_mcm": -3.1799608042509573
+    },
+    {
+     "year": 2031,
+     "loss_mcm": -5.46523292850884,
+     "loss_lo_mcm": -13.166235253606034,
+     "loss_hi_mcm": -3.2325895501329027
+    },
+    {
+     "year": 2032,
+     "loss_mcm": -5.7528767668514105,
+     "loss_lo_mcm": -14.264510915643045,
+     "loss_hi_mcm": -3.285218296014848
+    },
+    {
+     "year": 2033,
+     "loss_mcm": -6.040520605193981,
+     "loss_lo_mcm": -15.362786577680058,
+     "loss_hi_mcm": -3.3378470418967936
+    },
+    {
+     "year": 2034,
+     "loss_mcm": -6.328164443536551,
+     "loss_lo_mcm": -16.46106223971707,
+     "loss_hi_mcm": -3.3904757877787395
+    },
+    {
+     "year": 2035,
+     "loss_mcm": -6.615808281879122,
+     "loss_lo_mcm": -17.559337901754084,
+     "loss_hi_mcm": -3.443104533660685
+    }
+   ],
+   "kind_note": "Lower bound: covers only the water-level range seen by satellites."
+  }
+ },
+ "wet_multiplier": null,
+ "preferred": "satellite",
+ "original_capacity_mcm": 130.0,
+ "year_built": 1992.0
+}

@@ -1,0 +1,94 @@
+{
+ "updated": "2026-12-26",
+ "cells": [
+  {
+   "lon": 75.225,
+   "lat": 25.675,
+   "mean_flow_m3s": 8.37,
+   "share": 0.633,
+   "inlet_lon": 75.229415930778,
+   "inlet_lat": 25.644344166184283,
+   "upstream_km2": 17505.1
+  },
+  {
+   "lon": 75.275,
+   "lat": 25.875,
+   "mean_flow_m3s": 2.32,
+   "share": 0.209,
+   "inlet_lon": 75.21890564195382,
+   "inlet_lat": 25.843231170088345,
+   "upstream_km2": 5787.4
+  },
+  {
+   "lon": 75.225,
+   "lat": 25.875,
+   "mean_flow_m3s": 2.23,
+   "share": 0.207,
+   "inlet_lon": 75.19465112928259,
+   "inlet_lat": 25.774510050853202,
+   "upstream_km2": 5726.5
+  }
+ ],
+ "rain_points": 5,
+ "inflow_mcm_yr": 4796.6,
+ "trap_efficiency": 0.879,
+ "rating_b": 1.8,
+ "rating_a": 0.7131684933978628,
+ "loss_mcm_yr": 7.102455198655748,
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; typical error about 48%",
+ "loss_kind": "modelled",
+ "events": [
+  {
+   "start": "2025-08-26",
+   "end": "2025-09-16",
+   "mud_t": 9778569.439996557,
+   "peak_flow_m3s": 2892.08,
+   "rain_mm": null
+  },
+  {
+   "start": "2024-08-06",
+   "end": "2024-08-09",
+   "mud_t": 861720.692982913,
+   "peak_flow_m3s": 1805.7900000000002,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-07-29",
+   "end": "2025-08-02",
+   "mud_t": 737121.7135648779,
+   "peak_flow_m3s": 1434.04,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-07-22",
+   "end": "2025-07-24",
+   "mud_t": 645605.6453134282,
+   "peak_flow_m3s": 1749.32,
+   "rain_mm": null
+  }
+ ],
+ "years": [
+  {
+   "year": 2024,
+   "rain_mm": null,
+   "mud_t": 4422686.203299203,
+   "space_lost_m3": 3239987.5434771203,
+   "days": 366.0
+  },
+  {
+   "year": 2025,
+   "rain_mm": null,
+   "mud_t": 14967468.97176331,
+   "space_lost_m3": 10964922.853834374,
+   "days": 365.0
+  },
+  {
+   "year": 2026,
+   "rain_mm": 54.38,
+   "mud_t": 49436.882287624656,
+   "space_lost_m3": 36216.65102099318,
+   "days": 359.0
+  }
+ ],
+ "last_day": "2026-12-25"
+}

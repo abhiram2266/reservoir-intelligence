@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Urmila Sagar Babudhen",
+  "state": "Rajasthan",
+  "gross": {
+   "year_built": 1905,
+   "year_survey": 2004,
+   "initial_mcm": 16.22,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1905,
+   "year_survey": 2004,
+   "initial_mcm": 15.14,
+   "loss_mcm": 0.45,
+   "loss_pct": 2.97
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    229.71,
+    235.91
+   ],
+   "area_diff_pct": 8.7,
+   "area_rmse_km2": 0.99,
+   "best_shift_m": -0.3,
+   "rmse_at_best_shift_km2": 0.84
+  }
+ }
+}

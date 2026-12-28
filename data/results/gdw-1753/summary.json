@@ -1,0 +1,132 @@
+{
+ "reservoir_id": "gdw-1753",
+ "name": "Bisalpur",
+ "updated": "2026-12-23T08:03:55",
+ "steps": {
+  "water": {
+   "status": "error",
+   "reason": "EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode",
+   "trace": "in <lambda>\n    return list(pool.map(lambda it: getinfo_retry(fn(it)), items))\n                                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\gee.py\", line 121, in getinfo_retry\n    return call_retry(lambda: raw(obj), tries)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\gee.py\", line 129, in call_retry\n    return fn()\n           ^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\gee.py\", line 121, in <lambda>\n    return call_retry(lambda: raw(obj), tries)\n                              ^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\ee\\computedobject.py\", line 108, in getInfo\n    return data.computeValue(self)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\ee\\data.py\", line 1082, in computeValue\n    return _execute_cloud_call(\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\.venv\\Lib\\site-packages\\ee\\data.py\", line 363, in _execute_cloud_call\n    raise _translate_cloud_exception(e)  # pylint: disable=raise-missing-from\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nee.ee_exception.EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode\n",
+   "seconds": 4969.3
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 413,
+    "pairs": 326,
+    "sources": {
+     "SWOT": {
+      "status": "ok",
+      "lake_id": 4520053003,
+      "points": 66
+     },
+     "DAHITI": {
+      "status": "ok",
+      "dahiti_id": 13024,
+      "target": "Bisalpur, Reservoir",
+      "points": 78
+     },
+     "CEA official": {
+      "status": "not in CEA daily hydro reports"
+     },
+     "CWC weekly bulletin": {
+      "status": "ok",
+      "name": "BISALPUR",
+      "points": 357,
+      "first": "2019-09-05",
+      "last": "2026-12-10",
+      "frl_m": 315.5
+     }
+    }
+   },
+   "seconds": 10.1
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "2019-2026"
+    ],
+    "comparisons": 0
+   },
+   "seconds": 14.8
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 27726,
+    "inlets": 3,
+    "upstream_dams": 58
+   },
+   "seconds": 46.0
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": []
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "missing",
+    "detail": "0 usable dates, ---"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "326 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "missing",
+    "detail": "0 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "27,726 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "1095.8 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 1,
+  "level_name": "Level 1 - Satellite monitoring"
+ },
+ "recommendations": [
+  {
+   "text": "Account for upstream dams when estimating sediment inflow.",
+   "evidence": "58 dams lie upstream and trap part of the sediment before it arrives."
+  },
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

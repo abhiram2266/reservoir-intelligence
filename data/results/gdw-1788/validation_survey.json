@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Tilaiya Barakar",
+  "state": "Jharkhand",
+  "gross": {
+   "year_built": 1953,
+   "year_survey": 2019,
+   "initial_mcm": 335.52,
+   "loss_mcm": 184.57,
+   "loss_pct": 55.01
+  },
+  "live": {
+   "year_built": 1953,
+   "year_survey": 2019,
+   "initial_mcm": 194.9,
+   "loss_mcm": 84.26,
+   "loss_pct": 43.23
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    365.08,
+    369.45
+   ],
+   "area_diff_pct": 0.4,
+   "area_rmse_km2": 2.52,
+   "best_shift_m": 0.3,
+   "rmse_at_best_shift_km2": 2.37
+  }
+ }
+}

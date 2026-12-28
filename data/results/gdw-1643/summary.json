@@ -1,0 +1,135 @@
+{
+ "reservoir_id": "gdw-1643",
+ "name": "Thein Dam",
+ "updated": "2026-12-13T01:35:58",
+ "steps": {
+  "water": {
+   "status": "ok",
+   "info": {
+    "usable_dates": 920,
+    "all_dates": 1616,
+    "first_year": 1989,
+    "last_year": 2026
+   },
+   "seconds": 777.8
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 3518,
+    "pairs": 552,
+    "sources": {
+     "SWOT": {
+      "status": "no SWOT prior lake found for this reservoir"
+     },
+     "DAHITI": {
+      "status": "no DAHITI target for this reservoir"
+     },
+     "CEA official": {
+      "status": "ok",
+      "name": "RANJIT SAGAR",
+      "points": 3518,
+      "first": "2016-10-01",
+      "last": "2026-12-09",
+      "frl_m": 527.91,
+      "mddl_m": 487.91
+     },
+     "CWC weekly bulletin": {
+      "status": "not in CWC weekly bulletins"
+     }
+    }
+   },
+   "seconds": 64.7
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "2016-2016",
+     "2017-2026"
+    ],
+    "comparisons": 1
+   },
+   "seconds": 14.0
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 6310,
+    "inlets": 3,
+    "upstream_dams": 2
+   },
+   "seconds": 24.7
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": [
+     "satellite"
+    ]
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "available",
+    "detail": "920 usable dates, 1989-2026"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: ok, CWC weekly bulletin: not in CWC weekly bulletins"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "552 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "missing",
+    "detail": "0 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "6,310 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "3670.0 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 1,
+  "level_name": "Level 1 - Satellite monitoring"
+ },
+ "recommendations": [
+  {
+   "text": "Storage is being lost in the satellite-observed level range; confirm with the next official capacity survey.",
+   "evidence": "Satellite trend: about 1.4 MCM per year lost (lower bound)."
+  },
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530662203,
+   "points": 49
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 13067,
+   "target": "Maithan Dam, Reservoir",
+   "points": 213
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "not in CWC weekly bulletins"
+  }
+ },
+ "alignment": [
+  {
+   "source": "DAHITI",
+   "role": "reference datum",
+   "points": 213
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.077,
+   "agreement_m": 0.084,
+   "common_days": 8,
+   "points": 49
+  }
+ ],
+ "updated": "2026-12-23T08:15:50"
+}

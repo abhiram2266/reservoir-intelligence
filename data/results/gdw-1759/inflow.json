@@ -1,0 +1,94 @@
+{
+ "updated": "2026-12-26",
+ "cells": [
+  {
+   "lon": 79.625,
+   "lat": 25.525,
+   "mean_flow_m3s": 3.65,
+   "share": 0.559,
+   "inlet_lon": 79.58310095526329,
+   "inlet_lat": 25.510944346492536,
+   "upstream_km2": 1017.4
+  },
+  {
+   "lon": 79.625,
+   "lat": 25.475,
+   "mean_flow_m3s": 1.18,
+   "share": 0.24,
+   "inlet_lon": 79.66314084707832,
+   "inlet_lat": 25.48830680133272,
+   "upstream_km2": 436.4
+  },
+  {
+   "lon": 79.775,
+   "lat": 25.525,
+   "mean_flow_m3s": 0.19,
+   "share": 0.03,
+   "inlet_lon": 79.6607153958112,
+   "inlet_lat": 25.6249405560473,
+   "upstream_km2": 53.9
+  }
+ ],
+ "rain_points": 5,
+ "inflow_mcm_yr": 503.0,
+ "trap_efficiency": 0.897,
+ "rating_b": 1.8,
+ "rating_a": 8.126179518912364,
+ "loss_mcm_yr": 0.6259983775723479,
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); typical error about 48%",
+ "loss_kind": "modelled",
+ "events": [
+  {
+   "start": "2025-07-13",
+   "end": "2025-07-28",
+   "mud_t": 600691.0002376864,
+   "peak_flow_m3s": 242.01999999999998,
+   "rain_mm": null
+  },
+  {
+   "start": "2026-08-28",
+   "end": "2026-09-12",
+   "mud_t": 460853.0448706539,
+   "peak_flow_m3s": 140.36,
+   "rain_mm": 3.2600000000000002
+  },
+  {
+   "start": "2025-08-27",
+   "end": "2025-08-27",
+   "mud_t": 21417.67509079275,
+   "peak_flow_m3s": 94.82000000000001,
+   "rain_mm": null
+  },
+  {
+   "start": "2024-09-15",
+   "end": "2024-09-15",
+   "mud_t": 21080.393881701362,
+   "peak_flow_m3s": 99.83,
+   "rain_mm": null
+  }
+ ],
+ "years": [
+  {
+   "year": 2024,
+   "rain_mm": null,
+   "mud_t": 501080.0509972298,
+   "space_lost_m3": 374460.14725874964,
+   "days": 366.0
+  },
+  {
+   "year": 2025,
+   "rain_mm": null,
+   "mud_t": 1174266.7182352655,
+   "space_lost_m3": 877536.6078859464,
+   "days": 365.0
+  },
+  {
+   "year": 2026,
+   "rain_mm": 129.76,
+   "mud_t": 892280.0743897185,
+   "space_lost_m3": 666806.2865146257,
+   "days": 359.0
+  }
+ ],
+ "last_day": "2026-12-25"
+}

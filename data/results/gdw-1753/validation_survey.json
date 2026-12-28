@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Bisalpur Banas",
+  "state": "Rajasthan",
+  "gross": {
+   "year_built": 2004,
+   "year_survey": 2021,
+   "initial_mcm": 1095.84,
+   "loss_mcm": 65.9,
+   "loss_pct": 6.01
+  },
+  "live": {
+   "year_built": 2004,
+   "year_survey": 2021,
+   "initial_mcm": 1039.22,
+   "loss_mcm": 45.0,
+   "loss_pct": 4.33
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    309.34,
+    314.58
+   ],
+   "area_diff_pct": -44.2,
+   "area_rmse_km2": 47.95,
+   "best_shift_m": 2.3,
+   "rmse_at_best_shift_km2": 29.64
+  }
+ }
+}

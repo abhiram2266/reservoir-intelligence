@@ -1,0 +1,29 @@
+{
+ "year_built": 1964.0,
+ "rate_mcm_yr": 0.17470588235294118,
+ "original_mcm": 106.25,
+ "anchor": {
+  "year": 2015.0,
+  "loss_mcm": 8.91
+ },
+ "source": "CWC survey 2015: 9 MCM lost since 1964",
+ "kind": "observed",
+ "type": "III",
+ "shape_factor_m": 1.97,
+ "px_m2": 890.0356096071221,
+ "placement": "full",
+ "contrast": 0.813,
+ "main_inlet": [
+  77.20562,
+  8.54375
+ ],
+ "dead_share": 0.926,
+ "dead_share_source": "survey",
+ "mddl_depth_m": 6.6,
+ "now_year": 2026,
+ "loss_now_mcm": 10.8,
+ "loss_now_lo_mcm": null,
+ "loss_now_hi_mcm": null,
+ "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the survey; volume from the CWC survey rate",
+ "loss_max_mcm": 58.8
+}

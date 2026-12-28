@@ -1,0 +1,30 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "no SWOT prior lake found for this reservoir"
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "ok",
+   "name": "RANJIT SAGAR",
+   "points": 3518,
+   "first": "2016-10-01",
+   "last": "2026-12-09",
+   "frl_m": 527.91,
+   "mddl_m": 487.91
+  },
+  "CWC weekly bulletin": {
+   "status": "not in CWC weekly bulletins"
+  }
+ },
+ "alignment": [
+  {
+   "source": "CEA official",
+   "role": "reference datum",
+   "points": 3518
+  }
+ ],
+ "updated": "2026-12-12T19:20:09"
+}

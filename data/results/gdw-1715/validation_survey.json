@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Baigul Baigul",
+  "state": "Uttrakhand",
+  "gross": {
+   "year_built": 1968,
+   "year_survey": 2005,
+   "initial_mcm": 86.68,
+   "loss_mcm": 21.26,
+   "loss_pct": 24.53
+  },
+  "live": {
+   "year_built": 1968,
+   "year_survey": 2005,
+   "initial_mcm": 78.36,
+   "loss_mcm": 12.94,
+   "loss_pct": 16.51
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    206.21,
+    208.6
+   ],
+   "area_diff_pct": -14.0,
+   "area_rmse_km2": 1.46,
+   "best_shift_m": 1.5,
+   "rmse_at_best_shift_km2": 0.58
+  }
+ }
+}

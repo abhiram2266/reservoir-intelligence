@@ -1,0 +1,48 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4520053003,
+   "points": 66
+  },
+  "DAHITI": {
+   "status": "ok",
+   "dahiti_id": 13024,
+   "target": "Bisalpur, Reservoir",
+   "points": 78
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "BISALPUR",
+   "points": 357,
+   "first": "2019-09-05",
+   "last": "2026-12-10",
+   "frl_m": 315.5
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 357
+  },
+  {
+   "source": "DAHITI",
+   "role": "not used (too few common days to align datums)",
+   "common_days": 0,
+   "points": 78
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.603,
+   "agreement_m": 0.047,
+   "common_days": 34,
+   "points": 66
+  }
+ ],
+ "updated": "2026-12-23T08:03:40"
+}

@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4530284322,
+   "points": 0
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "not in CWC weekly bulletins"
+  },
+  "ICESat-2 laser + water frequency": {
+   "status": "laser covers only 4 wet-frequency bands",
+   "points": 0
+  },
+  "Terrain shoreline (Copernicus DEM + NASADEM)": {
+   "rule": "dem-hypso-v2",
+   "h0_m": 17,
+   "a0_km2": 4.44,
+   "dem_error_m": 2.0,
+   "status": "ok",
+   "images": 728,
+   "range_m": [
+    18.72,
+    21.23
+   ],
+   "measured_above_m": 17,
+   "points": 728
+  }
+ },
+ "alignment": [],
+ "updated": "2026-12-15T14:44:44",
+ "terrain_only": true
+}

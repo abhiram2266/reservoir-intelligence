@@ -1,0 +1,71 @@
+{
+ "survey": {
+  "name": "Bhakra Sutlej",
+  "state": "Himachal Pradesh",
+  "gross": {
+   "year_built": 1963,
+   "year_survey": 2022,
+   "initial_mcm": 9867.84,
+   "loss_mcm": 2509.27,
+   "loss_pct": 25.43
+  },
+  "live": {
+   "year_built": 1963,
+   "year_survey": 2022,
+   "initial_mcm": 7436.03,
+   "loss_mcm": 1374.69,
+   "loss_pct": 18.49
+  }
+ },
+ "satellite": {
+  "level_lo_m": 445.62,
+  "level_hi_m": 513.59,
+  "live_mcm": 6243.5,
+  "live_p05_mcm": 5963.6,
+  "live_p95_mcm": 6544.5,
+  "measured_mcm": 5198.9,
+  "extended_mcm": 1044.7,
+  "measured_share": 0.833,
+  "observed_levels_m": [
+   458.62,
+   510.56
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 848
+ },
+ "comparison": {
+  "survey_live_now_mcm": 6061.3,
+  "survey_year": 2022,
+  "satellite_live_mcm": 6243.5,
+  "difference_pct": 3.0,
+  "satellite_loss_since_built_mcm": 1192.5,
+  "survey_loss_mcm": 1374.69,
+  "satellite_loss_rate_mcm_yr": 18.93
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    479.52,
+    507.7
+   ],
+   "area_diff_pct": -7.1,
+   "area_rmse_km2": 8.83,
+   "best_shift_m": 6.1,
+   "rmse_at_best_shift_km2": 4.09
+  },
+  "source": "power-law shape to the riverbed (exponent 4.9)",
+  "bottom_level_m": 290.59,
+  "dead_mcm": 1029.8,
+  "live_below_seen_mcm": 621.7,
+  "satellite_gross_mcm": 7273.3,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 7358.6,
+   "survey_year": 2022,
+   "difference_pct": -1.2
+  },
+  "lakes3d_live_difference_pct": -9.4
+ }
+}

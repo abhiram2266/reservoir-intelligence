@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Nanaksagar Deoha",
+  "state": "Uttrakhand",
+  "gross": {
+   "year_built": 1962,
+   "year_survey": 2008,
+   "initial_mcm": 209.8,
+   "loss_mcm": 29.3,
+   "loss_pct": 13.97
+  },
+  "live": {
+   "year_built": 1962,
+   "year_survey": 2008,
+   "initial_mcm": 200.5,
+   "loss_mcm": 24.92,
+   "loss_pct": 12.43
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    208.45,
+    214.85
+   ],
+   "area_diff_pct": -26.8,
+   "area_rmse_km2": 4.51,
+   "best_shift_m": 2.7,
+   "rmse_at_best_shift_km2": 0.69
+  }
+ }
+}

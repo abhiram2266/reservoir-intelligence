@@ -1,0 +1,13 @@
+{
+ "days": 2905,
+ "level_range_m": [
+  740.04,
+  829.79
+ ],
+ "official_storage_in_range_mcm": 2606.2,
+ "satellite_storage_in_range_mcm": 2561.9,
+ "difference_pct": -1.7,
+ "bias_mcm": -0.1,
+ "rmse_mcm": 25.0,
+ "error_pct_of_range": 1.0
+}

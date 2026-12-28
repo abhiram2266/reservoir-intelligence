@@ -1,0 +1,32 @@
+{
+ "survey": {
+  "name": "Maithon Barakar",
+  "state": "Jharkhand",
+  "gross": {
+   "year_built": 1955,
+   "year_survey": 2019,
+   "initial_mcm": 813.8,
+   "loss_mcm": 294.35,
+   "loss_pct": 36.17
+  },
+  "live": {
+   "year_built": 1955,
+   "year_survey": 2019,
+   "initial_mcm": 607.3,
+   "loss_mcm": 177.65,
+   "loss_pct": 29.25
+  }
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    144.7,
+    149.76
+   ],
+   "area_diff_pct": -3.6,
+   "area_rmse_km2": 2.64,
+   "best_shift_m": 0.5,
+   "rmse_at_best_shift_km2": 0.97
+  }
+ }
+}

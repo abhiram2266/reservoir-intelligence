@@ -1,0 +1,71 @@
+{
+ "survey": {
+  "name": "Tehri Dam Bhagirathi",
+  "state": "Uttrakhand",
+  "gross": {
+   "year_built": 2005,
+   "year_survey": 2008,
+   "initial_mcm": 3548.51,
+   "loss_mcm": 21.01,
+   "loss_pct": 0.59
+  },
+  "live": {
+   "year_built": 2005,
+   "year_survey": 2008,
+   "initial_mcm": 2632.3,
+   "loss_mcm": 15.48,
+   "loss_pct": 0.59
+  }
+ },
+ "satellite": {
+  "level_lo_m": 740.04,
+  "level_hi_m": 829.79,
+  "live_mcm": 2561.9,
+  "live_p05_mcm": 2552.1,
+  "live_p95_mcm": 2570.4,
+  "measured_mcm": 2545.5,
+  "extended_mcm": 16.3,
+  "measured_share": 0.994,
+  "observed_levels_m": [
+   740.98,
+   829.79
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "pairs": 577
+ },
+ "comparison": {
+  "survey_live_now_mcm": 2616.8,
+  "survey_year": 2008,
+  "satellite_live_mcm": 2561.9,
+  "difference_pct": -2.1,
+  "satellite_loss_since_built_mcm": 70.4,
+  "survey_loss_mcm": 15.48,
+  "satellite_loss_rate_mcm_yr": 3.35
+ },
+ "deep": {
+  "check_L1": {
+   "levels_m": [
+    763.53,
+    824.41
+   ],
+   "area_diff_pct": -45.4,
+   "area_rmse_km2": 14.2,
+   "best_shift_m": 8.0,
+   "rmse_at_best_shift_km2": 12.9
+  },
+  "source": "power-law shape to the riverbed (exponent 2.8)",
+  "bottom_level_m": 571.79,
+  "dead_mcm": 763.2,
+  "live_below_seen_mcm": 16.3,
+  "satellite_gross_mcm": 3325.1,
+  "gross_comparison": {
+   "survey_gross_now_mcm": 3527.5,
+   "survey_year": 2008,
+   "difference_pct": -5.7
+  },
+  "lakes3d_live_difference_pct": -45.5
+ }
+}

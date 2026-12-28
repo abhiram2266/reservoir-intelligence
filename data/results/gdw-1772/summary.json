@@ -1,0 +1,124 @@
+{
+ "reservoir_id": "gdw-1772",
+ "name": "Rajsamand",
+ "updated": "2026-12-23T08:09:22",
+ "steps": {
+  "water": {
+   "status": "ok",
+   "info": {
+    "usable_dates": 1044,
+    "all_dates": 1524,
+    "first_year": 1987,
+    "last_year": 2026
+   },
+   "seconds": 510.7
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 111,
+    "pairs": 109,
+    "sources": {
+     "SWOT": {
+      "status": "ok",
+      "lake_id": 4520074993,
+      "points": 111
+     },
+     "DAHITI": {
+      "status": "no DAHITI target for this reservoir"
+     },
+     "CEA official": {
+      "status": "not in CEA daily hydro reports"
+     },
+     "CWC weekly bulletin": {
+      "status": "not in CWC weekly bulletins"
+     }
+    }
+   },
+   "seconds": 7.4
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "2023-2026"
+    ],
+    "comparisons": 0
+   },
+   "seconds": 10.8
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 495,
+    "inlets": 1,
+    "upstream_dams": 0
+   },
+   "seconds": 11.2
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": []
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "available",
+    "detail": "1044 usable dates, 1987-2026"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "109 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "missing",
+    "detail": "0 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "496 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "107.1 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 1,
+  "level_name": "Level 1 - Satellite monitoring"
+ },
+ "recommendations": [
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

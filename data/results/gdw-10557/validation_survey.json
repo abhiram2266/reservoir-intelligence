@@ -1,0 +1,23 @@
+{
+ "survey": {
+  "name": "Neyyar Neyyar",
+  "state": "Kerala",
+  "gross": {
+   "year_built": 1964,
+   "year_survey": 2015,
+   "initial_mcm": 106.25,
+   "loss_mcm": 8.91,
+   "loss_pct": 8.38
+  },
+  "live": {
+   "year_built": 1964,
+   "year_survey": 2015,
+   "initial_mcm": 95.73,
+   "loss_mcm": 0.66,
+   "loss_pct": 0.68
+  }
+ },
+ "deep": {
+  "check_L1": null
+ }
+}

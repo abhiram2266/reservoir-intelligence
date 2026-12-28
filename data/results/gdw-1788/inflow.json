@@ -1,0 +1,97 @@
+{
+ "updated": "2026-12-26",
+ "cells": [
+  {
+   "lon": 85.675,
+   "lat": 24.275,
+   "mean_flow_m3s": 7.99,
+   "share": 1.183,
+   "inlet_lon": 85.57881648759061,
+   "inlet_lat": 24.349961673296463,
+   "upstream_km2": 1148.1
+  }
+ ],
+ "rain_points": 5,
+ "inflow_mcm_yr": 591.2,
+ "trap_efficiency": 0.932,
+ "rating_b": 1.8,
+ "rating_a": 4.529332987096183,
+ "loss_mcm_yr": 0.8224967251511222,
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; typical error about 48%",
+ "loss_kind": "modelled",
+ "events": [
+  {
+   "start": "2024-09-16",
+   "end": "2024-09-22",
+   "mud_t": 404068.40370825416,
+   "peak_flow_m3s": 268.77,
+   "rain_mm": null
+  },
+  {
+   "start": "2026-09-02",
+   "end": "2026-09-09",
+   "mud_t": 246583.25398830225,
+   "peak_flow_m3s": 186.93,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-07-17",
+   "end": "2025-07-21",
+   "mud_t": 145197.79282363786,
+   "peak_flow_m3s": 146.91,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-08-23",
+   "end": "2025-08-27",
+   "mud_t": 141984.235875815,
+   "peak_flow_m3s": 169.22,
+   "rain_mm": null
+  },
+  {
+   "start": "2024-08-25",
+   "end": "2024-09-01",
+   "mud_t": 131206.94523161702,
+   "peak_flow_m3s": 123.74,
+   "rain_mm": null
+  },
+  {
+   "start": "2026-08-20",
+   "end": "2026-08-20",
+   "mud_t": 27584.29404023465,
+   "peak_flow_m3s": 126.64,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-08-06",
+   "end": "2025-08-06",
+   "mud_t": 19578.92917742571,
+   "peak_flow_m3s": 104.68,
+   "rain_mm": null
+  }
+ ],
+ "years": [
+  {
+   "year": 2024,
+   "rain_mm": null,
+   "mud_t": 1064442.314063627,
+   "space_lost_m3": 826446.8031630063,
+   "days": 366.0
+  },
+  {
+   "year": 2025,
+   "rain_mm": null,
+   "mud_t": 1054267.1154577166,
+   "space_lost_m3": 818546.647139238,
+   "days": 365.0
+  },
+  {
+   "year": 2026,
+   "rain_mm": 192.28,
+   "mud_t": 765805.6117001136,
+   "space_lost_m3": 594581.3984204482,
+   "days": 359.0
+  }
+ ],
+ "last_day": "2026-12-25"
+}

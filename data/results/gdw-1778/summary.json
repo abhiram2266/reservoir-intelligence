@@ -1,0 +1,127 @@
+{
+ "reservoir_id": "gdw-1778",
+ "name": "Sirsi",
+ "updated": "2026-12-13T02:34:10",
+ "steps": {
+  "water": {
+   "status": "ok",
+   "info": {
+    "usable_dates": 783,
+    "all_dates": 2640,
+    "first_year": 1988,
+    "last_year": 2026
+   },
+   "seconds": 786.3
+  },
+  "levels": {
+   "status": "ok",
+   "info": {
+    "levels": 222,
+    "pairs": 175,
+    "sources": {
+     "SWOT": {
+      "status": "no SWOT prior lake found for this reservoir"
+     },
+     "DAHITI": {
+      "status": "no DAHITI target for this reservoir"
+     },
+     "CEA official": {
+      "status": "not in CEA daily hydro reports"
+     },
+     "CWC weekly bulletin": {
+      "status": "ok",
+      "name": "SIRSI",
+      "points": 222,
+      "first": "2020-10-12",
+      "last": "2025-05-08",
+      "frl_m": 217.93
+     }
+    }
+   },
+   "seconds": 45.0
+  },
+  "storage": {
+   "status": "ok",
+   "info": {
+    "eras": [
+     "2020-2025"
+    ],
+    "comparisons": 0
+   },
+   "seconds": 6.7
+  },
+  "catchment": {
+   "status": "ok",
+   "info": {
+    "area_km2": 566,
+    "inlets": 3,
+    "upstream_dams": 0
+   },
+   "seconds": 11.3
+  },
+  "forecast": {
+   "status": "ok",
+   "info": {
+    "lines": []
+   },
+   "seconds": 0.0
+  }
+ },
+ "availability": {
+  "items": [
+   {
+    "data": "Satellite images (Landsat, Sentinel-2)",
+    "status": "available",
+    "detail": "783 usable dates, 1988-2026"
+   },
+   {
+    "data": "Water levels",
+    "status": "available",
+    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+   },
+   {
+    "data": "Image-level pairs for storage curves",
+    "status": "available",
+    "detail": "175 pairs"
+   },
+   {
+    "data": "Rainfall (CHIRPS / ERA5-Land)",
+    "status": "missing",
+    "detail": "0 days"
+   },
+   {
+    "data": "Catchment (HydroBASINS)",
+    "status": "available",
+    "detail": "566 km\u00b2"
+   },
+   {
+    "data": "Official capacity (Global Dam Watch)",
+    "status": "available",
+    "detail": "215.0 MCM"
+   },
+   {
+    "data": "River discharge (gauge)",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Measured sediment concentration",
+    "status": "missing",
+    "detail": "not connected yet (Level 3)"
+   },
+   {
+    "data": "Bathymetric survey",
+    "status": "missing",
+    "detail": "not connected yet (Level 4)"
+   }
+  ],
+  "level": 1,
+  "level_name": "Level 1 - Satellite monitoring"
+ },
+ "recommendations": [
+  {
+   "text": "Do not plan desilting from this dashboard alone.",
+   "evidence": "Satellite and model results guide where to look; physical decisions need field surveys."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "usable": true,
+ "passes": 4,
+ "geoid_m": -57.86,
+ "all": {
+  "points": 223,
+  "bias_m": -0.08,
+  "median_abs_error_m": 0.19,
+  "rmse_m": 0.97,
+  "share_within_1m": 0.87,
+  "share_within_2m": 0.937
+ },
+ "measured_part": {
+  "points": 223,
+  "bias_m": -0.08,
+  "median_abs_error_m": 0.19,
+  "rmse_m": 0.97,
+  "share_within_1m": 0.87,
+  "share_within_2m": 0.937
+ },
+ "modelled_part": null,
+ "note": "ICESat-2 minus depth-map bed height on dry exposed bed (positive = map too low)"
+}

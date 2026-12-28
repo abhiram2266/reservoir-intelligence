@@ -1,0 +1,39 @@
+{
+ "sources": {
+  "SWOT": {
+   "status": "ok",
+   "lake_id": 4520173803,
+   "points": 95
+  },
+  "DAHITI": {
+   "status": "no DAHITI target for this reservoir"
+  },
+  "CEA official": {
+   "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "MAUDAHA",
+   "points": 302,
+   "first": "2020-10-12",
+   "last": "2026-12-10",
+   "frl_m": 147.8
+  }
+ },
+ "alignment": [
+  {
+   "source": "CWC weekly bulletin",
+   "role": "reference datum",
+   "points": 302
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": 0.423,
+   "agreement_m": 0.057,
+   "common_days": 47,
+   "points": 95
+  }
+ ],
+ "updated": "2026-12-24T03:53:56"
+}
