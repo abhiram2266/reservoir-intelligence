@@ -1,0 +1,36 @@
+name: Weekly update
+
+on:
+  schedule:
+    - cron: "30 2 * * 1"      # every Monday 02:30 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Update all analysed reservoirs
+        env:
+          GEE_PROJECT: ${{ secrets.GEE_PROJECT }}
+          GEE_SERVICE_ACCOUNT_JSON: ${{ secrets.GEE_SERVICE_ACCOUNT_JSON }}
+          EARTHDATA_USERNAME: ${{ secrets.EARTHDATA_USERNAME }}
+          EARTHDATA_PASSWORD: ${{ secrets.EARTHDATA_PASSWORD }}
+          DAHITI_API_KEY: ${{ secrets.DAHITI_API_KEY }}
+        run: python scripts/precompute.py --update
+      - name: Commit new results
+        run: |
+          git config user.name "ris-bot"
+          git config user.email "ris-bot@users.noreply.github.com"
+          git add data/results
+          git diff --cached --quiet || git commit -m "Weekly data update"
+          git push

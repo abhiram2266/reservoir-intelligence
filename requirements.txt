@@ -1,0 +1,24 @@
+earthengine-api>=1.0
+pandas>=2.1
+numpy>=1.26
+scipy>=1.11
+geopandas>=0.14
+shapely>=2.0
+pyogrio>=0.7
+pyarrow>=14
+rapidfuzz>=3.5
+requests>=2.31
+python-dotenv>=1.0
+earthaccess>=0.9
+starlette>=0.37
+uvicorn>=0.30
+plotly>=5.20
+pytest>=8.0
+pypdf>=4.0
+h5py
+harmony-py
+earthaccess
+pyproj
+pdfplumber
+contourpy>=1.3        # depth contour lines on the survey-style sheet
+matplotlib>=3.8

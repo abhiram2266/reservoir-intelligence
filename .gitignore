@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.tmp
+data/raw/
+.streamlit/secrets.toml
+data/jobs_pending.json
+data/results/*/photos/*_fade.png
