@@ -400,3 +400,29 @@ Dams rejected by the filter get worse if corrected (48.6 -> 84.9 %, n = 11), whi
 
 **In the app.** `ris/satsilt.py`, 62 dams corrected (33 surveyed), the others unchanged. Pages show the model-only and satellite-only
 figures and call this an early result. A clean claim needs surveyed dams that this method has never touched.
+
+## Big technique comparison (2026-12-29, EXPLORE only, 321 lakes, lake CV 5x5; `big_trees.py`, `big_deep.py`, `big_limit.py`)
+Seventeen models and five blends against the current model (silt median 50.4 %, mean log error 0.705). CONFIRM was not opened.
+
+| Technique | Silt median | Mean log error | p vs current |
+|---|---|---|---|
+| LightGBM / XGBoost / XGBoost DART / CatBoost | 49.7 / 49.1 / 50.3 / 52.2 % | 0.705-0.728 | 0.10-0.89 |
+| CatBoost / LightGBM / ExtraTrees + state, location, soil, rain, slope | 50.0 / 50.7 / 49.9 % | 0.707-0.716 | 0.32-0.64 |
+| Bayesian Gaussian process + state, + map | 50.4 / 51.0 % | 0.723 / 0.715 | 0.27 / 0.34 |
+| Support vectors | 51.3 % | 0.730 | 0.25 |
+| Average of 6 / stacking (nested) | 49.0 / 48.8 % | 0.700 / 0.707 | 0.62 / 0.75 |
+| Deep network / multi-task / multi-task + states | 52.2 / 53.7 / 52.2 % | 0.744 / 0.746 / 0.724 | 0.05 / 0.04 / 0.31 (worse) |
+| Deep network pretrained on 971 US lakes, fine-tuned on India | 51.2 % | 0.729 | 0.25 |
+| Physics-shaped network / + US | 51.9 / 51.6 % | 0.747 / 0.728 | 0.02 / 0.16 (worse) |
+| Physics + US + multi-task + states | 49.6 % | 0.718 | 0.38 |
+| Trees + that network, averaged | 47.8 % | 0.694 | 0.23 |
+| 4 model kinds + 2 deep, averaged | 47.0 % | 0.697 | 0.72 |
+
+**No proven gain; nothing adopted.** The blends at the bottom were put together after seeing the scores above them, and the best of
+over 20 tries looks better by luck alone.
+
+**Why everything stops near 50 %.** (1) Twin dams (age within 35 %, capacity and catchment within 60 %, built within 15 years; 291 pairs)
+differ in silt share by a median 95 %: mean log difference 0.88, about 0.62 per dam if shared equally, against our 0.705. The facts we
+feed in do not separate such dams, whatever the algorithm. (2) Learning curve: silt median 55.6 % with 60 training dams, 51.5 % with
+200, 50.2 % with 256, so more surveyed dams help slowly. (3) Dams that lost 3 % or less have a median error near 1,000 %; 8-15 % loss: 24 %.
+The way forward is a measurement at each dam (satellite usable capacity), not another algorithm.
