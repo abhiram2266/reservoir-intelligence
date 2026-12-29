@@ -426,3 +426,29 @@ differ in silt share by a median 95 %: mean log difference 0.88, about 0.62 per 
 feed in do not separate such dams, whatever the algorithm. (2) Learning curve: silt median 55.6 % with 60 training dams, 51.5 % with
 200, 50.2 % with 256, so more surveyed dams help slowly. (3) Dams that lost 3 % or less have a median error near 1,000 %; 8-15 % loss: 24 %.
 The way forward is a measurement at each dam (satellite usable capacity), not another algorithm.
+
+## Better use of the images (2026-12-29, EXPLORE dams that pass the satellite checks)
+**Which input matters (`sat_image_variants.py`, 18 dams, oracle swaps, diagnosis only).** Silt median 26.4 % as in the app; with the sonar's own
+starting usable capacity 28.9 %, bottom-part silt 32.7 %, usable capacity today **15.0 %**. The satellite figure is the one to improve.
+
+**Did not help:** Sentinel-2 only, clearest images only, same-day gauge, last 5 years, dry season, two other curve shapes (27-39 % vs 29.1 %);
+10 m pixels, part-water edge pixels, NDWI, plant-covered water (`sharp_area.py`: 46 of 168 images done, then stopped; area changes by about 1-2 %,
+the misses are up to 20 %); SWOT area (often sees part of the lake); new lowest-level estimates (`mddl_better.py`, `mddl_blend.py`: no better than now
+against 28 CEA-published levels). Sonar surveys older than 2015 were compared with a 2017-2026 lake: on surveys from 2018 on, usable space
+is within 3.3 % (median, 17 dams).
+
+**River water (`river_water.py`).** When a lake is drawn down, the river entering it is still water inside the zone but stands above the lake: it is not
+storage. Rule set before any score: JRC occurrence >= 75 %, height > lake level + 3 m in both GLO-30 and NASADEM. The first run counted the lake's own
+flat surface in the height maps as river, so only water above that plate is counted (changed before scoring; a lower bound).
+EXPLORE, 24 dams (`river_score.py`): silt median 29.1 -> 25.7 %, mean 48.1 -> 46.4 %, mean log error 0.397 -> 0.366; usable space miss 5.05 -> 4.35 %.
+River share is above 1 % at 4 dams, all four better; Sardar Sarovar 7.3 % (error 44 -> 18 %).
+
+**PASS RULE, written before the CONFIRM run.** Same rule, no changes, CONFIRM dams that pass the checks: mean log silt error not higher than without the
+river step. These lakes were opened earlier for the satellite correction, so this tests the river step only. If fewer than 3 have a river share
+above 1 %, the result is reported as "too few to tell", whatever the numbers.
+
+**LOCKED RESULT (run once, 9 CONFIRM dams, 3 with a river share above 1 %): NOT MET.** Mean log silt error 0.559 -> 0.563 (slightly worse), silt median
+37.9 -> 37.9 %, usable space miss 2.10 -> 1.74 %. Bhakra better (35 -> 31 %), Bhadar worse (70 -> 78 %), Srisailam 0.4 -> 1.2 %.
+Both groups together (33 dams): silt median 35.3 -> 29.7 %, mean log 0.441 -> 0.420; most of the gain is one dam (Sardar Sarovar).
+**Not added to the app.** 14 of the 62 corrected dams have a river share above 1 % (Kadana 19.5 %, Linganamakki 7.6 %, Mahi Bajaj Sagar 4.7 %).
+A fair retest needs surveyed dams on large rivers that this work has not used.
