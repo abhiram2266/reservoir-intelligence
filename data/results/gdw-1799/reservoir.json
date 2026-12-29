@@ -14,7 +14,7 @@
   "near_city": "Hazaribagh",
   "year_dam": 1976.0,
   "area_skm": 32.641,
-  "cap_mcm": 594.3,
+  "cap_mcm": 1020.0,
   "catch_skm": 4492.0,
   "elev_masl": 257.0,
   "depth_m": 18.2,
@@ -24,7 +24,8 @@
   "grand_id": 4863,
   "hylak_id": 15532,
   "hybas_l12": 4120961650,
-  "dam_type": "concrete"
+  "dam_type": "concrete",
+  "cap_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

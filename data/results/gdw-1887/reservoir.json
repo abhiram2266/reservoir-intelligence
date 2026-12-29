@@ -14,7 +14,7 @@
   "near_city": "Warangal",
   "year_dam": 1919.0,
   "area_skm": 11.95,
-  "cap_mcm": 152.9,
+  "cap_mcm": 82.477,
   "catch_skm": 169.0,
   "elev_masl": 207.0,
   "depth_m": 12.8,
@@ -24,7 +24,8 @@
   "grand_id": 4957,
   "hylak_id": 15676,
   "hybas_l12": 4121566120,
-  "dam_type": "earthen"
+  "dam_type": "earthen",
+  "cap_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

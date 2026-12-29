@@ -14,7 +14,7 @@
   "near_city": "Balasinor",
   "year_dam": 1972.0,
   "area_skm": 42.675,
-  "cap_mcm": 419.1,
+  "cap_mcm": 2180.41,
   "catch_skm": 6246.0,
   "elev_masl": 263.0,
   "depth_m": 9.8,
@@ -24,7 +24,8 @@
   "grand_id": 4728,
   "hylak_id": 15536,
   "hybas_l12": 4121519240,
-  "dam_type": "composite"
+  "dam_type": "composite",
+  "cap_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

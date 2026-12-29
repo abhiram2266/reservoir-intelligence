@@ -12,9 +12,9 @@
   "alt_name": "Pavana Dam",
   "admin_unit": "Maharashtra",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1975.0,
   "area_skm": 18.029,
-  "cap_mcm": 334.9,
+  "cap_mcm": 305.26,
   "catch_skm": 116.0,
   "elev_masl": 606.0,
   "depth_m": 18.6,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 8378.0,
   "grand_id": 0,
   "hylak_id": 15664,
-  "hybas_l12": 4121563610
+  "hybas_l12": 4121563610,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

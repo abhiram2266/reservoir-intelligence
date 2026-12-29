@@ -12,9 +12,9 @@
   "alt_name": "Rengali",
   "admin_unit": "Odisha",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1985.0,
   "area_skm": 310.043,
-  "cap_mcm": 6811.8,
+  "cap_mcm": 5150.0,
   "catch_skm": 25374.0,
   "elev_masl": 121.0,
   "depth_m": 22.0,
@@ -25,7 +25,9 @@
   "hylak_id": 1503,
   "hybas_l12": 4121023810,
   "dam_type": "masonry",
-  "dam_hgt_source": "National Register of Specified Dams 2025"
+  "dam_hgt_source": "National Register of Specified Dams 2025",
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

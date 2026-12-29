@@ -12,9 +12,9 @@
   "alt_name": null,
   "admin_unit": "Gujarat",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1978.0,
   "area_skm": 18.014,
-  "cap_mcm": 334.6,
+  "cap_mcm": 578.185,
   "catch_skm": 2359.0,
   "elev_masl": 113.0,
   "depth_m": 18.6,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 30161.0,
   "grand_id": 0,
   "hylak_id": 15553,
-  "hybas_l12": 4121528020
+  "hybas_l12": 4121528020,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

@@ -12,9 +12,9 @@
   "alt_name": "Mylavaram Dam",
   "admin_unit": "Andhra Pradesh",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1983.0,
   "area_skm": 12.264,
-  "cap_mcm": 222.7,
+  "cap_mcm": 283.0,
   "catch_skm": 19910.0,
   "elev_masl": 195.0,
   "depth_m": 18.2,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 13730.0,
   "grand_id": 0,
   "hylak_id": 15744,
-  "hybas_l12": 4121583920
+  "hybas_l12": 4121583920,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

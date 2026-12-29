@@ -12,9 +12,9 @@
   "alt_name": "KANHER",
   "admin_unit": "Maharashtra",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1989.0,
   "area_skm": 14.568,
-  "cap_mcm": 267.2,
+  "cap_mcm": 286.0,
   "catch_skm": 217.0,
   "elev_masl": 684.0,
   "depth_m": 18.3,
@@ -25,7 +25,9 @@
   "hylak_id": 15688,
   "hybas_l12": 4121079540,
   "dam_type": "composite",
-  "dam_hgt_source": "National Register of Specified Dams 2025"
+  "dam_hgt_source": "National Register of Specified Dams 2025",
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

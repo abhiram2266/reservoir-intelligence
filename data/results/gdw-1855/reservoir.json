@@ -14,7 +14,7 @@
   "near_city": "Sidhi",
   "year_dam": 2011.0,
   "area_skm": 13.367,
-  "cap_mcm": 104.0,
+  "cap_mcm": 154.248,
   "catch_skm": 430.0,
   "elev_masl": 302.0,
   "depth_m": 7.8,
@@ -25,7 +25,8 @@
   "hylak_id": 1427699,
   "hybas_l12": 4120946210,
   "dam_type": "masonry",
-  "dam_hgt_source": "National Register of Specified Dams 2025"
+  "dam_hgt_source": "National Register of Specified Dams 2025",
+  "cap_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

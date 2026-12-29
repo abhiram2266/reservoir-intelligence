@@ -12,9 +12,9 @@
   "alt_name": null,
   "admin_unit": "Tamil Nadu",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1915.0,
   "area_skm": 10.059,
-  "cap_mcm": 180.5,
+  "cap_mcm": 41.48,
   "catch_skm": 221.0,
   "elev_masl": 11.0,
   "depth_m": 17.9,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 2416.0,
   "grand_id": 0,
   "hylak_id": 15818,
-  "hybas_l12": 4121146480
+  "hybas_l12": 4121146480,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

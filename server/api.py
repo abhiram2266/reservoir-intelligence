@@ -202,7 +202,8 @@ def reservoir(req: Request):
         water_now = {"mcm": float(last.live_storage_mcm) + (float(dead) if dead else 0.0), "date": last.date,
                      "source": "CEA daily bulletin (live)" + (" + dead storage" if dead else ""), "kind": "Observed"}
     head = {"name": res.name, "river": res.river, "state": a.get("admin_unit"), "country": res.country,
-            "year_built": a.get("year_dam"), "dam_height_m": a.get("dam_hgt_m"), "lon": res.lon, "lat": res.lat,
+            "year_built": a.get("year_dam"), "dam_height_m": a.get("dam_hgt_m"),
+            "cap_source": a.get("cap_source"), "year_source": a.get("year_source"), "lon": res.lon, "lat": res.lat,
             "original_mcm": orig, "lost_mcm": lost, "lost_kind": "Modelled" if lost else None, "survey_check": sed.get("survey_check"),
             "lost_range": [sed.get("loss_now_lo_mcm"), sed.get("loss_now_hi_mcm")], "water_now": water_now,
             "lost_model_mcm": sed.get("loss_model_mcm") if sed.get("loss_capped") else None,
@@ -315,7 +316,10 @@ def sediment(req: Request):
     rid = req.path_params["rid"]
     sed = _sed(rid)
     if not sed:
-        return err("needs a depth map and a survey or the dam's year and catchment")
+        a = (_res(rid).attrs if _res(rid) else {})
+        if store.exists(rid, "depth_info") and not a.get("year_dam"):
+            return err("No official record of when this dam was built was found, so its silt cannot be estimated honestly")
+        return err("Needs a depth map, and the dam's capacity and catchment")
     year = int(req.query_params.get("year", sed["now_year"]))
     style = req.query_params.get("style", "heat")
     out = {"meta": sed, "year": year, "loss_mcm": scene.loss_at(sed, year), "end": scene.FUTURE_END}

@@ -12,9 +12,9 @@
   "alt_name": null,
   "admin_unit": "Chhattisgarh",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1931.0,
   "area_skm": 28.386,
-  "cap_mcm": 195.2,
+  "cap_mcm": 195.13,
   "catch_skm": 531.0,
   "elev_masl": 293.0,
   "depth_m": 6.9,
@@ -24,7 +24,9 @@
   "grand_id": 4889,
   "hylak_id": 15581,
   "hybas_l12": 4121537280,
-  "dam_type": "earthen"
+  "dam_type": "earthen",
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

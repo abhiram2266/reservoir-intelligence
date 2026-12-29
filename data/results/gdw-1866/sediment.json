@@ -9,13 +9,25 @@
  "range_kind": "90% range of the model's tested errors",
  "held_out": true,
  "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; typical error about 48%",
+ "dead_zone": {
+  "dead0_mcm": 76.89,
+  "dead_loss_mcm": 35.61,
+  "dead_fill": 0.46,
+  "dead_lo_mcm": 6.35,
+  "dead_hi_mcm": 69.99,
+  "dead_tier": "low",
+  "dead_typical_error_pct": 34.2
+ },
  "survey_check": {
   "year": 2011,
   "survey_mcm": 134.34,
   "ours_mcm": 126.3,
   "error_pct": -6.0,
   "in_range": true,
-  "independent": true
+  "independent": true,
+  "survey_dead_mcm": 68.3,
+  "ours_dead_mcm": 34.3,
+  "dead_error_pct": -49.8
  },
  "type": "III",
  "shape_factor_m": 1.59,
@@ -26,6 +38,9 @@
   76.64486,
   19.78125
  ],
+ "dead_share": 0.272,
+ "dead_share_source": "dead-zone model",
+ "mddl_depth_m": 10.2,
  "now_year": 2026,
  "loss_now_mcm": 129.7,
  "loss_now_lo_mcm": 15.6,

@@ -14,7 +14,7 @@
   "near_city": "Bijapur",
   "year_dam": 2000.0,
   "area_skm": 177.077,
-  "cap_mcm": 6430.0,
+  "cap_mcm": 3485.0,
   "catch_skm": 33677.0,
   "elev_masl": 508.0,
   "depth_m": 36.3,
@@ -23,7 +23,8 @@
   "dis_avg_ls": 713846.0,
   "grand_id": 4989,
   "hylak_id": 1521,
-  "hybas_l12": 4121097610
+  "hybas_l12": 4121097610,
+  "cap_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

@@ -14,7 +14,7 @@
   "near_city": "Chatarpur",
   "year_dam": 1915.0,
   "area_skm": 14.095,
-  "cap_mcm": 120.0,
+  "cap_mcm": 56.47,
   "catch_skm": 19500.0,
   "elev_masl": 230.0,
   "depth_m": 8.5,
@@ -24,7 +24,8 @@
   "grand_id": 4848,
   "hylak_id": 15506,
   "hybas_l12": 4120934440,
-  "dam_type": "other"
+  "dam_type": "other",
+  "cap_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

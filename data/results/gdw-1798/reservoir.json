@@ -14,7 +14,7 @@
   "near_city": "Asansol",
   "year_dam": 1957.0,
   "area_skm": 75.935,
-  "cap_mcm": 1400.0,
+  "cap_mcm": 845.03,
   "catch_skm": 6399.0,
   "elev_masl": 148.0,
   "depth_m": 18.4,
@@ -24,7 +24,8 @@
   "grand_id": 4862,
   "hylak_id": 15530,
   "hybas_l12": 4120963430,
-  "dam_type": "earthen"
+  "dam_type": "earthen",
+  "cap_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

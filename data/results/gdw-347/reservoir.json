@@ -12,9 +12,9 @@
   "alt_name": null,
   "admin_unit": "Telangana",
   "near_city": "Hyderabad",
-  "year_dam": null,
+  "year_dam": 1989.0,
   "area_skm": 104.174,
-  "cap_mcm": 850.2,
+  "cap_mcm": 847.0,
   "catch_skm": 16184.0,
   "elev_masl": 521.0,
   "depth_m": 8.2,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 62051.0,
   "grand_id": 4970,
   "hylak_id": 1515,
-  "hybas_l12": 4121079140
+  "hybas_l12": 4121079140,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

@@ -12,9 +12,9 @@
   "alt_name": "Baravi Dam",
   "admin_unit": "Maharashtra",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 2016.0,
   "area_skm": 11.36,
-  "cap_mcm": 205.3,
+  "cap_mcm": 340.48,
   "catch_skm": 165.0,
   "elev_masl": 61.0,
   "depth_m": 18.1,
@@ -25,7 +25,9 @@
   "hylak_id": 15648,
   "hybas_l12": 4121057210,
   "dam_type": "earthen",
-  "dam_hgt_source": "National Register of Specified Dams 2025"
+  "dam_hgt_source": "National Register of Specified Dams 2025",
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

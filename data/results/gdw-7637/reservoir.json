@@ -12,9 +12,9 @@
   "alt_name": null,
   "admin_unit": "Maharashtra",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1974.0,
   "area_skm": 13.293,
-  "cap_mcm": 242.5,
+  "cap_mcm": 161.43,
   "catch_skm": 247.0,
   "elev_masl": 647.0,
   "depth_m": 18.2,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 6185.0,
   "grand_id": 0,
   "hylak_id": 15628,
-  "hybas_l12": 4121040860
+  "hybas_l12": 4121040860,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

@@ -12,9 +12,9 @@
   "alt_name": "Anganga",
   "admin_unit": "Dadra and Nagar Haveli",
   "near_city": "Dharampur",
-  "year_dam": null,
+  "year_dam": 1973.0,
   "area_skm": 37.891,
-  "cap_mcm": 567.0,
+  "cap_mcm": 524.857,
   "catch_skm": 1846.0,
   "elev_masl": 74.0,
   "depth_m": 15.0,
@@ -24,7 +24,9 @@
   "grand_id": 4743,
   "hylak_id": 15630,
   "hybas_l12": 4121041220,
-  "dam_type": "composite"
+  "dam_type": "composite",
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

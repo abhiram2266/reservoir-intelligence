@@ -14,7 +14,7 @@
   "near_city": "Shillong",
   "year_dam": 1982.0,
   "area_skm": 10.99,
-  "cap_mcm": 78.5,
+  "cap_mcm": 172.2,
   "catch_skm": 87.0,
   "elev_masl": 601.0,
   "depth_m": 7.1,
@@ -25,7 +25,8 @@
   "hylak_id": 15479,
   "hybas_l12": 4120906390,
   "dam_type": "concrete",
-  "dam_hgt_source": "National Register of Specified Dams 2025"
+  "dam_hgt_source": "National Register of Specified Dams 2025",
+  "cap_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

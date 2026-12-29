@@ -12,9 +12,9 @@
   "alt_name": "Satiguda Dam",
   "admin_unit": "Odisha",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1988.0,
   "area_skm": 10.171,
-  "cap_mcm": 182.7,
+  "cap_mcm": 74.9,
   "catch_skm": 133.0,
   "elev_masl": 190.0,
   "depth_m": 18.0,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 3345.0,
   "grand_id": 0,
   "hylak_id": 15674,
-  "hybas_l12": 4121071530
+  "hybas_l12": 4121071530,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

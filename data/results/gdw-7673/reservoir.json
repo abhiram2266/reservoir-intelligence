@@ -12,9 +12,9 @@
   "alt_name": "Idamalayar",
   "admin_unit": "Kerala",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1987.0,
   "area_skm": 25.968,
-  "cap_mcm": 492.9,
+  "cap_mcm": 1090.0,
   "catch_skm": 481.0,
   "elev_masl": 156.0,
   "depth_m": 19.0,
@@ -25,7 +25,9 @@
   "hylak_id": 15828,
   "hybas_l12": 4121151930,
   "dam_type": "concrete",
-  "dam_hgt_source": "National Register of Specified Dams 2025"
+  "dam_hgt_source": "National Register of Specified Dams 2025",
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

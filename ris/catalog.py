@@ -54,7 +54,26 @@ class Reservoir:
 def load_catalog() -> pd.DataFrame:
     if not CATALOG_PATH.exists():
         raise FileNotFoundError(f"{CATALOG_PATH} missing - run scripts/build_catalog.py first")
-    return _with_official_names(pd.read_parquet(CATALOG_PATH))
+    return _with_official_names(_with_dam_facts(pd.read_parquet(CATALOG_PATH)))
+
+
+@lru_cache(maxsize=1)
+def dam_facts() -> dict[int, dict[str, Any]]:
+    """Build year, original capacity and live share checked against India's dam register and the satellite-measured
+    volume (scripts/build_dam_facts.py). Empty when the file is absent."""
+    p = Path(__file__).resolve().parent.parent / "data" / "official" / "dam_facts.csv"
+    return {int(r["gdw_id"]): r for r in pd.read_csv(p).to_dict("records")} if p.exists() else {}
+
+
+def _with_dam_facts(cat: pd.DataFrame) -> pd.DataFrame:
+    f = dam_facts()
+    if not f:
+        return cat
+    cat = cat.copy()
+    for col, key in (("cap_mcm", "cap_mcm"), ("year_dam", "year")):
+        new = cat.gdw_id.map({g: r[key] for g, r in f.items() if r[key] == r[key]})
+        cat[col] = new.astype(float).fillna(cat[col].astype(float))
+    return cat
 
 
 def _with_official_names(cat: pd.DataFrame) -> pd.DataFrame:
@@ -182,6 +201,11 @@ def get_reservoir(gdw_id: int) -> Reservoir:
              for k in ["dam_name", "res_name", "alt_name", "admin_unit", "near_city", "year_dam", "area_skm",
                        "cap_mcm", "catch_skm", "elev_masl", "depth_m", "dam_hgt_m", "main_use", "dis_avg_ls",
                        "grand_id", "hylak_id", "hybas_l12"]}
+    fact = dam_facts().get(int(gdw_id))
+    if fact:
+        for flag, key in ((fact["cap_reason"] != "gdw", "cap_source"), (fact["year_source"] == "register", "year_source")):
+            if flag:
+                attrs[key] = "National Register of Specified Dams 2025"
     reg = _register_match().get(int(gdw_id))
     if reg is not None:
         attrs["dam_type"] = reg["dam_type"]

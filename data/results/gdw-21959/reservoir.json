@@ -12,9 +12,9 @@
   "alt_name": null,
   "admin_unit": "Andhra Pradesh",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1991.0,
   "area_skm": 39.421,
-  "cap_mcm": 766.9,
+  "cap_mcm": 682.719,
   "catch_skm": 2275.0,
   "elev_masl": 83.0,
   "depth_m": 19.5,
@@ -25,7 +25,9 @@
   "hylak_id": 15697,
   "hybas_l12": 4121572380,
   "dam_type": "concrete",
-  "dam_hgt_source": "National Register of Specified Dams 2025"
+  "dam_hgt_source": "National Register of Specified Dams 2025",
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

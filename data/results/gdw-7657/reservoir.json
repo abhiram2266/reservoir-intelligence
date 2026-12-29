@@ -12,9 +12,9 @@
   "alt_name": "Donkarayi Dam",
   "admin_unit": "Andhra Pradesh",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1983.0,
   "area_skm": 20.381,
-  "cap_mcm": 381.3,
+  "cap_mcm": 467.22,
   "catch_skm": 5860.0,
   "elev_masl": 300.0,
   "depth_m": 18.7,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 123477.0,
   "grand_id": 0,
   "hylak_id": 15685,
-  "hybas_l12": 4121076910
+  "hybas_l12": 4121076910,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

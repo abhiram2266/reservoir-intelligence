@@ -12,9 +12,9 @@
   "alt_name": null,
   "admin_unit": "Rajasthan",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1911.0,
   "area_skm": 16.677,
-  "cap_mcm": 308.4,
+  "cap_mcm": 27.75,
   "catch_skm": 748.0,
   "elev_masl": 252.0,
   "depth_m": 18.5,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 2123.0,
   "grand_id": 0,
   "hylak_id": 1430385,
-  "hybas_l12": 4120887170
+  "hybas_l12": 4120887170,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

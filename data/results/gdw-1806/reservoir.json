@@ -14,7 +14,7 @@
   "near_city": "Lehardaga",
   "year_dam": 1988.0,
   "area_skm": 16.861,
-  "cap_mcm": 52.0,
+  "cap_mcm": 289.0,
   "catch_skm": 765.0,
   "elev_masl": 583.0,
   "depth_m": 3.1,
@@ -24,7 +24,8 @@
   "grand_id": 4869,
   "hylak_id": 15541,
   "hybas_l12": 4121523350,
-  "dam_type": "earthen"
+  "dam_type": "earthen",
+  "cap_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

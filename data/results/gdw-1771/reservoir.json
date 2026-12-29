@@ -14,7 +14,7 @@
   "near_city": "Jhansi",
   "year_dam": 1964.0,
   "area_skm": 65.468,
-  "cap_mcm": 1132.7,
+  "cap_mcm": 641.06,
   "catch_skm": 20389.0,
   "elev_masl": 297.0,
   "depth_m": 17.3,
@@ -23,7 +23,8 @@
   "dis_avg_ls": 274028.0,
   "grand_id": 4826,
   "hylak_id": 15490,
-  "hybas_l12": 4121501720
+  "hybas_l12": 4121501720,
+  "cap_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

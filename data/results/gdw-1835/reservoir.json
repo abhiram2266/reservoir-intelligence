@@ -12,9 +12,9 @@
   "alt_name": "Karjan",
   "admin_unit": "Gujarat",
   "near_city": "Rajpipla",
-  "year_dam": null,
+  "year_dam": 1987.0,
   "area_skm": 21.867,
-  "cap_mcm": 630.0,
+  "cap_mcm": 633.0,
   "catch_skm": 1356.0,
   "elev_masl": 105.0,
   "depth_m": 28.8,
@@ -24,7 +24,9 @@
   "grand_id": 4736,
   "hylak_id": 15597,
   "hybas_l12": 4121008960,
-  "dam_type": "concrete"
+  "dam_type": "concrete",
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

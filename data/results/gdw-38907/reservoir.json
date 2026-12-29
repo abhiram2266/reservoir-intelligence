@@ -12,9 +12,9 @@
   "alt_name": null,
   "admin_unit": "Uttar Pradesh",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1972.0,
   "area_skm": 14.183,
-  "cap_mcm": 259.8,
+  "cap_mcm": 211.0,
   "catch_skm": 13366.0,
   "elev_masl": 196.0,
   "depth_m": 18.3,
@@ -25,7 +25,9 @@
   "hylak_id": 15511,
   "hybas_l12": 4120938340,
   "dam_type": "composite",
-  "dam_hgt_source": "National Register of Specified Dams 2025"
+  "dam_hgt_source": "National Register of Specified Dams 2025",
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

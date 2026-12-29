@@ -12,9 +12,9 @@
   "alt_name": null,
   "admin_unit": "Karnataka",
   "near_city": "Shimoga",
-  "year_dam": null,
+  "year_dam": 1988.0,
   "area_skm": 31.725,
-  "cap_mcm": 1006.0,
+  "cap_mcm": 961.75,
   "catch_skm": 163.0,
   "elev_masl": 589.0,
   "depth_m": 31.7,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 11451.0,
   "grand_id": 5004,
   "hylak_id": 15762,
-  "hybas_l12": 4121588540
+  "hybas_l12": 4121588540,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

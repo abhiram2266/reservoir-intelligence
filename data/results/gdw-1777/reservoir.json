@@ -14,7 +14,7 @@
   "near_city": "Varanasi",
   "year_dam": 1966.0,
   "area_skm": 18.716,
-  "cap_mcm": 178.4,
+  "cap_mcm": 101.94,
   "catch_skm": 918.0,
   "elev_masl": 264.0,
   "depth_m": 9.5,
@@ -24,7 +24,8 @@
   "grand_id": 4839,
   "hylak_id": 15498,
   "hybas_l12": 4120928380,
-  "dam_type": "earthen"
+  "dam_type": "earthen",
+  "cap_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

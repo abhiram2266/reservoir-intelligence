@@ -770,7 +770,7 @@ async function sediment(el, rid, R) {
     intro.innerHTML = `<div class="note"><b>Modelled, no boat survey used.</b> The amount is our survey-free silt model's; where it sits is our own estimate: ${M.dead_share != null ? `${Math.round(100 * M.dead_share)}% of it below the lowest usable level (from our bottom-part model), ` : ''}spread across the lake by a model that learned from satellite-laser measurements of how lake beds rose in 71 lakes (tested on lakes it never saw: about as good as the standard engineering curves, not better).${range}${check}${chk} <a href="/view/${rid}/sheet" target="_blank" rel="noopener">Open the survey-style sheet</a>.</div>`;
     ctl.innerHTML = `<div class="row"><span>Year</span><b style="color:${C.ink}">${year}</b></div>
       <input type="range" id="yr" min="${Math.round(M.year_built) + 1}" max="${first.end}" value="${year}">
-      ${num(`Lost to silt by ${year}`, fmt(D.loss_mcm), 'MCM', M.original_mcm ? `${fmt(100 * D.loss_mcm / M.original_mcm, 1)}% of ${fmt(M.original_mcm)} MCM` : '', 'Modelled')}
+      ${num(`Lost to silt by ${year}`, fmt(D.loss_mcm), 'MCM', M.original_mcm ? `${fmt(100 * D.loss_mcm / M.original_mcm, 1)}% of ${fmt(M.original_mcm)} MCM${R.head && R.head.cap_source ? ' (capacity from the national dam register)' : ''}` : '', 'Modelled')}
       ${legendBar(pal, 'thin', 'thickest', 'silt depth')}`;
     ctl.querySelector('#yr').addEventListener('change', (e) => { year = +e.target.value; draw(); });
   };

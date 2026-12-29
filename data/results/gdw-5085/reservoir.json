@@ -12,9 +12,9 @@
   "alt_name": null,
   "admin_unit": "Maharashtra",
   "near_city": "Velhe",
-  "year_dam": null,
+  "year_dam": 1992.0,
   "area_skm": 15.93,
-  "cap_mcm": 374.0,
+  "cap_mcm": 375.36,
   "catch_skm": 132.0,
   "elev_masl": 630.0,
   "depth_m": 23.5,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 7771.0,
   "grand_id": 4762,
   "hylak_id": 15673,
-  "hybas_l12": 4121070210
+  "hybas_l12": 4121070210,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

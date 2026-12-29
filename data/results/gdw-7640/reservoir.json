@@ -12,7 +12,7 @@
   "alt_name": "Tansa Dam",
   "admin_unit": "Maharashtra",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1892.0,
   "area_skm": 13.59,
   "cap_mcm": 248.3,
   "catch_skm": 137.0,
@@ -23,7 +23,8 @@
   "dis_avg_ls": 9345.0,
   "grand_id": 0,
   "hylak_id": 15641,
-  "hybas_l12": 4121558580
+  "hybas_l12": 4121558580,
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

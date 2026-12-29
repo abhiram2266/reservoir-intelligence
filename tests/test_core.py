@@ -156,3 +156,18 @@ def test_calibrate_split_matches_nearby_days():
     obs = pd.DataFrame({"date": d + pd.Timedelta(days=1), "level_m": 100.0})
     s, cal = waterline.calibrate_split(split, obs)
     assert s["matched_days"] == 30 and s["bias_m"] == 0.5 and abs(cal.level_cal_m.iloc[0] - 100.0) < 1e-9
+
+
+def test_dam_facts_pick_prefers_measured_evidence():
+    import sys
+    from ris.config import ROOT
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from build_dam_facts import fix_units, pick
+    nan = float("nan")
+    assert pick(419.1, True, 2180.4, 1251, 1700) == (2180.4, "impossible")     # Mahi: satellites see 1,251 MCM of space
+    assert pick(6430, True, 3485, 2857, 3105) == (3485, "too large")           # Almatti
+    assert pick(604.2, False, 91.49, 91.9, nan) == (91.49, "estimated")        # Poondi: no build year in GDW
+    assert pick(8722, True, 6110.9, 5687, 6010) == (8722, "gdw")               # Srisailam: register holds a revised figure
+    assert pick(1100, True, 504, 583, nan) == (1100, "gdw")                    # Nizam Sagar: register below the measured space
+    assert pick(270, True, nan, 200, nan) == (270, "gdw")
+    assert fix_units(0.539, 539.0) == 539.0 and fix_units(97.4, 72.9) == 97.4

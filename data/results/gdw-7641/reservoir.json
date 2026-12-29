@@ -12,9 +12,9 @@
   "alt_name": "Bhatsa Dam",
   "admin_unit": "Maharashtra",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 2005.0,
   "area_skm": 14.436,
-  "cap_mcm": 264.7,
+  "cap_mcm": 976.1,
   "catch_skm": 402.0,
   "elev_masl": 120.0,
   "depth_m": 18.3,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 23024.0,
   "grand_id": 0,
   "hylak_id": 15642,
-  "hybas_l12": 4121559290
+  "hybas_l12": 4121559290,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

@@ -12,9 +12,9 @@
   "alt_name": null,
   "admin_unit": "Andhra Pradesh",
   "near_city": "Vijayavada",
-  "year_dam": null,
+  "year_dam": 2004.0,
   "area_skm": 12.243,
-  "cap_mcm": 69.3,
+  "cap_mcm": 125.44,
   "catch_skm": 1208.0,
   "elev_masl": 79.0,
   "depth_m": 5.7,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 13150.0,
   "grand_id": 4983,
   "hylak_id": 15704,
-  "hybas_l12": 4121087990
+  "hybas_l12": 4121087990,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

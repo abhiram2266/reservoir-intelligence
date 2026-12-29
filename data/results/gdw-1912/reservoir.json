@@ -12,9 +12,9 @@
   "alt_name": null,
   "admin_unit": "Telangana",
   "near_city": "Mahabubnagar",
-  "year_dam": null,
+  "year_dam": 1996.0,
   "area_skm": 27.462,
-  "cap_mcm": 338.1,
+  "cap_mcm": 273.44,
   "catch_skm": 129298.0,
   "elev_masl": 316.0,
   "depth_m": 12.3,
@@ -24,7 +24,9 @@
   "grand_id": 4988,
   "hylak_id": 15714,
   "hybas_l12": 4121097570,
-  "dam_type": "composite"
+  "dam_type": "composite",
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

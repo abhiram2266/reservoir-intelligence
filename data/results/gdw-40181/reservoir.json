@@ -14,7 +14,7 @@
   "near_city": null,
   "year_dam": 2016.0,
   "area_skm": 50.61,
-  "cap_mcm": 999.2,
+  "cap_mcm": 577.86,
   "catch_skm": 1740.0,
   "elev_masl": 599.0,
   "depth_m": 19.7,
@@ -25,7 +25,8 @@
   "hylak_id": 1433778,
   "hybas_l12": 4121539980,
   "dam_type": "composite",
-  "dam_hgt_source": "National Register of Specified Dams 2025"
+  "dam_hgt_source": "National Register of Specified Dams 2025",
+  "cap_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

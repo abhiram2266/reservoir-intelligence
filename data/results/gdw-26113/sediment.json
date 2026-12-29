@@ -1,23 +1,35 @@
 {
- "year_built": 1956.0,
- "rate_mcm_yr": 0.9822727272727273,
- "original_mcm": 105.76,
- "anchor": {
-  "year": 1978.0,
-  "loss_mcm": 21.61
+ "year_built": 1500.0,
+ "rate_mcm_yr": 0.04656262108490651,
+ "original_mcm": 83.6,
+ "original_source": "National Register of Specified Dams 2025",
+ "anchor": null,
+ "kind": "modelled",
+ "rate_lo_mcm_yr": 0.005610681519410546,
+ "rate_hi_mcm_yr": 0.1468145583311545,
+ "range_kind": "90% range of the model's tested errors",
+ "held_out": true,
+ "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; typical error about 48%",
+ "survey_check": {
+  "year": 1978,
+  "survey_mcm": 21.61,
+  "ours_mcm": 24.5,
+  "error_pct": 13.4,
+  "in_range": true,
+  "independent": true
  },
- "source": "CWC survey 1978: 22 MCM lost since 1956",
- "kind": "observed",
  "type": "II",
  "shape_factor_m": 3.13,
  "px_m2": 866.9113212183142,
- "placement": "even (no river inlet found)",
+ "placement": "full",
+ "contrast": 0.813,
+ "main_inlet": [
+  79.07291,
+  15.58958
+ ],
  "now_year": 2026,
- "loss_now_mcm": 22.9,
- "loss_now_lo_mcm": null,
- "loss_now_hi_mcm": null,
- "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the CWC survey rate",
- "loss_max_mcm": 22.9,
- "loss_model_mcm": 68.8,
- "loss_capped": "the yearly rate carried forward gives 69 MCM, but satellites measure at least 83 MCM of space still there today, so at most 23 MCM is lost"
+ "loss_now_mcm": 24.5,
+ "loss_now_lo_mcm": 3.0,
+ "loss_now_hi_mcm": 77.2,
+ "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the survey-free silt model (the dam's own survey is only a check)"
 }

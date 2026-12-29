@@ -12,9 +12,9 @@
   "alt_name": null,
   "admin_unit": "Chhattisgarh",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1970.0,
   "area_skm": 27.345,
-  "cap_mcm": 520.6,
+  "cap_mcm": 171.1,
   "catch_skm": 298.0,
   "elev_masl": 349.0,
   "depth_m": 19.0,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 5154.0,
   "grand_id": 0,
   "hylak_id": 15612,
-  "hybas_l12": 4121027070
+  "hybas_l12": 4121027070,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

@@ -12,9 +12,9 @@
   "alt_name": "Cumbhum Dam",
   "admin_unit": "Andhra Pradesh",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1500.0,
   "area_skm": 22.776,
-  "cap_mcm": 429.0,
+  "cap_mcm": 83.6,
   "catch_skm": 517.0,
   "elev_masl": 192.0,
   "depth_m": 18.8,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 2804.0,
   "grand_id": 0,
   "hylak_id": 1429406,
-  "hybas_l12": 4121105820
+  "hybas_l12": 4121105820,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

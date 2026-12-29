@@ -12,9 +12,9 @@
   "alt_name": "Neyyar Dam",
   "admin_unit": "Kerala",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1958.0,
   "area_skm": 4.272,
-  "cap_mcm": 72.9,
+  "cap_mcm": 97.35,
   "catch_skm": 148.0,
   "elev_masl": 86.0,
   "depth_m": 17.1,
@@ -25,7 +25,9 @@
   "hylak_id": 179998,
   "hybas_l12": 4121600890,
   "dam_type": "earthen",
-  "dam_hgt_source": "National Register of Specified Dams 2025"
+  "dam_hgt_source": "National Register of Specified Dams 2025",
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

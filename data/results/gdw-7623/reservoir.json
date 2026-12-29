@@ -12,9 +12,9 @@
   "alt_name": "Dharoi Dam",
   "admin_unit": "Gujarat",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1981.0,
   "area_skm": 14.75,
-  "cap_mcm": 270.8,
+  "cap_mcm": 813.14,
   "catch_skm": 5278.0,
   "elev_masl": 174.0,
   "depth_m": 18.4,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 28469.0,
   "grand_id": 0,
   "hylak_id": 15523,
-  "hybas_l12": 4120958140
+  "hybas_l12": 4120958140,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

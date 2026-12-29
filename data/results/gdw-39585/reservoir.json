@@ -12,9 +12,9 @@
   "alt_name": "Mahan",
   "admin_unit": "Maharashtra",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1974.0,
   "area_skm": 10.657,
-  "cap_mcm": 191.9,
+  "cap_mcm": 97.67,
   "catch_skm": 542.0,
   "elev_masl": 345.0,
   "depth_m": 18.0,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 3265.0,
   "grand_id": 0,
   "hylak_id": 15624,
-  "hybas_l12": 4121551970
+  "hybas_l12": 4121551970,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

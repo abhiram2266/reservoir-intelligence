@@ -12,9 +12,9 @@
   "alt_name": "Sathanur Dam",
   "admin_unit": "Tamil Nadu",
   "near_city": null,
-  "year_dam": null,
+  "year_dam": 1958.0,
   "area_skm": 19.46,
-  "cap_mcm": 363.1,
+  "cap_mcm": 207.31,
   "catch_skm": 10982.0,
   "elev_masl": 222.0,
   "depth_m": 18.7,
@@ -25,7 +25,9 @@
   "hylak_id": 15800,
   "hybas_l12": 4121141150,
   "dam_type": "composite",
-  "dam_hgt_source": "National Register of Specified Dams 2025"
+  "dam_hgt_source": "National Register of Specified Dams 2025",
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

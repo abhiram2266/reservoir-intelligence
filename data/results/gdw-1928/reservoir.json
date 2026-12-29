@@ -12,9 +12,9 @@
   "alt_name": null,
   "admin_unit": "Andhra Pradesh",
   "near_city": "Nellore",
-  "year_dam": null,
+  "year_dam": 1989.0,
   "area_skm": 61.135,
-  "cap_mcm": 2210.0,
+  "cap_mcm": 2208.37,
   "catch_skm": 51084.0,
   "elev_masl": 84.0,
   "depth_m": 36.1,
@@ -23,7 +23,9 @@
   "dis_avg_ls": 109564.0,
   "grand_id": 4997,
   "hylak_id": 15748,
-  "hybas_l12": 4121117670
+  "hybas_l12": 4121117670,
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

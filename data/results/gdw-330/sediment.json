@@ -9,6 +9,15 @@
  "range_kind": "90% range of the model's tested errors",
  "held_out": false,
  "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); typical error about 48%",
+ "dead_zone": {
+  "dead0_mcm": 740.1,
+  "dead_loss_mcm": 131.14,
+  "dead_fill": 0.18,
+  "dead_lo_mcm": 23.38,
+  "dead_hi_mcm": 257.75,
+  "dead_tier": "low",
+  "dead_typical_error_pct": 34.2
+ },
  "survey_check": null,
  "type": "III",
  "shape_factor_m": 1.6,
@@ -19,6 +28,9 @@
   80.18215,
   22.76875
  ],
+ "dead_share": 0.303,
+ "dead_share_source": "dead-zone model",
+ "mddl_depth_m": 13.9,
  "now_year": 2026,
  "loss_now_mcm": 426.8,
  "loss_now_lo_mcm": 51.4,

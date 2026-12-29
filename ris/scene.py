@@ -222,23 +222,14 @@ def _design_live(res: Reservoir) -> float | None:
     """Design live capacity (MCM), on the same footing as our gross capacity (GDW). The register's OWN live share
     (register live / register gross) times our gross: subtracting register live from a gross figure taken from a
     different source turned small mismatches into large bottom-part errors (scripts/gap1/dead_share_source.py:
-    bottom-part silt 41 % -> 29 % on EXPLORE dams). Falls back to register live when the register has no gross."""
-    try:
-        from .catalog import REGISTER_MATCH_PATH
-        m = pd.read_csv(REGISTER_MATCH_PATH)
-        row = m[(m.gdw_id == int(res.id.split("-")[1])) & m.confidence.isin(["high", "medium"])]
-        if not len(row):
-            return None
-        nr = pd.read_parquet(REGISTER_MATCH_PATH.parent / "nrld.parquet").set_index("nrld_id")
-        r = nr.loc[row.nrld_id.iloc[0]]
-        v, rg, cap = r["live_storage_mcm"], r["gross_storage_mcm"], res.attrs.get("cap_mcm")
-        if not (v == v and v > 0):
-            return None
-        if rg == rg and rg > v and cap and cap == cap and cap > 0:
-            return float(cap) * float(v) / float(rg)
-        return float(v)
-    except Exception:
+    bottom-part silt 41 % -> 29 % on EXPLORE dams)."""
+    from .catalog import dam_facts
+    if not res.id.startswith("gdw-"):
         return None
+    f = dam_facts().get(int(res.id.split("-")[1])) or {}
+    s, cap = f.get("live_share"), res.attrs.get("cap_mcm")
+    # a bottom part above 60 % of the lake is a typing error in the register (the surveyed dams reach 54 %)
+    return float(cap) * float(s) if s and s == s and s >= 0.4 and cap else None
 
 
 def survey_record(res: Reservoir) -> dict:
@@ -264,7 +255,7 @@ def sediment_volume(res: Reservoir) -> dict | None:
     est = siltmodel.estimate(float(b), float(cap), float(catch), now, _design_live(res), key) if b and cap and catch else None
     if est:
         age = now - float(b)
-        out = {"year_built": float(b), "rate_mcm_yr": est["loss_mcm"] / age, "original_mcm": float(cap), "anchor": None,
+        out = {"year_built": float(b), "rate_mcm_yr": est["loss_mcm"] / age, "original_mcm": float(cap), "original_source": res.attrs.get("cap_source"), "anchor": None,
                "kind": "modelled", "rate_lo_mcm_yr": est["loss_lo_mcm"] / age, "rate_hi_mcm_yr": est["loss_hi_mcm"] / age,
                "range_kind": "90% range of the model's tested errors", "held_out": est.get("held_out", False),
                "source": f"silt model trained on 438 CWC sonar surveys (age, capacity, catchment)"
@@ -277,7 +268,7 @@ def sediment_volume(res: Reservoir) -> dict | None:
     nat = _national_yield()
     if b and cap and catch and nat:
         rate = float(catch) * nat[0]
-        return {"year_built": float(b), "rate_mcm_yr": rate, "original_mcm": float(cap), "anchor": None,
+        return {"year_built": float(b), "rate_mcm_yr": rate, "original_mcm": float(cap), "original_source": res.attrs.get("cap_source"), "anchor": None,
                 "kind": "modelled", "rate_lo_mcm_yr": float(catch) * nat[2], "rate_hi_mcm_yr": float(catch) * nat[3],
                 "source": f"typical Indian sediment yield, {nat[0] * 1e4:.1f} ha-m per 100 km2 of "
                           f"catchment a year (median of {nat[1]} CWC surveys) x {float(catch):,.0f} km2",
@@ -405,6 +396,8 @@ def measured_cap(rid: str, meta: dict) -> dict:
     seen = (store.read_json(rid, "depth_info") or {}).get("curve_volume_above_lowest_mcm")
     if not orig or not seen or meta.get("loss_now_mcm") is None:
         return meta
+    if meta.get("original_source"):             # the register may hold a capacity already revised for silt, so
+        return meta                             # "original minus space seen today" would not be the silt: no bound
     sure = MEASURED_SURE * float(seen)          # allow for the satellite volume being a little high
     if sure >= float(orig):                     # measured more than the catalogue's original size: the two do
         return meta                             # not describe the same thing (e.g. live vs gross), no bound

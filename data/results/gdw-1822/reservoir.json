@@ -12,7 +12,7 @@
   "alt_name": "Sanjay Sarovar Bandh",
   "admin_unit": "Madhya Pradesh",
   "near_city": "Seoni",
-  "year_dam": null,
+  "year_dam": 2003.0,
   "area_skm": 35.911,
   "cap_mcm": 507.0,
   "catch_skm": 2003.0,
@@ -24,7 +24,9 @@
   "grand_id": 4888,
   "hylak_id": 15577,
   "hybas_l12": 4120996440,
-  "dam_type": "composite"
+  "dam_type": "composite",
+  "cap_source": "National Register of Specified Dams 2025",
+  "year_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

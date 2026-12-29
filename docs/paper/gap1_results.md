@@ -320,3 +320,44 @@ EXPLORE lakes tested by lake-grouped CV 5x5 (latest survey per lake, n = 321).
 
 **Result: no gain.** Every mix makes the silt estimate and the worst cases worse. US lakes are younger and much
 smaller, and silt up at different rates, so they teach the model the wrong pattern for India. Not taken further.
+
+## Dam facts corrected with real records (2026-12-29)
+**Problem.** 46 of 222 analysed dams showed no silt at all, mostly because the world database (GDW) has no build year for them.
+Its capacity is then often only an estimate (Kandaleru 455 vs 1,926 MCM; Karanja 7.7 vs 218; Veeranam 180 vs 41).
+
+**Fix** (`scripts/build_dam_facts.py`, `apply_dam_facts.py`). Build year from India's dam register (NRSD-2025) where GDW has
+none. Capacity from the register when GDW is impossible (below 0.9 x the space satellites measure, or the CWC bulletin's live
+capacity), has no build year, or is 1.5 x or more above a register figure that fits the measurements. 21 links were checked by
+hand. No survey is an input.
+
+**Check against sonar surveys** (`dam_facts_test.py`, 81 dams, held-out silt model, truth only; before the satellite bound):
+
+| Error | Before | After |
+|---|---|---|
+| Capacity today, median | 9.2 % | 8.2 % |
+| Capacity today, mean | 34.9 % | 21.4 % |
+| Capacity today, 90th percentile | 93.1 % | 32.4 % |
+| Capacity today, only the 19 dams changed, median | 51.4 % | 12.7 % |
+| Silt itself, median | 46.7 % | 45.6 % |
+
+Capacity today: 16 dams better, 3 worse, p = 0.001. Silt itself: 9 better, 10 worse, so no proven gain.
+The 1.5 x rule was set after seeing surveyed dams, so this is a check and not a locked test.
+
+**Rule 9 breach found and fixed.** 13 dams still displayed their own survey as our answer (old saved files). All now show the
+held-out model. On the 68 dams that had a real model answer before, the displayed values (`displayed_check.py`) went from 8.6 to
+7.9 % median and 31.3 to 24.2 % mean for capacity today (5 better, 1 worse); silt 44.3 to 44.6 % (1 better, 5 worse).
+
+**Satellite bound.** Not applied where the capacity comes from the register: some register figures are already revised for silt.
+
+**Coverage.** 215 of 222 dams now have a silt answer (176 before); 172 have a bottom part (118 before). The other 7 have no
+build year on record or no depth map, and the page says so.
+
+## Other model types (2026-12-29, EXPLORE, `model_zoo.py`)
+Bagged and shallow trees, random forest, extra trees, two Gaussian processes, support vectors (with and without state), median
+regression, and a four-model mean: silt median 50.8-56.3 % against 50.4 % for the current model. No gain. Not adopted.
+
+## What would really lower the silt error: the dam's own earlier survey (2026-12-29, `earlier_survey_test.py`)
+US repeat surveys (RESSED), latest survey predicted from the one before it (median gap 8-10 years):
+silt median error 20.8 % (266 lakes), 17.8 % for lakes of 10 MCM or more (95). Not tested on Indian dams, and not used in the
+app: rule 9 forbids a dam's own survey as an input. Older CWC compendia (2015, 2020) could give the Indian test; the public
+copies were not reachable on 2026-12-29.
