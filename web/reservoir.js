@@ -41,7 +41,7 @@ export async function reservoirPage(app, rid, section) {
 function hero(R) {
   const hd = R.head, L = R.live;
   const built = [hd.state, hd.year_built ? `built ${Math.round(hd.year_built)}` : '', hd.dam_height_m ? `dam ${fmt(hd.dam_height_m)} m high` : ''].filter(Boolean).join(', ');
-  const V = hd.original_mcm, lost = V ? Math.max(0, Math.min(hd.lost_mcm || 0, V)) : null;
+  const V = hd.original_mcm, lost = V && hd.lost_mcm != null ? Math.max(0, Math.min(hd.lost_mcm, V)) : null;
   const figs = [];
   if (L && L.share_full != null) figs.push(['full', 100 * L.share_full, 0, '%', 'Full', `${fmt(L.live_mcm)} of ${fmt(L.live_cap_mcm)} MCM usable`]);
   if (L) figs.push(['level', L.level_m, 2, 'm', 'Water level', L.frl_m != null && L.frl_m - L.level_m > 0.05 ? `${fmt(L.frl_m - L.level_m, 2)} m below full` : dstr(L.date)]);
@@ -112,7 +112,7 @@ function vessel(el, hd, L) {
   const Y = (y) => bot - y * (bot - top);
   const band = (y0, y1) => `${xAt(y0)},${Y(y0)} ${W - xAt(y0)},${Y(y0)} ${W - xAt(y1)},${Y(y1)} ${xAt(y1)},${Y(y1)}`;
   const ys = yOf(lost / V), yw = water != null ? yOf((lost + water) / V) : null;
-  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Capacity as built: ${fmt(100 * lost / V, 0)}% silt${water != null ? `, ${fmt(100 * water / V, 0)}% water today` : ''}">
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Capacity as built: ${fmt(100 * lost / V, 0)}% silt${hd.lost_mcm == null ? ' (not known)' : ''}${water != null ? `, ${fmt(100 * water / V, 0)}% water today` : ''}">
     <defs><pattern id="silt" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
       <rect width="6" height="6" fill="#5e4828"/><line x1="0" y1="0" x2="0" y2="6" stroke="${C.silt}" stroke-width="2.2"/></pattern>
       <linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.water}" stop-opacity=".9"/><stop offset="1" stop-color="#123f5e"/></linearGradient>
@@ -126,7 +126,7 @@ function vessel(el, hd, L) {
     <line x1="${xAt(1) - 6}" y1="${Y(1)}" x2="${W - xAt(1) + 6}" y2="${Y(1)}" stroke="${C.mist}" stroke-dasharray="3 4" stroke-width="1"/>
   </svg>
   <figcaption><span><i style="background:${C.water}"></i>Water${water != null ? ` ${fmt(water)} MCM` : ' (no daily reading)'}</span>
-    <span><i class="hatch"></i>Silt ${fmt(lost)} MCM</span><span><i class="dash"></i>Full: ${fmt(V)} MCM as built</span></figcaption>`;
+    <span><i class="hatch"></i>Silt ${hd.lost_mcm == null ? 'not known' : `${fmt(lost)} MCM`}</span><span><i class="dash"></i>Full: ${fmt(V)} MCM as built</span></figcaption>`;
   // the water settles from below: silt first, then the water rises to today's line (CSS: .v-silt, .v-water)
   el.style.setProperty('--rise', `${bot - top}px`);
 }
@@ -198,7 +198,7 @@ async function inShort(el, rid, R) {
 async function overview(el, rid, R) {
   await inShort(el, rid, R);
   if (R.live) levelBlock(el, R.live, R.head);
-  else if (R.head.original_mcm) { const b = block('How full it is', 'No daily gauge reading is published for this reservoir; the drawing shows the silt against the capacity as built.'); const f = h('<figure class="rh-vessel solo"></figure>'); b.append(f); el.append(b); vessel(f, R.head, null); }
+  else if (R.head.original_mcm && R.head.lost_mcm != null) { const b = block('How full it is', 'No daily gauge reading is published for this reservoir; the drawing shows the silt against the capacity as built.'); const f = h('<figure class="rh-vessel solo"></figure>'); b.append(f); el.append(b); vessel(f, R.head, null); }
   const ch = block('What changed', 'The lake’s edge today next to an earlier date, both measured on satellite photos.');
   el.append(ch); await changeBlock(ch, rid);
   const mp = block('On the map'); el.append(mp); await mapBlock(mp, rid, R);

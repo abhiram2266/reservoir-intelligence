@@ -1,26 +1,27 @@
 {
  "reservoir_id": "gdw-1925",
  "name": "Kadra",
- "updated": "2026-12-12T15:10:02",
+ "updated": "2026-12-29T21:53:57",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 233,
-    "all_dates": 2462,
-    "first_year": 2017,
+    "usable_dates": 749,
+    "all_dates": 1173,
+    "first_year": 1989,
     "last_year": 2026
-   },
-   "seconds": 831.1
+   }
   },
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 196,
-    "pairs": 196,
+    "levels": 872,
+    "pairs": 139,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4540016123,
+      "points": 69
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -28,35 +29,25 @@
      "CEA official": {
       "status": "not in CEA daily hydro reports"
      },
-     "ICESat-2 laser + water frequency": {
+     "CWC weekly bulletin": {
+      "status": "not in CWC weekly bulletins"
+     },
+     "Uploaded": {
       "status": "ok",
-      "passes": 83,
-      "laser_points": 2649,
-      "bands": 19,
-      "levels_m": [
-       -4.57,
-       -0.53
-      ],
-      "areas_km2": [
-       9346.4,
-       9819.8
-      ],
-      "images_outside_range": 24,
-      "points": 196
+      "points": 838
      }
     }
-   },
-   "seconds": 900.1
+   }
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2017-2026"
+     "2023-2026"
     ],
     "comparisons": 0
    },
-   "seconds": 7.6
+   "seconds": 7.1
   },
   "catchment": {
    "status": "ok",
@@ -80,17 +71,17 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "233 usable dates, 2017-2026"
+    "detail": "749 usable dates, 1989-2026"
    },
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, ICESat-2 laser + water frequency: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, Uploaded: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "196 pairs"
+    "detail": "139 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

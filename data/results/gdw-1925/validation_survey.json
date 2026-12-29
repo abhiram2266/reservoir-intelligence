@@ -11,6 +11,15 @@
   }
  },
  "deep": {
-  "check_L1": null
+  "check_L1": {
+   "levels_m": [
+    29.8,
+    31.71
+   ],
+   "area_diff_pct": -13.0,
+   "area_rmse_km2": 3.31,
+   "best_shift_m": 1.9,
+   "rmse_at_best_shift_km2": 0.83
+  }
  }
 }

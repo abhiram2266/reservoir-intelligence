@@ -13,14 +13,26 @@
   },
   "CWC weekly bulletin": {
    "status": "not in CWC weekly bulletins"
+  },
+  "Uploaded": {
+   "status": "ok",
+   "points": 3274
   }
  },
  "alignment": [
   {
-   "source": "SWOT",
+   "source": "State gauge (Andhra Pradesh)",
    "role": "reference datum",
+   "points": 3274
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.571,
+   "agreement_m": 0.246,
+   "common_days": 60,
    "points": 108
   }
  ],
- "updated": "2026-12-26T08:18:22"
+ "updated": "2026-12-29T22:09:57"
 }

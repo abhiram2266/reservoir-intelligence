@@ -1,197 +1,873 @@
 date,level_m,level_unc_m,source,offset_m
-2017-01-30 00:00:00,-2.031018675636652,0.5,ICESat-2 laser + water frequency,
-2017-02-09 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2017-11-16 00:00:00,-4.538428368389487,0.5,ICESat-2 laser + water frequency,
-2017-12-11 00:00:00,-3.2708859867964017,0.5,ICESat-2 laser + water frequency,
-2017-12-26 00:00:00,-3.2921143506677653,0.5,ICESat-2 laser + water frequency,
-2017-12-31 00:00:00,-2.9585026948227404,0.5,ICESat-2 laser + water frequency,
-2018-01-15 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2018-01-30 00:00:00,-2.123512216053137,0.5,ICESat-2 laser + water frequency,
-2018-02-24 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2018-03-06 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2018-11-16 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2018-11-26 00:00:00,-2.973373824343561,0.5,ICESat-2 laser + water frequency,
-2018-12-11 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2018-12-31 00:00:00,-2.913121313655887,0.5,ICESat-2 laser + water frequency,
-2019-01-05 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2019-01-10 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2019-01-15 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2019-01-20 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2019-01-25 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2019-01-30 00:00:00,-4.079023965919388,0.5,ICESat-2 laser + water frequency,
-2019-02-04 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2019-02-09 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2019-02-14 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2019-02-19 00:00:00,-2.1664206727237745,0.5,ICESat-2 laser + water frequency,
-2019-02-24 00:00:00,-4.3096020459306885,0.5,ICESat-2 laser + water frequency,
-2019-03-01 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2019-03-06 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2019-03-16 00:00:00,-4.401468890758048,0.5,ICESat-2 laser + water frequency,
-2019-09-17 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2019-10-02 00:00:00,-4.401192536623177,0.5,ICESat-2 laser + water frequency,
-2019-11-11 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2019-11-16 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2019-11-21 00:00:00,-2.225531077763886,0.5,ICESat-2 laser + water frequency,
-2019-11-26 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2019-12-06 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2019-12-11 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2019-12-16 00:00:00,-4.095085638054841,0.5,ICESat-2 laser + water frequency,
-2019-12-21 00:00:00,-3.881004889172454,0.5,ICESat-2 laser + water frequency,
-2019-12-31 00:00:00,-2.525676941999357,0.5,ICESat-2 laser + water frequency,
-2020-01-05 00:00:00,-3.0547810404060054,0.5,ICESat-2 laser + water frequency,
-2020-01-10 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2020-01-15 00:00:00,-2.0952923389482523,0.5,ICESat-2 laser + water frequency,
-2020-01-20 00:00:00,-3.5277604215780682,0.5,ICESat-2 laser + water frequency,
-2020-01-25 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2020-01-30 00:00:00,-3.327607276505623,0.5,ICESat-2 laser + water frequency,
-2020-02-04 00:00:00,-3.786319647143312,0.5,ICESat-2 laser + water frequency,
-2020-02-09 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2020-02-14 00:00:00,-3.084104394390763,0.5,ICESat-2 laser + water frequency,
-2020-02-19 00:00:00,-2.954697640555658,0.5,ICESat-2 laser + water frequency,
-2020-02-24 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2020-03-05 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2020-03-10 00:00:00,-4.309607144715464,0.5,ICESat-2 laser + water frequency,
-2020-10-31 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2020-11-05 00:00:00,-2.3206062473161966,0.5,ICESat-2 laser + water frequency,
-2020-11-10 00:00:00,-2.1589428503995265,0.5,ICESat-2 laser + water frequency,
-2020-11-15 00:00:00,-2.141138511531976,0.5,ICESat-2 laser + water frequency,
-2020-11-20 00:00:00,-2.6344684581273685,0.5,ICESat-2 laser + water frequency,
-2020-11-25 00:00:00,-3.4991189782596983,0.5,ICESat-2 laser + water frequency,
-2020-11-30 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2020-12-05 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2020-12-15 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2020-12-20 00:00:00,-2.396185665808687,0.5,ICESat-2 laser + water frequency,
-2020-12-25 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2020-12-30 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2021-01-19 00:00:00,-2.788879976216919,0.5,ICESat-2 laser + water frequency,
-2021-01-24 00:00:00,-3.084628025711899,0.5,ICESat-2 laser + water frequency,
-2021-01-29 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2021-02-03 00:00:00,-3.6168296943293665,0.5,ICESat-2 laser + water frequency,
-2021-02-08 00:00:00,-3.130742490728458,0.5,ICESat-2 laser + water frequency,
-2021-02-13 00:00:00,-4.352428778780207,0.5,ICESat-2 laser + water frequency,
-2021-02-18 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2021-03-05 00:00:00,-4.517352031638437,0.5,ICESat-2 laser + water frequency,
-2021-10-01 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2021-10-31 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2021-12-10 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2021-12-20 00:00:00,-2.1823555560101817,0.5,ICESat-2 laser + water frequency,
-2021-12-25 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2021-12-30 00:00:00,-4.102498717501848,0.5,ICESat-2 laser + water frequency,
-2022-01-04 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2022-01-09 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2022-01-14 00:00:00,-2.8396539936671465,0.5,ICESat-2 laser + water frequency,
-2022-01-19 00:00:00,-2.8567876127245104,0.5,ICESat-2 laser + water frequency,
-2022-01-29 00:00:00,-2.9336476614452045,0.5,ICESat-2 laser + water frequency,
-2022-02-03 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2022-02-08 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2022-02-13 00:00:00,-2.32114037748233,0.5,ICESat-2 laser + water frequency,
-2022-02-18 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2022-02-23 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2022-02-28 00:00:00,-2.4110522887631514,0.5,ICESat-2 laser + water frequency,
-2022-03-05 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2022-03-10 00:00:00,-4.322251111203576,0.5,ICESat-2 laser + water frequency,
-2022-05-24 00:00:00,-4.319925045588656,0.5,ICESat-2 laser + water frequency,
-2022-09-26 00:00:00,-4.468505673482094,0.5,ICESat-2 laser + water frequency,
-2022-10-26 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2022-10-31 00:00:00,-2.1510199196035003,0.5,ICESat-2 laser + water frequency,
-2022-11-05 00:00:00,-2.80963533588787,0.5,ICESat-2 laser + water frequency,
-2022-11-10 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2022-11-20 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2022-11-30 00:00:00,-4.368093265369761,0.5,ICESat-2 laser + water frequency,
-2022-12-15 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2022-12-20 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2022-12-25 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2022-12-30 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2023-01-04 00:00:00,-2.567118012483416,0.5,ICESat-2 laser + water frequency,
-2023-01-09 00:00:00,-2.4155923951743135,0.5,ICESat-2 laser + water frequency,
-2023-01-14 00:00:00,-2.889383278248068,0.5,ICESat-2 laser + water frequency,
-2023-01-19 00:00:00,-2.87141387289531,0.5,ICESat-2 laser + water frequency,
-2023-01-29 00:00:00,-4.008712030557185,0.5,ICESat-2 laser + water frequency,
-2023-02-03 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2023-02-08 00:00:00,-2.795357320006797,0.5,ICESat-2 laser + water frequency,
-2023-02-13 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2023-02-18 00:00:00,-2.351852862028684,0.5,ICESat-2 laser + water frequency,
-2023-02-23 00:00:00,-4.348244715992829,0.5,ICESat-2 laser + water frequency,
-2023-02-28 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2023-08-22 00:00:00,-4.301893703105975,0.5,ICESat-2 laser + water frequency,
-2023-08-27 00:00:00,-4.495844337695316,0.5,ICESat-2 laser + water frequency,
-2023-10-16 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2023-10-21 00:00:00,-3.0114243670142575,0.5,ICESat-2 laser + water frequency,
-2023-10-26 00:00:00,-4.408316558712533,0.5,ICESat-2 laser + water frequency,
-2023-11-15 00:00:00,-2.600270868870739,0.5,ICESat-2 laser + water frequency,
-2023-11-25 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2023-11-30 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2023-12-20 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2023-12-25 00:00:00,-2.9594103224460726,0.5,ICESat-2 laser + water frequency,
-2023-12-30 00:00:00,-3.2716722224955,0.5,ICESat-2 laser + water frequency,
-2024-01-14 00:00:00,-2.140515359671649,0.5,ICESat-2 laser + water frequency,
-2024-01-19 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2024-01-24 00:00:00,-2.914482755090853,0.5,ICESat-2 laser + water frequency,
-2024-01-29 00:00:00,-2.1681120849162063,0.5,ICESat-2 laser + water frequency,
-2024-02-03 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2024-02-08 00:00:00,-2.2164508649414,0.5,ICESat-2 laser + water frequency,
-2024-02-13 00:00:00,-2.577356394603077,0.5,ICESat-2 laser + water frequency,
-2024-02-18 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2024-02-23 00:00:00,-2.714703942493234,0.5,ICESat-2 laser + water frequency,
-2024-02-28 00:00:00,-2.951346400100274,0.5,ICESat-2 laser + water frequency,
-2024-03-04 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2024-03-09 00:00:00,-4.414437139957927,0.5,ICESat-2 laser + water frequency,
-2024-10-25 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2024-11-04 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2024-11-19 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2024-11-29 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2024-12-09 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2024-12-14 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2024-12-19 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2024-12-24 00:00:00,-4.276032168196053,0.5,ICESat-2 laser + water frequency,
-2024-12-29 00:00:00,-2.866120559690679,0.5,ICESat-2 laser + water frequency,
-2025-01-13 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2025-01-23 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2025-02-02 00:00:00,-2.687610536748219,0.5,ICESat-2 laser + water frequency,
-2025-02-07 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2025-02-17 00:00:00,-2.7342752715790644,0.5,ICESat-2 laser + water frequency,
-2025-02-22 00:00:00,-3.0866527334870684,0.5,ICESat-2 laser + water frequency,
-2025-02-27 00:00:00,-3.158634585768684,0.5,ICESat-2 laser + water frequency,
-2025-03-09 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2025-03-14 00:00:00,-4.501757908278796,0.5,ICESat-2 laser + water frequency,
-2025-11-06 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2025-11-09 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2025-11-14 00:00:00,-2.690187544492627,0.5,ICESat-2 laser + water frequency,
-2025-11-19 00:00:00,-4.346409153473384,0.5,ICESat-2 laser + water frequency,
-2025-11-26 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2025-12-04 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2025-12-09 00:00:00,-2.4045537050764905,0.5,ICESat-2 laser + water frequency,
-2025-12-14 00:00:00,-3.4428469660928194,0.5,ICESat-2 laser + water frequency,
-2025-12-16 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2025-12-24 00:00:00,-3.008457122861069,0.5,ICESat-2 laser + water frequency,
-2025-12-29 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2026-01-03 00:00:00,-4.361982881693919,0.5,ICESat-2 laser + water frequency,
-2026-01-05 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2026-01-08 00:00:00,-3.22842925905388,0.5,ICESat-2 laser + water frequency,
-2026-01-13 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2026-01-18 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2026-01-23 00:00:00,-3.138911139338446,0.5,ICESat-2 laser + water frequency,
-2026-01-28 00:00:00,-4.554232561681908,0.5,ICESat-2 laser + water frequency,
-2026-02-02 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2026-02-07 00:00:00,-3.218208194967645,0.5,ICESat-2 laser + water frequency,
-2026-02-12 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2026-02-17 00:00:00,-2.1318802553209406,0.5,ICESat-2 laser + water frequency,
-2026-02-22 00:00:00,-4.049034689974197,0.5,ICESat-2 laser + water frequency,
-2026-02-27 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2026-03-04 00:00:00,-2.370992526311244,0.5,ICESat-2 laser + water frequency,
-2026-03-06 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2026-03-14 00:00:00,-4.344247268728259,0.5,ICESat-2 laser + water frequency,
-2026-04-08 00:00:00,-4.3420405146771035,0.5,ICESat-2 laser + water frequency,
-2026-06-17 00:00:00,-4.318387252100144,0.5,ICESat-2 laser + water frequency,
-2026-07-14 00:00:00,-4.288937690989559,0.5,ICESat-2 laser + water frequency,
-2026-08-21 00:00:00,-4.5580678675905935,0.5,ICESat-2 laser + water frequency,
-2026-09-12 00:00:00,-4.340857596609017,0.5,ICESat-2 laser + water frequency,
-2026-10-02 00:00:00,-4.562441605171649,0.5,ICESat-2 laser + water frequency,
-2026-10-20 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2026-10-25 00:00:00,-4.285069752858305,0.5,ICESat-2 laser + water frequency,
-2026-11-11 00:00:00,-2.0283178259564942,0.5,ICESat-2 laser + water frequency,
-2026-11-14 00:00:00,-2.8580412921677287,0.5,ICESat-2 laser + water frequency,
-2026-11-24 00:00:00,-2.39805512138983,0.5,ICESat-2 laser + water frequency,
-2026-12-01 00:00:00,-4.2589596215905345,0.5,ICESat-2 laser + water frequency,
-2026-12-04 00:00:00,-4.281304216420821,0.5,ICESat-2 laser + water frequency,
-2026-12-09 00:00:00,-3.054536679122813,0.5,ICESat-2 laser + water frequency,
+2023-06-01,31.372,0.01,Government gauge (NWDP),0.0
+2023-06-02,31.432,0.01,Government gauge (NWDP),0.0
+2023-06-03,31.292,0.01,Government gauge (NWDP),0.0
+2023-06-04,31.242,0.01,Government gauge (NWDP),0.0
+2023-06-05,31.122,0.01,Government gauge (NWDP),0.0
+2023-06-06,30.932,0.01,Government gauge (NWDP),0.0
+2023-06-07,30.692,0.01,Government gauge (NWDP),0.0
+2023-06-08,30.592,0.01,Government gauge (NWDP),0.0
+2023-06-09,30.662,0.01,Government gauge (NWDP),0.0
+2023-06-10,30.392,0.01,Government gauge (NWDP),0.0
+2023-06-11,30.332,0.01,Government gauge (NWDP),0.0
+2023-06-12,30.182,0.01,Government gauge (NWDP),0.0
+2023-06-13,30.072,0.01,Government gauge (NWDP),0.0
+2023-06-14,29.992,0.01,Government gauge (NWDP),0.0
+2023-06-15,29.822,0.01,Government gauge (NWDP),0.0
+2023-06-16,30.052,0.01,Government gauge (NWDP),0.0
+2023-06-17,29.992,0.01,Government gauge (NWDP),0.0
+2023-06-18,30.072,0.01,Government gauge (NWDP),0.0
+2023-06-19,29.852,0.01,Government gauge (NWDP),0.0
+2023-06-20,29.852,0.01,Government gauge (NWDP),0.0
+2023-06-21,29.702,0.01,Government gauge (NWDP),0.0
+2023-06-22,29.592,0.01,Government gauge (NWDP),0.0
+2023-06-23,29.792,0.01,Government gauge (NWDP),0.0
+2023-06-24,29.992,0.01,Government gauge (NWDP),0.0
+2023-06-25,30.042,0.01,Government gauge (NWDP),0.0
+2023-06-26,30.142,0.01,Government gauge (NWDP),0.0
+2023-06-27,30.142,0.01,Government gauge (NWDP),0.0
+2023-06-28,30.022,0.01,Government gauge (NWDP),0.0
+2023-06-29,30.072,0.01,Government gauge (NWDP),0.0
+2023-06-30,29.832,0.01,Government gauge (NWDP),0.0
+2023-07-01,29.613,0.01,Government gauge (NWDP),0.0
+2023-07-02,29.992,0.01,Government gauge (NWDP),0.0
+2023-07-03,29.742,0.01,Government gauge (NWDP),0.0
+2023-07-04,30.122,0.01,Government gauge (NWDP),0.0
+2023-07-05,30.692,0.01,Government gauge (NWDP),0.0
+2023-07-06,30.192,0.01,Government gauge (NWDP),0.0
+2023-07-07,29.742,0.01,Government gauge (NWDP),0.0
+2023-07-08,29.713,0.01,Government gauge (NWDP),0.0
+2023-07-09,30.102,0.01,Government gauge (NWDP),0.0
+2023-07-10,29.513,0.01,Government gauge (NWDP),0.0
+2023-07-11,29.163,0.01,Government gauge (NWDP),0.0
+2023-07-12,29.542,0.01,Government gauge (NWDP),0.0
+2023-07-13,29.792,0.01,Government gauge (NWDP),0.0
+2023-07-14,29.892,0.01,Government gauge (NWDP),0.0
+2023-07-15,30.062,0.01,Government gauge (NWDP),0.0
+2023-07-16,29.782,0.01,Government gauge (NWDP),0.0
+2023-07-17,30.042,0.01,Government gauge (NWDP),0.0
+2023-07-18,30.492,0.01,Government gauge (NWDP),0.0
+2023-07-19,30.462,0.01,Government gauge (NWDP),0.0
+2023-07-20,30.922,0.01,Government gauge (NWDP),0.0
+2023-07-21,31.602,0.01,Government gauge (NWDP),0.0
+2023-07-22,30.832,0.01,Government gauge (NWDP),0.0
+2023-07-23,30.082,0.01,Government gauge (NWDP),0.0
+2023-07-24,29.962,0.01,Government gauge (NWDP),0.0
+2023-07-25,30.412,0.01,Government gauge (NWDP),0.0
+2023-07-26,31.092,0.01,Government gauge (NWDP),0.0
+2023-07-27,30.112,0.01,Government gauge (NWDP),0.0
+2023-07-28,29.622,0.01,Government gauge (NWDP),0.0
+2023-07-29,29.492,0.01,Government gauge (NWDP),0.0
+2023-07-30,29.193,0.01,Government gauge (NWDP),0.0
+2023-07-31,29.292,0.01,Government gauge (NWDP),0.0
+2023-08-01,29.702,0.01,Government gauge (NWDP),0.0
+2023-08-02,29.992,0.01,Government gauge (NWDP),0.0
+2023-08-03,29.672,0.01,Government gauge (NWDP),0.0
+2023-08-04,29.272,0.01,Government gauge (NWDP),0.0
+2023-08-05,29.013,0.01,Government gauge (NWDP),0.0
+2023-08-06,29.403,0.01,Government gauge (NWDP),0.0
+2023-08-07,28.822,0.01,Government gauge (NWDP),0.0
+2023-08-08,28.633,0.01,Government gauge (NWDP),0.0
+2023-08-09,29.093,0.01,Government gauge (NWDP),0.0
+2023-08-10,28.843,0.01,Government gauge (NWDP),0.0
+2023-08-11,28.593,0.01,Government gauge (NWDP),0.0
+2023-08-12,28.673,0.01,Government gauge (NWDP),0.0
+2023-08-13,29.342,0.01,Government gauge (NWDP),0.0
+2023-08-14,29.513,0.01,Government gauge (NWDP),0.0
+2023-08-15,29.932,0.01,Government gauge (NWDP),0.0
+2023-08-16,29.353,0.01,Government gauge (NWDP),0.0
+2023-08-17,29.482,0.01,Government gauge (NWDP),0.0
+2023-08-18,29.472,0.01,Government gauge (NWDP),0.0
+2023-08-19,29.892,0.01,Government gauge (NWDP),0.0
+2023-08-20,29.832,0.01,Government gauge (NWDP),0.0
+2023-08-21,29.742,0.01,Government gauge (NWDP),0.0
+2023-08-22,29.842,0.01,Government gauge (NWDP),0.0
+2023-08-23,29.642,0.01,Government gauge (NWDP),0.0
+2023-08-24,29.672,0.01,Government gauge (NWDP),0.0
+2023-08-25,29.592,0.01,Government gauge (NWDP),0.0
+2023-08-26,29.513,0.01,Government gauge (NWDP),0.0
+2023-08-27,29.622,0.01,Government gauge (NWDP),0.0
+2023-08-28,29.692,0.01,Government gauge (NWDP),0.0
+2023-08-29,29.342,0.01,Government gauge (NWDP),0.0
+2023-08-30,29.422,0.01,Government gauge (NWDP),0.0
+2023-08-31,28.593,0.01,Government gauge (NWDP),0.0
+2023-09-01,28.363,0.01,Government gauge (NWDP),0.0
+2023-09-02,28.913,0.01,Government gauge (NWDP),0.0
+2023-09-03,29.143,0.01,Government gauge (NWDP),0.0
+2023-09-04,29.182,0.01,Government gauge (NWDP),0.0
+2023-09-05,29.492,0.01,Government gauge (NWDP),0.0
+2023-09-06,29.622,0.01,Government gauge (NWDP),0.0
+2023-09-07,29.702,0.01,Government gauge (NWDP),0.0
+2023-09-08,29.962,0.01,Government gauge (NWDP),0.0
+2023-09-09,30.112,0.01,Government gauge (NWDP),0.0
+2023-09-10,30.122,0.01,Government gauge (NWDP),0.0
+2023-09-11,30.122,0.01,Government gauge (NWDP),0.0
+2023-09-12,29.992,0.01,Government gauge (NWDP),0.0
+2023-09-13,29.792,0.01,Government gauge (NWDP),0.0
+2023-09-14,29.992,0.01,Government gauge (NWDP),0.0
+2023-09-15,30.092,0.01,Government gauge (NWDP),0.0
+2023-09-16,30.262,0.01,Government gauge (NWDP),0.0
+2023-09-17,30.312,0.01,Government gauge (NWDP),0.0
+2023-09-18,30.592,0.01,Government gauge (NWDP),0.0
+2023-09-19,30.412,0.01,Government gauge (NWDP),0.0
+2023-09-20,30.172,0.01,Government gauge (NWDP),0.0
+2023-09-21,30.112,0.01,Government gauge (NWDP),0.0
+2023-09-22,30.192,0.01,Government gauge (NWDP),0.0
+2023-09-23,30.442,0.01,Government gauge (NWDP),0.0
+2023-09-24,30.612,0.01,Government gauge (NWDP),0.0
+2023-09-25,30.692,0.01,Government gauge (NWDP),0.0
+2023-09-26,30.672,0.01,Government gauge (NWDP),0.0
+2023-09-27,30.422,0.01,Government gauge (NWDP),0.0
+2023-09-28,30.542,0.01,Government gauge (NWDP),0.0
+2023-09-29,30.992,0.01,Government gauge (NWDP),0.0
+2023-09-30,30.642,0.01,Government gauge (NWDP),0.0
+2023-10-01,29.842,0.01,Government gauge (NWDP),0.0
+2023-10-02,29.892,0.01,Government gauge (NWDP),0.0
+2023-10-03,29.812,0.01,Government gauge (NWDP),0.0
+2023-10-04,29.992,0.01,Government gauge (NWDP),0.0
+2023-10-05,30.042,0.01,Government gauge (NWDP),0.0
+2023-10-06,29.763,0.01,Government gauge (NWDP),0.0
+2023-10-07,29.842,0.01,Government gauge (NWDP),0.0
+2023-10-08,29.952,0.01,Government gauge (NWDP),0.0
+2023-10-09,29.852,0.01,Government gauge (NWDP),0.0
+2023-10-10,32.212,0.01,Government gauge (NWDP),0.0
+2023-10-11,29.912,0.01,Government gauge (NWDP),0.0
+2023-10-12,29.992,0.01,Government gauge (NWDP),0.0
+2023-10-13,30.092,0.01,Government gauge (NWDP),0.0
+2023-10-14,30.132,0.01,Government gauge (NWDP),0.0
+2023-10-15,30.072,0.01,Government gauge (NWDP),0.0
+2023-10-16,30.242,0.01,Government gauge (NWDP),0.0
+2023-10-17,30.142,0.01,Government gauge (NWDP),0.0
+2023-10-18,29.952,0.01,Government gauge (NWDP),0.0
+2023-10-19,29.922,0.01,Government gauge (NWDP),0.0
+2023-10-20,29.842,0.01,Government gauge (NWDP),0.0
+2023-10-21,29.972,0.01,Government gauge (NWDP),0.0
+2023-10-22,29.942,0.01,Government gauge (NWDP),0.0
+2023-10-23,29.942,0.01,Government gauge (NWDP),0.0
+2023-10-24,29.972,0.01,Government gauge (NWDP),0.0
+2023-10-25,30.192,0.01,Government gauge (NWDP),0.0
+2023-10-26,30.072,0.01,Government gauge (NWDP),0.0
+2023-10-27,30.222,0.01,Government gauge (NWDP),0.0
+2023-10-28,30.052,0.01,Government gauge (NWDP),0.0
+2023-10-29,30.012,0.01,Government gauge (NWDP),0.0
+2023-10-30,30.242,0.01,Government gauge (NWDP),0.0
+2023-10-31,30.352,0.01,Government gauge (NWDP),0.0
+2023-11-01,30.372,0.01,Government gauge (NWDP),0.0
+2023-11-02,30.592,0.01,Government gauge (NWDP),0.0
+2023-11-03,30.492,0.01,Government gauge (NWDP),0.0
+2023-11-04,30.592,0.01,Government gauge (NWDP),0.0
+2023-11-05,30.572,0.01,Government gauge (NWDP),0.0
+2023-11-06,30.672,0.01,Government gauge (NWDP),0.0
+2023-11-07,30.592,0.01,Government gauge (NWDP),0.0
+2023-11-08,30.542,0.01,Government gauge (NWDP),0.0
+2023-11-09,30.572,0.01,Government gauge (NWDP),0.0
+2023-11-10,30.542,0.01,Government gauge (NWDP),0.0
+2023-11-11,30.562,0.01,Government gauge (NWDP),0.0
+2023-11-12,30.562,0.01,Government gauge (NWDP),0.0
+2023-11-13,30.542,0.01,Government gauge (NWDP),0.0
+2023-11-14,30.442,0.01,Government gauge (NWDP),0.0
+2023-11-15,30.392,0.01,Government gauge (NWDP),0.0
+2023-11-16,30.292,0.01,Government gauge (NWDP),0.0
+2023-11-17,30.172,0.01,Government gauge (NWDP),0.0
+2023-11-18,30.192,0.01,Government gauge (NWDP),0.0
+2023-11-19,30.142,0.01,Government gauge (NWDP),0.0
+2023-11-20,30.072,0.01,Government gauge (NWDP),0.0
+2023-11-21,29.972,0.01,Government gauge (NWDP),0.0
+2023-11-22,29.992,0.01,Government gauge (NWDP),0.0
+2023-11-23,29.942,0.01,Government gauge (NWDP),0.0
+2023-11-24,29.992,0.01,Government gauge (NWDP),0.0
+2023-11-25,29.992,0.01,Government gauge (NWDP),0.0
+2023-11-26,29.992,0.01,Government gauge (NWDP),0.0
+2023-11-27,29.982,0.01,Government gauge (NWDP),0.0
+2023-11-28,29.992,0.01,Government gauge (NWDP),0.0
+2023-11-29,29.952,0.01,Government gauge (NWDP),0.0
+2023-11-30,29.962,0.01,Government gauge (NWDP),0.0
+2023-12-01,29.992,0.01,Government gauge (NWDP),0.0
+2023-12-02,29.972,0.01,Government gauge (NWDP),0.0
+2023-12-03,29.942,0.01,Government gauge (NWDP),0.0
+2023-12-04,29.932,0.01,Government gauge (NWDP),0.0
+2023-12-05,29.932,0.01,Government gauge (NWDP),0.0
+2023-12-06,29.932,0.01,Government gauge (NWDP),0.0
+2023-12-07,29.872,0.01,Government gauge (NWDP),0.0
+2023-12-08,30.032,0.01,Government gauge (NWDP),0.0
+2023-12-09,29.992,0.01,Government gauge (NWDP),0.0
+2023-12-10,29.992,0.01,Government gauge (NWDP),0.0
+2023-12-11,29.992,0.01,Government gauge (NWDP),0.0
+2023-12-12,30.022,0.01,Government gauge (NWDP),0.0
+2023-12-13,29.972,0.01,Government gauge (NWDP),0.0
+2023-12-14,29.962,0.01,Government gauge (NWDP),0.0
+2023-12-15,29.992,0.01,Government gauge (NWDP),0.0
+2023-12-16,30.092,0.01,Government gauge (NWDP),0.0
+2023-12-17,30.052,0.01,Government gauge (NWDP),0.0
+2023-12-18,29.992,0.01,Government gauge (NWDP),0.0
+2023-12-19,29.992,0.01,Government gauge (NWDP),0.0
+2023-12-20,29.922,0.01,Government gauge (NWDP),0.0
+2023-12-21,29.742,0.01,Government gauge (NWDP),0.0
+2023-12-22,29.642,0.01,Government gauge (NWDP),0.0
+2023-12-23,29.622,0.01,Government gauge (NWDP),0.0
+2023-12-24,29.642,0.01,Government gauge (NWDP),0.0
+2023-12-25,29.542,0.01,Government gauge (NWDP),0.0
+2023-12-26,29.492,0.01,Government gauge (NWDP),0.0
+2023-12-27,29.492,0.01,Government gauge (NWDP),0.0
+2023-12-28,29.413,0.01,Government gauge (NWDP),0.0
+2023-12-29,29.292,0.01,Government gauge (NWDP),0.0
+2023-12-30,29.392,0.01,Government gauge (NWDP),0.0
+2023-12-31,29.392,0.01,Government gauge (NWDP),0.0
+2024-01-01,29.392,0.01,Government gauge (NWDP),0.0
+2024-01-02,29.292,0.01,Government gauge (NWDP),0.0
+2024-01-03,29.442,0.01,Government gauge (NWDP),0.0
+2024-01-04,29.522,0.01,Government gauge (NWDP),0.0
+2024-01-05,29.542,0.01,Government gauge (NWDP),0.0
+2024-01-06,29.492,0.01,Government gauge (NWDP),0.0
+2024-01-07,29.442,0.01,Government gauge (NWDP),0.0
+2024-01-08,29.472,0.01,Government gauge (NWDP),0.0
+2024-01-09,29.413,0.01,Government gauge (NWDP),0.0
+2024-01-11,29.492,0.01,Government gauge (NWDP),0.0
+2024-01-12,29.542,0.01,Government gauge (NWDP),0.0
+2024-01-13,29.442,0.01,Government gauge (NWDP),0.0
+2024-01-14,29.392,0.01,Government gauge (NWDP),0.0
+2024-01-15,29.292,0.01,Government gauge (NWDP),0.0
+2024-01-16,29.143,0.01,Government gauge (NWDP),0.0
+2024-01-17,28.993,0.01,Government gauge (NWDP),0.0
+2024-01-18,28.993,0.01,Government gauge (NWDP),0.0
+2024-01-19,28.922,0.01,Government gauge (NWDP),0.0
+2024-01-20,29.003,0.01,Government gauge (NWDP),0.0
+2024-01-21,28.913,0.01,Government gauge (NWDP),0.0
+2024-01-22,28.743,0.01,Government gauge (NWDP),0.0
+2024-01-23,29.072,0.01,Government gauge (NWDP),0.0
+2024-01-24,29.213,0.01,Government gauge (NWDP),0.0
+2024-01-25,29.243,0.01,Government gauge (NWDP),0.0
+2024-01-26,29.243,0.01,Government gauge (NWDP),0.0
+2024-01-27,29.243,0.01,Government gauge (NWDP),0.0
+2024-01-28,29.193,0.01,Government gauge (NWDP),0.0
+2024-01-29,29.193,0.01,Government gauge (NWDP),0.0
+2024-01-30,29.172,0.01,Government gauge (NWDP),0.0
+2024-01-31,29.243,0.01,Government gauge (NWDP),0.0
+2024-02-01,29.413,0.01,Government gauge (NWDP),0.0
+2024-02-02,29.222,0.01,Government gauge (NWDP),0.0
+2024-02-03,29.272,0.01,Government gauge (NWDP),0.0
+2024-02-04,29.322,0.01,Government gauge (NWDP),0.0
+2024-02-05,29.222,0.01,Government gauge (NWDP),0.0
+2024-02-06,29.172,0.01,Government gauge (NWDP),0.0
+2024-02-07,29.063,0.01,Government gauge (NWDP),0.0
+2024-02-08,29.093,0.01,Government gauge (NWDP),0.0
+2024-02-09,29.332,0.01,Government gauge (NWDP),0.0
+2024-02-10,29.292,0.01,Government gauge (NWDP),0.0
+2024-02-11,29.143,0.01,Government gauge (NWDP),0.0
+2024-02-12,29.292,0.01,Government gauge (NWDP),0.0
+2024-02-13,29.522,0.01,Government gauge (NWDP),0.0
+2024-02-14,29.692,0.01,Government gauge (NWDP),0.0
+2024-02-15,29.613,0.01,Government gauge (NWDP),0.0
+2024-02-16,29.862,0.01,Government gauge (NWDP),0.0
+2024-02-17,30.042,0.01,Government gauge (NWDP),0.0
+2024-02-18,30.272,0.01,Government gauge (NWDP),0.0
+2024-02-19,29.992,0.01,Government gauge (NWDP),0.0
+2024-02-20,30.142,0.01,Government gauge (NWDP),0.0
+2024-02-21,30.262,0.01,Government gauge (NWDP),0.0
+2024-02-22,30.692,0.01,Government gauge (NWDP),0.0
+2024-02-23,30.992,0.01,Government gauge (NWDP),0.0
+2024-02-24,31.112,0.01,Government gauge (NWDP),0.0
+2024-02-25,31.142,0.01,Government gauge (NWDP),0.0
+2024-02-26,31.122,0.01,Government gauge (NWDP),0.0
+2024-02-27,31.272,0.01,Government gauge (NWDP),0.0
+2024-02-28,31.392,0.01,Government gauge (NWDP),0.0
+2024-03-01,31.392,0.01,Government gauge (NWDP),0.0
+2024-03-02,31.392,0.01,Government gauge (NWDP),0.0
+2024-03-03,31.392,0.01,Government gauge (NWDP),0.0
+2024-03-04,31.542,0.01,Government gauge (NWDP),0.0
+2024-03-05,31.672,0.01,Government gauge (NWDP),0.0
+2024-03-06,31.742,0.01,Government gauge (NWDP),0.0
+2024-03-07,31.592,0.01,Government gauge (NWDP),0.0
+2024-03-08,31.692,0.01,Government gauge (NWDP),0.0
+2024-03-09,31.672,0.01,Government gauge (NWDP),0.0
+2024-03-10,31.702,0.01,Government gauge (NWDP),0.0
+2024-03-11,31.742,0.01,Government gauge (NWDP),0.0
+2024-03-12,31.672,0.01,Government gauge (NWDP),0.0
+2024-03-13,31.642,0.01,Government gauge (NWDP),0.0
+2024-03-14,31.742,0.01,Government gauge (NWDP),0.0
+2024-03-15,31.742,0.01,Government gauge (NWDP),0.0
+2024-03-16,31.742,0.01,Government gauge (NWDP),0.0
+2024-03-17,31.792,0.01,Government gauge (NWDP),0.0
+2024-03-18,31.842,0.01,Government gauge (NWDP),0.0
+2024-03-19,32.892,0.01,Government gauge (NWDP),0.0
+2024-03-20,31.992,0.01,Government gauge (NWDP),0.0
+2024-03-21,31.892,0.01,Government gauge (NWDP),0.0
+2024-03-22,31.942,0.01,Government gauge (NWDP),0.0
+2024-03-23,31.842,0.01,Government gauge (NWDP),0.0
+2024-03-24,31.872,0.01,Government gauge (NWDP),0.0
+2024-03-25,31.982,0.01,Government gauge (NWDP),0.0
+2024-03-26,31.992,0.01,Government gauge (NWDP),0.0
+2024-03-27,32.792,0.01,Government gauge (NWDP),0.0
+2024-03-28,31.692,0.01,Government gauge (NWDP),0.0
+2024-03-29,31.992,0.01,Government gauge (NWDP),0.0
+2024-03-30,32.012,0.01,Government gauge (NWDP),0.0
+2024-03-31,31.992,0.01,Government gauge (NWDP),0.0
+2024-04-01,31.792,0.01,Government gauge (NWDP),0.0
+2024-04-02,31.732,0.01,Government gauge (NWDP),0.0
+2024-04-03,31.522,0.01,Government gauge (NWDP),0.0
+2024-04-04,30.992,0.01,Government gauge (NWDP),0.0
+2024-04-05,30.942,0.01,Government gauge (NWDP),0.0
+2024-04-06,30.852,0.01,Government gauge (NWDP),0.0
+2024-04-07,30.842,0.01,Government gauge (NWDP),0.0
+2024-04-08,30.642,0.01,Government gauge (NWDP),0.0
+2024-04-09,30.682,0.01,Government gauge (NWDP),0.0
+2024-04-10,30.772,0.01,Government gauge (NWDP),0.0
+2024-04-11,30.862,0.01,Government gauge (NWDP),0.0
+2024-04-12,30.992,0.01,Government gauge (NWDP),0.0
+2024-04-13,31.092,0.01,Government gauge (NWDP),0.0
+2024-04-14,31.082,0.01,Government gauge (NWDP),0.0
+2024-04-15,30.972,0.01,Government gauge (NWDP),0.0
+2024-04-16,30.742,0.01,Government gauge (NWDP),0.0
+2024-04-17,30.832,0.01,Government gauge (NWDP),0.0
+2024-04-18,30.772,0.01,Government gauge (NWDP),0.0
+2024-04-19,30.792,0.01,Government gauge (NWDP),0.0
+2024-04-20,30.792,0.01,Government gauge (NWDP),0.0
+2024-04-21,30.942,0.01,Government gauge (NWDP),0.0
+2024-04-22,30.892,0.01,Government gauge (NWDP),0.0
+2024-04-23,30.802,0.01,Government gauge (NWDP),0.0
+2024-04-24,30.542,0.01,Government gauge (NWDP),0.0
+2024-04-30,30.2135,0.003,SWOT,-0.4944999999999986
+2024-05-13,30.410500000000003,0.009,SWOT,-0.4944999999999986
+2024-06-01,30.8,0.01,Government gauge (NWDP),0.0
+2024-06-02,30.75,0.01,Government gauge (NWDP),0.0
+2024-06-03,30.58,0.01,Government gauge (NWDP),0.0
+2024-06-04,30.43,0.01,Government gauge (NWDP),0.0
+2024-06-05,30.47,0.01,Government gauge (NWDP),0.0
+2024-06-06,30.43,0.01,Government gauge (NWDP),0.0
+2024-06-07,30.73,0.01,Government gauge (NWDP),0.0
+2024-06-08,30.31,0.01,Government gauge (NWDP),0.0
+2024-06-09,29.32,0.01,Government gauge (NWDP),0.0
+2024-06-10,29.31,0.01,Government gauge (NWDP),0.0
+2024-06-11,29.48,0.01,Government gauge (NWDP),0.0
+2024-06-12,29.4,0.01,Government gauge (NWDP),0.0
+2024-06-13,29.8,0.01,Government gauge (NWDP),0.0
+2024-06-14,29.85,0.01,Government gauge (NWDP),0.0
+2024-06-15,29.79,0.01,Government gauge (NWDP),0.0
+2024-06-16,29.92,0.01,Government gauge (NWDP),0.0
+2024-06-17,30.12,0.01,Government gauge (NWDP),0.0
+2024-06-18,30.332,0.01,Government gauge (NWDP),0.0
+2024-06-19,30.092,0.01,Government gauge (NWDP),0.0
+2024-06-20,30.232,0.01,Government gauge (NWDP),0.0
+2024-06-21,29.792,0.01,Government gauge (NWDP),0.0
+2024-06-22,29.572,0.01,Government gauge (NWDP),0.0
+2024-06-23,29.463,0.01,Government gauge (NWDP),0.0
+2024-06-24,29.542,0.01,Government gauge (NWDP),0.0
+2024-06-25,29.722,0.01,Government gauge (NWDP),0.0
+2024-06-26,29.492,0.01,Government gauge (NWDP),0.0
+2024-06-27,29.942,0.01,Government gauge (NWDP),0.0
+2024-06-28,29.292,0.01,Government gauge (NWDP),0.0
+2024-06-29,29.372,0.01,Government gauge (NWDP),0.0
+2024-06-30,29.763,0.01,Government gauge (NWDP),0.0
+2024-07-01,29.962,0.01,Government gauge (NWDP),0.0
+2024-07-02,29.722,0.01,Government gauge (NWDP),0.0
+2024-07-03,30.392,0.01,Government gauge (NWDP),0.0
+2024-07-04,30.342,0.01,Government gauge (NWDP),0.0
+2024-07-05,29.692,0.01,Government gauge (NWDP),0.0
+2024-07-06,29.872,0.01,Government gauge (NWDP),0.0
+2024-07-07,31.012,0.01,Government gauge (NWDP),0.0
+2024-07-08,30.102,0.01,Government gauge (NWDP),0.0
+2024-07-09,28.943,0.01,Government gauge (NWDP),0.0
+2024-07-10,29.193,0.01,Government gauge (NWDP),0.0
+2024-07-11,29.043,0.01,Government gauge (NWDP),0.0
+2024-07-12,29.642,0.01,Government gauge (NWDP),0.0
+2024-07-13,28.893,0.01,Government gauge (NWDP),0.0
+2024-07-14,29.472,0.01,Government gauge (NWDP),0.0
+2024-07-15,30.322,0.01,Government gauge (NWDP),0.0
+2024-07-16,29.882,0.01,Government gauge (NWDP),0.0
+2024-07-17,30.242,0.01,Government gauge (NWDP),0.0
+2024-07-18,29.503,0.01,Government gauge (NWDP),0.0
+2024-07-19,29.313,0.01,Government gauge (NWDP),0.0
+2024-07-20,29.243,0.01,Government gauge (NWDP),0.0
+2024-07-21,29.382,0.01,Government gauge (NWDP),0.0
+2024-07-22,29.582,0.01,Government gauge (NWDP),0.0
+2024-07-23,29.892,0.01,Government gauge (NWDP),0.0
+2024-07-24,29.842,0.01,Government gauge (NWDP),0.0
+2024-07-25,29.802,0.01,Government gauge (NWDP),0.0
+2024-07-26,30.102,0.01,Government gauge (NWDP),0.0
+2024-07-27,29.542,0.01,Government gauge (NWDP),0.0
+2024-07-28,29.542,0.01,Government gauge (NWDP),0.0
+2024-07-29,29.792,0.01,Government gauge (NWDP),0.0
+2024-07-30,29.522,0.01,Government gauge (NWDP),0.0
+2024-07-31,29.692,0.01,Government gauge (NWDP),0.0
+2024-08-01,29.542,0.01,Government gauge (NWDP),0.0
+2024-08-02,28.603,0.01,Government gauge (NWDP),0.0
+2024-08-03,28.643,0.01,Government gauge (NWDP),0.0
+2024-08-04,28.863,0.01,Government gauge (NWDP),0.0
+2024-08-05,29.303,0.01,Government gauge (NWDP),0.0
+2024-08-06,29.892,0.01,Government gauge (NWDP),0.0
+2024-08-07,29.642,0.01,Government gauge (NWDP),0.0
+2024-08-08,29.243,0.01,Government gauge (NWDP),0.0
+2024-08-09,28.383,0.01,Government gauge (NWDP),0.0
+2024-08-10,28.743,0.01,Government gauge (NWDP),0.0
+2024-08-11,29.222,0.01,Government gauge (NWDP),0.0
+2024-08-12,28.773,0.01,Government gauge (NWDP),0.0
+2024-08-13,28.6,0.01,Government gauge (NWDP),0.0
+2024-08-14,28.6,0.01,Government gauge (NWDP),0.0
+2024-08-15,28.95,0.01,Government gauge (NWDP),0.0
+2024-08-16,29.14,0.01,Government gauge (NWDP),0.0
+2024-08-17,29.55,0.01,Government gauge (NWDP),0.0
+2024-08-18,29.12,0.01,Government gauge (NWDP),0.0
+2024-08-19,28.95,0.01,Government gauge (NWDP),0.0
+2024-08-20,28.98,0.01,Government gauge (NWDP),0.0
+2024-08-21,29.4,0.01,Government gauge (NWDP),0.0
+2024-08-22,29.19,0.01,Government gauge (NWDP),0.0
+2024-08-23,29.09,0.01,Government gauge (NWDP),0.0
+2024-08-24,30.24,0.01,Government gauge (NWDP),0.0
+2024-08-25,30.4,0.01,Government gauge (NWDP),0.0
+2024-08-26,30.5,0.01,Government gauge (NWDP),0.0
+2024-08-27,30.31,0.01,Government gauge (NWDP),0.0
+2024-08-28,30.25,0.01,Government gauge (NWDP),0.0
+2024-08-29,29.75,0.01,Government gauge (NWDP),0.0
+2024-08-30,29.5,0.01,Government gauge (NWDP),0.0
+2024-08-31,29.55,0.01,Government gauge (NWDP),0.0
+2024-09-01,29.55,0.01,Government gauge (NWDP),0.0
+2024-09-02,29.7,0.01,Government gauge (NWDP),0.0
+2024-09-03,29.95,0.01,Government gauge (NWDP),0.0
+2024-09-04,29.79,0.01,Government gauge (NWDP),0.0
+2024-09-05,29.46,0.01,Government gauge (NWDP),0.0
+2024-09-06,29.2,0.01,Government gauge (NWDP),0.0
+2024-09-07,29.3,0.01,Government gauge (NWDP),0.0
+2024-09-08,29.15,0.01,Government gauge (NWDP),0.0
+2024-09-09,29.33,0.01,Government gauge (NWDP),0.0
+2024-09-10,29.32,0.01,Government gauge (NWDP),0.0
+2024-09-11,29.0,0.01,Government gauge (NWDP),0.0
+2024-09-12,28.73,0.01,Government gauge (NWDP),0.0
+2024-09-13,28.8,0.01,Government gauge (NWDP),0.0
+2024-09-14,28.76,0.01,Government gauge (NWDP),0.0
+2024-09-15,29.2,0.01,Government gauge (NWDP),0.0
+2024-09-16,28.74,0.01,Government gauge (NWDP),0.0
+2024-09-17,28.98,0.01,Government gauge (NWDP),0.0
+2024-09-18,28.95,0.01,Government gauge (NWDP),0.0
+2024-09-19,28.85,0.01,Government gauge (NWDP),0.0
+2024-09-20,28.5,0.01,Government gauge (NWDP),0.0
+2024-09-21,29.08,0.01,Government gauge (NWDP),0.0
+2024-09-22,29.12,0.01,Government gauge (NWDP),0.0
+2024-09-23,29.25,0.01,Government gauge (NWDP),0.0
+2024-09-24,29.53,0.01,Government gauge (NWDP),0.0
+2024-09-25,29.91,0.01,Government gauge (NWDP),0.0
+2024-09-26,30.15,0.01,Government gauge (NWDP),0.0
+2024-09-27,29.45,0.01,Government gauge (NWDP),0.0
+2024-09-28,29.55,0.01,Government gauge (NWDP),0.0
+2024-09-29,29.66,0.01,Government gauge (NWDP),0.0
+2024-09-30,29.6,0.01,Government gauge (NWDP),0.0
+2024-10-01,29.54,0.01,Government gauge (NWDP),0.0
+2024-10-02,29.52,0.01,Government gauge (NWDP),0.0
+2024-10-03,29.85,0.01,Government gauge (NWDP),0.0
+2024-10-04,30.05,0.01,Government gauge (NWDP),0.0
+2024-10-05,29.7,0.01,Government gauge (NWDP),0.0
+2024-10-06,29.81,0.01,Government gauge (NWDP),0.0
+2024-10-07,29.91,0.01,Government gauge (NWDP),0.0
+2024-10-08,30.58,0.01,Government gauge (NWDP),0.0
+2024-10-09,30.89,0.01,Government gauge (NWDP),0.0
+2024-10-10,30.83,0.01,Government gauge (NWDP),0.0
+2024-10-11,30.95,0.01,Government gauge (NWDP),0.0
+2024-10-12,31.0,0.01,Government gauge (NWDP),0.0
+2024-10-13,31.14,0.01,Government gauge (NWDP),0.0
+2024-10-14,31.09,0.01,Government gauge (NWDP),0.0
+2024-10-15,31.03,0.01,Government gauge (NWDP),0.0
+2024-10-16,31.14,0.01,Government gauge (NWDP),0.0
+2024-10-17,31.45,0.01,Government gauge (NWDP),0.0
+2024-10-18,31.28,0.01,Government gauge (NWDP),0.0
+2024-10-19,31.1,0.01,Government gauge (NWDP),0.0
+2024-10-20,31.3,0.01,Government gauge (NWDP),0.0
+2024-10-21,31.5,0.01,Government gauge (NWDP),0.0
+2024-10-22,31.25,0.01,Government gauge (NWDP),0.0
+2024-10-23,31.33,0.01,Government gauge (NWDP),0.0
+2024-10-24,31.5,0.01,Government gauge (NWDP),0.0
+2024-10-25,31.48,0.01,Government gauge (NWDP),0.0
+2024-10-26,31.43,0.01,Government gauge (NWDP),0.0
+2024-10-27,31.31,0.01,Government gauge (NWDP),0.0
+2024-10-28,31.59,0.01,Government gauge (NWDP),0.0
+2024-10-29,31.44,0.01,Government gauge (NWDP),0.0
+2024-10-30,31.15,0.01,Government gauge (NWDP),0.0
+2024-10-31,31.45,0.01,Government gauge (NWDP),0.0
+2024-11-01,31.83,0.01,Government gauge (NWDP),0.0
+2024-11-02,31.72,0.01,Government gauge (NWDP),0.0
+2024-11-03,31.9,0.01,Government gauge (NWDP),0.0
+2024-11-04,31.87,0.01,Government gauge (NWDP),0.0
+2024-11-05,31.5,0.01,Government gauge (NWDP),0.0
+2024-11-06,31.35,0.01,Government gauge (NWDP),0.0
+2024-11-07,31.2,0.01,Government gauge (NWDP),0.0
+2024-11-08,31.25,0.01,Government gauge (NWDP),0.0
+2024-11-09,30.82,0.01,Government gauge (NWDP),0.0
+2024-11-10,30.73,0.01,Government gauge (NWDP),0.0
+2024-11-11,30.42,0.01,Government gauge (NWDP),0.0
+2024-11-12,30.53,0.01,Government gauge (NWDP),0.0
+2024-11-13,30.6,0.01,Government gauge (NWDP),0.0
+2024-11-14,30.85,0.01,Government gauge (NWDP),0.0
+2024-11-15,31.1,0.01,Government gauge (NWDP),0.0
+2024-11-16,31.28,0.01,Government gauge (NWDP),0.0
+2024-11-17,31.3,0.01,Government gauge (NWDP),0.0
+2024-11-18,31.2,0.01,Government gauge (NWDP),0.0
+2024-11-19,31.4,0.01,Government gauge (NWDP),0.0
+2024-11-20,31.5,0.01,Government gauge (NWDP),0.0
+2024-11-21,31.5,0.01,Government gauge (NWDP),0.0
+2024-11-22,31.65,0.01,Government gauge (NWDP),0.0
+2024-11-23,31.9,0.01,Government gauge (NWDP),0.0
+2024-11-24,31.8,0.01,Government gauge (NWDP),0.0
+2024-11-25,31.9,0.01,Government gauge (NWDP),0.0
+2024-11-26,31.8,0.01,Government gauge (NWDP),0.0
+2024-11-27,31.8,0.01,Government gauge (NWDP),0.0
+2024-11-28,31.86,0.01,Government gauge (NWDP),0.0
+2024-11-29,31.75,0.01,Government gauge (NWDP),0.0
+2024-11-30,31.55,0.01,Government gauge (NWDP),0.0
+2024-12-01,31.5,0.01,Government gauge (NWDP),0.0
+2024-12-02,31.45,0.01,Government gauge (NWDP),0.0
+2024-12-03,31.6,0.01,Government gauge (NWDP),0.0
+2024-12-04,31.4,0.01,Government gauge (NWDP),0.0
+2024-12-05,31.3,0.01,Government gauge (NWDP),0.0
+2024-12-06,31.0,0.01,Government gauge (NWDP),0.0
+2024-12-07,31.18,0.01,Government gauge (NWDP),0.0
+2024-12-08,31.5,0.01,Government gauge (NWDP),0.0
+2024-12-09,31.5,0.01,Government gauge (NWDP),0.0
+2024-12-10,31.52,0.01,Government gauge (NWDP),0.0
+2024-12-11,31.7,0.01,Government gauge (NWDP),0.0
+2024-12-12,31.65,0.01,Government gauge (NWDP),0.0
+2024-12-13,31.9,0.01,Government gauge (NWDP),0.0
+2024-12-14,31.8,0.01,Government gauge (NWDP),0.0
+2024-12-15,31.75,0.01,Government gauge (NWDP),0.0
+2024-12-16,31.68,0.01,Government gauge (NWDP),0.0
+2024-12-17,31.78,0.01,Government gauge (NWDP),0.0
+2024-12-18,31.68,0.01,Government gauge (NWDP),0.0
+2024-12-19,31.33,0.01,Government gauge (NWDP),0.0
+2024-12-20,31.05,0.01,Government gauge (NWDP),0.0
+2024-12-21,30.98,0.01,Government gauge (NWDP),0.0
+2024-12-22,30.78,0.01,Government gauge (NWDP),0.0
+2024-12-23,30.52,0.01,Government gauge (NWDP),0.0
+2024-12-24,30.25,0.01,Government gauge (NWDP),0.0
+2024-12-25,30.37,0.01,Government gauge (NWDP),0.0
+2024-12-26,30.09,0.01,Government gauge (NWDP),0.0
+2024-12-27,29.95,0.01,Government gauge (NWDP),0.0
+2024-12-28,30.35,0.01,Government gauge (NWDP),0.0
+2024-12-29,31.86,0.01,Government gauge (NWDP),0.0
+2024-12-30,31.23,0.01,Government gauge (NWDP),0.0
+2024-12-31,31.43,0.01,Government gauge (NWDP),0.0
+2025-01-01,31.35,0.01,Government gauge (NWDP),0.0
+2025-01-02,31.45,0.01,Government gauge (NWDP),0.0
+2025-01-03,31.45,0.01,Government gauge (NWDP),0.0
+2025-01-04,31.46,0.01,Government gauge (NWDP),0.0
+2025-01-05,31.12,0.01,Government gauge (NWDP),0.0
+2025-01-06,31.13,0.01,Government gauge (NWDP),0.0
+2025-01-07,31.05,0.01,Government gauge (NWDP),0.0
+2025-01-08,31.2,0.01,Government gauge (NWDP),0.0
+2025-01-09,31.28,0.01,Government gauge (NWDP),0.0
+2025-01-10,31.18,0.01,Government gauge (NWDP),0.0
+2025-01-11,31.05,0.01,Government gauge (NWDP),0.0
+2025-01-12,31.23,0.01,Government gauge (NWDP),0.0
+2025-01-13,31.4,0.01,Government gauge (NWDP),0.0
+2025-01-14,31.37,0.01,Government gauge (NWDP),0.0
+2025-01-15,31.38,0.01,Government gauge (NWDP),0.0
+2025-01-16,31.45,0.01,Government gauge (NWDP),0.0
+2025-01-17,31.55,0.01,Government gauge (NWDP),0.0
+2025-01-18,31.55,0.01,Government gauge (NWDP),0.0
+2025-01-19,31.6,0.01,Government gauge (NWDP),0.0
+2025-01-20,31.6,0.01,Government gauge (NWDP),0.0
+2025-01-21,31.7,0.01,Government gauge (NWDP),0.0
+2025-01-22,31.95,0.01,Government gauge (NWDP),0.0
+2025-01-23,31.9,0.01,Government gauge (NWDP),0.0
+2025-01-24,31.76,0.01,Government gauge (NWDP),0.0
+2025-01-25,31.96,0.01,Government gauge (NWDP),0.0
+2025-01-26,31.98,0.01,Government gauge (NWDP),0.0
+2025-01-27,31.9,0.01,Government gauge (NWDP),0.0
+2025-01-28,31.68,0.01,Government gauge (NWDP),0.0
+2025-01-29,31.43,0.01,Government gauge (NWDP),0.0
+2025-01-30,31.25,0.01,Government gauge (NWDP),0.0
+2025-01-31,31.05,0.01,Government gauge (NWDP),0.0
+2025-02-01,30.86,0.01,Government gauge (NWDP),0.0
+2025-02-02,31.05,0.01,Government gauge (NWDP),0.0
+2025-02-03,31.0,0.01,Government gauge (NWDP),0.0
+2025-02-04,31.08,0.01,Government gauge (NWDP),0.0
+2025-02-05,30.93,0.01,Government gauge (NWDP),0.0
+2025-02-06,30.78,0.01,Government gauge (NWDP),0.0
+2025-02-07,30.92,0.01,Government gauge (NWDP),0.0
+2025-02-08,30.98,0.01,Government gauge (NWDP),0.0
+2025-02-09,31.35,0.01,Government gauge (NWDP),0.0
+2025-02-10,31.2,0.01,Government gauge (NWDP),0.0
+2025-02-11,31.33,0.01,Government gauge (NWDP),0.0
+2025-02-12,31.2,0.01,Government gauge (NWDP),0.0
+2025-02-13,30.95,0.01,Government gauge (NWDP),0.0
+2025-02-14,30.75,0.01,Government gauge (NWDP),0.0
+2025-02-15,31.15,0.01,Government gauge (NWDP),0.0
+2025-02-16,31.3,0.01,Government gauge (NWDP),0.0
+2025-02-17,30.98,0.01,Government gauge (NWDP),0.0
+2025-02-18,31.02,0.01,Government gauge (NWDP),0.0
+2025-02-19,30.7,0.01,Government gauge (NWDP),0.0
+2025-02-20,30.71,0.01,Government gauge (NWDP),0.0
+2025-02-21,30.55,0.01,Government gauge (NWDP),0.0
+2025-02-22,30.4,0.01,Government gauge (NWDP),0.0
+2025-02-23,30.39,0.01,Government gauge (NWDP),0.0
+2025-02-24,30.35,0.01,Government gauge (NWDP),0.0
+2025-02-25,30.3,0.01,Government gauge (NWDP),0.0
+2025-02-26,30.2,0.01,Government gauge (NWDP),0.0
+2025-02-27,30.3,0.01,Government gauge (NWDP),0.0
+2025-02-28,30.2,0.01,Government gauge (NWDP),0.0
+2025-03-01,29.98,0.01,Government gauge (NWDP),0.0
+2025-03-02,30.43,0.01,Government gauge (NWDP),0.0
+2025-03-03,30.55,0.01,Government gauge (NWDP),0.0
+2025-03-04,30.43,0.01,Government gauge (NWDP),0.0
+2025-03-05,30.4,0.01,Government gauge (NWDP),0.0
+2025-03-06,30.35,0.01,Government gauge (NWDP),0.0
+2025-03-07,30.32,0.01,Government gauge (NWDP),0.0
+2025-03-08,30.25,0.01,Government gauge (NWDP),0.0
+2025-03-09,30.38,0.01,Government gauge (NWDP),0.0
+2025-03-10,30.4,0.01,Government gauge (NWDP),0.0
+2025-03-11,30.4,0.01,Government gauge (NWDP),0.0
+2025-03-12,30.5,0.01,Government gauge (NWDP),0.0
+2025-03-13,30.37,0.01,Government gauge (NWDP),0.0
+2025-03-14,30.55,0.01,Government gauge (NWDP),0.0
+2025-03-15,30.8,0.01,Government gauge (NWDP),0.0
+2025-03-16,30.85,0.01,Government gauge (NWDP),0.0
+2025-03-17,30.6,0.01,Government gauge (NWDP),0.0
+2025-03-18,30.46,0.01,Government gauge (NWDP),0.0
+2025-03-19,30.25,0.01,Government gauge (NWDP),0.0
+2025-03-20,30.34,0.01,Government gauge (NWDP),0.0
+2025-03-21,30.28,0.01,Government gauge (NWDP),0.0
+2025-03-22,30.4,0.01,Government gauge (NWDP),0.0
+2025-03-23,30.43,0.01,Government gauge (NWDP),0.0
+2025-03-24,30.65,0.01,Government gauge (NWDP),0.0
+2025-03-25,31.15,0.01,Government gauge (NWDP),0.0
+2025-03-26,31.62,0.01,Government gauge (NWDP),0.0
+2025-03-27,31.7,0.01,Government gauge (NWDP),0.0
+2025-03-28,31.68,0.01,Government gauge (NWDP),0.0
+2025-03-29,31.7,0.01,Government gauge (NWDP),0.0
+2025-03-30,31.5,0.01,Government gauge (NWDP),0.0
+2025-03-31,31.6,0.01,Government gauge (NWDP),0.0
+2025-04-01,31.68,0.01,Government gauge (NWDP),0.0
+2025-04-02,31.5,0.01,Government gauge (NWDP),0.0
+2025-04-03,31.38,0.01,Government gauge (NWDP),0.0
+2025-04-04,31.35,0.01,Government gauge (NWDP),0.0
+2025-04-05,31.68,0.01,Government gauge (NWDP),0.0
+2025-04-06,31.75,0.01,Government gauge (NWDP),0.0
+2025-04-07,31.75,0.01,Government gauge (NWDP),0.0
+2025-04-08,32.0,0.01,Government gauge (NWDP),0.0
+2025-04-09,32.1,0.01,Government gauge (NWDP),0.0
+2025-04-10,32.1,0.01,Government gauge (NWDP),0.0
+2025-04-11,32.25,0.01,Government gauge (NWDP),0.0
+2025-04-12,32.45,0.01,Government gauge (NWDP),0.0
+2025-04-13,32.45,0.01,Government gauge (NWDP),0.0
+2025-04-14,32.6,0.01,Government gauge (NWDP),0.0
+2025-04-15,32.65,0.01,Government gauge (NWDP),0.0
+2025-04-16,32.6,0.01,Government gauge (NWDP),0.0
+2025-04-17,32.6,0.01,Government gauge (NWDP),0.0
+2025-04-18,32.6,0.01,Government gauge (NWDP),0.0
+2025-04-19,32.65,0.01,Government gauge (NWDP),0.0
+2025-04-20,32.8,0.01,Government gauge (NWDP),0.0
+2025-04-21,32.83,0.01,Government gauge (NWDP),0.0
+2025-04-22,32.8,0.01,Government gauge (NWDP),0.0
+2025-04-23,32.98,0.01,Government gauge (NWDP),0.0
+2025-04-24,33.0,0.01,Government gauge (NWDP),0.0
+2025-04-25,32.95,0.01,Government gauge (NWDP),0.0
+2025-04-26,32.87,0.01,Government gauge (NWDP),0.0
+2025-04-27,32.57,0.01,Government gauge (NWDP),0.0
+2025-04-28,32.35,0.01,Government gauge (NWDP),0.0
+2025-04-29,32.36,0.01,Government gauge (NWDP),0.0
+2025-04-30,31.5,0.01,Government gauge (NWDP),0.0
+2025-05-01,30.69,0.01,Government gauge (NWDP),0.0
+2025-05-02,30.6,0.01,Government gauge (NWDP),0.0
+2025-05-03,30.68,0.01,Government gauge (NWDP),0.0
+2025-05-04,30.6,0.01,Government gauge (NWDP),0.0
+2025-05-05,30.45,0.01,Government gauge (NWDP),0.0
+2025-05-06,30.45,0.01,Government gauge (NWDP),0.0
+2025-05-07,30.35,0.01,Government gauge (NWDP),0.0
+2025-05-08,30.46,0.01,Government gauge (NWDP),0.0
+2025-05-09,30.53,0.01,Government gauge (NWDP),0.0
+2025-05-10,30.57,0.01,Government gauge (NWDP),0.0
+2025-05-11,30.7,0.01,Government gauge (NWDP),0.0
+2025-05-12,30.5,0.01,Government gauge (NWDP),0.0
+2025-05-13,30.33,0.01,Government gauge (NWDP),0.0
+2025-05-14,30.2,0.01,Government gauge (NWDP),0.0
+2025-05-15,30.43,0.01,Government gauge (NWDP),0.0
+2025-05-16,30.33,0.01,Government gauge (NWDP),0.0
+2025-05-17,30.3,0.01,Government gauge (NWDP),0.0
+2025-05-18,30.52,0.01,Government gauge (NWDP),0.0
+2025-05-19,30.94,0.01,Government gauge (NWDP),0.0
+2025-05-20,30.93,0.01,Government gauge (NWDP),0.0
+2025-05-21,31.09,0.01,Government gauge (NWDP),0.0
+2025-05-22,31.26,0.01,Government gauge (NWDP),0.0
+2025-05-23,31.05,0.01,Government gauge (NWDP),0.0
+2025-05-24,30.98,0.01,Government gauge (NWDP),0.0
+2025-05-25,30.38,0.01,Government gauge (NWDP),0.0
+2025-05-26,29.83,0.01,Government gauge (NWDP),0.0
+2025-05-27,29.61,0.01,Government gauge (NWDP),0.0
+2025-05-28,29.6,0.01,Government gauge (NWDP),0.0
+2025-05-29,28.8,0.01,Government gauge (NWDP),0.0
+2025-05-30,28.8,0.01,Government gauge (NWDP),0.0
+2025-05-31,29.02,0.01,Government gauge (NWDP),0.0
+2025-06-01,28.98,0.01,Government gauge (NWDP),0.0
+2025-06-02,29.07,0.01,Government gauge (NWDP),0.0
+2025-06-03,29.15,0.01,Government gauge (NWDP),0.0
+2025-06-04,29.03,0.01,Government gauge (NWDP),0.0
+2025-06-05,28.83,0.01,Government gauge (NWDP),0.0
+2025-06-06,29.2,0.01,Government gauge (NWDP),0.0
+2025-06-07,29.3,0.01,Government gauge (NWDP),0.0
+2025-06-08,29.3,0.01,Government gauge (NWDP),0.0
+2025-06-09,29.54,0.01,Government gauge (NWDP),0.0
+2025-06-10,29.7,0.01,Government gauge (NWDP),0.0
+2025-06-11,29.43,0.01,Government gauge (NWDP),0.0
+2025-06-12,29.08,0.01,Government gauge (NWDP),0.0
+2025-06-13,29.1,0.01,Government gauge (NWDP),0.0
+2025-06-14,29.42,0.01,Government gauge (NWDP),0.0
+2025-06-15,29.49,0.01,Government gauge (NWDP),0.0
+2025-06-16,29.54,0.01,Government gauge (NWDP),0.0
+2025-06-17,29.8,0.01,Government gauge (NWDP),0.0
+2025-06-18,29.75,0.01,Government gauge (NWDP),0.0
+2025-06-19,29.18,0.01,Government gauge (NWDP),0.0
+2025-06-20,29.2,0.01,Government gauge (NWDP),0.0
+2025-06-21,29.81,0.01,Government gauge (NWDP),0.0
+2025-06-22,29.75,0.01,Government gauge (NWDP),0.0
+2025-06-23,29.49,0.01,Government gauge (NWDP),0.0
+2025-06-24,29.68,0.01,Government gauge (NWDP),0.0
+2025-06-25,30.05,0.01,Government gauge (NWDP),0.0
+2025-06-26,30.2,0.01,Government gauge (NWDP),0.0
+2025-06-27,30.05,0.01,Government gauge (NWDP),0.0
+2025-06-28,29.62,0.01,Government gauge (NWDP),0.0
+2025-06-29,29.08,0.01,Government gauge (NWDP),0.0
+2025-06-30,29.73,0.01,Government gauge (NWDP),0.0
+2025-07-01,29.69,0.01,Government gauge (NWDP),0.0
+2025-07-02,30.0,0.01,Government gauge (NWDP),0.0
+2025-07-03,29.75,0.01,Government gauge (NWDP),0.0
+2025-07-04,29.15,0.01,Government gauge (NWDP),0.0
+2025-07-05,29.37,0.01,Government gauge (NWDP),0.0
+2025-07-06,29.06,0.01,Government gauge (NWDP),0.0
+2025-07-07,29.34,0.01,Government gauge (NWDP),0.0
+2025-07-08,29.95,0.01,Government gauge (NWDP),0.0
+2025-07-09,30.19,0.01,Government gauge (NWDP),0.0
+2025-07-10,30.05,0.01,Government gauge (NWDP),0.0
+2025-07-11,29.7,0.01,Government gauge (NWDP),0.0
+2025-07-12,28.95,0.01,Government gauge (NWDP),0.0
+2025-07-13,29.34,0.01,Government gauge (NWDP),0.0
+2025-07-14,30.09,0.01,Government gauge (NWDP),0.0
+2025-07-15,30.61,0.01,Government gauge (NWDP),0.0
+2025-07-16,30.25,0.01,Government gauge (NWDP),0.0
+2025-07-17,30.25,0.01,Government gauge (NWDP),0.0
+2025-07-18,29.9,0.01,Government gauge (NWDP),0.0
+2025-07-19,29.55,0.01,Government gauge (NWDP),0.0
+2025-07-20,29.04,0.01,Government gauge (NWDP),0.0
+2025-07-21,29.33,0.01,Government gauge (NWDP),0.0
+2025-07-22,29.1,0.01,Government gauge (NWDP),0.0
+2025-07-23,29.5,0.01,Government gauge (NWDP),0.0
+2025-07-24,30.14,0.01,Government gauge (NWDP),0.0
+2025-07-25,30.56,0.01,Government gauge (NWDP),0.0
+2025-07-26,30.34,0.01,Government gauge (NWDP),0.0
+2025-07-27,29.7,0.01,Government gauge (NWDP),0.0
+2025-07-28,29.25,0.01,Government gauge (NWDP),0.0
+2025-07-29,29.37,0.01,Government gauge (NWDP),0.0
+2025-07-30,29.21,0.01,Government gauge (NWDP),0.0
+2025-07-31,29.11,0.01,Government gauge (NWDP),0.0
+2025-08-01,29.1,0.01,Government gauge (NWDP),0.0
+2025-08-02,29.16,0.01,Government gauge (NWDP),0.0
+2025-08-03,29.27,0.01,Government gauge (NWDP),0.0
+2025-08-04,29.35,0.01,Government gauge (NWDP),0.0
+2025-08-05,29.35,0.01,Government gauge (NWDP),0.0
+2025-08-06,29.54,0.01,Government gauge (NWDP),0.0
+2025-08-07,29.51,0.01,Government gauge (NWDP),0.0
+2025-08-08,29.52,0.01,Government gauge (NWDP),0.0
+2025-08-09,29.62,0.01,Government gauge (NWDP),0.0
+2025-08-10,29.8,0.01,Government gauge (NWDP),0.0
+2025-08-11,29.68,0.01,Government gauge (NWDP),0.0
+2025-08-12,29.75,0.01,Government gauge (NWDP),0.0
+2025-08-13,29.75,0.01,Government gauge (NWDP),0.0
+2025-08-14,29.87,0.01,Government gauge (NWDP),0.0
+2025-08-15,30.01,0.01,Government gauge (NWDP),0.0
+2025-08-16,30.04,0.01,Government gauge (NWDP),0.0
+2025-08-17,30.2,0.01,Government gauge (NWDP),0.0
+2025-08-18,30.88,0.01,Government gauge (NWDP),0.0
+2025-08-19,31.16,0.01,Government gauge (NWDP),0.0
+2025-08-20,29.45,0.01,Government gauge (NWDP),0.0
+2025-08-21,29.25,0.01,Government gauge (NWDP),0.0
+2025-08-22,29.18,0.01,Government gauge (NWDP),0.0
+2025-08-23,29.51,0.01,Government gauge (NWDP),0.0
+2025-08-24,29.74,0.01,Government gauge (NWDP),0.0
+2025-08-25,29.92,0.01,Government gauge (NWDP),0.0
+2025-08-26,30.0,0.01,Government gauge (NWDP),0.0
+2025-08-27,30.47,0.01,Government gauge (NWDP),0.0
+2025-08-28,30.15,0.01,Government gauge (NWDP),0.0
+2025-08-29,30.3,0.01,Government gauge (NWDP),0.0
+2025-08-30,29.56,0.01,Government gauge (NWDP),0.0
+2025-08-31,29.36,0.01,Government gauge (NWDP),0.0
+2025-09-01,29.45,0.01,Government gauge (NWDP),0.0
+2025-09-02,29.93,0.01,Government gauge (NWDP),0.0
+2025-09-03,29.62,0.01,Government gauge (NWDP),0.0
+2025-09-04,29.45,0.01,Government gauge (NWDP),0.0
+2025-09-05,29.6555,0.01,SWOT,-0.4944999999999986
+2025-09-07,28.92,0.01,Government gauge (NWDP),0.0
+2025-09-08,29.0,0.01,Government gauge (NWDP),0.0
+2025-09-09,28.9,0.01,Government gauge (NWDP),0.0
+2025-09-10,29.24,0.01,Government gauge (NWDP),0.0
+2025-09-11,29.06,0.01,Government gauge (NWDP),0.0
+2025-09-14,29.15,0.01,Government gauge (NWDP),0.0
+2025-09-15,28.9,0.01,Government gauge (NWDP),0.0
+2025-09-16,29.0,0.01,Government gauge (NWDP),0.0
+2025-09-17,29.0,0.01,Government gauge (NWDP),0.0
+2025-09-19,29.4,0.01,Government gauge (NWDP),0.0
+2025-09-21,29.97,0.01,Government gauge (NWDP),0.0
+2025-09-22,30.27,0.01,Government gauge (NWDP),0.0
+2025-09-23,30.05,0.01,Government gauge (NWDP),0.0
+2025-09-24,29.82,0.01,Government gauge (NWDP),0.0
+2025-09-25,29.9,0.01,Government gauge (NWDP),0.0
+2025-09-26,29.829500000000003,0.013,SWOT,-0.4944999999999986
+2025-09-28,30.63,0.01,Government gauge (NWDP),0.0
+2025-09-29,30.71,0.01,Government gauge (NWDP),0.0
+2025-09-30,30.5,0.01,Government gauge (NWDP),0.0
+2025-10-02,30.42,0.01,Government gauge (NWDP),0.0
+2025-10-03,30.49,0.01,Government gauge (NWDP),0.0
+2025-10-04,30.52,0.01,Government gauge (NWDP),0.0
+2025-10-05,30.41,0.01,Government gauge (NWDP),0.0
+2025-10-06,30.61,0.01,Government gauge (NWDP),0.0
+2025-10-07,30.59,0.01,Government gauge (NWDP),0.0
+2025-10-08,30.31,0.01,Government gauge (NWDP),0.0
+2025-10-09,30.25,0.01,Government gauge (NWDP),0.0
+2025-10-12,30.04,0.01,Government gauge (NWDP),0.0
+2025-10-14,31.0,0.01,Government gauge (NWDP),0.0
+2025-10-15,30.08,0.01,Government gauge (NWDP),0.0
+2025-10-17,30.1,0.01,Government gauge (NWDP),0.0
+2025-10-19,30.38,0.01,Government gauge (NWDP),0.0
+2025-10-21,30.93,0.01,Government gauge (NWDP),0.0
+2025-10-22,30.82,0.01,Government gauge (NWDP),0.0
+2025-10-23,30.8,0.01,Government gauge (NWDP),0.0
+2025-10-24,30.63,0.01,Government gauge (NWDP),0.0
+2025-10-26,31.08,0.01,Government gauge (NWDP),0.0
+2025-10-31,30.85,0.01,Government gauge (NWDP),0.0
+2025-11-06,30.55,0.01,Government gauge (NWDP),0.0
+2025-11-07,30.5895,0.024,SWOT,-0.4944999999999986
+2025-11-10,30.75,0.01,Government gauge (NWDP),0.0
+2025-11-13,30.75,0.01,Government gauge (NWDP),0.0
+2025-11-16,30.89,0.01,Government gauge (NWDP),0.0
+2025-11-18,31.13,0.01,Government gauge (NWDP),0.0
+2025-11-19,31.13,0.01,Government gauge (NWDP),0.0
+2025-11-20,31.13,0.01,Government gauge (NWDP),0.0
+2025-11-21,31.1,0.01,Government gauge (NWDP),0.0
+2025-11-24,30.6,0.01,Government gauge (NWDP),0.0
+2025-11-25,30.45,0.01,Government gauge (NWDP),0.0
+2025-11-26,30.3,0.01,Government gauge (NWDP),0.0
+2025-11-27,30.25,0.01,Government gauge (NWDP),0.0
+2025-12-18,29.5545,0.009,SWOT,-0.4944999999999986
+2026-01-08,29.477500000000003,0.01,SWOT,-0.4944999999999986
+2026-01-29,29.549500000000002,0.01,SWOT,-0.4944999999999986
+2026-01-31,29.49,0.01,Government gauge (NWDP),0.0
+2026-02-19,31.632500000000004,0.008,SWOT,-0.4944999999999986
+2026-03-12,30.5285,0.007,SWOT,-0.4944999999999986
+2026-04-02,30.695500000000003,0.012,SWOT,-0.4944999999999986
+2026-04-09,30.8365,0.003,SWOT,-0.4944999999999986
+2026-04-30,30.4875,0.003,SWOT,-0.4944999999999986
+2026-05-13,30.6445,0.009,SWOT,-0.4944999999999986
+2026-05-21,30.6615,0.003,SWOT,-0.4944999999999986
+2026-06-03,29.977500000000003,0.017,SWOT,-0.4944999999999986
+2026-06-11,30.288500000000003,0.013,SWOT,-0.4944999999999986
+2026-06-24,30.047500000000003,0.011,SWOT,-0.4944999999999986
+2026-07-15,29.808500000000002,0.01,SWOT,-0.4944999999999986
+2026-07-22,30.1075,0.003,SWOT,-0.4944999999999986
+2026-08-05,31.0225,0.016,SWOT,-0.4944999999999986
+2026-08-12,30.4815,0.003,SWOT,-0.4944999999999986
+2026-08-26,30.372500000000002,0.011,SWOT,-0.4944999999999986
+2026-09-02,30.2985,0.005,SWOT,-0.4944999999999986
+2026-09-16,29.5945,0.012,SWOT,-0.4944999999999986
+2026-09-23,29.5365,0.009,SWOT,-0.4944999999999986
+2026-10-06,29.0665,0.012,SWOT,-0.4944999999999986
+2026-10-14,29.430500000000002,0.004,SWOT,-0.4944999999999986
+2026-10-27,30.614500000000003,0.009,SWOT,-0.4944999999999986
+2026-11-04,30.6945,0.003,SWOT,-0.4944999999999986
+2026-11-17,30.0695,0.01,SWOT,-0.4944999999999986
+2026-11-25,29.895500000000002,0.003,SWOT,-0.4944999999999986
+2026-12-08,30.456500000000002,0.071,SWOT,-0.4944999999999986
+2026-12-15,28.4905,0.003,SWOT,-0.4944999999999986

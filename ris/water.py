@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import json
 import math
+import pathlib
 from dataclasses import dataclass
 from datetime import date, timedelta
 
@@ -170,6 +171,11 @@ def cut_at_other_dams(zone_shape, res: Reservoir):
         if p.distance(own) * 111.0 < OWN_DAM_KEEP_KM or zone_shape.distance(p) > 0.002:
             continue
         cuts.append(p.buffer(CUT_RADIUS_DEG)); names.append(str(r.display_name).split(" - ")[0])
+    extra = pathlib.Path(__file__).resolve().parents[1] / "data" / "official" / "missing_dams.csv"      # dams too new for the catalogue
+    for r in (pd.read_csv(extra).itertuples() if extra.exists() else ()):
+        p = Point(r.lon, r.lat)
+        if p.distance(own) * 111.0 >= OWN_DAM_KEEP_KM and zone_shape.distance(p) <= 0.002:
+            cuts.append(p.buffer(CUT_RADIUS_DEG)); names.append(r.name)
     if not cuts:
         return zone_shape, []
     cut = zone_shape.difference(unary_union(cuts))

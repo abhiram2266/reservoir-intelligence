@@ -148,14 +148,13 @@ through Earth Engine or their own code where possible, and are downloaded only a
 ## To redo when the Earth Engine quota resets (1 Jan 2027)
 Found by `scripts/audit/map_audit.py` after the outline redo (2026-12-19). These water-area records were measured
 with an older, wrong possible-water zone and were never re-measured after the zone was fixed on 2026-12-12:
-- **gdw-1925 Kadra:** the old zone took in the sea, 9,909 km² against the true 16.7 km², so every record reads about 9,700 km².
-- **gdw-7663 Mylavaram:** zone 116 km² against 48 km²; records read about 100 km².
-- **gdw-7337 North Koel:** the old zone ran onto the Son river below the dam (210 km² against 37 km² after the 2026-12-19 cut, scripts/audit/trim_big_river.py); past water records include Son water. Redo them on the cut zone.
+- **gdw-1925 Kadra, gdw-7337 North Koel, gdw-7663 Mylavaram: DONE 2026-12-30.** Kadra (sea) now reads about 23 km² and shows the lake filling in 1997, its build year. North Koel (Son river) reads about 6 km² and has no
+  usable levels, so no curves or depth map. Mylavaram's outline also held Gandikota (finished 2013, not in the dam catalogue): cut there through `data/official/missing_dams.csv`.
 - **gdw-38907 Obra, gdw-39578 Parvati:** never had water records (zone unfinished); run the water step on the cut zones.
 
 Redo: `scripts/run_reservoir.py --gdw-id <id> --steps water levels storage --full`, then
 `redo_recent_water.py --outlines-only` and `finish_all.py --ids <id> --force`, as in `scripts/redo_all_water.sh`.
-Until then, these two dams' storage and area numbers are not trustworthy.
+
 
 The "outline area" audit flag on the other 31 dams is expected, not an error. The outline shows only water seen
 through cloud gaps, while the stated area includes the hidden part.

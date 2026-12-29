@@ -10,14 +10,29 @@
   },
   "CEA official": {
    "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "not in CWC weekly bulletins"
+  },
+  "Uploaded": {
+   "status": "ok",
+   "points": 3818
   }
  },
  "alignment": [
   {
-   "source": "SWOT",
+   "source": "State gauge (Andhra Pradesh)",
    "role": "reference datum",
+   "points": 3818
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.236,
+   "agreement_m": 0.163,
+   "common_days": 104,
    "points": 104
   }
  ],
- "updated": "2026-12-10T09:43:33"
+ "updated": "2026-12-29T22:09:56"
 }

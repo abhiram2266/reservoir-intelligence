@@ -1,60 +1,380 @@
 date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
-2023-10-04,17.86,L8,0.994,82.17,SWOT,1
-2023-10-07,18.015,S2,1.0,82.17,SWOT,2
-2023-10-22,17.739,S2,1.0,81.868,SWOT,0
-2023-10-27,16.934,S2,0.857,81.776,SWOT,2
-2023-11-11,17.335,S2,1.0,81.655,SWOT,1
-2023-11-13,17.215,L9,1.0,81.655,SWOT,1
-2023-11-16,17.385,S2,1.0,81.6,SWOT,1
-2023-12-01,17.331,S2,1.0,81.583,SWOT,2
-2024-02-29,19.348,S2,1.0,82.54,SWOT,1
-2024-03-15,18.341,S2,0.946,81.998,SWOT,1
-2024-03-20,18.235,S2,0.898,81.875,SWOT,1
-2024-04-05,17.214,L9,1.0,81.616,SWOT,1
-2024-04-09,16.901,S2,1.0,81.263,SWOT,0
-2024-04-29,16.111,S2,1.0,81.016,SWOT,1
-2024-05-19,15.552,S2,0.853,80.95,SWOT,1
-2024-05-23,15.641,L9,0.896,80.754,SWOT,2
-2024-09-21,18.835,S2,0.992,82.601,SWOT,2
-2024-11-05,19.763,S2,1.0,83.379,SWOT,1
-2024-11-23,18.969,L8,1.0,83.483,SWOT,2
-2024-12-10,19.266,S2,0.98,83.552,SWOT,2
-2024-12-15,19.839,S2,1.0,83.416,SWOT,1
-2025-01-02,18.775,L9,0.994,83.139,SWOT,0
-2025-01-04,19.891,S2,0.946,83.139,SWOT,2
-2025-01-24,19.133,S2,1.0,82.87,SWOT,1
-2025-01-26,19.075,L8,1.0,82.756,SWOT,0
-2025-02-11,18.617,L8,1.0,82.498,SWOT,2
-2025-02-13,18.844,S2,1.0,82.498,SWOT,0
-2025-02-18,18.501,S2,0.991,82.345,SWOT,2
-2025-03-07,17.569,L9,0.999,81.677,SWOT,1
-2025-03-30,16.404,S2,0.985,80.868,SWOT,0
-2025-04-01,16.071,S2,0.907,80.868,SWOT,2
-2025-05-11,14.647,S2,0.963,80.235,SWOT,0
-2025-06-18,13.599,S2,0.999,80.364,SWOT,0
-2025-07-28,16.418,S2,0.996,80.899,SWOT,2
-2025-07-30,16.514,S2,1.0,80.899,SWOT,0
-2025-10-06,19.264,S2,0.868,83.052,SWOT,2
-2025-11-10,19.072,S2,1.0,82.624,SWOT,1
-2025-11-15,19.021,S2,0.964,82.789,SWOT,0
-2025-12-25,19.59,S2,1.0,82.75,SWOT,1
-2025-12-28,18.487,L8,0.968,82.75,SWOT,2
-2026-01-13,18.655,L8,1.0,82.625,SWOT,0
-2026-01-14,19.005,S2,0.999,82.625,SWOT,1
-2026-02-03,18.773,S2,0.999,81.485,SWOT,0
-2026-02-06,18.194,L9,1.0,81.867,SWOT,0
-2026-02-08,18.326,S2,1.0,81.867,SWOT,2
-2026-02-22,17.458,L9,1.0,81.355,SWOT,1
-2026-03-20,15.825,S2,0.981,80.693,SWOT,0
-2026-04-04,15.35,S2,0.873,80.38,SWOT,2
-2026-04-26,13.781,S2,1.0,79.965,SWOT,1
-2026-06-06,12.983,L8,0.998,79.616,SWOT,2
-2026-08-12,11.709,S2,0.967,78.929,SWOT,1
-2026-10-11,13.415,S2,0.854,79.86,SWOT,0
-2026-10-12,13.611,L8,0.996,79.86,SWOT,1
-2026-10-31,14.369,S2,0.889,79.986,SWOT,1
-2026-11-05,19.883,S2,0.919,83.613,SWOT,1
-2026-11-20,20.372,S2,1.0,83.346,SWOT,2
-2026-11-21,20.335,L9,0.993,83.346,SWOT,1
-2026-11-25,19.912,S2,0.932,83.32,SWOT,0
-2026-12-10,20.342,S2,1.0,83.397,SWOT,2
+2015-01-07,13.778,L7,0.992,79.619856,State gauge (Andhra Pradesh),0
+2015-01-15,13.379,L8,1.0,79.229712,State gauge (Andhra Pradesh),0
+2015-01-23,12.699,L7,0.988,79.08036,State gauge (Andhra Pradesh),0
+2015-02-08,11.493,L7,0.998,78.72984,State gauge (Andhra Pradesh),0
+2015-02-24,10.655,L7,0.995,78.321408,State gauge (Andhra Pradesh),0
+2015-03-12,9.758,L7,0.985,77.791056,State gauge (Andhra Pradesh),0
+2015-03-20,9.046,L8,1.0,77.51064,State gauge (Andhra Pradesh),0
+2015-05-07,6.508,L8,1.0,76.48956,State gauge (Andhra Pradesh),0
+2015-05-23,6.102,L8,1.0,76.45908,State gauge (Andhra Pradesh),0
+2015-10-14,14.535,L8,1.0,80.26908,State gauge (Andhra Pradesh),0
+2015-10-22,13.853,L7,0.99,80.168496,State gauge (Andhra Pradesh),0
+2015-10-30,12.907,L8,0.949,79.699104,State gauge (Andhra Pradesh),0
+2015-12-25,13.178,L7,0.997,78.06,State gauge (Andhra Pradesh),0
+2016-01-02,12.695,L8,1.0,77.95,State gauge (Andhra Pradesh),2
+2016-01-10,11.911,L7,1.0,77.76,State gauge (Andhra Pradesh),2
+2016-01-26,11.359,L7,0.957,77.31,State gauge (Andhra Pradesh),0
+2016-02-19,10.234,L8,1.0,76.74,State gauge (Andhra Pradesh),1
+2016-03-22,7.675,L8,1.0,76.49,State gauge (Andhra Pradesh),0
+2016-04-07,7.012,L8,1.0,76.47,State gauge (Andhra Pradesh),0
+2016-08-21,12.753,L7,0.991,77.9,State gauge (Andhra Pradesh),0
+2016-09-06,14.938,L7,0.951,78.72,State gauge (Andhra Pradesh),0
+2016-10-16,20.353,L8,1.0,82.64,State gauge (Andhra Pradesh),0
+2016-10-24,20.281,L7,1.0,82.51,State gauge (Andhra Pradesh),0
+2016-11-01,20.181,L8,0.99,82.38,State gauge (Andhra Pradesh),0
+2016-11-09,20.116,L7,1.0,82.29,State gauge (Andhra Pradesh),0
+2016-11-17,20.033,L8,0.998,82.23,State gauge (Andhra Pradesh),0
+2016-11-25,19.637,L7,0.999,82.17,State gauge (Andhra Pradesh),0
+2016-12-19,19.479,L8,1.0,81.92,State gauge (Andhra Pradesh),0
+2016-12-27,19.163,L7,1.0,81.81,State gauge (Andhra Pradesh),0
+2017-01-01,19.181,S2,0.911,81.72,State gauge (Andhra Pradesh),0
+2017-01-04,18.942,L8,0.984,81.68,State gauge (Andhra Pradesh),0
+2017-01-12,18.893,L7,0.995,81.53,State gauge (Andhra Pradesh),0
+2017-01-20,18.337,L8,1.0,81.3,State gauge (Andhra Pradesh),0
+2017-01-28,17.75,L7,0.995,81.1,State gauge (Andhra Pradesh),0
+2017-02-10,16.705,S2,0.907,80.61,State gauge (Andhra Pradesh),0
+2017-02-13,16.212,L7,0.951,80.55,State gauge (Andhra Pradesh),0
+2017-03-01,15.237,L7,0.992,80.04,State gauge (Andhra Pradesh),0
+2017-03-22,13.466,S2,1.0,79.28,State gauge (Andhra Pradesh),0
+2017-03-25,13.156,L8,1.0,79.15,State gauge (Andhra Pradesh),0
+2017-04-02,12.187,L7,0.883,78.89,State gauge (Andhra Pradesh),0
+2017-04-10,11.877,L8,1.0,78.64,State gauge (Andhra Pradesh),0
+2017-04-11,11.725,S2,0.913,78.62,State gauge (Andhra Pradesh),0
+2017-04-18,10.983,L7,0.933,78.44,State gauge (Andhra Pradesh),0
+2017-05-04,10.927,L7,0.997,78.24,State gauge (Andhra Pradesh),0
+2017-05-20,10.621,L7,0.996,78.11,State gauge (Andhra Pradesh),0
+2017-05-21,10.459,S2,0.913,78.12,State gauge (Andhra Pradesh),0
+2017-06-05,10.32,L7,1.0,78.02,State gauge (Andhra Pradesh),0
+2017-09-25,19.697,L7,1.0,82.32,State gauge (Andhra Pradesh),0
+2017-10-03,18.654,L8,0.875,82.43,State gauge (Andhra Pradesh),0
+2017-10-11,18.579,L7,0.96,82.66,State gauge (Andhra Pradesh),0
+2017-10-27,19.367,L7,1.0,82.72,State gauge (Andhra Pradesh),0
+2017-10-28,19.348,S2,0.866,82.71,State gauge (Andhra Pradesh),0
+2017-11-02,19.632,S2,1.0,82.64,State gauge (Andhra Pradesh),0
+2017-11-22,19.351,S2,0.898,82.44,State gauge (Andhra Pradesh),1
+2017-11-28,19.239,L7,1.0,82.37,State gauge (Andhra Pradesh),0
+2017-12-06,19.354,L8,1.0,82.31,State gauge (Andhra Pradesh),0
+2017-12-14,19.605,L7,1.0,82.23,State gauge (Andhra Pradesh),0
+2017-12-22,19.219,S2,1.0,82.12,State gauge (Andhra Pradesh),0
+2017-12-30,17.955,L7,0.947,81.86,State gauge (Andhra Pradesh),0
+2018-01-07,18.703,L8,1.0,81.65,State gauge (Andhra Pradesh),0
+2018-01-11,18.388,S2,0.913,81.55,State gauge (Andhra Pradesh),0
+2018-01-15,18.495,L7,1.0,81.46,State gauge (Andhra Pradesh),0
+2018-01-16,18.413,S2,0.913,81.45,State gauge (Andhra Pradesh),0
+2018-01-21,18.149,S2,0.913,81.32,State gauge (Andhra Pradesh),0
+2018-01-23,18.083,L8,1.0,81.26,State gauge (Andhra Pradesh),0
+2018-01-31,17.522,S2,1.0,81.01,State gauge (Andhra Pradesh),0
+2018-02-16,15.794,L7,0.983,80.44,State gauge (Andhra Pradesh),0
+2018-02-24,15.503,L8,1.0,80.15,State gauge (Andhra Pradesh),0
+2018-02-25,15.346,S2,1.0,80.09,State gauge (Andhra Pradesh),0
+2018-03-04,14.495,L7,0.996,79.78,State gauge (Andhra Pradesh),0
+2018-03-07,14.373,S2,1.0,79.65,State gauge (Andhra Pradesh),0
+2018-03-12,13.785,S2,0.998,79.46,State gauge (Andhra Pradesh),0
+2018-03-22,12.849,S2,0.903,79.13,State gauge (Andhra Pradesh),1
+2018-03-28,12.492,L8,0.992,78.92,State gauge (Andhra Pradesh),0
+2018-04-11,11.433,S2,1.0,78.43,State gauge (Andhra Pradesh),0
+2018-04-16,11.087,S2,1.0,78.33,State gauge (Andhra Pradesh),0
+2018-05-07,10.074,L7,0.983,77.96,State gauge (Andhra Pradesh),0
+2018-05-15,9.951,L8,1.0,77.91,State gauge (Andhra Pradesh),0
+2018-06-15,7.899,S2,1.0,77.69,State gauge (Andhra Pradesh),1
+2018-07-02,9.479,L8,0.921,77.73,State gauge (Andhra Pradesh),0
+2018-07-18,14.538,L8,0.989,79.59,State gauge (Andhra Pradesh),0
+2018-09-12,19.755,L7,0.939,81.97,State gauge (Andhra Pradesh),0
+2018-09-28,19.236,L7,0.863,82.16,State gauge (Andhra Pradesh),0
+2018-10-06,19.876,L8,1.0,82.08,State gauge (Andhra Pradesh),0
+2018-10-08,19.528,S2,0.897,82.03,State gauge (Andhra Pradesh),0
+2018-10-22,19.497,L8,1.0,81.86,State gauge (Andhra Pradesh),0
+2018-10-23,19.52,S2,1.0,81.85,State gauge (Andhra Pradesh),0
+2018-10-30,19.123,L7,1.0,81.7,State gauge (Andhra Pradesh),0
+2018-11-07,18.773,L8,0.924,81.52,State gauge (Andhra Pradesh),0
+2018-11-15,17.353,L7,0.865,81.35,State gauge (Andhra Pradesh),0
+2018-11-27,18.482,S2,1.0,81.28,State gauge (Andhra Pradesh),0
+2018-12-02,18.07,S2,0.95,81.23,State gauge (Andhra Pradesh),0
+2018-12-12,18.386,S2,1.0,81.2,State gauge (Andhra Pradesh),0
+2018-12-22,18.061,S2,0.943,81.26,State gauge (Andhra Pradesh),0
+2018-12-25,18.404,L8,0.999,81.25,State gauge (Andhra Pradesh),0
+2019-01-01,18.22,S2,1.0,81.18,State gauge (Andhra Pradesh),0
+2019-01-02,17.913,L7,1.0,81.17,State gauge (Andhra Pradesh),0
+2019-01-06,18.152,S2,1.0,81.08,State gauge (Andhra Pradesh),0
+2019-01-10,17.916,L8,1.0,80.97,State gauge (Andhra Pradesh),0
+2019-01-11,17.891,S2,0.966,80.97,State gauge (Andhra Pradesh),0
+2019-01-16,17.833,S2,1.0,80.84,State gauge (Andhra Pradesh),0
+2019-01-18,17.083,L7,0.963,80.79,State gauge (Andhra Pradesh),0
+2019-01-21,17.64,S2,1.0,80.71,State gauge (Andhra Pradesh),0
+2019-01-31,16.899,S2,1.0,80.54,State gauge (Andhra Pradesh),0
+2019-02-05,16.601,S2,1.0,80.44,State gauge (Andhra Pradesh),0
+2019-02-10,16.353,S2,1.0,80.29,State gauge (Andhra Pradesh),0
+2019-02-15,15.952,S2,1.0,80.14,State gauge (Andhra Pradesh),0
+2019-02-25,15.212,S2,0.998,79.89,State gauge (Andhra Pradesh),0
+2019-03-07,14.526,S2,0.98,79.56,State gauge (Andhra Pradesh),0
+2019-03-12,13.932,S2,1.0,79.41,State gauge (Andhra Pradesh),0
+2019-03-15,13.719,L8,1.0,79.3,State gauge (Andhra Pradesh),0
+2019-03-17,13.579,S2,1.0,79.24,State gauge (Andhra Pradesh),0
+2019-03-23,12.753,L7,0.955,79.07,State gauge (Andhra Pradesh),0
+2019-03-27,12.744,S2,1.0,78.94,State gauge (Andhra Pradesh),0
+2019-04-01,12.419,S2,0.992,78.75,State gauge (Andhra Pradesh),0
+2019-04-11,11.406,S2,1.0,78.34,State gauge (Andhra Pradesh),0
+2019-04-16,10.983,S2,1.0,78.18,State gauge (Andhra Pradesh),0
+2019-04-24,10.561,L7,1.0,78.06,State gauge (Andhra Pradesh),0
+2019-04-26,10.42,S2,1.0,77.98,State gauge (Andhra Pradesh),0
+2019-05-01,10.115,S2,0.893,77.91,State gauge (Andhra Pradesh),0
+2019-05-06,10.007,S2,1.0,77.86,State gauge (Andhra Pradesh),0
+2019-05-10,9.696,L7,0.96,77.81,State gauge (Andhra Pradesh),0
+2019-05-18,9.659,L8,0.951,77.77,State gauge (Andhra Pradesh),0
+2019-05-21,9.587,S2,1.0,77.74,State gauge (Andhra Pradesh),0
+2019-05-26,9.546,S2,1.0,77.71,State gauge (Andhra Pradesh),0
+2019-05-31,9.432,S2,0.878,77.69,State gauge (Andhra Pradesh),0
+2019-06-05,9.338,S2,1.0,77.64,State gauge (Andhra Pradesh),0
+2019-06-25,9.114,S2,0.921,77.53,State gauge (Andhra Pradesh),0
+2019-06-27,9.044,L7,0.994,77.53,State gauge (Andhra Pradesh),0
+2019-08-19,11.075,S2,0.928,78.23,State gauge (Andhra Pradesh),0
+2019-08-29,10.988,S2,0.982,78.22,State gauge (Andhra Pradesh),0
+2019-10-09,16.607,L8,0.874,80.7,State gauge (Andhra Pradesh),0
+2019-10-13,18.111,S2,0.998,81.05,State gauge (Andhra Pradesh),0
+2019-11-02,18.13,S2,0.972,81.25,State gauge (Andhra Pradesh),0
+2019-11-10,17.604,L8,1.0,81.1,State gauge (Andhra Pradesh),0
+2019-11-12,17.619,S2,1.0,81.08,State gauge (Andhra Pradesh),0
+2019-11-17,17.492,S2,1.0,81.05,State gauge (Andhra Pradesh),0
+2019-11-18,16.857,L7,0.988,81.03,State gauge (Andhra Pradesh),0
+2019-11-27,17.313,S2,1.0,81.0,State gauge (Andhra Pradesh),0
+2019-12-04,17.118,L7,1.0,80.97,State gauge (Andhra Pradesh),0
+2019-12-07,17.315,S2,1.0,80.95,State gauge (Andhra Pradesh),0
+2019-12-17,17.194,S2,1.0,80.89,State gauge (Andhra Pradesh),0
+2019-12-20,16.971,L7,1.0,80.87,State gauge (Andhra Pradesh),0
+2019-12-22,17.265,S2,1.0,80.87,State gauge (Andhra Pradesh),0
+2019-12-27,17.14,S2,0.931,80.81,State gauge (Andhra Pradesh),0
+2019-12-28,16.973,L8,1.0,80.81,State gauge (Andhra Pradesh),0
+2020-01-01,16.804,S2,1.0,80.75,State gauge (Andhra Pradesh),2
+2020-01-05,16.277,L7,0.977,80.56,State gauge (Andhra Pradesh),0
+2020-01-11,16.499,S2,0.972,80.4,State gauge (Andhra Pradesh),0
+2020-01-13,16.035,L8,0.998,80.35,State gauge (Andhra Pradesh),0
+2020-01-16,15.857,S2,0.999,80.26,State gauge (Andhra Pradesh),0
+2020-01-21,15.046,S2,0.904,80.14,State gauge (Andhra Pradesh),0
+2020-01-26,15.088,S2,0.995,80.08,State gauge (Andhra Pradesh),1
+2020-02-10,14.447,S2,0.997,79.64,State gauge (Andhra Pradesh),0
+2020-02-14,13.98,L8,1.0,79.55,State gauge (Andhra Pradesh),0
+2020-02-15,13.997,S2,1.0,79.51,State gauge (Andhra Pradesh),0
+2020-02-20,13.633,S2,1.0,79.36,State gauge (Andhra Pradesh),0
+2020-02-22,12.966,L7,1.0,79.3,State gauge (Andhra Pradesh),0
+2020-03-01,12.862,S2,0.959,79.03,State gauge (Andhra Pradesh),0
+2020-03-16,11.551,S2,0.994,78.48,State gauge (Andhra Pradesh),0
+2020-03-17,11.481,L8,1.0,78.43,State gauge (Andhra Pradesh),0
+2020-03-26,10.665,S2,1.0,78.08,State gauge (Andhra Pradesh),0
+2020-03-31,10.252,S2,1.0,77.91,State gauge (Andhra Pradesh),0
+2020-04-02,9.96,L8,1.0,77.82,State gauge (Andhra Pradesh),0
+2020-04-05,9.7,S2,1.0,77.76,State gauge (Andhra Pradesh),0
+2020-04-10,9.559,S2,1.0,77.66,State gauge (Andhra Pradesh),0
+2020-04-15,9.061,S2,1.0,77.54,State gauge (Andhra Pradesh),0
+2020-05-05,8.123,S2,0.859,77.76,State gauge (Andhra Pradesh),0
+2020-05-12,8.11,L7,1.0,77.72,State gauge (Andhra Pradesh),0
+2020-05-15,7.984,S2,0.987,77.73,State gauge (Andhra Pradesh),0
+2020-06-13,7.346,L7,0.941,77.73,State gauge (Andhra Pradesh),0
+2020-06-14,7.517,S2,0.968,77.76,State gauge (Andhra Pradesh),0
+2020-09-07,19.341,S2,0.994,81.87,State gauge (Andhra Pradesh),0
+2020-10-27,20.257,S2,0.98,82.54,State gauge (Andhra Pradesh),0
+2020-11-01,20.206,S2,1.0,82.58,State gauge (Andhra Pradesh),0
+2020-11-06,20.267,S2,0.979,82.62,State gauge (Andhra Pradesh),0
+2020-11-11,20.131,S2,1.0,82.62,State gauge (Andhra Pradesh),0
+2020-11-20,19.376,L7,0.958,82.58,State gauge (Andhra Pradesh),0
+2020-11-21,20.114,S2,1.0,82.57,State gauge (Andhra Pradesh),0
+2020-12-01,20.117,S2,1.0,82.59,State gauge (Andhra Pradesh),0
+2020-12-06,19.981,S2,1.0,82.58,State gauge (Andhra Pradesh),0
+2020-12-11,20.089,S2,1.0,82.54,State gauge (Andhra Pradesh),0
+2020-12-14,19.906,L8,1.0,82.52,State gauge (Andhra Pradesh),1
+2020-12-16,19.861,S2,0.945,82.51,State gauge (Andhra Pradesh),0
+2020-12-21,19.8,S2,1.0,82.46,State gauge (Andhra Pradesh),0
+2020-12-22,18.942,L7,1.0,82.44,State gauge (Andhra Pradesh),0
+2020-12-26,20.259,S2,1.0,82.39,State gauge (Andhra Pradesh),0
+2020-12-30,19.81,L8,1.0,82.33,State gauge (Andhra Pradesh),0
+2020-12-31,20.17,S2,1.0,82.32,State gauge (Andhra Pradesh),0
+2021-01-05,19.623,S2,1.0,82.22,State gauge (Andhra Pradesh),0
+2021-01-10,19.497,S2,1.0,82.14,State gauge (Andhra Pradesh),0
+2021-01-15,19.83,S2,1.0,82.03,State gauge (Andhra Pradesh),0
+2021-01-20,19.3,S2,1.0,81.94,State gauge (Andhra Pradesh),0
+2021-01-25,19.152,S2,1.0,81.81,State gauge (Andhra Pradesh),0
+2021-01-30,19.196,S2,1.0,81.72,State gauge (Andhra Pradesh),1
+2021-01-31,18.58,L8,0.992,81.66,State gauge (Andhra Pradesh),1
+2021-02-04,18.73,S2,1.0,81.57,State gauge (Andhra Pradesh),0
+2021-02-08,18.148,L7,1.0,81.47,State gauge (Andhra Pradesh),0
+2021-02-09,18.607,S2,1.0,81.45,State gauge (Andhra Pradesh),0
+2021-02-14,18.34,S2,1.0,81.3,State gauge (Andhra Pradesh),0
+2021-02-16,18.125,L8,0.997,81.23,State gauge (Andhra Pradesh),0
+2021-02-24,17.719,S2,1.0,81.088992,State gauge (Andhra Pradesh),1
+2021-03-01,17.216,S2,1.0,80.93,State gauge (Andhra Pradesh),1
+2021-03-04,16.946,L8,1.0,80.869536,State gauge (Andhra Pradesh),0
+2021-03-06,16.818,S2,1.0,80.61,State gauge (Andhra Pradesh),0
+2021-03-11,16.25,S2,1.0,80.36,State gauge (Andhra Pradesh),0
+2021-03-16,16.219,S2,0.989,80.14,State gauge (Andhra Pradesh),0
+2021-03-20,14.846,L8,0.944,79.89,State gauge (Andhra Pradesh),0
+2021-03-21,15.327,S2,1.0,79.85,State gauge (Andhra Pradesh),0
+2021-03-31,14.112,S2,1.0,79.45,State gauge (Andhra Pradesh),0
+2021-04-10,12.994,S2,0.997,79.03,State gauge (Andhra Pradesh),0
+2021-04-13,12.652,L7,0.972,78.87,State gauge (Andhra Pradesh),0
+2021-04-15,12.572,S2,1.0,78.8,State gauge (Andhra Pradesh),0
+2021-04-20,12.073,S2,0.857,78.63,State gauge (Andhra Pradesh),0
+2021-04-25,11.859,S2,0.999,78.57,State gauge (Andhra Pradesh),0
+2021-04-30,11.682,S2,0.998,78.52,State gauge (Andhra Pradesh),0
+2021-05-05,11.504,S2,0.87,78.45,State gauge (Andhra Pradesh),0
+2021-05-20,11.274,S2,0.88,78.39,State gauge (Andhra Pradesh),0
+2021-05-30,11.408,S2,1.0,78.43,State gauge (Andhra Pradesh),0
+2021-06-08,11.096,L8,0.903,78.38,State gauge (Andhra Pradesh),0
+2021-07-26,15.654,L8,0.974,80.12,State gauge (Andhra Pradesh),0
+2021-09-02,15.89,S2,0.949,80.39,State gauge (Andhra Pradesh),0
+2021-09-04,17.099,L7,1.0,80.91,State gauge (Andhra Pradesh),0
+2021-10-02,20.157,S2,0.975,82.79,State gauge (Andhra Pradesh),0
+2021-10-07,19.98,S2,0.977,82.52,State gauge (Andhra Pradesh),0
+2021-10-14,20.234,L8,1.0,82.54,State gauge (Andhra Pradesh),0
+2021-10-22,19.99,S2,1.0,81.0493654064,State gauge (Andhra Pradesh),0
+2021-10-27,20.02,S2,1.0,82.32,State gauge (Andhra Pradesh),0
+2021-11-23,19.107,L7,0.995,82.61,State gauge (Andhra Pradesh),0
+2021-11-26,19.331,S2,0.97,81.049368,State gauge (Andhra Pradesh),1
+2022-02-27,17.659,L9,1.0,81.02,State gauge (Andhra Pradesh),1
+2022-03-01,17.54,S2,1.0,80.99,State gauge (Andhra Pradesh),0
+2022-03-06,17.189,S2,1.0,80.81,State gauge (Andhra Pradesh),0
+2022-03-07,17.111,L8,1.0,80.8,State gauge (Andhra Pradesh),0
+2022-03-11,16.901,S2,1.0,80.66,State gauge (Andhra Pradesh),0
+2022-03-15,16.322,L7,1.0,80.559,State gauge (Andhra Pradesh),0
+2022-03-16,16.361,S2,1.0,80.528,State gauge (Andhra Pradesh),0
+2022-03-21,16.162,S2,1.0,80.36,State gauge (Andhra Pradesh),0
+2022-03-23,15.882,L8,0.964,80.31,State gauge (Andhra Pradesh),0
+2022-04-20,13.842,S2,0.975,79.44,State gauge (Andhra Pradesh),0
+2022-04-25,13.549,S2,1.0,79.31,State gauge (Andhra Pradesh),0
+2022-04-30,13.415,S2,0.994,79.26,State gauge (Andhra Pradesh),0
+2022-05-05,13.377,S2,0.862,79.15,State gauge (Andhra Pradesh),0
+2022-05-15,12.658,S2,0.854,79.1,State gauge (Andhra Pradesh),0
+2022-05-30,12.598,S2,1.0,78.99,State gauge (Andhra Pradesh),0
+2022-06-03,12.273,L9,0.991,78.94,State gauge (Andhra Pradesh),0
+2022-06-14,12.439,S2,1.0,78.85,State gauge (Andhra Pradesh),0
+2022-07-19,16.639,S2,0.926,80.537,State gauge (Andhra Pradesh),0
+2022-07-29,17.411,S2,0.923,80.979,State gauge (Andhra Pradesh),0
+2022-11-16,18.424,S2,1.0,81.049368,State gauge (Andhra Pradesh),0
+2023-01-25,17.431,S2,0.973,81.028,State gauge (Andhra Pradesh),0
+2023-01-29,17.233,L9,1.0,80.927,State gauge (Andhra Pradesh),0
+2023-02-04,16.915,S2,1.0,80.787,State gauge (Andhra Pradesh),0
+2023-02-06,15.677,L8,0.888,80.72,State gauge (Andhra Pradesh),0
+2023-02-09,16.703,S2,1.0,80.65,State gauge (Andhra Pradesh),0
+2023-02-14,16.408,S2,1.0,80.537,State gauge (Andhra Pradesh),0
+2023-02-22,16.015,L8,1.0,80.31,State gauge (Andhra Pradesh),0
+2023-02-24,15.99,S2,1.0,80.3,State gauge (Andhra Pradesh),0
+2023-03-01,15.592,S2,1.0,80.159,State gauge (Andhra Pradesh),0
+2023-03-02,15.537,L9,1.0,80.08,State gauge (Andhra Pradesh),0
+2023-03-05,15.356,L7,1.0,80.019,State gauge (Andhra Pradesh),0
+2023-03-06,15.268,S2,1.0,79.98,State gauge (Andhra Pradesh),0
+2023-03-10,14.988,L8,0.998,79.818,State gauge (Andhra Pradesh),0
+2023-03-11,14.901,S2,1.0,79.8,State gauge (Andhra Pradesh),0
+2023-04-10,12.866,S2,1.0,78.97,State gauge (Andhra Pradesh),0
+2023-04-11,12.782,L8,1.0,78.95,State gauge (Andhra Pradesh),0
+2023-04-15,12.551,S2,1.0,78.87,State gauge (Andhra Pradesh),0
+2023-04-19,12.247,L9,1.0,78.73,State gauge (Andhra Pradesh),0
+2023-04-20,12.213,S2,1.0,78.7,State gauge (Andhra Pradesh),0
+2023-05-10,11.906,S2,1.0,78.6,State gauge (Andhra Pradesh),0
+2023-05-15,11.732,S2,1.0,78.59,State gauge (Andhra Pradesh),0
+2023-05-25,11.721,S2,1.0,78.52,State gauge (Andhra Pradesh),0
+2023-05-29,11.436,L8,0.994,78.47,State gauge (Andhra Pradesh),0
+2023-06-04,11.272,S2,0.913,78.38,State gauge (Andhra Pradesh),0
+2023-06-06,11.322,L9,1.0,78.39,State gauge (Andhra Pradesh),0
+2023-06-09,11.285,S2,1.0,78.34,State gauge (Andhra Pradesh),0
+2023-06-14,11.114,S2,1.0,78.27,State gauge (Andhra Pradesh),0
+2023-07-09,10.696,S2,0.875,78.257,State gauge (Andhra Pradesh),0
+2023-10-04,17.86,L8,0.994,81.5985,SWOT,1
+2023-10-07,18.015,S2,1.0,81.5985,SWOT,2
+2023-10-22,17.739,S2,1.0,81.29650000000001,SWOT,0
+2023-10-27,16.934,S2,0.857,81.2045,SWOT,2
+2023-11-11,17.335,S2,1.0,80.958,State gauge (Andhra Pradesh),0
+2023-11-13,17.215,L9,1.0,80.958,State gauge (Andhra Pradesh),0
+2023-11-16,17.385,S2,1.0,80.92,State gauge (Andhra Pradesh),0
+2023-11-26,17.392,S2,1.0,80.909,State gauge (Andhra Pradesh),0
+2023-11-29,17.173,L9,1.0,80.87,State gauge (Andhra Pradesh),0
+2023-12-01,17.331,S2,1.0,80.85,State gauge (Andhra Pradesh),0
+2024-02-29,19.348,S2,1.0,81.049368,State gauge (Andhra Pradesh),0
+2024-03-05,19.003,S2,1.0,81.049368,State gauge (Andhra Pradesh),0
+2024-03-15,18.341,S2,0.946,81.049368,State gauge (Andhra Pradesh),1
+2024-03-20,18.235,S2,0.898,81.049368,State gauge (Andhra Pradesh),0
+2024-03-25,18.004,S2,0.997,81.049368,State gauge (Andhra Pradesh),0
+2024-03-28,17.787,L8,1.0,81.049,State gauge (Andhra Pradesh),0
+2024-03-30,17.638,S2,1.0,80.979,State gauge (Andhra Pradesh),0
+2024-04-05,17.214,L9,1.0,80.818,State gauge (Andhra Pradesh),0
+2024-04-09,16.901,S2,1.0,80.69150000000002,SWOT,0
+2024-04-14,16.582,S2,1.0,80.62,State gauge (Andhra Pradesh),0
+2024-04-19,16.662,S2,1.0,80.537,State gauge (Andhra Pradesh),0
+2024-04-21,16.144,L9,0.982,80.479,State gauge (Andhra Pradesh),0
+2024-04-24,16.254,S2,1.0,80.44,State gauge (Andhra Pradesh),0
+2024-04-29,16.111,S2,1.0,80.339,State gauge (Andhra Pradesh),0
+2024-05-19,15.552,S2,0.853,80.239,State gauge (Andhra Pradesh),0
+2024-05-23,15.641,L9,0.896,80.229,State gauge (Andhra Pradesh),0
+2024-05-29,15.621,S2,1.0,80.229,State gauge (Andhra Pradesh),0
+2024-05-31,15.528,L8,0.982,80.229,State gauge (Andhra Pradesh),0
+2024-06-03,15.654,S2,0.975,80.229,State gauge (Andhra Pradesh),0
+2024-06-16,15.481,L8,0.999,80.217,State gauge (Andhra Pradesh),0
+2024-06-18,15.485,S2,0.992,80.217,State gauge (Andhra Pradesh),0
+2024-09-21,18.835,S2,0.992,81.049368,State gauge (Andhra Pradesh),1
+2024-11-05,19.763,S2,1.0,82.8075,SWOT,1
+2024-11-23,18.969,L8,1.0,81.049,State gauge (Andhra Pradesh),1
+2024-12-10,19.266,S2,0.98,82.9805,SWOT,2
+2024-12-15,19.839,S2,1.0,82.84450000000001,SWOT,1
+2025-01-02,18.775,L9,0.994,82.5675,SWOT,0
+2025-01-04,19.891,S2,0.946,82.5675,SWOT,2
+2025-01-24,19.133,S2,1.0,82.29850000000002,SWOT,1
+2025-01-26,19.075,L8,1.0,82.18450000000001,SWOT,0
+2025-02-11,18.617,L8,1.0,81.9265,SWOT,2
+2025-02-13,18.844,S2,1.0,81.9265,SWOT,0
+2025-02-18,18.501,S2,0.991,81.77350000000001,SWOT,2
+2025-03-07,17.569,L9,0.999,81.1055,SWOT,1
+2025-03-15,17.259,S2,1.0,80.988,State gauge (Andhra Pradesh),0
+2025-03-30,16.404,S2,0.985,80.29650000000001,SWOT,0
+2025-04-01,16.071,S2,0.907,80.489,State gauge (Andhra Pradesh),0
+2025-04-09,15.559,S2,1.0,80.3,State gauge (Andhra Pradesh),0
+2025-04-14,15.232,S2,1.0,80.178,State gauge (Andhra Pradesh),0
+2025-04-24,14.932,S2,1.0,80.138,State gauge (Andhra Pradesh),0
+2025-05-11,14.647,S2,0.963,79.6635,SWOT,0
+2025-05-18,14.557,L8,0.99,80.098,State gauge (Andhra Pradesh),0
+2025-06-08,14.729,S2,1.0,79.998,State gauge (Andhra Pradesh),0
+2025-06-18,13.599,S2,0.999,79.79250000000002,SWOT,0
+2025-06-28,14.864,S2,0.998,80.12,State gauge (Andhra Pradesh),0
+2025-07-28,16.418,S2,0.996,80.62,State gauge (Andhra Pradesh),0
+2025-07-30,16.514,S2,1.0,80.32750000000001,SWOT,0
+2025-08-07,16.204,S2,0.868,80.559,State gauge (Andhra Pradesh),0
+2025-09-21,19.635,S2,1.0,81.049,State gauge (Andhra Pradesh),0
+2025-10-06,19.264,S2,0.868,81.049,State gauge (Andhra Pradesh),0
+2025-10-09,19.479,L8,1.0,81.049,State gauge (Andhra Pradesh),1
+2025-11-10,19.072,S2,1.0,82.05250000000001,SWOT,1
+2025-11-15,19.021,S2,0.964,82.2175,SWOT,0
+2025-12-25,19.59,S2,1.0,82.17850000000001,SWOT,1
+2025-12-28,18.487,L8,0.968,82.17850000000001,SWOT,2
+2026-01-13,18.655,L8,1.0,82.05350000000001,SWOT,0
+2026-01-14,19.005,S2,0.999,82.05350000000001,SWOT,1
+2026-02-03,18.773,S2,0.999,80.9135,SWOT,0
+2026-02-06,18.194,L9,1.0,81.2955,SWOT,0
+2026-02-08,18.326,S2,1.0,81.2955,SWOT,2
+2026-02-22,17.458,L9,1.0,80.7835,SWOT,1
+2026-03-20,15.825,S2,0.981,80.1215,SWOT,0
+2026-03-26,15.473,L9,0.999,80.534,State gauge (Andhra Pradesh),0
+2026-03-30,15.13,S2,0.901,80.412,State gauge (Andhra Pradesh),0
+2026-04-03,14.907,L8,0.951,80.29,State gauge (Andhra Pradesh),0
+2026-04-04,15.35,S2,0.873,80.26,State gauge (Andhra Pradesh),0
+2026-04-14,14.443,S2,1.0,79.986,State gauge (Andhra Pradesh),0
+2026-04-19,14.14,S2,1.0,79.879,State gauge (Andhra Pradesh),0
+2026-04-24,13.871,S2,1.0,79.791,State gauge (Andhra Pradesh),0
+2026-04-26,13.781,S2,1.0,79.751,State gauge (Andhra Pradesh),0
+2026-06-06,12.983,L8,0.998,79.0445,SWOT,2
+2026-07-15,12.734,S2,1.0,78.58,State gauge (Andhra Pradesh),0
+2026-08-12,11.709,S2,0.967,78.26,State gauge (Andhra Pradesh),0
+2026-10-01,13.912,S2,1.0,79.489,State gauge (Andhra Pradesh),0
+2026-10-03,14.041,S2,0.986,79.471,State gauge (Andhra Pradesh),0
+2026-10-11,13.415,S2,0.854,79.2885,SWOT,0
+2026-10-12,13.611,L8,0.996,79.379,State gauge (Andhra Pradesh),0
+2026-10-20,13.354,L9,0.912,79.3,State gauge (Andhra Pradesh),0
+2026-10-31,14.369,S2,0.889,79.599,State gauge (Andhra Pradesh),0
+2026-11-05,19.883,S2,0.919,82.8699357482,State gauge (Andhra Pradesh),0
+2026-11-10,20.435,S2,1.0,83.149,State gauge (Andhra Pradesh),0
+2026-11-12,20.455,S2,1.0,83.149,State gauge (Andhra Pradesh),0
+2026-11-20,20.372,S2,1.0,82.75,State gauge (Andhra Pradesh),0
+2026-11-21,20.335,L9,0.993,82.75,State gauge (Andhra Pradesh),0
+2026-11-25,19.912,S2,0.932,82.7485,SWOT,0
+2026-11-30,20.379,S2,1.0,82.75,State gauge (Andhra Pradesh),0
+2026-12-02,19.672,S2,0.948,82.75,State gauge (Andhra Pradesh),0
+2026-12-05,19.838,S2,0.943,82.75,State gauge (Andhra Pradesh),0
+2026-12-07,19.316,L9,0.935,82.75,State gauge (Andhra Pradesh),0
+2026-12-10,20.342,S2,1.0,82.75,State gauge (Andhra Pradesh),0
+2026-12-23,20.021,L9,1.0,82.729,State gauge (Andhra Pradesh),0

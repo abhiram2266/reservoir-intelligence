@@ -1,23 +1,22 @@
 {
  "reservoir_id": "gdw-7337",
  "name": "North Koel",
- "updated": "2026-12-19T02:06:06",
+ "updated": "2026-12-29T21:57:54",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 669,
-    "all_dates": 2675,
+    "usable_dates": 1116,
+    "all_dates": 2661,
     "first_year": 1988,
     "last_year": 2026
-   },
-   "seconds": 4213.3
+   }
   },
   "levels": {
-   "status": "ok",
+   "status": "skipped",
    "info": {
-    "levels": 534,
-    "pairs": 534,
+    "levels": 0,
+    "pairs": 0,
     "sources": {
      "SWOT": {
       "status": "no SWOT prior lake found for this reservoir"
@@ -37,30 +36,18 @@
       "a0_km2": 52.621,
       "dem_error_m": 2.0,
       "status": "ok",
-      "images": 534,
-      "range_m": [
-       121.25,
-       162.06
-      ],
+      "images": 0,
+      "range_m": null,
       "measured_above_m": 121,
-      "points": 534
+      "points": 0
      }
     }
-   },
-   "seconds": 0.2
+   }
   },
   "storage": {
-   "status": "ok",
-   "info": {
-    "eras": [
-     "1988-1996",
-     "1997-2006",
-     "2007-2016",
-     "2017-2026"
-    ],
-    "comparisons": 3
-   },
-   "seconds": 1.3
+   "status": "skipped",
+   "reason": "only 0 image/level pairs (need 8+)",
+   "seconds": 0.0
   },
   "catchment": {
    "status": "ok",
@@ -113,7 +100,6 @@
    "status": "ok",
    "info": {
     "lines": [
-     "satellite",
      "erosion"
     ]
    },
@@ -125,17 +111,17 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "669 usable dates, 1988-2026"
+    "detail": "1116 usable dates, 1988-2026"
    },
    {
     "data": "Water levels",
-    "status": "available",
+    "status": "missing",
     "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, Terrain shoreline (Copernicus DEM + NASADEM): ok"
    },
    {
     "data": "Image-level pairs for storage curves",
-    "status": "available",
-    "detail": "534 pairs"
+    "status": "missing",
+    "detail": "0 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -145,7 +131,7 @@
    {
     "data": "Catchment (HydroBASINS)",
     "status": "available",
-    "detail": "65,832 km\u00b2"
+    "detail": "11,218 km\u00b2"
    },
    {
     "data": "Official capacity (Global Dam Watch)",
@@ -168,14 +154,10 @@
     "detail": "not connected yet (Level 4)"
    }
   ],
-  "level": 2,
-  "level_name": "Level 2 - Hydrological assessment"
+  "level": 1,
+  "level_name": "Level 1 - Satellite monitoring"
  },
  "recommendations": [
-  {
-   "text": "Storage is being lost in the satellite-observed level range; confirm with the next official capacity survey.",
-   "evidence": "Satellite trend: about 0.2 MCM per year lost (lower bound)."
-  },
   {
    "text": "Monitor the main inlet after heavy rain; muddy inflow follows storms.",
    "evidence": "After 21 heavy-rain events the muddiness indicator rose by a median of 0.063, more than its usual change between images (0.031). Indicator only, not calibrated."
@@ -183,6 +165,10 @@
   {
    "text": "Account for upstream dams when estimating sediment inflow.",
    "evidence": "106 dams lie upstream and trap part of the sediment before it arrives."
+  },
+  {
+   "text": "Add water-level data to unlock storage-loss and bed-change analysis.",
+   "evidence": "No water levels found (upload a CSV, or add a free DAHITI key / NASA Earthdata login)."
   },
   {
    "text": "Do not plan desilting from this dashboard alone.",

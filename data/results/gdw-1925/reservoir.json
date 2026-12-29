@@ -23,7 +23,8 @@
   "dis_avg_ls": 188536.0,
   "grand_id": 4778,
   "hylak_id": 15741,
-  "hybas_l12": 4121113480
+  "hybas_l12": 4121113480,
+  "dam_type": "composite"
  },
  "polygon": {
   "type": "Polygon",

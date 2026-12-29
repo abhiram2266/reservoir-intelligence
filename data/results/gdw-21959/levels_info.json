@@ -18,22 +18,34 @@
    "first": "2019-08-08",
    "last": "2026-12-10",
    "frl_m": 86.56
+  },
+  "Uploaded": {
+   "status": "ok",
+   "points": 4128
   }
  },
  "alignment": [
   {
-   "source": "CWC weekly bulletin",
+   "source": "State gauge (Andhra Pradesh)",
    "role": "reference datum",
+   "points": 4128
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.02,
+   "common_days": 366,
    "points": 367
   },
   {
    "source": "SWOT",
    "role": "aligned",
-   "offset_m": -0.868,
-   "agreement_m": 0.142,
-   "common_days": 27,
+   "offset_m": -0.768,
+   "agreement_m": 0.073,
+   "common_days": 85,
    "points": 85
   }
  ],
- "updated": "2026-12-26T08:19:19"
+ "updated": "2026-12-29T22:09:56"
 }

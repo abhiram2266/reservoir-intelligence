@@ -200,7 +200,19 @@ def test_levels_use_the_current_satellite_lake():
         link = (store.read_json(rid, "swot_lake") or {}).get("lake_id")
         if link and s.get("lake_id") != link and not str(s.get("status", "")).startswith("left out"):
             stale.append(rid)
-    assert set(stale) <= {"gdw-7663", "gdw-1925"}, stale      # Mylavaram (its link is Gandikota), Kadra: being re-measured
+    assert set(stale) <= {"gdw-7663"}, stale      # Mylavaram: its SWOT link is Gandikota, kept out on purpose
+
+
+def test_no_lake_is_measured_far_beyond_its_own_outline():
+    """Kadra once measured the Arabian Sea (9,700 km2), Mylavaram also Gandikota: areas must fit the dam's possible-water zone,
+    and a dam without level/area pairs must not show storage curves from older ones."""
+    from ris import store
+    for rid in store.processed_ids():
+        w, z = store.read_df(rid, "water"), store.read_json(rid, "zone") or {}
+        if w is not None and len(w) and z.get("zone_km2"):
+            assert w.area_km2.median() <= 1.3 * z["zone_km2"], (rid, w.area_km2.median(), z["zone_km2"])
+        p = store.read_df(rid, "pairs")
+        assert p is not None and len(p) >= 8 or not store.exists(rid, "curves"), rid
 
 
 def test_same_slice_uses_only_original_tables_and_gives_sane_silt():

@@ -21,30 +21,42 @@
    "first": "2015-04-16",
    "last": "2026-12-10",
    "frl_m": 100.58
+  },
+  "Uploaded": {
+   "status": "ok",
+   "points": 4101
   }
  },
  "alignment": [
   {
-   "source": "CWC weekly bulletin",
+   "source": "State gauge (Andhra Pradesh)",
    "role": "reference datum",
+   "points": 4101
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.016,
+   "common_days": 547,
    "points": 576
   },
   {
    "source": "SWOT",
    "role": "aligned",
-   "offset_m": -0.363,
-   "agreement_m": 0.09,
-   "common_days": 43,
+   "offset_m": -0.369,
+   "agreement_m": 0.108,
+   "common_days": 112,
    "points": 113
   },
   {
    "source": "DAHITI",
    "role": "aligned",
-   "offset_m": -0.427,
-   "agreement_m": 0.158,
-   "common_days": 46,
+   "offset_m": -0.452,
+   "agreement_m": 0.127,
+   "common_days": 103,
    "points": 103
   }
  ],
- "updated": "2026-12-29T19:33:26"
+ "updated": "2026-12-29T22:09:58"
 }
