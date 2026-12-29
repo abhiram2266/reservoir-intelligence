@@ -361,3 +361,22 @@ US repeat surveys (RESSED), latest survey predicted from the one before it (medi
 silt median error 20.8 % (266 lakes), 17.8 % for lakes of 10 MCM or more (95). Not tested on Indian dams, and not used in the
 app: rule 9 forbids a dam's own survey as an input. Older CWC compendia (2015, 2020) could give the Indian test; the public
 copies were not reachable on 2026-12-29.
+
+## Satellite-corrected silt (2026-12-29)
+**Idea.** The silt model gives a first estimate with a wide range. Satellites separately measure today's usable capacity (lake area
+at each gauge level, last 10 years). Starting usable capacity minus measured, plus the bottom-part model, is a second, measured
+silt figure. Bayes' rule combines the two. A Student t error lets a reading that clashes badly be mostly ignored. No survey is an input.
+Scripts: `sat_bayes_test.py` (data), `sat_bayes_tune.py` (EXPLORE), `sat_bayes_confirm.py` (locked).
+
+**EXPLORE (29 dams, register-revised capacities left out):** silt median 44.7 -> 31-37 % over 16 settings; mean log error 0.540 -> 0.44-0.48.
+Better on only 13-16 of 29 dams (p about 0.5-0.8), so not proven dam by dam.
+
+**TabPFN v2** (Hollmann et al. 2025, `tabpfn_test.py`): 50.2-52.2 % vs trees 48.8 %. No gain, not adopted.
+
+**PRE-REGISTRATION, written before the locked run.** Student t with 2 degrees of freedom, sigma 0.07 of capacity, prior width 0.95 (log),
+dams whose capacity was replaced as "too large" excluded. One run on CONFIRM dams. PASS = lower median silt error AND lower mean log
+error than the model alone. p is reported. (An earlier plain-mean fusion was scored on 9 of these dams for capacity on 2026-12-19.)
+
+**LOCKED RESULT (run once, 15 CONFIRM dams): NOT MET.** Silt median 49.1 -> 72.1 % (worse); mean log error 0.747 -> 0.719; better on 8/15, p = 0.64.
+Capacity today on the same dams: median 9.0 -> 6.2 %, mean 10.8 -> 8.6 % (not the pre-set criterion, so not a claim).
+Largest misses: Rihand (measured loss 4,027 vs survey 1,588 MCM) and Jai Samand (307 vs 49). Not added to the app.
