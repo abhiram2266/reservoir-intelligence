@@ -452,3 +452,22 @@ above 1 %, the result is reported as "too few to tell", whatever the numbers.
 Both groups together (33 dams): silt median 35.3 -> 29.7 %, mean log 0.441 -> 0.420; most of the gain is one dam (Sardar Sarovar).
 **Not added to the app.** 14 of the 62 corrected dams have a river share above 1 % (Kadana 19.5 %, Linganamakki 7.6 %, Mahi Bajaj Sagar 4.7 %).
 A fair retest needs surveyed dams on large rivers that this work has not used.
+
+## Usable capacity without official levels, and a fresh test (2026-12-29)
+**Method (`range_from_space.py`).** Most lakes have images and space-measured levels (SWOT, altimetry) but no official full / lowest level. Highest and
+lowest level seen (1st and 99th percentile, last 10 years of pairs) replace them; the unseen bottom slice is added as 0.24 x seen level range x lowest area
+x 0.7. Used only when the lowest area seen is below 45 % of the highest. **Proof without surveys:** levels hidden on 80 dams that have them, images
+from 2023-07 on only: 45 dams qualify, usable capacity within 4.3 % (median; 90th percentile 16.8 %) of the full method, leave-one-dam-out.
+
+**PRE-REGISTRATION of the fresh test, written before any of these dams was scored.** Dams: every surveyed app dam that has never had a satellite
+silt figure (34). Eligible, with no use of the survey: usable-capacity record present, capacity not "too large", at least 20 pairs, rank link of level
+and area at least 0.8, lowest area < 45 % of highest, starting usable capacity / level range (seen range x 1.24) <= highest area. Settings as in the app:
+sigma 0.07, nu 2, tau 0.95. Both EXPLORE and CONFIRM lakes count, since none was used for this method. One run.
+PASS = lower mean log silt error AND lower median silt error than the held-out model alone. p is reported; under 8 dams = "too few to tell".
+
+**The first list gave only 7 eligible dams, so it was not scored. The test was widened, before any scoring:** surveyed lakes that are not in the app and
+were never used for satellite silt work (`fresh_candidates_raw.csv`: linked to a GDW dam, register usable share >= 0.4, capacity >= 10 MCM and not
+"too large"; 86). SWOT levels and up to 30 clear Sentinel-2 images each (`fresh_levels.py`, `fresh_areas.py`). They are pooled with the 7.
+Changes to the rule, also made before scoring: images must show >= 90 % of the zone; at least 15 pairs instead of 20 (fewer images are read);
+and usable capacity measured today may not exceed the starting one by more than 15 % (impossible; seen in the 7 without looking at surveys).
+Everything else, including the PASS rule, stays as written above. The silt model used for each lake is the fold that never saw it.
