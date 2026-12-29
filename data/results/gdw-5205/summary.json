@@ -1,17 +1,16 @@
 {
  "reservoir_id": "gdw-5205",
  "name": "Vaigai",
- "updated": "2026-12-29T19:34:28",
+ "updated": "2026-12-29T22:38:32",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
     "usable_dates": 588,
-    "all_dates": 1611,
+    "all_dates": 1616,
     "first_year": 1987,
     "last_year": 2026
-   },
-   "seconds": 530.8
+   }
   },
   "levels": {
    "status": "ok",
@@ -46,8 +45,7 @@
       "rmse_m": 0.79
      }
     }
-   },
-   "seconds": 4.2
+   }
   },
   "storage": {
    "status": "ok",
@@ -59,7 +57,7 @@
     ],
     "comparisons": 2
    },
-   "seconds": 8.3
+   "seconds": 8.1
   },
   "catchment": {
    "status": "ok",

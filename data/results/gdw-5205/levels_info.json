@@ -30,13 +30,14 @@
  "alignment": [
   {
    "source": "Satellite shoreline",
-   "role": "reference datum",
-   "points": 617
+   "role": "longest record, on the official gauge's datum",
+   "points": 617,
+   "offset_m": 2.591
   },
   {
    "source": "CWC weekly bulletin",
    "role": "aligned",
-   "offset_m": -2.591,
+   "offset_m": 0.0,
    "agreement_m": 0.545,
    "common_days": 163,
    "points": 580
@@ -44,11 +45,16 @@
   {
    "source": "SWOT",
    "role": "aligned",
-   "offset_m": 0.333,
+   "offset_m": 2.924,
    "agreement_m": 0.43,
    "common_days": 23,
    "points": 56
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "official datum",
+   "shift_m": 2.591
   }
  ],
- "updated": "2026-12-29T19:34:20"
+ "updated": "2026-12-29T22:18:30"
 }

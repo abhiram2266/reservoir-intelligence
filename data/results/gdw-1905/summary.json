@@ -1,23 +1,22 @@
 {
  "reservoir_id": "gdw-1905",
  "name": "Yerrakalva",
- "updated": "2026-12-26T08:18:33",
+ "updated": "2026-12-29T22:40:52",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 535,
-    "all_dates": 1014,
+    "usable_dates": 536,
+    "all_dates": 1020,
     "first_year": 2015,
     "last_year": 2026
-   },
-   "seconds": 125.8
+   }
   },
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 108,
-    "pairs": 59,
+    "levels": 3324,
+    "pairs": 379,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -32,20 +31,24 @@
      },
      "CWC weekly bulletin": {
       "status": "not in CWC weekly bulletins"
+     },
+     "Uploaded": {
+      "status": "ok",
+      "points": 3274
      }
     }
-   },
-   "seconds": 8.8
+   }
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2023-2026"
+     "2015-2016",
+     "2017-2026"
     ],
-    "comparisons": 0
+    "comparisons": 1
    },
-   "seconds": 11.4
+   "seconds": 7.7
   },
   "catchment": {
    "status": "ok",
@@ -71,17 +74,17 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "535 usable dates, 2015-2026"
+    "detail": "536 usable dates, 2015-2026"
    },
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, Uploaded: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "59 pairs"
+    "detail": "379 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -96,7 +99,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "69.3 MCM"
+    "detail": "125.44 MCM"
    },
    {
     "data": "River discharge (gauge)",
@@ -118,6 +121,10 @@
   "level_name": "Level 1 - Satellite monitoring"
  },
  "recommendations": [
+  {
+   "text": "Storage is being lost in the satellite-observed level range; confirm with the next official capacity survey.",
+   "evidence": "Satellite trend: about 0.2 MCM per year lost (lower bound)."
+  },
   {
    "text": "Account for upstream dams when estimating sediment inflow.",
    "evidence": "5 dams lie upstream and trap part of the sediment before it arrives."

@@ -25,7 +25,8 @@
   "hylak_id": 15704,
   "hybas_l12": 4121087990,
   "cap_source": "National Register of Specified Dams 2025",
-  "year_source": "National Register of Specified Dams 2025"
+  "year_source": "National Register of Specified Dams 2025",
+  "dam_type": "concrete"
  },
  "polygon": {
   "type": "Polygon",

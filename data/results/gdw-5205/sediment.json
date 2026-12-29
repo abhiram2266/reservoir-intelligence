@@ -18,8 +18,8 @@
   "in_range": true,
   "independent": true
  },
- "type": "III",
- "shape_factor_m": 2.04,
+ "type": "II",
+ "shape_factor_m": 3.42,
  "px_m2": 886.219812388791,
  "placement": "full",
  "contrast": 0.813,
@@ -32,5 +32,5 @@
  "loss_now_lo_mcm": 3.8,
  "loss_now_hi_mcm": 98.5,
  "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the survey-free silt model (the dam's own survey is only a check)",
- "loss_max_mcm": 104.3
+ "loss_max_mcm": 66.0
 }

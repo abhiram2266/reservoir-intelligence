@@ -1,23 +1,22 @@
 {
  "reservoir_id": "gdw-7666",
  "name": "Kandaleru Balancing Reservoir",
- "updated": "2026-12-12T17:00:28",
+ "updated": "2026-12-29T22:39:36",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
     "usable_dates": 435,
-    "all_dates": 1425,
+    "all_dates": 1433,
     "first_year": 2015,
     "last_year": 2026
-   },
-   "seconds": 341.1
+   }
   },
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 104,
-    "pairs": 48,
+    "levels": 3821,
+    "pairs": 349,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -29,20 +28,26 @@
      },
      "CEA official": {
       "status": "not in CEA daily hydro reports"
+     },
+     "CWC weekly bulletin": {
+      "status": "not in CWC weekly bulletins"
+     },
+     "Uploaded": {
+      "status": "ok",
+      "points": 3818
      }
     }
-   },
-   "seconds": 48.5
+   }
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2023-2026"
+     "2016-2026"
     ],
     "comparisons": 0
    },
-   "seconds": 7.7
+   "seconds": 7.2
   },
   "catchment": {
    "status": "ok",
@@ -71,12 +76,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, Uploaded: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "48 pairs"
+    "detail": "349 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -86,12 +91,12 @@
    {
     "data": "Catchment (HydroBASINS)",
     "status": "available",
-    "detail": "425 km\u00b2"
+    "detail": "426 km\u00b2"
    },
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "455.0 MCM"
+    "detail": "1926.39 MCM"
    },
    {
     "data": "River discharge (gauge)",
