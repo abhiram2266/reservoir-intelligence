@@ -609,3 +609,10 @@ datum. Alwandi and Manjara share too few days (0 and 4): unchanged. This is a co
 
 **RESULT, official gauge as zero point: KEPT.** Highest levels now meet the official full level (Sathanur 222.27 against 222.20 m, Majalgaon 431.80 against 431.80). Silt error Sathanur +173 -> +11 %, Majalgaon +51 -> +11 %, no surveyed
 dam worse; Bennithora 8.1 -> 8.3 MCM (no survey). All 81: median 38.6 -> 38.1 %, mean 115 -> 113 %, mean log 0.578 -> 0.563; within 25 %: 27 -> 29 dams. Small in the overall median because only two surveyed dams change.
+
+## Register capacities confirmed by satellites: EXPLORATORY rule (2026-12-30; Almatti's error was already known, so this proves nothing by itself)
+Ten app dams have a register capacity in place of a much larger GDW one ("too large") and were kept out of the satellite correction because the figure was in doubt. Survey-free check: silt only takes space away, so usable space measured
+today cannot exceed the original. Allow the correction when measured usable space is at most 1.05 x the listed original (5 % = curve error), otherwise the listed original is itself wrong and the dam stays out. Adopt only if no surveyed dam
+among the ten gets worse by more than 1 point.
+
+**RESULT: NOT adopted.** Two of ten qualify: Almatti +199 -> +56 %, Konar -59 -> -76 %. Konar gets worse by more than 1 point, so the exclusion stays.
