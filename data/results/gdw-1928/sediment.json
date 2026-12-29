@@ -12,8 +12,8 @@
  "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); corrected by the usable space satellites measure today (typical error 35% on 33 checked dams, early result)",
  "satellite_check": {
   "model_only_mcm": 249.2,
-  "satellite_mcm": -24.1,
-  "seen_share": 0.958
+  "satellite_mcm": -25.4,
+  "seen_share": 0.961
  },
  "dead_zone": {
   "dead0_mcm": 214.21,
@@ -25,8 +25,8 @@
   "dead_typical_error_pct": 34.2
  },
  "survey_check": null,
- "type": "III",
- "shape_factor_m": 1.68,
+ "type": "II",
+ "shape_factor_m": 2.8,
  "px_m2": 871.4963185905959,
  "placement": "full",
  "contrast": 0.813,
@@ -36,7 +36,7 @@
  ],
  "dead_share": 0.717,
  "dead_share_source": "dead-zone model",
- "mddl_depth_m": 17.5,
+ "mddl_depth_m": 18.6,
  "now_year": 2026,
  "loss_now_mcm": 121.1,
  "loss_now_lo_mcm": 32.9,

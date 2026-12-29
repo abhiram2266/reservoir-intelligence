@@ -1,23 +1,22 @@
 {
  "reservoir_id": "gdw-1928",
  "name": "Somasila",
- "updated": "2026-12-29T19:33:34",
+ "updated": "2026-12-29T22:51:46",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
     "usable_dates": 425,
-    "all_dates": 995,
+    "all_dates": 1001,
     "first_year": 2015,
     "last_year": 2026
-   },
-   "seconds": 373.5
+   }
   },
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 762,
-    "pairs": 282,
+    "levels": 4144,
+    "pairs": 375,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -40,10 +39,13 @@
       "first": "2015-04-16",
       "last": "2026-12-10",
       "frl_m": 100.58
+     },
+     "Uploaded": {
+      "status": "ok",
+      "points": 4101
      }
     }
-   },
-   "seconds": 4.7
+   }
   },
   "storage": {
    "status": "ok",
@@ -54,7 +56,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 8.0
+   "seconds": 7.7
   },
   "catchment": {
    "status": "ok",
@@ -68,7 +70,9 @@
   "forecast": {
    "status": "ok",
    "info": {
-    "lines": []
+    "lines": [
+     "satellite"
+    ]
    },
    "seconds": 0.0
   }
@@ -83,12 +87,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok, Uploaded: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "282 pairs"
+    "detail": "375 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -125,6 +129,10 @@
   "level_name": "Level 1 - Satellite monitoring"
  },
  "recommendations": [
+  {
+   "text": "Storage is being lost in the satellite-observed level range; confirm with the next official capacity survey.",
+   "evidence": "Satellite trend: about 2.4 MCM per year lost (lower bound)."
+  },
   {
    "text": "Account for upstream dams when estimating sediment inflow.",
    "evidence": "404 dams lie upstream and trap part of the sediment before it arrives."

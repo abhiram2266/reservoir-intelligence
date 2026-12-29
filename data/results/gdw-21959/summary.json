@@ -1,23 +1,22 @@
 {
  "reservoir_id": "gdw-21959",
  "name": "Yeleru",
- "updated": "2026-12-26T08:19:36",
+ "updated": "2026-12-29T22:59:15",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 922,
-    "all_dates": 2322,
+    "usable_dates": 924,
+    "all_dates": 2329,
     "first_year": 1988,
     "last_year": 2026
-   },
-   "seconds": 688.4
+   }
   },
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 441,
-    "pairs": 307,
+    "levels": 4134,
+    "pairs": 557,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -37,20 +36,24 @@
       "first": "2019-08-08",
       "last": "2026-12-10",
       "frl_m": 86.56
+     },
+     "Uploaded": {
+      "status": "ok",
+      "points": 4128
      }
     }
-   },
-   "seconds": 7.4
+   }
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2019-2026"
+     "2015-2016",
+     "2017-2026"
     ],
-    "comparisons": 0
+    "comparisons": 1
    },
-   "seconds": 16.9
+   "seconds": 7.7
   },
   "catchment": {
    "status": "ok",
@@ -64,7 +67,9 @@
   "forecast": {
    "status": "ok",
    "info": {
-    "lines": []
+    "lines": [
+     "satellite"
+    ]
    },
    "seconds": 0.0
   }
@@ -74,17 +79,17 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "922 usable dates, 1988-2026"
+    "detail": "924 usable dates, 1988-2026"
    },
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok, Uploaded: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "307 pairs"
+    "detail": "557 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -99,7 +104,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "766.9 MCM"
+    "detail": "682.719 MCM"
    },
    {
     "data": "River discharge (gauge)",
