@@ -2,22 +2,25 @@
  "sources": {
   "SWOT": {
    "status": "ok",
-   "lake_id": 4530186513,
-   "points": 34
+   "lake_id": 4530240913,
+   "points": 19
   },
   "DAHITI": {
    "status": "no DAHITI target for this reservoir"
   },
   "CEA official": {
    "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "not in CWC weekly bulletins"
   }
  },
  "alignment": [
   {
    "source": "SWOT",
    "role": "reference datum",
-   "points": 34
+   "points": 19
   }
  ],
- "updated": "2026-12-09T12:24:31"
+ "updated": "2026-12-29T19:33:51"
 }

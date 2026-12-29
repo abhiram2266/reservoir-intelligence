@@ -1,7 +1,9 @@
 {
  "sources": {
   "SWOT": {
-   "status": "no SWOT prior lake found for this reservoir"
+   "status": "ok",
+   "lake_id": 4560016383,
+   "points": 63
   },
   "DAHITI": {
    "status": "no DAHITI target for this reservoir"
@@ -9,9 +11,9 @@
   "CEA official": {
    "status": "ok",
    "name": "RANJIT SAGAR",
-   "points": 3518,
+   "points": 3532,
    "first": "2016-10-01",
-   "last": "2026-12-09",
+   "last": "2026-12-23",
    "frl_m": 527.91,
    "mddl_m": 487.91
   },
@@ -23,8 +25,16 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3518
+   "points": 3532
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.561,
+   "agreement_m": 0.389,
+   "common_days": 63,
+   "points": 63
   }
  ],
- "updated": "2026-12-12T19:20:09"
+ "updated": "2026-12-29T19:32:14"
 }

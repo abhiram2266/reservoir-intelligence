@@ -1,7 +1,9 @@
 {
  "sources": {
   "SWOT": {
-   "status": "no SWOT prior lake found for this reservoir"
+   "status": "ok",
+   "lake_id": 4530481473,
+   "points": 69
   },
   "DAHITI": {
    "status": "no DAHITI target for this reservoir"
@@ -11,25 +13,14 @@
   },
   "CWC weekly bulletin": {
    "status": "not in CWC weekly bulletins"
-  },
-  "ICESat-2 laser + water frequency": {
-   "status": "ok",
-   "passes": 11,
-   "laser_points": 1113,
-   "bands": 13,
-   "levels_m": [
-    251.1,
-    255.12
-   ],
-   "areas_km2": [
-    37.5,
-    55.1
-   ],
-   "images_outside_range": 197,
-   "points": 382
   }
  },
- "alignment": [],
- "updated": "2026-12-14T14:22:49",
- "terrain_only": true
+ "alignment": [
+  {
+   "source": "SWOT",
+   "role": "reference datum",
+   "points": 69
+  }
+ ],
+ "updated": "2026-12-29T19:34:49"
 }

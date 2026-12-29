@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1895",
  "name": "Koyna",
- "updated": "2026-12-13T16:50:41",
+ "updated": "2026-12-29T19:33:37",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,24 +16,26 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3623,
+    "levels": 3636,
     "pairs": 524,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530745303,
+      "points": 163
      },
      "DAHITI": {
       "status": "ok",
       "dahiti_id": 39566,
       "target": "Shivajisagar, Reservoir",
-      "points": 224
+      "points": 227
      },
      "CEA official": {
       "status": "ok",
       "name": "KOYNA",
-      "points": 3511,
+      "points": 3524,
       "first": "2016-10-01",
-      "last": "2026-12-10",
+      "last": "2026-12-23",
       "frl_m": 657.91,
       "mddl_m": 609.6
      },
@@ -47,7 +49,7 @@
      }
     }
    },
-   "seconds": 104.4
+   "seconds": 8.6
   },
   "storage": {
    "status": "ok",
@@ -58,7 +60,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 10.1
+   "seconds": 10.5
   },
   "catchment": {
    "status": "ok",
@@ -89,7 +91,7 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: ok, CEA official: ok, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: ok, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",

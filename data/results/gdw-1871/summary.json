@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1871",
  "name": "Manikdoh",
- "updated": "2026-12-13T09:34:59",
+ "updated": "2026-12-29T19:33:10",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 572,
-    "pairs": 370,
+    "levels": 637,
+    "pairs": 391,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530181863,
+      "points": 76
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -38,7 +40,7 @@
      }
     }
    },
-   "seconds": 98.9
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
@@ -49,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 7.8
+   "seconds": 7.9
   },
   "catchment": {
    "status": "ok",
@@ -80,12 +82,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "370 pairs"
+    "detail": "391 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -95,7 +97,7 @@
    {
     "data": "Catchment (HydroBASINS)",
     "status": "available",
-    "detail": "246 km\u00b2"
+    "detail": "107 km\u00b2"
    },
    {
     "data": "Official capacity (Global Dam Watch)",

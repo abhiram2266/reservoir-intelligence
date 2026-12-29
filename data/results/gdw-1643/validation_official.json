@@ -1,5 +1,5 @@
 {
- "days": 2911,
+ "days": 2925,
  "level_range_m": [
   491.1,
   526.97
@@ -8,6 +8,6 @@
  "satellite_storage_in_range_mcm": 1867.9,
  "difference_pct": -6.2,
  "bias_mcm": -37.4,
- "rmse_mcm": 52.2,
+ "rmse_mcm": 52.1,
  "error_pct_of_range": 2.6
 }

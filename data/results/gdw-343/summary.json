@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-343",
  "name": "Nizam Sagar",
- "updated": "2026-12-14T09:30:02",
+ "updated": "2026-12-29T19:34:05",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 363,
-    "pairs": 263,
+    "levels": 394,
+    "pairs": 273,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530187293,
+      "points": 41
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -38,7 +40,7 @@
      }
     }
    },
-   "seconds": 46.5
+   "seconds": 3.6
   },
   "storage": {
    "status": "ok",
@@ -48,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.0
+   "seconds": 7.2
   },
   "catchment": {
    "status": "ok",
@@ -77,12 +79,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "263 pairs"
+    "detail": "273 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -92,7 +94,7 @@
    {
     "data": "Catchment (HydroBASINS)",
     "status": "available",
-    "detail": "22,840 km\u00b2"
+    "detail": "22,298 km\u00b2"
    },
    {
     "data": "Official capacity (Global Dam Watch)",
@@ -121,7 +123,7 @@
  "recommendations": [
   {
    "text": "Account for upstream dams when estimating sediment inflow.",
-   "evidence": "118 dams lie upstream and trap part of the sediment before it arrives."
+   "evidence": "107 dams lie upstream and trap part of the sediment before it arrives."
   },
   {
    "text": "Do not plan desilting from this dashboard alone.",

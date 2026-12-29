@@ -30,7 +30,7 @@
    "best_shift_m": 8.0,
    "rmse_at_best_shift_km2": 2.55
   },
-  "source": "tangent of our area-level curve (riverbed floor)",
+  "source": "power-law shape to the riverbed (exponent 1.0)",
   "bottom_level_m": 483.91,
   "dead_mcm": 27.9,
   "live_below_seen_mcm": 143.4,

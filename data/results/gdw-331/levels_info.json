@@ -1,13 +1,15 @@
 {
  "sources": {
   "SWOT": {
-   "status": "no SWOT prior lake found for this reservoir"
+   "status": "ok",
+   "lake_id": 4530661973,
+   "points": 155
   },
   "DAHITI": {
    "status": "ok",
    "dahiti_id": 22604,
    "target": "Hasdeo Bango, Reservoir",
-   "points": 121
+   "points": 122
   },
   "CEA official": {
    "status": "not in CEA daily hydro reports"
@@ -28,13 +30,21 @@
    "points": 580
   },
   {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.285,
+   "agreement_m": 0.039,
+   "common_days": 65,
+   "points": 155
+  },
+  {
    "source": "DAHITI",
    "role": "aligned",
    "offset_m": -0.428,
    "agreement_m": 0.063,
    "common_days": 51,
-   "points": 121
+   "points": 122
   }
  ],
- "updated": "2026-12-13T09:48:47"
+ "updated": "2026-12-29T19:33:47"
 }

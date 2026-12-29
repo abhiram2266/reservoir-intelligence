@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1780",
  "name": "Rajghat",
- "updated": "2026-12-13T02:54:40",
+ "updated": "2026-12-29T19:32:18",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 163,
-    "pairs": 139,
+    "levels": 361,
+    "pairs": 217,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4520006703,
+      "points": 137
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -31,24 +33,24 @@
      "CWC weekly bulletin": {
       "status": "ok",
       "name": "RAJGHAT DAM",
-      "points": 163,
+      "points": 242,
       "first": "2022-01-06",
-      "last": "2025-05-08",
+      "last": "2026-12-10",
       "frl_m": 370.89
      }
     }
    },
-   "seconds": 40.4
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2022-2025"
+     "2022-2026"
     ],
     "comparisons": 0
    },
-   "seconds": 6.7
+   "seconds": 7.6
   },
   "catchment": {
    "status": "ok",
@@ -77,12 +79,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "139 pairs"
+    "detail": "217 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

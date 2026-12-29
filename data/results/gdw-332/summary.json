@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-332",
  "name": "Tawa (Tawa Reservoir)",
- "updated": "2026-12-15T04:16:49",
+ "updated": "2026-12-29T19:34:41",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 787,
+    "levels": 791,
     "pairs": 431,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4540095653,
+      "points": 235
      },
      "DAHITI": {
       "status": "ok",
@@ -41,7 +43,7 @@
      }
     }
    },
-   "seconds": 40.1
+   "seconds": 5.7
   },
   "storage": {
    "status": "ok",
@@ -52,7 +54,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 3.0
+   "seconds": 7.6
   },
   "catchment": {
    "status": "ok",
@@ -81,7 +83,7 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",

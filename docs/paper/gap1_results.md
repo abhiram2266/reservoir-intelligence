@@ -500,3 +500,27 @@ check, not a locked test.
 impossible figure, as the total. Raised only with two proofs, no survey: Indirasagar 9,750 -> 12,220 MCM (register and CWC agree), Mulshi 522.8 -> 752.8
 (register within 7 % of CWC), Kalamwadi 71 -> 664 (satellite already sees 537). Left alone, one source only: Panam, Doyang, Upper Wainganga; Kabini shows
 why (CWC list 722, sonar survey's starting figure 552.6). None of the three has a survey, so the accuracy table does not change.
+
+## Filling missing full / lowest levels, and new gauge readings (2026-12-29, night)
+Source found: India's National Water Data Portal (open licence, no login). It gives real daily gauge levels for two surveyed app dams that had none, Kadra
+(2023-2026) and Maithon (2011-2023); it has no dam levels for Gujarat, Maharashtra, Chhattisgarh, Telangana or Kerala. Loaded by `scripts/gauge_levels.py`.
+**RULE, written before scoring:** where the app has NO full level or NO lowest level, take the missing one from CWC's RSMS list (full level, dead storage level;
+same match as `dsl_check.py`; lowest level 0-150 m below full). Dams that already have both do not change. All checks and settings stay as they are.
+Adopt if, over the surveyed dams this newly corrects, mean log silt error is not higher than with the model alone. Few dams, so whatever comes
+out is a data completion with a check, not proof of a gain.
+
+**RESULT, filling missing levels: NOT ADOPTED.** 24 dams get a missing level, but no surveyed dam becomes newly corrected, so there is nothing to test it on.
+
+## Stale satellite-lake links (2026-12-29, night)
+43 app dams (21 surveyed) have a SWOT lake identified on 2026-12-15, but their levels were built earlier and never refreshed: 42 have no SWOT
+levels in the calculation, and Sriram Sagar uses a neighbouring lake that stands 3 m above its own full level.
+**RULE, written before scoring:** rebuild levels, image/level pairs and curves with the app's normal code. Leave SWOT out for a dam when it is not the
+same lake: against the dam's other level source it shares 5+ days and the agreement is worse than 1 m, or (no shared days) its median lies outside
+the lowest-to-full range by more than 5 m. Mylavaram is left out (its SWOT lake is Gandikota). This is a data repair. Keep it if mean log silt error over all
+surveyed dams the satellites correct (before or after) is not higher than now; otherwise report and look for the reason before keeping it.
+
+**RESULT, stale links (`scripts/refresh_stale_levels.py`, `scripts/gap1/score_snapshot.py`).** 41 dams rebuilt, no failures, none rejected as another lake.
+SWOT agrees with the dams' own gauges to 0.03-0.45 m. Dams corrected in the app 62 -> 63 (Sirsi added, no survey). Accuracy does NOT improve: on the 33 corrected
+surveyed dams median silt error 35.3 -> 35.3 %, mean log 0.441 -> 0.443, 0 better, 4 worse, each by at most about 2 points; all 81: 39.8 % both. By the rule the reason was
+looked for: these four already had full gauge records, SWOT adds 2023-26 points and shifts the area curve very slightly. Kept as a data repair,
+not as an accuracy gain: Sriram Sagar was on a neighbouring lake, and 12 dams ran on terrain or laser ground levels in place of measured water levels.

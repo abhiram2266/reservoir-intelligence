@@ -1,6 +1,6 @@
 {
- "offset_m": -0.54,
+ "offset_m": -0.36,
  "method": "ICESat-2 laser on the open water",
- "passes": 5,
- "spread_m": 0.14
+ "passes": 8,
+ "spread_m": 0.18
 }

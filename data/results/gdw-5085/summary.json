@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-5085",
  "name": "Vir Baji Pasalkar",
- "updated": "2026-12-13T00:24:48",
+ "updated": "2026-12-29T19:34:21",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 292,
-    "pairs": 292,
+    "levels": 64,
+    "pairs": 40,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530182473,
+      "points": 64
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -30,39 +32,20 @@
      },
      "CWC weekly bulletin": {
       "status": "not in CWC weekly bulletins"
-     },
-     "ICESat-2 laser + water frequency": {
-      "status": "laser covers only 0 wet-frequency bands",
-      "points": 0
-     },
-     "Terrain shoreline (Copernicus DEM + NASADEM)": {
-      "rule": "dem-hypso-v2",
-      "h0_m": 632,
-      "a0_km2": 15.785,
-      "dem_error_m": 2.0,
-      "status": "ok",
-      "images": 292,
-      "range_m": [
-       634.07,
-       642.18
-      ],
-      "measured_above_m": 632,
-      "points": 292
      }
     }
    },
-   "seconds": 344.1
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2015-2016",
-     "2017-2026"
+     "2023-2026"
     ],
-    "comparisons": 1
+    "comparisons": 0
    },
-   "seconds": 2.8
+   "seconds": 7.2
   },
   "catchment": {
    "status": "ok",
@@ -93,12 +76,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, ICESat-2 laser + water frequency: laser covers only 0 wet-frequency bands, Terrain shoreline (Copernicus DEM + NASADEM): ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "292 pairs"
+    "detail": "40 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -113,7 +96,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "374.0 MCM"
+    "detail": "375.36 MCM"
    },
    {
     "data": "River discharge (gauge)",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-330",
  "name": "Bargi",
- "updated": "2026-12-13T09:47:34",
+ "updated": "2026-12-29T19:34:30",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,17 +16,19 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 664,
-    "pairs": 374,
+    "levels": 742,
+    "pairs": 392,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4540101533,
+      "points": 91
      },
      "DAHITI": {
       "status": "ok",
       "dahiti_id": 41625,
       "target": "Bargi, Reservoir",
-      "points": 105
+      "points": 107
      },
      "CEA official": {
       "status": "not in CEA daily hydro reports"
@@ -41,7 +43,7 @@
      }
     }
    },
-   "seconds": 83.8
+   "seconds": 4.6
   },
   "storage": {
    "status": "ok",
@@ -52,7 +54,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 7.7
+   "seconds": 7.9
   },
   "catchment": {
    "status": "ok",
@@ -81,12 +83,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "374 pairs"
+    "detail": "392 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

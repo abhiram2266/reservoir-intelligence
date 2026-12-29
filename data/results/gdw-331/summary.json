@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-331",
  "name": "Bango (Bango Reservoir)",
- "updated": "2026-12-13T09:48:56",
+ "updated": "2026-12-29T19:33:55",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,17 +16,19 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 682,
-    "pairs": 404,
+    "levels": 813,
+    "pairs": 423,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530661973,
+      "points": 155
      },
      "DAHITI": {
       "status": "ok",
       "dahiti_id": 22604,
       "target": "Hasdeo Bango, Reservoir",
-      "points": 121
+      "points": 122
      },
      "CEA official": {
       "status": "not in CEA daily hydro reports"
@@ -41,7 +43,7 @@
      }
     }
    },
-   "seconds": 64.5
+   "seconds": 4.9
   },
   "storage": {
    "status": "ok",
@@ -52,7 +54,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 8.5
+   "seconds": 7.6
   },
   "catchment": {
    "status": "ok",
@@ -81,12 +83,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "404 pairs"
+    "detail": "423 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -96,7 +98,7 @@
    {
     "data": "Catchment (HydroBASINS)",
     "status": "available",
-    "detail": "6,728 km\u00b2"
+    "detail": "6,729 km\u00b2"
    },
    {
     "data": "Official capacity (Global Dam Watch)",

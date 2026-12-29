@@ -1,7 +1,9 @@
 {
  "sources": {
   "SWOT": {
-   "status": "no SWOT prior lake found for this reservoir"
+   "status": "ok",
+   "lake_id": 4540066713,
+   "points": 154
   },
   "DAHITI": {
    "status": "no DAHITI target for this reservoir"
@@ -12,9 +14,9 @@
   "CWC weekly bulletin": {
    "status": "ok",
    "name": "GIRNA",
-   "points": 501,
+   "points": 580,
    "first": "2015-04-16",
-   "last": "2025-05-08",
+   "last": "2026-12-10",
    "frl_m": 398.07
   }
  },
@@ -22,8 +24,16 @@
   {
    "source": "CWC weekly bulletin",
    "role": "reference datum",
-   "points": 501
+   "points": 580
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -1.197,
+   "agreement_m": 0.406,
+   "common_days": 72,
+   "points": 154
   }
  ],
- "updated": "2026-12-13T07:50:11"
+ "updated": "2026-12-29T19:32:34"
 }

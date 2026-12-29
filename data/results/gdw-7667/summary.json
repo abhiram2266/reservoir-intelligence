@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7667",
  "name": "Sarvepalli Reservoir",
- "updated": "2026-12-13T01:59:31",
+ "updated": "2026-12-29T19:34:51",
  "steps": {
   "water": {
    "status": "ok",
@@ -20,7 +20,9 @@
     "pairs": 401,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530284382,
+      "points": 0
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -51,7 +53,7 @@
      }
     }
    },
-   "seconds": 286.4
+   "seconds": 3.8
   },
   "storage": {
    "status": "ok",
@@ -61,7 +63,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 28.4
+   "seconds": 7.4
   },
   "catchment": {
    "status": "ok",
@@ -90,7 +92,7 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, ICESat-2 laser + water frequency: laser covers only 3 wet-frequency bands, Terrain shoreline (Copernicus DEM + NASADEM): ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, ICESat-2 laser + water frequency: laser covers only 3 wet-frequency bands, Terrain shoreline (Copernicus DEM + NASADEM): ok"
    },
    {
     "data": "Image-level pairs for storage curves",

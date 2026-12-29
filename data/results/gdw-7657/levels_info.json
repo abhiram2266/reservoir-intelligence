@@ -1,7 +1,9 @@
 {
  "sources": {
   "SWOT": {
-   "status": "no SWOT prior lake found for this reservoir"
+   "status": "ok",
+   "lake_id": 4530379283,
+   "points": 36
   },
   "DAHITI": {
    "status": "no DAHITI target for this reservoir"
@@ -23,7 +25,15 @@
    "source": "CWC weekly bulletin",
    "role": "reference datum",
    "points": 229
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -1.775,
+   "agreement_m": 0.11,
+   "common_days": 13,
+   "points": 36
   }
  ],
- "updated": "2026-12-15T13:43:51"
+ "updated": "2026-12-29T19:34:38"
 }

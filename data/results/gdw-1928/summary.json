@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1928",
  "name": "Somasila",
- "updated": "2026-12-13T09:42:24",
+ "updated": "2026-12-29T19:33:34",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,17 +16,19 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 665,
-    "pairs": 267,
+    "levels": 762,
+    "pairs": 282,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530322143,
+      "points": 113
      },
      "DAHITI": {
       "status": "ok",
       "dahiti_id": 19858,
       "target": "Somasila, Reservoir",
-      "points": 101
+      "points": 103
      },
      "CEA official": {
       "status": "not in CEA daily hydro reports"
@@ -41,7 +43,7 @@
      }
     }
    },
-   "seconds": 60.4
+   "seconds": 4.7
   },
   "storage": {
    "status": "ok",
@@ -52,7 +54,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 8.5
+   "seconds": 8.0
   },
   "catchment": {
    "status": "ok",
@@ -81,12 +83,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "267 pairs"
+    "detail": "282 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -101,7 +103,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "2210.0 MCM"
+    "detail": "2208.37 MCM"
    },
    {
     "data": "River discharge (gauge)",

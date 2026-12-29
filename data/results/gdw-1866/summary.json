@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1866",
  "name": "Yeldari",
- "updated": "2026-12-15T04:44:07",
+ "updated": "2026-12-29T19:33:07",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,17 +16,19 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 640,
-    "pairs": 356,
+    "levels": 763,
+    "pairs": 379,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530268033,
+      "points": 141
      },
      "DAHITI": {
       "status": "ok",
       "dahiti_id": 38449,
       "target": "Yeldari, Reservoir",
-      "points": 73
+      "points": 74
      },
      "CEA official": {
       "status": "not in CEA daily hydro reports"
@@ -41,7 +43,7 @@
      }
     }
    },
-   "seconds": 42.9
+   "seconds": 5.4
   },
   "storage": {
    "status": "ok",
@@ -52,7 +54,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 3.0
+   "seconds": 8.0
   },
   "catchment": {
    "status": "ok",
@@ -81,12 +83,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "356 pairs"
+    "detail": "379 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

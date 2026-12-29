@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-5205",
  "name": "Vaigai",
- "updated": "2026-12-14T14:12:15",
+ "updated": "2026-12-29T19:34:28",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 1094,
-    "pairs": 455,
+    "levels": 1136,
+    "pairs": 462,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530000763,
+      "points": 56
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -45,7 +47,7 @@
      }
     }
    },
-   "seconds": 69.5
+   "seconds": 4.2
   },
   "storage": {
    "status": "ok",
@@ -57,7 +59,7 @@
     ],
     "comparisons": 2
    },
-   "seconds": 3.5
+   "seconds": 8.3
   },
   "catchment": {
    "status": "ok",
@@ -137,12 +139,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok, Satellite shoreline: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok, Satellite shoreline: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "455 pairs"
+    "detail": "462 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

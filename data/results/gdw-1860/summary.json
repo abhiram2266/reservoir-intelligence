@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1860",
  "name": "Erai (Erai Reservoir)",
- "updated": "2026-12-12T14:41:44",
+ "updated": "2026-12-29T19:32:48",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 415,
-    "pairs": 415,
+    "levels": 97,
+    "pairs": 66,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530502473,
+      "points": 97
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -28,34 +30,22 @@
      "CEA official": {
       "status": "not in CEA daily hydro reports"
      },
-     "Terrain shoreline (Copernicus DEM + NASADEM)": {
-      "rule": "dem-hypso-v2",
-      "h0_m": 203,
-      "a0_km2": 24.229,
-      "dem_error_m": 2.0,
-      "status": "ok",
-      "images": 415,
-      "range_m": [
-       205.05,
-       209.11
-      ],
-      "measured_above_m": 203,
-      "points": 415
+     "CWC weekly bulletin": {
+      "status": "not in CWC weekly bulletins"
      }
     }
    },
-   "seconds": 52.6
+   "seconds": 3.8
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2015-2016",
-     "2017-2026"
+     "2023-2026"
     ],
-    "comparisons": 1
+    "comparisons": 0
    },
-   "seconds": 7.1
+   "seconds": 7.6
   },
   "catchment": {
    "status": "ok",
@@ -86,12 +76,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, Terrain shoreline (Copernicus DEM + NASADEM): ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "415 pairs"
+    "detail": "66 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

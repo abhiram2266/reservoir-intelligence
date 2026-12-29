@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7651",
  "name": "Satiguda Dam",
- "updated": "2026-12-13T17:40:26",
+ "updated": "2026-12-29T19:34:43",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,17 +16,19 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 96,
-    "pairs": 82,
+    "levels": 98,
+    "pairs": 85,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530381102,
+      "points": 25
      },
      "DAHITI": {
       "status": "ok",
       "dahiti_id": 17806,
       "target": "Satiguda, Reservoir",
-      "points": 96
+      "points": 98
      },
      "CEA official": {
       "status": "not in CEA daily hydro reports"
@@ -36,7 +38,7 @@
      }
     }
    },
-   "seconds": 99.4
+   "seconds": 5.0
   },
   "storage": {
    "status": "ok",
@@ -46,7 +48,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 3.5
+   "seconds": 7.3
   },
   "catchment": {
    "status": "ok",
@@ -75,12 +77,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "82 pairs"
+    "detail": "85 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -95,7 +97,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "182.7 MCM"
+    "detail": "74.9 MCM"
    },
    {
     "data": "River discharge (gauge)",

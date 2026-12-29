@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-6952",
  "name": "Mahi",
- "updated": "2026-12-15T04:23:57",
+ "updated": "2026-12-29T19:34:26",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 341,
-    "pairs": 341,
+    "levels": 111,
+    "pairs": 73,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4540072663,
+      "points": 111
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -30,37 +32,20 @@
      },
      "CWC weekly bulletin": {
       "status": "not in CWC weekly bulletins"
-     },
-     "ICESat-2 laser + water frequency": {
-      "status": "ok",
-      "passes": 5,
-      "laser_points": 446,
-      "bands": 10,
-      "levels_m": [
-       445.13,
-       452.11
-      ],
-      "areas_km2": [
-       7.0,
-       14.8
-      ],
-      "images_outside_range": 298,
-      "points": 341
      }
     }
    },
-   "seconds": 45.7
+   "seconds": 3.6
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2015-2016",
-     "2017-2026"
+     "2023-2026"
     ],
-    "comparisons": 1
+    "comparisons": 0
    },
-   "seconds": 0.5
+   "seconds": 4.9
   },
   "catchment": {
    "status": "ok",
@@ -91,12 +76,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, ICESat-2 laser + water frequency: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "341 pairs"
+    "detail": "73 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -135,7 +120,7 @@
  "recommendations": [
   {
    "text": "Account for upstream dams when estimating sediment inflow.",
-   "evidence": "3 dams lie upstream and trap part of the sediment before it arrives."
+   "evidence": "4 dams lie upstream and trap part of the sediment before it arrives."
   },
   {
    "text": "Do not plan desilting from this dashboard alone.",

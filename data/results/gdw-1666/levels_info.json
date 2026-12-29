@@ -1,7 +1,9 @@
 {
  "sources": {
   "SWOT": {
-   "status": "no SWOT prior lake found for this reservoir"
+   "status": "ok",
+   "lake_id": 4560014943,
+   "points": 109
   },
   "DAHITI": {
    "status": "ok",
@@ -12,9 +14,9 @@
   "CEA official": {
    "status": "ok",
    "name": "BHAKRA",
-   "points": 3527,
+   "points": 3540,
    "first": "2016-10-01",
-   "last": "2026-12-10",
+   "last": "2026-12-23",
    "frl_m": 513.59,
    "mddl_m": 445.62
   },
@@ -26,7 +28,7 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3527
+   "points": 3540
   },
   {
    "source": "DAHITI",
@@ -35,7 +37,15 @@
    "agreement_m": 0.093,
    "common_days": 224,
    "points": 226
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": 1.642,
+   "agreement_m": 0.183,
+   "common_days": 109,
+   "points": 109
   }
  ],
- "updated": "2026-12-14T08:37:23"
+ "updated": "2026-12-29T19:32:14"
 }

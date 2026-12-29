@@ -1,6 +1,6 @@
 {
- "dem_lake_surface_m": 316.0,
- "official_frl_m": 315.89,
- "offset_m": 0.0,
- "method": "official levels already above sea level"
+ "offset_m": 2.22,
+ "method": "ICESat-2 laser on the open water",
+ "passes": 5,
+ "spread_m": 0.41
 }

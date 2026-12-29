@@ -1,20 +1,22 @@
 {
  "sources": {
   "SWOT": {
-   "status": "no SWOT prior lake found for this reservoir"
+   "status": "ok",
+   "lake_id": 4530745303,
+   "points": 163
   },
   "DAHITI": {
    "status": "ok",
    "dahiti_id": 39566,
    "target": "Shivajisagar, Reservoir",
-   "points": 224
+   "points": 227
   },
   "CEA official": {
    "status": "ok",
    "name": "KOYNA",
-   "points": 3511,
+   "points": 3524,
    "first": "2016-10-01",
-   "last": "2026-12-10",
+   "last": "2026-12-23",
    "frl_m": 657.91,
    "mddl_m": 609.6
   },
@@ -31,7 +33,7 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3511
+   "points": 3524
   },
   {
    "source": "CWC weekly bulletin",
@@ -44,11 +46,19 @@
   {
    "source": "DAHITI",
    "role": "aligned",
-   "offset_m": 9.049,
+   "offset_m": 9.047,
    "agreement_m": 0.183,
-   "common_days": 216,
-   "points": 224
+   "common_days": 219,
+   "points": 227
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": 9.065,
+   "agreement_m": 0.199,
+   "common_days": 163,
+   "points": 163
   }
  ],
- "updated": "2026-12-13T16:48:25"
+ "updated": "2026-12-29T19:33:27"
 }

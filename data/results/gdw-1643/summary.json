@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1643",
  "name": "Thein Dam",
- "updated": "2026-12-13T01:35:58",
+ "updated": "2026-12-29T19:32:25",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3518,
+    "levels": 3533,
     "pairs": 552,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4560016383,
+      "points": 63
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -28,9 +30,9 @@
      "CEA official": {
       "status": "ok",
       "name": "RANJIT SAGAR",
-      "points": 3518,
+      "points": 3532,
       "first": "2016-10-01",
-      "last": "2026-12-09",
+      "last": "2026-12-23",
       "frl_m": 527.91,
       "mddl_m": 487.91
      },
@@ -39,7 +41,7 @@
      }
     }
    },
-   "seconds": 64.7
+   "seconds": 7.7
   },
   "storage": {
    "status": "ok",
@@ -50,7 +52,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 14.0
+   "seconds": 10.8
   },
   "catchment": {
    "status": "ok",
@@ -81,7 +83,7 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: ok, CWC weekly bulletin: not in CWC weekly bulletins"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: ok, CWC weekly bulletin: not in CWC weekly bulletins"
    },
    {
     "data": "Image-level pairs for storage curves",

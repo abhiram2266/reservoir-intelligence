@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-334",
  "name": "Sardar Sarovar",
- "updated": "2026-12-14T05:47:30",
+ "updated": "2026-12-29T19:34:08",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3341,
+    "levels": 3354,
     "pairs": 460,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4540042523,
+      "points": 149
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -28,9 +30,9 @@
      "CEA official": {
       "status": "ok",
       "name": "SARDAR SAROVAR",
-      "points": 3313,
+      "points": 3326,
       "first": "2017-05-07",
-      "last": "2026-12-10",
+      "last": "2026-12-23",
       "frl_m": 138.68,
       "mddl_m": 110.84
      },
@@ -44,7 +46,7 @@
      }
     }
    },
-   "seconds": 54.2
+   "seconds": 7.4
   },
   "storage": {
    "status": "ok",
@@ -54,7 +56,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 9.1
+   "seconds": 9.6
   },
   "catchment": {
    "status": "ok",
@@ -83,7 +85,7 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: ok, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: ok, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-39584",
  "name": "Manar",
- "updated": "2026-12-15T13:05:23",
+ "updated": "2026-12-29T19:34:15",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 390,
-    "pairs": 390,
+    "levels": 192,
+    "pairs": 91,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530230053,
+      "points": 192
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -30,38 +32,20 @@
      },
      "CWC weekly bulletin": {
       "status": "not in CWC weekly bulletins"
-     },
-     "ICESat-2 laser + water frequency": {
-      "status": "laser covers only 0 wet-frequency bands",
-      "points": 0
-     },
-     "Terrain shoreline (Copernicus DEM + NASADEM)": {
-      "rule": "dem-hypso-v2",
-      "h0_m": 388,
-      "a0_km2": 14.728,
-      "dem_error_m": 2.0,
-      "status": "ok",
-      "images": 390,
-      "range_m": [
-       389.81,
-       394.2
-      ],
-      "measured_above_m": 388,
-      "points": 390
      }
     }
    },
-   "seconds": 67.3
+   "seconds": 4.5
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2017-2026"
+     "2023-2026"
     ],
     "comparisons": 0
    },
-   "seconds": 2.8
+   "seconds": 7.3
   },
   "catchment": {
    "status": "ok",
@@ -90,12 +74,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, ICESat-2 laser + water frequency: laser covers only 0 wet-frequency bands, Terrain shoreline (Copernicus DEM + NASADEM): ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "390 pairs"
+    "detail": "91 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -110,7 +94,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "270.9 MCM"
+    "detail": "146.921 MCM"
    },
    {
     "data": "River discharge (gauge)",

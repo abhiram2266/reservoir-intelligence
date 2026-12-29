@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7657",
  "name": "Donkarayi Dam",
- "updated": "2026-12-15T13:46:22",
+ "updated": "2026-12-29T19:34:46",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 229,
-    "pairs": 186,
+    "levels": 262,
+    "pairs": 197,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530379283,
+      "points": 36
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -38,7 +40,7 @@
      }
     }
    },
-   "seconds": 92.3
+   "seconds": 3.8
   },
   "storage": {
    "status": "ok",
@@ -48,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 6.9
+   "seconds": 7.4
   },
   "catchment": {
    "status": "ok",
@@ -77,12 +79,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "186 pairs"
+    "detail": "197 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -97,7 +99,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "381.3 MCM"
+    "detail": "467.22 MCM"
    },
    {
     "data": "River discharge (gauge)",

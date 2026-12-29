@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1666",
  "name": "Bhakra Dam (Govind)",
- "updated": "2026-12-14T08:37:34",
+ "updated": "2026-12-29T19:32:24",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3532,
+    "levels": 3545,
     "pairs": 854,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4560014943,
+      "points": 109
      },
      "DAHITI": {
       "status": "ok",
@@ -31,9 +33,9 @@
      "CEA official": {
       "status": "ok",
       "name": "BHAKRA",
-      "points": 3527,
+      "points": 3540,
       "first": "2016-10-01",
-      "last": "2026-12-10",
+      "last": "2026-12-23",
       "frl_m": 513.59,
       "mddl_m": 445.62
      },
@@ -42,7 +44,7 @@
      }
     }
    },
-   "seconds": 69.0
+   "seconds": 9.0
   },
   "storage": {
    "status": "ok",
@@ -52,7 +54,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 10.5
+   "seconds": 10.4
   },
   "catchment": {
    "status": "ok",
@@ -81,7 +83,7 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: ok, CEA official: ok, CWC weekly bulletin: not in CWC weekly bulletins"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: ok, CWC weekly bulletin: not in CWC weekly bulletins"
    },
    {
     "data": "Image-level pairs for storage curves",

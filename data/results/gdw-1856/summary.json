@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1856",
  "name": "Girna",
- "updated": "2026-12-13T07:52:29",
+ "updated": "2026-12-29T19:32:42",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 501,
-    "pairs": 309,
+    "levels": 714,
+    "pairs": 416,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4540066713,
+      "points": 154
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -31,24 +33,25 @@
      "CWC weekly bulletin": {
       "status": "ok",
       "name": "GIRNA",
-      "points": 501,
+      "points": 580,
       "first": "2015-04-16",
-      "last": "2025-05-08",
+      "last": "2026-12-10",
       "frl_m": 398.07
      }
     }
    },
-   "seconds": 57.7
+   "seconds": 4.2
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2015-2025"
+     "2015-2016",
+     "2017-2026"
     ],
-    "comparisons": 0
+    "comparisons": 1
    },
-   "seconds": 18.3
+   "seconds": 8.0
   },
   "catchment": {
    "status": "ok",
@@ -77,12 +80,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "309 pairs"
+    "detail": "416 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

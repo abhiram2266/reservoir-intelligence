@@ -18,12 +18,14 @@
   "catch_skm": 113.0,
   "elev_masl": 678.0,
   "depth_m": 18.4,
-  "dam_hgt_m": null,
+  "dam_hgt_m": 28.6,
   "main_use": "Irrigation",
   "dis_avg_ls": 2795.0,
   "grand_id": 4754,
   "hylak_id": 15646,
-  "hybas_l12": 4121056460
+  "hybas_l12": 4121056460,
+  "dam_type": "earthen",
+  "dam_hgt_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

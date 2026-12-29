@@ -1,7 +1,9 @@
 {
  "sources": {
   "SWOT": {
-   "status": "no SWOT prior lake found for this reservoir"
+   "status": "ok",
+   "lake_id": 4530286322,
+   "points": 24
   },
   "DAHITI": {
    "status": "no DAHITI target for this reservoir"
@@ -9,22 +11,16 @@
   "CEA official": {
    "status": "not in CEA daily hydro reports"
   },
-  "Terrain shoreline (Copernicus DEM + NASADEM)": {
-   "rule": "dem-hypso-v2",
-   "h0_m": 34,
-   "a0_km2": 0.647,
-   "dem_error_m": 2.0,
-   "status": "ok",
-   "images": 374,
-   "range_m": [
-    35.05,
-    42.99
-   ],
-   "measured_above_m": 34,
-   "points": 374
+  "CWC weekly bulletin": {
+   "status": "not in CWC weekly bulletins"
   }
  },
- "alignment": [],
- "updated": "2026-12-10T08:19:54",
- "terrain_only": true
+ "alignment": [
+  {
+   "source": "SWOT",
+   "role": "reference datum",
+   "points": 24
+  }
+ ],
+ "updated": "2026-12-29T19:33:40"
 }

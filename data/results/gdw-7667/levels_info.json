@@ -1,7 +1,9 @@
 {
  "sources": {
   "SWOT": {
-   "status": "no SWOT prior lake found for this reservoir"
+   "status": "ok",
+   "lake_id": 4530284382,
+   "points": 0
   },
   "DAHITI": {
    "status": "no DAHITI target for this reservoir"
@@ -32,6 +34,6 @@
   }
  },
  "alignment": [],
- "updated": "2026-12-12T11:14:34",
+ "updated": "2026-12-29T19:34:43",
  "terrain_only": true
 }

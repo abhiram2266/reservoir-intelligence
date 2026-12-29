@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1883",
  "name": "Mulshi Lake",
- "updated": "2026-12-13T10:37:41",
+ "updated": "2026-12-29T19:33:32",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3534,
+    "levels": 3547,
     "pairs": 497,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530179393,
+      "points": 40
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -28,9 +30,9 @@
      "CEA official": {
       "status": "ok",
       "name": "BHIRA",
-      "points": 3511,
+      "points": 3524,
       "first": "2016-10-01",
-      "last": "2026-12-10",
+      "last": "2026-12-23",
       "frl_m": 606.03,
       "mddl_m": 590.09
      },
@@ -44,7 +46,7 @@
      }
     }
    },
-   "seconds": 87.5
+   "seconds": 7.2
   },
   "storage": {
    "status": "ok",
@@ -54,7 +56,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 27.1
+   "seconds": 10.1
   },
   "catchment": {
    "status": "ok",
@@ -83,7 +85,7 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: ok, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: ok, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
@@ -103,7 +105,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "522.8 MCM"
+    "detail": "752.76 MCM"
    },
    {
     "data": "River discharge (gauge)",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1771",
  "name": "Matatila",
- "updated": "2026-12-15T12:38:43",
+ "updated": "2026-12-29T19:32:19",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 575,
-    "pairs": 412,
+    "levels": 700,
+    "pairs": 435,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4520010163,
+      "points": 143
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -38,7 +40,7 @@
      }
     }
    },
-   "seconds": 44.9
+   "seconds": 4.5
   },
   "storage": {
    "status": "ok",
@@ -49,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 3.2
+   "seconds": 8.2
   },
   "catchment": {
    "status": "ok",
@@ -80,12 +82,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "412 pairs"
+    "detail": "435 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -95,12 +97,12 @@
    {
     "data": "Catchment (HydroBASINS)",
     "status": "available",
-    "detail": "20,391 km\u00b2"
+    "detail": "20,544 km\u00b2"
    },
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "1132.7 MCM"
+    "detail": "641.06 MCM"
    },
    {
     "data": "River discharge (gauge)",

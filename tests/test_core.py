@@ -189,3 +189,15 @@ def test_capacity_is_total_not_usable_part():
     assert f[6951]["cap_mcm"] == 12220 and f[1911]["cap_mcm"] == 664          # Indirasagar, Kalamwadi: two proofs each
     assert f[1883]["cap_mcm"] == 752.76
     assert 1950 not in f or f[1950]["cap_mcm"] < 600                          # Kabini: one list alone is not proof
+
+
+def test_levels_use_the_current_satellite_lake():
+    """Levels must be rebuilt when a dam's SWOT lake link changes (43 dams were stale on 2026-12-29)."""
+    from ris import store
+    stale = []
+    for rid in store.processed_ids():
+        s = ((store.read_json(rid, "levels_info") or {}).get("sources") or {}).get("SWOT") or {}
+        link = (store.read_json(rid, "swot_lake") or {}).get("lake_id")
+        if link and s.get("lake_id") != link and not str(s.get("status", "")).startswith("left out"):
+            stale.append(rid)
+    assert set(stale) <= {"gdw-7663", "gdw-1925"}, stale      # Mylavaram (its link is Gandikota), Kadra: being re-measured

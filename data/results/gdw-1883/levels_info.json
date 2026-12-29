@@ -1,7 +1,9 @@
 {
  "sources": {
   "SWOT": {
-   "status": "no SWOT prior lake found for this reservoir"
+   "status": "ok",
+   "lake_id": 4530179393,
+   "points": 40
   },
   "DAHITI": {
    "status": "no DAHITI target for this reservoir"
@@ -9,9 +11,9 @@
   "CEA official": {
    "status": "ok",
    "name": "BHIRA",
-   "points": 3511,
+   "points": 3524,
    "first": "2016-10-01",
-   "last": "2026-12-10",
+   "last": "2026-12-23",
    "frl_m": 606.03,
    "mddl_m": 590.09
   },
@@ -28,7 +30,7 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3511
+   "points": 3524
   },
   {
    "source": "CWC weekly bulletin",
@@ -37,7 +39,15 @@
    "agreement_m": 0.05,
    "common_days": 346,
    "points": 358
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -3.298,
+   "agreement_m": 0.338,
+   "common_days": 40,
+   "points": 40
   }
  ],
- "updated": "2026-12-13T10:34:17"
+ "updated": "2026-12-29T19:33:22"
 }

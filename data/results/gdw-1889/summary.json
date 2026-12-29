@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1889",
  "name": "Vir Baji Pasalkar",
- "updated": "2026-12-13T11:46:40",
+ "updated": "2026-12-29T19:33:30",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 241,
-    "pairs": 206,
+    "levels": 336,
+    "pairs": 241,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530182563,
+      "points": 112
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -38,7 +40,7 @@
      }
     }
    },
-   "seconds": 195.0
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
@@ -48,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.1
+   "seconds": 7.4
   },
   "catchment": {
    "status": "ok",
@@ -77,12 +79,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "206 pairs"
+    "detail": "241 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

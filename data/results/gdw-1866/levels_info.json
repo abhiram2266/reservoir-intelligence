@@ -1,13 +1,15 @@
 {
  "sources": {
   "SWOT": {
-   "status": "no SWOT prior lake found for this reservoir"
+   "status": "ok",
+   "lake_id": 4530268033,
+   "points": 141
   },
   "DAHITI": {
    "status": "ok",
    "dahiti_id": 38449,
    "target": "Yeldari, Reservoir",
-   "points": 73
+   "points": 74
   },
   "CEA official": {
    "status": "not in CEA daily hydro reports"
@@ -28,13 +30,21 @@
    "points": 577
   },
   {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -2.817,
+   "agreement_m": 0.08,
+   "common_days": 52,
+   "points": 141
+  },
+  {
    "source": "DAHITI",
    "role": "aligned",
-   "offset_m": -2.792,
-   "agreement_m": 0.051,
-   "common_days": 30,
-   "points": 73
+   "offset_m": -2.793,
+   "agreement_m": 0.052,
+   "common_days": 31,
+   "points": 74
   }
  ],
- "updated": "2026-12-15T04:44:04"
+ "updated": "2026-12-29T19:32:59"
 }

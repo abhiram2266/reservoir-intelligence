@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1815",
  "name": "Kolar",
- "updated": "2026-12-15T04:40:34",
+ "updated": "2026-12-29T19:32:41",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 364,
-    "pairs": 353,
+    "levels": 491,
+    "pairs": 384,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4540071023,
+      "points": 145
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -38,7 +40,7 @@
      }
     }
    },
-   "seconds": 43.2
+   "seconds": 4.7
   },
   "storage": {
    "status": "ok",
@@ -48,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.6
+   "seconds": 7.4
   },
   "catchment": {
    "status": "ok",
@@ -77,12 +79,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "353 pairs"
+    "detail": "384 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

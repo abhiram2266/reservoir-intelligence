@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1865",
  "name": "Isapur",
- "updated": "2026-12-15T04:43:02",
+ "updated": "2026-12-29T19:33:04",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 578,
-    "pairs": 401,
+    "levels": 742,
+    "pairs": 426,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530253773,
+      "points": 191
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -38,7 +40,7 @@
      }
     }
    },
-   "seconds": 40.7
+   "seconds": 4.1
   },
   "storage": {
    "status": "ok",
@@ -49,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 3.1
+   "seconds": 7.9
   },
   "catchment": {
    "status": "ok",
@@ -80,12 +82,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "401 pairs"
+    "detail": "426 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

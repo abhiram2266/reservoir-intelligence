@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1778",
  "name": "Sirsi",
- "updated": "2026-12-13T02:34:10",
+ "updated": "2026-12-29T19:32:18",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 222,
-    "pairs": 175,
+    "levels": 469,
+    "pairs": 286,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4520098833,
+      "points": 194
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -31,24 +33,24 @@
      "CWC weekly bulletin": {
       "status": "ok",
       "name": "SIRSI",
-      "points": 222,
+      "points": 301,
       "first": "2020-10-12",
-      "last": "2025-05-08",
+      "last": "2026-12-10",
       "frl_m": 217.93
      }
     }
    },
-   "seconds": 45.0
+   "seconds": 4.4
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2020-2025"
+     "2020-2026"
     ],
     "comparisons": 0
    },
-   "seconds": 6.7
+   "seconds": 7.7
   },
   "catchment": {
    "status": "ok",
@@ -77,12 +79,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "175 pairs"
+    "detail": "286 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

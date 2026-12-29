@@ -1,7 +1,9 @@
 {
  "sources": {
   "SWOT": {
-   "status": "no SWOT prior lake found for this reservoir"
+   "status": "ok",
+   "lake_id": 4520098833,
+   "points": 194
   },
   "DAHITI": {
    "status": "no DAHITI target for this reservoir"
@@ -12,9 +14,9 @@
   "CWC weekly bulletin": {
    "status": "ok",
    "name": "SIRSI",
-   "points": 222,
+   "points": 301,
    "first": "2020-10-12",
-   "last": "2025-05-08",
+   "last": "2026-12-10",
    "frl_m": 217.93
   }
  },
@@ -22,8 +24,16 @@
   {
    "source": "CWC weekly bulletin",
    "role": "reference datum",
-   "points": 222
+   "points": 301
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -2.512,
+   "agreement_m": 0.445,
+   "common_days": 78,
+   "points": 194
   }
  ],
- "updated": "2026-12-13T02:32:01"
+ "updated": "2026-12-29T19:32:11"
 }

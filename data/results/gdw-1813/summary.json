@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1813",
  "name": "Barna",
- "updated": "2026-12-13T06:31:24",
+ "updated": "2026-12-29T19:32:42",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,17 +16,19 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 494,
-    "pairs": 357,
+    "levels": 828,
+    "pairs": 479,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4540070303,
+      "points": 177
      },
      "DAHITI": {
       "status": "ok",
       "dahiti_id": 7031,
       "target": "Barna, Reservoir",
-      "points": 85
+      "points": 278
      },
      "CEA official": {
       "status": "not in CEA daily hydro reports"
@@ -34,24 +36,25 @@
      "CWC weekly bulletin": {
       "status": "ok",
       "name": "BARNA DAM",
-      "points": 494,
+      "points": 573,
       "first": "2015-04-16",
-      "last": "2025-05-08",
+      "last": "2026-12-10",
       "frl_m": 348.55
      }
     }
    },
-   "seconds": 42.5
+   "seconds": 5.6
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2015-2025"
+     "2002-2016",
+     "2017-2026"
     ],
-    "comparisons": 0
+    "comparisons": 1
    },
-   "seconds": 6.7
+   "seconds": 8.1
   },
   "catchment": {
    "status": "ok",
@@ -80,12 +83,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "357 pairs"
+    "detail": "479 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

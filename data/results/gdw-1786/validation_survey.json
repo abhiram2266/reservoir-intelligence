@@ -4,12 +4,12 @@
   "check_L1": {
    "levels_m": [
     371.5,
-    374.18
+    374.23
    ],
-   "area_diff_pct": -8.0,
-   "area_rmse_km2": 1.25,
-   "best_shift_m": 0.5,
-   "rmse_at_best_shift_km2": 0.41
+   "area_diff_pct": -1.9,
+   "area_rmse_km2": 0.6,
+   "best_shift_m": 0.1,
+   "rmse_at_best_shift_km2": 0.54
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-9875",
  "name": "Itiadoh",
- "updated": "2026-12-14T14:27:35",
+ "updated": "2026-12-29T19:34:57",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,11 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 382,
-    "pairs": 382,
+    "levels": 69,
+    "pairs": 49,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530481473,
+      "points": 69
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -30,37 +32,20 @@
      },
      "CWC weekly bulletin": {
       "status": "not in CWC weekly bulletins"
-     },
-     "ICESat-2 laser + water frequency": {
-      "status": "ok",
-      "passes": 11,
-      "laser_points": 1113,
-      "bands": 13,
-      "levels_m": [
-       251.1,
-       255.12
-      ],
-      "areas_km2": [
-       37.5,
-       55.1
-      ],
-      "images_outside_range": 197,
-      "points": 382
      }
     }
    },
-   "seconds": 329.2
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2015-2016",
-     "2017-2026"
+     "2023-2026"
     ],
-    "comparisons": 1
+    "comparisons": 0
    },
-   "seconds": 3.0
+   "seconds": 7.1
   },
   "catchment": {
    "status": "ok",
@@ -91,12 +76,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, ICESat-2 laser + water frequency: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "382 pairs"
+    "detail": "49 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -111,7 +96,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "774.8 MCM"
+    "detail": "381.59 MCM"
    },
    {
     "data": "River discharge (gauge)",

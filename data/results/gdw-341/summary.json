@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-341",
  "name": "Sriram Sagar",
- "updated": "2026-12-12T15:44:07",
+ "updated": "2026-12-29T19:33:59",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,29 +16,32 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 34,
-    "pairs": 33,
+    "levels": 19,
+    "pairs": 9,
     "sources": {
      "SWOT": {
       "status": "ok",
-      "lake_id": 4530186513,
-      "points": 34
+      "lake_id": 4530240913,
+      "points": 19
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
      },
      "CEA official": {
       "status": "not in CEA daily hydro reports"
+     },
+     "CWC weekly bulletin": {
+      "status": "not in CWC weekly bulletins"
      }
     }
    },
-   "seconds": 35.4
+   "seconds": 3.5
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2023-2026"
+     "2024-2026"
     ],
     "comparisons": 0
    },
@@ -71,12 +74,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
    },
    {
     "data": "Image-level pairs for storage curves",
-    "status": "available",
-    "detail": "33 pairs"
+    "status": "limited",
+    "detail": "9 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -86,7 +89,7 @@
    {
     "data": "Catchment (HydroBASINS)",
     "status": "available",
-    "detail": "89,147 km\u00b2"
+    "detail": "90,250 km\u00b2"
    },
    {
     "data": "Official capacity (Global Dam Watch)",
@@ -115,7 +118,7 @@
  "recommendations": [
   {
    "text": "Account for upstream dams when estimating sediment inflow.",
-   "evidence": "609 dams lie upstream and trap part of the sediment before it arrives."
+   "evidence": "625 dams lie upstream and trap part of the sediment before it arrives."
   },
   {
    "text": "Do not plan desilting from this dashboard alone.",

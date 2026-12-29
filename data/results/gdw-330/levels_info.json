@@ -1,13 +1,15 @@
 {
  "sources": {
   "SWOT": {
-   "status": "no SWOT prior lake found for this reservoir"
+   "status": "ok",
+   "lake_id": 4540101533,
+   "points": 91
   },
   "DAHITI": {
    "status": "ok",
    "dahiti_id": 41625,
    "target": "Bargi, Reservoir",
-   "points": 105
+   "points": 107
   },
   "CEA official": {
    "status": "not in CEA daily hydro reports"
@@ -31,10 +33,18 @@
    "source": "DAHITI",
    "role": "aligned",
    "offset_m": -0.838,
-   "agreement_m": 0.066,
-   "common_days": 35,
-   "points": 105
+   "agreement_m": 0.071,
+   "common_days": 37,
+   "points": 107
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -1.106,
+   "agreement_m": 0.138,
+   "common_days": 33,
+   "points": 91
   }
  ],
- "updated": "2026-12-13T09:47:26"
+ "updated": "2026-12-29T19:34:22"
 }

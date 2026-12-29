@@ -1,7 +1,9 @@
 {
  "sources": {
   "SWOT": {
-   "status": "no SWOT prior lake found for this reservoir"
+   "status": "ok",
+   "lake_id": 4520006703,
+   "points": 137
   },
   "DAHITI": {
    "status": "no DAHITI target for this reservoir"
@@ -12,9 +14,9 @@
   "CWC weekly bulletin": {
    "status": "ok",
    "name": "RAJGHAT DAM",
-   "points": 163,
+   "points": 242,
    "first": "2022-01-06",
-   "last": "2025-05-08",
+   "last": "2026-12-10",
    "frl_m": 370.89
   }
  },
@@ -22,8 +24,16 @@
   {
    "source": "CWC weekly bulletin",
    "role": "reference datum",
-   "points": 163
+   "points": 242
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.283,
+   "agreement_m": 0.279,
+   "common_days": 52,
+   "points": 137
   }
  ],
- "updated": "2026-12-13T02:51:38"
+ "updated": "2026-12-29T19:32:10"
 }

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1798",
  "name": "Maithon (Maithon Reservoir)",
- "updated": "2026-12-23T08:16:05",
+ "updated": "2026-12-29T19:27:54",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 259,
-    "pairs": 162,
+    "levels": 1872,
+    "pairs": 173,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530662203,
-      "points": 49
+      "points": 50
      },
      "DAHITI": {
       "status": "ok",
@@ -35,10 +35,14 @@
      },
      "CWC weekly bulletin": {
       "status": "not in CWC weekly bulletins"
+     },
+     "Uploaded": {
+      "status": "ok",
+      "points": 1704
      }
     }
    },
-   "seconds": 8.2
+   "seconds": 5.6
   },
   "storage": {
    "status": "ok",
@@ -49,7 +53,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 14.4
+   "seconds": 7.8
   },
   "catchment": {
    "status": "ok",
@@ -80,12 +84,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, Uploaded: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "162 pairs"
+    "detail": "173 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -100,7 +104,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "1400.0 MCM"
+    "detail": "845.03 MCM"
    },
    {
     "data": "River discharge (gauge)",
