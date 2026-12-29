@@ -21,30 +21,42 @@
    "first": "2015-04-16",
    "last": "2026-12-10",
    "frl_m": 359.66
+  },
+  "Uploaded": {
+   "status": "ok",
+   "points": 1528
   }
  },
  "alignment": [
   {
-   "source": "CWC weekly bulletin",
+   "source": "State gauge (CG WRD)",
    "role": "reference datum",
+   "points": 1528
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": 0.0,
+   "agreement_m": 0.0,
+   "common_days": 215,
    "points": 580
   },
   {
    "source": "SWOT",
    "role": "aligned",
-   "offset_m": -0.285,
-   "agreement_m": 0.039,
-   "common_days": 65,
+   "offset_m": -0.343,
+   "agreement_m": 0.069,
+   "common_days": 21,
    "points": 155
   },
   {
    "source": "DAHITI",
    "role": "aligned",
    "offset_m": -0.428,
-   "agreement_m": 0.063,
-   "common_days": 51,
+   "agreement_m": 0.034,
+   "common_days": 44,
    "points": 122
   }
  ],
- "updated": "2026-12-29T19:33:47"
+ "updated": "2026-12-29T20:30:44"
 }

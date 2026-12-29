@@ -201,3 +201,18 @@ def test_levels_use_the_current_satellite_lake():
         if link and s.get("lake_id") != link and not str(s.get("status", "")).startswith("left out"):
             stale.append(rid)
     assert set(stale) <= {"gdw-7663", "gdw-1925"}, stale      # Mylavaram (its link is Gandikota), Kadra: being re-measured
+
+
+def test_same_slice_uses_only_original_tables_and_gives_sane_silt():
+    """Level tables must be the original design ones (never lowered by a survey), and the slice silt must stay inside the lake."""
+    from ris import catalog, satsilt, scene, store
+    done = 0
+    for rid, t in satsilt._tables().items():
+        assert t.level_m.is_monotonic_increasing and t.live_mcm.diff().dropna().ge(-1e-6).all()
+        live0 = scene._design_live(catalog.Reservoir.from_dict(store.read_json(rid, "reservoir")))
+        m = satsilt.sliced(rid, live0)
+        if m:
+            done += 1
+            assert abs(m["loss_mcm"]) < 0.6 * t.live_mcm.iloc[-1] and m["seen_share"] >= satsilt.MIN_COVER
+            assert satsilt.sliced(rid, live0 * 1.2 if live0 else float(t.live_mcm.iloc[-1]) * 1.2) is None
+    assert done >= 5

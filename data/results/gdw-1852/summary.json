@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1852",
  "name": "Ravishankar Sagar",
- "updated": "2026-12-26T08:15:45",
+ "updated": "2026-12-29T20:30:30",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 277,
-    "pairs": 133,
+    "levels": 1893,
+    "pairs": 248,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -28,27 +28,32 @@
       "status": "ok",
       "dahiti_id": 39439,
       "target": "Ganrel, Reservoir",
-      "points": 210
+      "points": 212
      },
      "CEA official": {
       "status": "not in CEA daily hydro reports"
      },
      "CWC weekly bulletin": {
       "status": "not in CWC weekly bulletins"
+     },
+     "Uploaded": {
+      "status": "ok",
+      "points": 1690
      }
     }
    },
-   "seconds": 9.6
+   "seconds": 6.3
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2018-2026"
+     "2015-2016",
+     "2017-2026"
     ],
-    "comparisons": 0
+    "comparisons": 1
    },
-   "seconds": 10.4
+   "seconds": 8.5
   },
   "catchment": {
    "status": "ok",
@@ -77,12 +82,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, Uploaded: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "133 pairs"
+    "detail": "248 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

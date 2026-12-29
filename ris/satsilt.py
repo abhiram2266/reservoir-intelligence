@@ -52,6 +52,34 @@ def measured(rid: str, live0: float | None) -> dict | None:
     return {"live_mcm": c["live_mcm"], "year": (c["years"][0] + c["years"][1]) / 2, "seen_share": c["measured_share"]}
 
 
+@lru_cache(1)
+def _tables() -> dict[str, pd.DataFrame]:
+    p = ROOT / "data" / "official" / "level_tables.csv"        # the state department's original level -> usable storage tables
+    return dict(tuple(pd.read_csv(p).groupby("rid"))) if p.exists() else {}
+
+
+def sliced(rid: str, live0: float | None) -> dict | None:
+    """Silt from the same slice of the lake, then and now: original storage between two levels (department's table) minus storage
+    between them today (satellite areas on gauge days). Needs no lowest usable level; the unseen part below gets the same share.
+    Rules and tests: docs/paper/gap1_results.md, "Same-slice method" (independent test on 5 unused dams: 25 -> 7 % median)."""
+    t = _tables().get(rid); pr = store.read_df(rid, "pairs", ["date"])
+    if t is None or pr is None or not len(pr):
+        return None
+    full, cap = float(t.full_m.iloc[0]), float(t.live_mcm.iloc[-1])
+    p = pr[(pr.date.dt.year >= pr.date.dt.year.max() - 9) & (pr.level_m <= full + .5)]
+    if len(p) < 10 or (live0 and abs(cap / live0 - 1) >= .05):       # a table already lowered by a survey must not get in
+        return None
+    h1 = max(float(p.level_m.quantile(.01)), float(t.level_m.min()))
+    orig = cap - float(np.interp(h1, t.level_m, t.live_mcm))
+    if orig / cap < MIN_COVER or (p.level_m >= full - .1 * (full - h1)).sum() < 3:
+        return None
+    c = storage.live_capacity(p, h1, full, n_boot=20)
+    if not c:
+        return None
+    loss = (orig - c["live_mcm"]) / orig * cap
+    return {"live_mcm": cap - loss, "loss_mcm": loss, "year": (c["years"][0] + c["years"][1]) / 2, "seen_share": orig / cap}
+
+
 def fuse(model: float, meas: float, cap: float) -> tuple[float, float, float]:
     """(most likely, 5 %, 95 %) silt volume from the model figure and the measured figure."""
     lp = (-.5 * ((np.log(_F) - np.log(min(model / cap, .95))) / TAU) ** 2
@@ -65,12 +93,12 @@ def correct(rid: str, est: dict | None, year_built: float, cap: float, catch: fl
     """The model estimate `est` for `year`, corrected by the satellites where they can be trusted (est unchanged otherwise)."""
     if not est or est.get("dead_loss_mcm") is None or cap_reason == "too large":
         return est
-    m = measured(rid, live0)
+    m = sliced(rid, live0) or measured(rid, live0)
     if not m:
         return est
     then = siltmodel.estimate(year_built, cap, catch, m["year"], live0, key) if m["year"] > year_built else None
     scale = est["loss_mcm"] / then["loss_mcm"] if then else 1.0            # silt since / before the measuring years
-    meas = (live0 - m["live_mcm"]) * scale + est["dead_loss_mcm"]
+    meas = m.get("loss_mcm", (live0 or 0) - m["live_mcm"]) * scale + est["dead_loss_mcm"]
     v, lo, hi = fuse(est["loss_mcm"], meas, cap)
     return {**est, "loss_mcm": v, "loss_lo_mcm": min(lo, v), "loss_hi_mcm": max(hi, v), "model_only_mcm": est["loss_mcm"],
             "satellite_loss_mcm": meas, "seen_share": m["seen_share"], "corrected": True}

@@ -13,14 +13,26 @@
   },
   "CWC weekly bulletin": {
    "status": "not in CWC weekly bulletins"
+  },
+  "Uploaded": {
+   "status": "ok",
+   "points": 1455
   }
  },
  "alignment": [
   {
-   "source": "SWOT",
+   "source": "State gauge (CG WRD)",
    "role": "reference datum",
+   "points": 1455
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.425,
+   "agreement_m": 0.077,
+   "common_days": 24,
    "points": 76
   }
  ],
- "updated": "2026-12-26T08:13:51"
+ "updated": "2026-12-29T20:30:19"
 }

@@ -566,3 +566,11 @@ Dudhawa, Gej, Ghongha, Ghunghutta/Shyam, Jhumka, Khamhar Pakut, Kinkari, Matiyam
 Areas: up to 40 clear Sentinel-2 images per dam, 2016-2025, within 2 days of a gauge reading, spread over the levels. PASS if mean log silt error of the dams that pass the
 checks is lower than the model alone AND more of them get better than worse. Run once; the result stands whatever it is.
 Before any area or score was seen: Kinkari's link corrected from GDW 5038 (Kumhari, 11.6 MCM) to 9858 (16.79 MCM, Kinkari's own capacity).
+
+**RESULT, independent test (run once, `cg_new_score.py score`): PASS.** 5 of 13 dams pass the checks. Silt error model -> same slice: Dudhawa +16 -> -11 %, Kinkari
++15 -> +7 %, Matiyamoti -25 -> +6 %, Saroda +55 -> +5 %, Gej +529 -> +536 % (0.46 MCM of silt, 2 % of the lake). Median 25 -> 7 %, mean log 0.572 -> 0.428,
+4 better, 1 worse, p = 0.125: supports the method, too few dams to prove it. Adopted in the app for dams with a department level table (`satsilt.sliced`).
+
+**In the app (2026-12-29).** 67 dams corrected (was 63). Corrected surveyed dams (35): silt median 45.8 % model -> 31.3 %; all 81 surveyed: 45.6 % model -> 38.6 %
+(was 39.8 %); capacity today 8.2 -> 6.3 % (was 6.5 %); survey inside the 90 % range 88 %. Four of the state's surveys (Ravishankar Sagar, Murumsilli, Sikasar, Gondli)
+are in the register but not linked in the app, so they are not in these numbers.

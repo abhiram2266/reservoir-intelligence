@@ -9,29 +9,41 @@
    "status": "ok",
    "dahiti_id": 39439,
    "target": "Ganrel, Reservoir",
-   "points": 210
+   "points": 212
   },
   "CEA official": {
    "status": "not in CEA daily hydro reports"
   },
   "CWC weekly bulletin": {
    "status": "not in CWC weekly bulletins"
+  },
+  "Uploaded": {
+   "status": "ok",
+   "points": 1690
   }
  },
  "alignment": [
   {
-   "source": "DAHITI",
+   "source": "State gauge (CG WRD)",
    "role": "reference datum",
-   "points": 210
+   "points": 1690
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.7,
+   "agreement_m": 0.099,
+   "common_days": 65,
+   "points": 212
   },
   {
    "source": "SWOT",
    "role": "aligned",
-   "offset_m": 0.684,
-   "agreement_m": 0.505,
-   "common_days": 12,
+   "offset_m": -0.103,
+   "agreement_m": 0.421,
+   "common_days": 28,
    "points": 77
   }
  ],
- "updated": "2026-12-26T08:15:35"
+ "updated": "2026-12-29T20:30:21"
 }

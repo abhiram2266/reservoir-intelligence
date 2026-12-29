@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-331",
  "name": "Bango (Bango Reservoir)",
- "updated": "2026-12-29T19:33:55",
+ "updated": "2026-12-29T20:30:52",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 813,
-    "pairs": 423,
+    "levels": 2105,
+    "pairs": 463,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -40,10 +40,14 @@
       "first": "2015-04-16",
       "last": "2026-12-10",
       "frl_m": 359.66
+     },
+     "Uploaded": {
+      "status": "ok",
+      "points": 1528
      }
     }
    },
-   "seconds": 4.9
+   "seconds": 5.6
   },
   "storage": {
    "status": "ok",
@@ -54,7 +58,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 7.6
+   "seconds": 7.8
   },
   "catchment": {
    "status": "ok",
@@ -83,12 +87,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok, Uploaded: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "423 pairs"
+    "detail": "463 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

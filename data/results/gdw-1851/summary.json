@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1851",
  "name": "Tandula",
- "updated": "2026-12-23T08:34:09",
+ "updated": "2026-12-29T20:30:27",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 390,
-    "pairs": 403,
+    "levels": 1817,
+    "pairs": 512,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -37,20 +37,24 @@
       "first": "2020-01-30",
       "last": "2026-12-10",
       "frl_m": 332.2
+     },
+     "Uploaded": {
+      "status": "ok",
+      "points": 1535
      }
     }
    },
-   "seconds": 7.6
+   "seconds": 5.0
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2020-2026"
+     "2015-2026"
     ],
     "comparisons": 0
    },
-   "seconds": 12.3
+   "seconds": 8.1
   },
   "catchment": {
    "status": "ok",
@@ -79,12 +83,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok, Uploaded: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "403 pairs"
+    "detail": "512 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

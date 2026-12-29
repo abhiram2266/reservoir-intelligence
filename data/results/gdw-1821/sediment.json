@@ -1,33 +1,39 @@
 {
  "year_built": 1930.0,
- "rate_mcm_yr": 0.2489205495993413,
+ "rate_mcm_yr": 0.42333988406287,
  "original_mcm": 151.2,
+ "original_source": null,
  "anchor": null,
  "kind": "modelled",
- "rate_lo_mcm_yr": 0.029994315072852697,
- "rate_hi_mcm_yr": 0.7848604674194728,
+ "rate_lo_mcm_yr": 0.11764680199622589,
+ "rate_hi_mcm_yr": 0.5944175016898047,
  "range_kind": "90% range of the model's tested errors",
  "held_out": true,
- "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; typical error about 48%",
+ "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; corrected by the usable space satellites measure today (typical error 35% on 33 checked dams, early result)",
+ "satellite_check": {
+  "model_only_mcm": 24.0,
+  "satellite_mcm": 41.9,
+  "seen_share": 0.8193535066341734
+ },
  "dead_zone": {
-  "dead0_mcm": 3.56,
+  "dead0_mcm": 3.55,
   "dead_loss_mcm": 2.48,
   "dead_fill": 0.7,
   "dead_lo_mcm": 0.44,
-  "dead_hi_mcm": 3.56,
+  "dead_hi_mcm": 3.55,
   "dead_tier": "low",
   "dead_typical_error_pct": 34.2
  },
  "survey_check": {
   "year": 2021,
   "survey_mcm": 40.96,
-  "ours_mcm": 24.0,
-  "error_pct": -41.4,
+  "ours_mcm": 40.9,
+  "error_pct": -0.3,
   "in_range": true,
   "independent": true,
   "survey_dead_mcm": 3.3,
   "ours_dead_mcm": 2.5,
-  "dead_error_pct": -24.4
+  "dead_error_pct": -24.5
  },
  "type": "II",
  "shape_factor_m": 3.35,
@@ -38,13 +44,13 @@
   81.63493,
   22.4109
  ],
- "dead_share": 0.103,
+ "dead_share": 0.061,
  "dead_share_source": "dead-zone model",
  "mddl_depth_m": 13.2,
  "now_year": 2026,
- "loss_now_mcm": 23.9,
- "loss_now_lo_mcm": 2.9,
- "loss_now_hi_mcm": 75.3,
+ "loss_now_mcm": 40.6,
+ "loss_now_lo_mcm": 11.3,
+ "loss_now_hi_mcm": 57.1,
  "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the survey-free silt model (the dam's own survey is only a check)",
  "loss_max_mcm": 83.4
 }

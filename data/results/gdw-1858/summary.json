@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1858",
  "name": "Sondur",
- "updated": "2026-12-26T08:17:06",
+ "updated": "2026-12-29T20:30:49",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 163,
-    "pairs": 115,
+    "levels": 1811,
+    "pairs": 252,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -37,20 +37,25 @@
       "first": "2025-03-27",
       "last": "2026-12-10",
       "frl_m": 471.065
+     },
+     "Uploaded": {
+      "status": "ok",
+      "points": 1704
      }
     }
    },
-   "seconds": 7.7
+   "seconds": 4.2
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2023-2026"
+     "2012-2016",
+     "2017-2026"
     ],
-    "comparisons": 0
+    "comparisons": 1
    },
-   "seconds": 10.0
+   "seconds": 7.9
   },
   "catchment": {
    "status": "ok",
@@ -81,12 +86,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok, Uploaded: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "115 pairs"
+    "detail": "252 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
