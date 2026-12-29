@@ -228,3 +228,18 @@ def test_same_slice_uses_only_original_tables_and_gives_sane_silt():
             assert abs(m["loss_mcm"]) < 0.6 * t.live_mcm.iloc[-1] and m["seen_share"] >= satsilt.MIN_COVER
             assert satsilt.sliced(rid, live0 * 1.2 if live0 else float(t.live_mcm.iloc[-1]) * 1.2) is None
     assert done >= 5
+
+
+def test_official_gauge_is_the_zero_point():
+    """A longer satellite record must not shift the official gauge (Sathanur was 2.6 m off, silt error 173 % instead of 11 %)."""
+    import pandas as pd
+    from ris import levels, store
+    d = pd.date_range("2024-01-01", periods=60)
+    sat = pd.DataFrame({"date": d, "level_m": 102.0, "level_unc_m": .1, "source": "SWOT"})
+    gauge = pd.DataFrame({"date": d[:20], "level_m": 100.0, "level_unc_m": .01, "source": "CWC weekly bulletin"})
+    assert abs(levels.align_sources([sat, gauge])[0].level_m - 100).max() < 1e-6
+    assert abs(levels.align_sources([sat])[0].level_m - 102).max() < 1e-6
+    for rid in store.processed_ids():
+        al = (store.read_json(rid, "levels_info") or {}).get("alignment") or []
+        assert not any(n["role"] == "aligned" and n["source"].startswith(levels.OFFICIAL) and abs(n["offset_m"]) > 0.3
+                       for n in al[1:] if not al[0]["source"].startswith(levels.OFFICIAL)), rid

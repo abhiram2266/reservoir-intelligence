@@ -594,3 +594,18 @@ Source: the state's public dashboard apwrims.ap.gov.in (no login): level -> stor
 - Correction before any area or score was seen (2026-12-30): Yeleru IS in the app (gdw-21959) but its survey was never linked there, so it was never in the app's score. Its link here is by name, year and capacity (1991, 682.72 MCM).
   Any earlier appearance of these three dams in this file's experiments is listed with the result.
 - Also fixed before any area was seen: gauge readings go through `ap_gauges.clean` (single typing slips, and figures repeated for 45+ days, removed).
+
+**RESULT, second independent test (run once, `ap_new.py score`): PASS by the rule, weak evidence.** Model -> same slice: Raiwada 0 -> -29 %, Thandava +5 -> -14 %, Yeleru +123 -> +70 %.
+Pooled with Chhattisgarh, 8 dams: median 20 -> 12 %, mean log 0.465 -> 0.395, 5 better, 3 worse, p = 0.46. On the three Andhra dams alone the median got worse (5 -> 29 %). Raiwada's areas are bad (outline
+66.7 km2 for a 6 km2 lake, level/area rank match 0.32, "measured" loss -73 %, which is impossible): the frozen checks let it through and it is counted. The 25 -> 7 % of the first test should not be quoted alone.
+
+**RESULT, Tamil Nadu tables (scored once, `tn_slice.py score`): NOT adopted.** Two of six dams pass the checks: Krishnaraja Sagar +101 -> +61 %, Mettur +4 -> -20 %. Mean log 0.371 -> 0.348 but 1 better, 1 worse, and the
+rule asked for more better than worse. Two script slips were fixed before scoring ("krishna" also matched Krishnagiri; Mettur's listed capacity is its usable one, not gross). Kabini (0.53 m) and Sathanur (2.61 m) left out: levels disagree.
+
+## Official gauge is always the zero point: RULE (2026-12-30, written before scoring)
+`levels.align_sources` put every source on the datum of the LONGEST record. In 8 dams that is a satellite, so official gauge readings were shifted (Sathanur +2.61 m, Panchet +1.60, Bennithora +1.27, Majalgaon +0.64, Karanja -0.59,
+Vaigai -2.59 m) and then compared with the official full and lowest levels. Now, when an official source (CWC, CEA, state or government gauge) shares 5+ days with the reference, the whole merged record is shifted back to the official
+datum. Alwandi and Manjara share too few days (0 and 4): unchanged. This is a correctness repair, survey-free, applied to all dams and kept unless something breaks; the score before and after is reported whatever it is.
+
+**RESULT, official gauge as zero point: KEPT.** Highest levels now meet the official full level (Sathanur 222.27 against 222.20 m, Majalgaon 431.80 against 431.80). Silt error Sathanur +173 -> +11 %, Majalgaon +51 -> +11 %, no surveyed
+dam worse; Bennithora 8.1 -> 8.3 MCM (no survey). All 81: median 38.6 -> 38.1 %, mean 115 -> 113 %, mean log 0.578 -> 0.563; within 25 %: 27 -> 29 dams. Small in the overall median because only two surveyed dams change.

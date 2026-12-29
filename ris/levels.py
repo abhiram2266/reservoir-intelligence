@@ -304,6 +304,9 @@ def parse_upload(content: bytes | str, source_name: str = "Uploaded") -> pd.Data
 
 
 # ----------------------------------------------------------------------------------- merge
+OFFICIAL = ("CWC weekly", "CEA official", "State gauge", "Government gauge")
+
+
 def align_sources(frames: list[pd.DataFrame], min_common: int = 5) -> tuple[pd.DataFrame, list[dict]]:
     """Shift every source onto the datum of the longest record using median differences on common days.
 
@@ -336,6 +339,18 @@ def align_sources(frames: list[pd.DataFrame], min_common: int = 5) -> tuple[pd.D
             notes.append({"source": src, "role": "not used (too few common days to align datums)",
                           "common_days": len(common), "points": len(f)})
     out = pd.concat(merged).sort_values(["date", "source"])
+    # full and lowest levels are official figures, so the official gauge is the zero point even when a satellite record is longer
+    gauge = [n for n in notes[1:] if n["role"] == "aligned" and n["source"].startswith(OFFICIAL)]
+    if gauge and not notes[0]["source"].startswith(OFFICIAL):
+        best = max(gauge, key=lambda n: n["common_days"])
+        off = best["offset_m"]
+        out["level_m"] -= off
+        out["offset_m"] -= off
+        for n in notes:
+            if n["role"] == "aligned":
+                n["offset_m"] = round(n["offset_m"] - off, 3)
+        notes[0].update(role="longest record, on the official gauge's datum", offset_m=round(-off, 3))
+        notes.append({"source": best["source"], "role": "official datum", "shift_m": round(-off, 3)})
     return out.drop_duplicates("date").reset_index(drop=True), notes
 
 

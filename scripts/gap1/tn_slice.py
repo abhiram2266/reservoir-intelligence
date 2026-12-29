@@ -6,12 +6,12 @@ ROOT = Path(__file__).resolve().parents[2]; sys.path.insert(0, str(ROOT))
 from sklearn.isotonic import IsotonicRegression  # noqa: E402
 from ris import catalog, satsilt, scene, store  # noqa: E402
 M = .0283168
-DAMS = {"krishna": "gdw-1946", "kabini": "gdw-1950", "hemavathy": "gdw-1940", "sathanur": "gdw-7669", "mettur": "gdw-367", "parambikulam": "gdw-1956"}
+DAMS = {"krishna raja": "gdw-1946", "kabini": "gdw-1950", "hemavathy": "gdw-1940", "sathanur": "gdw-7669", "mettur": "gdw-367", "parambikulam": "gdw-1956"}
 q = pd.read_csv("D:/ris-tools/tn_levels/levels.csv", parse_dates=["date"]).dropna(subset=["level_ft", "storage_mcft", "full_ft", "cap_mcft"]); T, R = [], []
 for k, rid in DAMS.items():
     res = catalog.Reservoir.from_dict(store.read_json(rid, "reservoir")); gross, live = res.attrs["cap_mcm"], scene._design_live(res); frl = satsilt.levels(rid)[0]
     g = q[q.dam.str.startswith(k)].copy(); g["cap"] = g.cap_mcft * M
-    kind = "gross" if abs(g.cap.median() / gross - 1) < .05 else "usable"; ref = gross if kind == "gross" else live
+    kind = "gross" if not live or abs(g.cap.median() / gross - 1) < abs(g.cap.median() / live - 1) else "usable"; ref = gross if kind == "gross" else live
     row = dict(dam=k, rid=rid, n=len(g), kind=kind, listed=g.cap.median(), ref=ref, live=live, frl=frl)
     if not (ref and live and frl): R.append({**row, "why": "no full level or usable start"}); continue
     g = g[((g.cap / ref - 1).abs() < .05) & (g.level_ft <= g.full_ft + .5)]

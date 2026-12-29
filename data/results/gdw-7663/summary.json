@@ -1,23 +1,22 @@
 {
  "reservoir_id": "gdw-7663",
  "name": "Mylavaram Dam",
- "updated": "2026-12-12T16:57:21",
+ "updated": "2026-12-29T22:15:08",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 435,
-    "all_dates": 1430,
-    "first_year": 2015,
+    "usable_dates": 622,
+    "all_dates": 2138,
+    "first_year": 1988,
     "last_year": 2026
-   },
-   "seconds": 240.1
+   }
   },
   "levels": {
    "status": "ok",
    "info": {
     "levels": 106,
-    "pairs": 65,
+    "pairs": 68,
     "sources": {
      "SWOT": {
       "status": "no SWOT prior lake found for this reservoir"
@@ -35,8 +34,7 @@
       "status": "not in CWC weekly bulletins"
      }
     }
-   },
-   "seconds": 85.0
+   }
   },
   "storage": {
    "status": "ok",
@@ -46,7 +44,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 14.7
+   "seconds": 7.4
   },
   "catchment": {
    "status": "ok",
@@ -70,7 +68,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "435 usable dates, 2015-2026"
+    "detail": "622 usable dates, 1988-2026"
    },
    {
     "data": "Water levels",
@@ -80,7 +78,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "65 pairs"
+    "detail": "68 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -95,7 +93,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "222.7 MCM"
+    "detail": "283.0 MCM"
    },
    {
     "data": "River discharge (gauge)",
