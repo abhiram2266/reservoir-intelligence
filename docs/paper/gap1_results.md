@@ -524,3 +524,45 @@ SWOT agrees with the dams' own gauges to 0.03-0.45 m. Dams corrected in the app 
 surveyed dams median silt error 35.3 -> 35.3 %, mean log 0.441 -> 0.443, 0 better, 4 worse, each by at most about 2 points; all 81: 39.8 % both. By the rule the reason was
 looked for: these four already had full gauge records, SWOT adds 2023-26 points and shifts the area curve very slightly. Kept as a data repair,
 not as an accuracy gain: Sriram Sagar was on a neighbouring lake, and 12 dams ran on terrain or laser ground levels in place of measured water levels.
+
+## Chhattisgarh gauge levels (2026-12-29, night)
+Source: daily tank gauge reports of the state Water Resources Department (cgwrd.in, public; 1,792 reports listed, 2013-2025): full level, water level and usable
+storage from the department's level table, for about 40 dams. Kharung ("Kharang"), Maniyari, Kodar and Kharkhara are surveyed app dams (2021) that had no gauge levels.
+**RULES, written before any scoring:**
+1. Levels and full level come from the reports. Lowest usable level = the level where the department's own table reaches zero usable storage (from its
+   level / storage pairs). That table is only accepted if its usable storage at full level equals the starting (design) figure within 5 %, so no
+   survey result can enter through it.
+2. The gauge must agree with SWOT where they share days (spread after removing a constant shift < 0.5 m).
+3. App dams use their existing lake areas and all the app's existing checks and settings, unchanged.
+4. Primary score: surveyed dams that are corrected this way. Adopt if their mean log silt error is lower than the model alone. Every dam is reported, also those
+   the checks reject. The surveys of these dams were already opened in earlier tests and the group is small: this is supporting evidence, not proof.
+
+**First run.** Gauges agree with SWOT to 0.04-0.42 m on all 11 app dams. A formula fault gave impossible lowest levels; replaced by reading the table near zero storage.
+Then 5 of 11 dams never ran low enough to read it. Extending the table by its shape was tested WITHOUT surveys on 7 dams that did run dry
+(`cg_low_check.py`): 23-30 % of the depth too low. REJECTED. With the levels that can be read only Kodar is newly corrected (37 -> 32 %).
+
+**Same-slice method, RULE written before scoring:** no lowest level is needed. For the levels h1 (lowest level with a lake area, last 10 years) to full level:
+original storage = department's table (full minus h1), storage today = satellite areas integrated over the same slice (the app's `storage.live_capacity`).
+Loss in the slice = the difference; the part below h1 is given the same percentage loss. Then the app's own steps: add the model's bottom part,
+Bayes with the same sigma / nu / tau. Checks: slice holds >= 80 % of the original usable storage; table within 5 % of the starting usable storage; gauge vs
+SWOT spread < 0.5 m; 3+ areas in the top tenth. Score all surveyed app dams of the state (11, year 2021, own lake held out of the model). Adopt for dams with a department table if
+mean log silt error of the corrected ones is lower than both the model alone and the app now. Seen surveys, small group: supporting evidence only.
+
+**RESULT, same-slice method, Chhattisgarh.** 6 of 11 surveyed app dams pass the checks. Median silt error: model 107 %, app 66 %, same-slice 39 %; mean log
+0.799 / 0.763 / 0.370; 5 better, 1 worse than the model (sign pattern of 6 dams: not significant). All 11: 0.777 -> 0.563. Passes the rule.
+
+**Same slice across India, RULE written before scoring.** The CWC weekly bulletins give level and usable storage together, i.e. each dam's level table. Same code,
+same checks, same settings, nothing tuned: table = isotonic level -> storage from the bulletin; accepted only if its storage at full level is within 5 % of the
+starting usable storage (a table already updated by a survey is lower and is refused). Score every surveyed app dam outside Chhattisgarh. Adopt nationally if, on the
+dams it corrects, mean log silt error is lower than the app now (which already corrects many with the lowest-level method); else keep the app's
+method where it exists, and use same-slice only for dams the app does not correct, if it beats the model there.
+
+**RESULT, same slice across India (`slice_india.py`).** 18 surveyed dams pass the checks: median 39 % (app) vs 41 % (same slice), mean log 0.527 -> 0.514, 8 better, 10 worse,
+p = 0.93; surveys since 2015: 0.375 -> 0.421. The mean is lower by the letter of the rule, but this is no difference, and it is worse on recent surveys:
+NOT used in place of the app's method.
+
+**Independent test on new Chhattisgarh dams, RULE written before measuring anything:** the surveyed dams of the state that are not in the app (Baherakhar, Balar, Banki, Chhirpani,
+Dudhawa, Gej, Ghongha, Ghunghutta/Shyam, Jhumka, Khamhar Pakut, Kinkari, Matiyamoti, Saroda). Same-slice code frozen as in `cg_slice.py` (same checks, sigma, nu, tau).
+Areas: up to 40 clear Sentinel-2 images per dam, 2016-2025, within 2 days of a gauge reading, spread over the levels. PASS if mean log silt error of the dams that pass the
+checks is lower than the model alone AND more of them get better than worse. Run once; the result stands whatever it is.
+Before any area or score was seen: Kinkari's link corrected from GDW 5038 (Kumhari, 11.6 MCM) to 9858 (16.79 MCM, Kinkari's own capacity).
