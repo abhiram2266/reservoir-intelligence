@@ -25,3 +25,11 @@ if __name__ == "__main__":
             for sig in (.03, .05, .07, .1): print(f"  t{nu} sigma {sig}: ", score(q, run(q, sig, nu, .95)))
     print("prior width"); 
     for tau in (.6, .8, 1.2): print(f"  t2 sigma .05 tau {tau}: ", score(y, run(y, .05, 2, tau)))
+
+
+def fuse(mod, meas, cap, sig=.07, nu=2, tau=.95):
+    """Most likely silt (posterior mode): if model and satellite agree, that is the answer. The posterior MEDIAN used in the
+    first locked run sat below both sources even when they agreed (Bhakra 1,601 and 1,632 gave 1,435)."""
+    if not meas == meas: return mod
+    lp = -.5 * ((np.log(f) - np.log(min(mod / cap, .95))) / tau) ** 2 - (nu + 1) / 2 * np.log1p(((f - meas / cap) / sig) ** 2 / nu)
+    return float(f[np.argmax(lp)] * cap)

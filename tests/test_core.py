@@ -171,3 +171,13 @@ def test_dam_facts_pick_prefers_measured_evidence():
     assert pick(1100, True, 504, 583, nan) == (1100, "gdw")                    # Nizam Sagar: register below the measured space
     assert pick(270, True, nan, 200, nan) == (270, "gdw")
     assert fix_units(0.539, 539.0) == 539.0 and fix_units(97.4, 72.9) == 97.4
+
+
+def test_satellite_correction_moves_toward_a_good_reading_and_ignores_none():
+    from ris import satsilt
+    v, lo, hi = satsilt.fuse(100, 200, 1000)             # model 100, satellites 200 MCM
+    assert 100 < v < 230 and lo <= v <= hi
+    assert abs(satsilt.fuse(200, 200, 1000)[0] - 200) < 10    # both agree: the answer stays there
+    est = {"loss_mcm": 100.0, "dead_loss_mcm": 20.0}
+    assert satsilt.correct("no-such-lake", est, 1970, 1000, 500, 2026.5, 800, None) is est        # no reading: model kept
+    assert satsilt.correct("no-such-lake", est, 1970, 1000, 500, 2026.5, 800, None, "too large") is est

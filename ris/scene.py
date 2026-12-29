@@ -242,6 +242,17 @@ def lake_key(res: Reservoir) -> str | None:
     return ((s.get("state") or "").lower() + "|" + (s.get("name") or "").lower()).strip() if s.get("name") else None
 
 
+def _estimate(res: Reservoir, b, cap, catch, year: float, key: str | None) -> dict | None:
+    """Our silt answer for `year`: the survey-free model, corrected by satellite-measured space where that passes the
+    checks in ris/satsilt.py. A dam's own sonar survey is never used."""
+    from . import satsilt, siltmodel
+    from .catalog import dam_facts
+    live = _design_live(res)
+    e = siltmodel.estimate(float(b), float(cap), float(catch), year, live, key)
+    why = (dam_facts().get(int(res.id.split("-")[1])) or {}).get("cap_reason") if res.id.startswith("gdw-") else None
+    return satsilt.correct(res.id, e, float(b), float(cap), float(catch), year, live, key, why)
+
+
 def sediment_volume(res: Reservoir) -> dict | None:
     """Storage lost to sediment over time, from OUR survey-free model for every dam:
     {"year_built", "rate_mcm_yr", "source", "kind", "anchor", "survey_check"}. A dam's own sonar survey is never
@@ -249,10 +260,9 @@ def sediment_volume(res: Reservoir) -> dict | None:
     the model used is one that never saw that survey (held-out fold)."""
     b, cap = res.attrs.get("year_dam"), res.attrs.get("cap_mcm")
     catch = (store.read_json(res.id, "catchment") or {}).get("area_km2") or res.attrs.get("catch_skm")
-    from . import siltmodel
     now = date.today().year + 0.5
     key = lake_key(res)
-    est = siltmodel.estimate(float(b), float(cap), float(catch), now, _design_live(res), key) if b and cap and catch else None
+    est = _estimate(res, b, cap, catch, now, key) if b and cap and catch else None
     if est:
         age = now - float(b)
         out = {"year_built": float(b), "rate_mcm_yr": est["loss_mcm"] / age, "original_mcm": float(cap), "original_source": res.attrs.get("cap_source"), "anchor": None,
@@ -260,7 +270,11 @@ def sediment_volume(res: Reservoir) -> dict | None:
                "range_kind": "90% range of the model's tested errors", "held_out": est.get("held_out", False),
                "source": f"silt model trained on 438 CWC sonar surveys (age, capacity, catchment)"
                          + (", with this dam's own survey left out" if est.get("held_out") else "")
-                         + f"; typical error about {est['typical_error_pct']}%"}
+                         + ("; corrected by the usable space satellites measure today (typical error 35% on 33 checked dams, early result)"
+                            if est.get("corrected") else f"; typical error about {est['typical_error_pct']}%")}
+        if est.get("corrected"):
+            out["satellite_check"] = {"model_only_mcm": round(est["model_only_mcm"], 1),
+                                      "satellite_mcm": round(est["satellite_loss_mcm"], 1), "seen_share": est["seen_share"]}
         if est.get("dead_loss_mcm") is not None:
             out["dead_zone"] = {k: round(v, 2) if isinstance(v, float) else v for k, v in est.items() if k.startswith("dead")}
         out["survey_check"] = _survey_check(res, b, cap, catch, key)
@@ -278,13 +292,12 @@ def sediment_volume(res: Reservoir) -> dict | None:
 
 def _survey_check(res: Reservoir, b, cap, catch, key) -> dict | None:
     """Our estimate for the survey year next to the CWC sonar survey (whole dam and, if known, the dead zone)."""
-    from . import siltmodel
     s = survey_record(res)
     gr, lv = s.get("gross") or {}, s.get("live") or {}
     if not (gr.get("loss_mcm") and gr.get("year_survey") and b and cap and catch) or gr["year_survey"] <= float(b):
         return None
     ys = float(gr["year_survey"])
-    e = siltmodel.estimate(float(b), float(cap), float(catch), ys, _design_live(res), key)
+    e = _estimate(res, b, cap, catch, ys, key)
     if not e:
         return None
     out = {"year": int(ys), "survey_mcm": float(gr["loss_mcm"]), "ours_mcm": round(e["loss_mcm"], 1),
@@ -317,13 +330,12 @@ def _reservoir_type(depth: np.ndarray) -> tuple[str, float]:
 def _dead_split(res: Reservoir, vol: dict) -> dict | None:
     """Share of the silt lying below the lowest usable level (MDDL), and the original dead storage - always from our
     dead-zone model (held-out for surveyed dams); the dam's own survey is never used."""
-    from . import siltmodel
     b, cap = vol.get("year_built"), vol.get("original_mcm") or res.attrs.get("cap_mcm")
     catch = (store.read_json(res.id, "catchment") or {}).get("area_km2") or res.attrs.get("catch_skm")
     live0 = _design_live(res)
     if not (b and cap and catch and live0):
         return None
-    est = siltmodel.estimate(float(b), float(cap), float(catch), date.today().year + 0.5, live0, lake_key(res))
+    est = _estimate(res, b, cap, catch, date.today().year + 0.5, lake_key(res))
     if not est or est.get("dead_loss_mcm") is None or not est.get("loss_mcm"):
         return None
     return {"dead0_mcm": est["dead0_mcm"], "dead_share": float(min(est["dead_loss_mcm"] / est["loss_mcm"], 1.0)),

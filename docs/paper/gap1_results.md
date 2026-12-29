@@ -380,3 +380,23 @@ error than the model alone. p is reported. (An earlier plain-mean fusion was sco
 **LOCKED RESULT (run once, 15 CONFIRM dams): NOT MET.** Silt median 49.1 -> 72.1 % (worse); mean log error 0.747 -> 0.719; better on 8/15, p = 0.64.
 Capacity today on the same dams: median 9.0 -> 6.2 %, mean 10.8 -> 8.6 % (not the pre-set criterion, so not a claim).
 Largest misses: Rihand (measured loss 4,027 vs survey 1,588 MCM) and Jai Samand (307 vs 49). Not added to the app.
+
+**Follow-up: a filter that needs no survey (`sat_quality.py`, `sat_filter_test.py`).** Designed AFTER the locked run failed, by looking at
+its misses, so none of what follows is a locked result. The worst misses were physically impossible readings (the starting usable
+capacity implies a mean lake area larger than the lake area seen near full level) or lakes not seen over most of their usable range.
+A reading is now used only if the lake was seen near full, that ratio is at most 1, at least 80 % of the usable volume was seen, and
+the capacity is not a "too large" register replacement. The posterior mode replaces the median, which could fall below both sources
+even when they agreed. Sigma 0.07 is kept from the pre-registration; sigma 0.05 and 0.10 were also looked at.
+
+**Result through the app's own code (`satsilt_product_test.py`), surveyed dams.**
+| | dams | silt median | silt mean | capacity today median | mean |
+|---|---|---|---|---|---|
+| dams that pass the filter | 33 | 45.8 -> 35.3 % | 92 -> 74 % | 8.1 -> 6.0 % | 9.5 -> 6.9 % |
+| all surveyed dams | 81 | 45.6 -> 39.8 % | 124 -> 117 % | 8.2 -> 6.5 % | 21.4 -> 20.3 % |
+
+Better on 18 of the 33 dams, worse on 15; paired Wilcoxon on log error p = 0.20. **Not statistically proven.** The survey lies inside
+the stated 90 % range on 88 % of the 33. Largest remaining misses: Tehri, Bisalpur, Sathanur, Krisharaja Sagar.
+Dams rejected by the filter get worse if corrected (48.6 -> 84.9 %, n = 11), which is why they keep the model alone.
+
+**In the app.** `ris/satsilt.py`, 62 dams corrected (33 surveyed), the others unchanged. Pages show the model-only and satellite-only
+figures and call this an early result. A clean claim needs surveyed dams that this method has never touched.
