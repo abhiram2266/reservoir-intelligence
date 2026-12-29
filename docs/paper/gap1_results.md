@@ -591,3 +591,6 @@ Source: the state's public dashboard apwrims.ap.gov.in (no login): level -> stor
 - Everything else frozen as in the Chhattisgarh test: `fresh_areas.dam`, up to 40 clear Sentinel-2 images 2016-2025 near a gauge reading; cover 80 %, 3 images near full; same sigma, nu, tau. Gross table shifted to usable by the original dead storage.
 - With only three dams this cannot pass or fail alone. It is POOLED with the 5 Chhattisgarh dams that passed the checks: the method stays in the app only if, over all of them, the mean log error is still lower
   than the model alone and more dams get better than worse. Run once; the result stands whatever it is.
+- Correction before any area or score was seen (2026-12-30): Yeleru IS in the app (gdw-21959) but its survey was never linked there, so it was never in the app's score. Its link here is by name, year and capacity (1991, 682.72 MCM).
+  Any earlier appearance of these three dams in this file's experiments is listed with the result.
+- Also fixed before any area was seen: gauge readings go through `ap_gauges.clean` (single typing slips, and figures repeated for 45+ days, removed).

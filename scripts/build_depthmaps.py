@@ -24,6 +24,9 @@ from ris import catalog, depthmap, links, pipeline, scene, store  # noqa: E402
 OUT = ROOT / "data" / "benchmark" / "depth"
 
 
+STALE = ("depth.npz", "depth_raw.npz", "freq_raw.npz", "depth_info.json", "basin3d.json", "basin3d_elev.png", "basin3d_photo.jpg", "basin3d_tex.jpg", "sediment.npz", "sediment.json")
+
+
 def one(gid, refresh: bool, res=None) -> dict:
     res = res or catalog.get_reservoir(gid)
     rid = res.id
@@ -33,6 +36,8 @@ def one(gid, refresh: bool, res=None) -> dict:
     t0 = time.time()
     g = depthmap.build(res, pairs, frl, refresh=refresh)
     if g is None:
+        for f in STALE:                      # a map drawn from levels that no longer exist must not stay on the page
+            (store.folder(rid) / f).unlink(missing_ok=True)
         return {"gdw_id": gid, "name": res.name, "status": "no depth map (too few level-area pairs)"}
     depthmap.save(rid, g)
     depthmap.basin3d(rid, refresh=True)

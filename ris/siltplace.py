@@ -53,7 +53,9 @@ def occurrence(rid: str, g: dict, refresh: bool = False) -> np.ndarray | None:
     """JRC Global Surface Water occurrence (% of time under water, 1984-2021) on the depth-map grid; cached."""
     p = store.folder(rid) / "occurrence.npz"
     if p.exists() and not refresh:
-        return np.load(p)["occ"]
+        occ = np.load(p)["occ"]
+        if occ.shape == g["depth"].shape:            # an older depth map had another grid: fetch it again
+            return occ
     import rasterio
     from rasterio.transform import from_origin
     from rasterio.warp import Resampling, reproject
