@@ -3,7 +3,7 @@
   "SWOT": {
    "status": "ok",
    "lake_id": 4530240173,
-   "points": 154
+   "points": 155
   },
   "DAHITI": {
    "status": "no DAHITI target for this reservoir"
@@ -23,17 +23,23 @@
  "alignment": [
   {
    "source": "SWOT",
-   "role": "reference datum",
-   "points": 154
+   "role": "longest record, on the official gauge's datum",
+   "points": 155,
+   "offset_m": -0.643
   },
   {
    "source": "CWC weekly bulletin",
    "role": "aligned",
-   "offset_m": 0.643,
+   "offset_m": 0.0,
    "agreement_m": 0.101,
    "common_days": 8,
    "points": 51
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "official datum",
+   "shift_m": -0.643
   }
  ],
- "updated": "2026-12-13T09:29:56"
+ "updated": "2026-12-29T22:18:30"
 }

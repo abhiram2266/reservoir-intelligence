@@ -25,7 +25,8 @@
   "hylak_id": 15686,
   "hybas_l12": 4121568250,
   "cap_source": "National Register of Specified Dams 2025",
-  "year_source": "National Register of Specified Dams 2025"
+  "year_source": "National Register of Specified Dams 2025",
+  "dam_type": "earthen"
  },
  "polygon": {
   "type": "Polygon",

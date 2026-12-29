@@ -1,34 +1,33 @@
 {
  "reservoir_id": "gdw-7669",
  "name": "Sathanur Dam",
- "updated": "2026-12-18T22:48:11",
+ "updated": "2026-12-29T22:19:34",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 445,
-    "all_dates": 986,
+    "usable_dates": 446,
+    "all_dates": 992,
     "first_year": 2015,
     "last_year": 2026
-   },
-   "seconds": 146.9
+   }
   },
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 1007,
+    "levels": 1009,
     "pairs": 298,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530335233,
-      "points": 111
+      "points": 112
      },
      "DAHITI": {
       "status": "ok",
       "dahiti_id": 8974,
       "target": "Sathanur, Reservoir",
-      "points": 707
+      "points": 708
      },
      "CEA official": {
       "status": "not in CEA daily hydro reports"
@@ -42,8 +41,7 @@
       "frl_m": 222.2
      }
     }
-   },
-   "seconds": 5.9
+   }
   },
   "storage": {
    "status": "ok",
@@ -54,7 +52,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 3.0
+   "seconds": 7.8
   },
   "catchment": {
    "status": "ok",
@@ -80,7 +78,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "445 usable dates, 2015-2026"
+    "detail": "446 usable dates, 2015-2026"
    },
    {
     "data": "Water levels",
@@ -105,7 +103,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "363.1 MCM"
+    "detail": "207.31 MCM"
    },
    {
     "data": "River discharge (gauge)",

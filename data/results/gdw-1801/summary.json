@@ -1,34 +1,33 @@
 {
  "reservoir_id": "gdw-1801",
  "name": "Panchet Hill (Panchet Hill Reservoir)",
- "updated": "2026-12-23T08:17:46",
+ "updated": "2026-12-29T22:28:16",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 1102,
-    "all_dates": 2889,
+    "usable_dates": 1105,
+    "all_dates": 2893,
     "first_year": 1987,
     "last_year": 2026
-   },
-   "seconds": 2096.5
+   }
   },
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 1230,
-    "pairs": 574,
+    "levels": 1232,
+    "pairs": 575,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530662383,
-      "points": 57
+      "points": 58
      },
      "DAHITI": {
       "status": "ok",
       "dahiti_id": 13066,
       "target": "Panchet Dam, Reservoir",
-      "points": 664
+      "points": 665
      },
      "CEA official": {
       "status": "not in CEA daily hydro reports"
@@ -42,8 +41,7 @@
       "frl_m": 124.97
      }
     }
-   },
-   "seconds": 8.5
+   }
   },
   "storage": {
    "status": "ok",
@@ -55,7 +53,7 @@
     ],
     "comparisons": 2
    },
-   "seconds": 15.9
+   "seconds": 8.1
   },
   "catchment": {
    "status": "ok",
@@ -81,7 +79,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "1102 usable dates, 1987-2026"
+    "detail": "1105 usable dates, 1987-2026"
    },
    {
     "data": "Water levels",
@@ -91,7 +89,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "574 pairs"
+    "detail": "575 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -106,7 +104,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "1500.0 MCM"
+    "detail": "870.02 MCM"
    },
    {
     "data": "River discharge (gauge)",
@@ -130,7 +128,7 @@
  "recommendations": [
   {
    "text": "Storage is being lost in the satellite-observed level range; confirm with the next official capacity survey.",
-   "evidence": "Satellite trend: about 3.0 MCM per year lost (lower bound)."
+   "evidence": "Satellite trend: about 2.9 MCM per year lost (lower bound)."
   },
   {
    "text": "Account for upstream dams when estimating sediment inflow.",

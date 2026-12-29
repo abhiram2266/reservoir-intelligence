@@ -3,13 +3,13 @@
   "SWOT": {
    "status": "ok",
    "lake_id": 4530662383,
-   "points": 57
+   "points": 58
   },
   "DAHITI": {
    "status": "ok",
    "dahiti_id": 13066,
    "target": "Panchet Dam, Reservoir",
-   "points": 664
+   "points": 665
   },
   "CEA official": {
    "status": "not in CEA daily hydro reports"
@@ -26,25 +26,31 @@
  "alignment": [
   {
    "source": "DAHITI",
-   "role": "reference datum",
-   "points": 664
+   "role": "longest record, on the official gauge's datum",
+   "points": 665,
+   "offset_m": -1.6
   },
   {
    "source": "CWC weekly bulletin",
    "role": "aligned",
-   "offset_m": 1.604,
-   "agreement_m": 0.402,
-   "common_days": 152,
+   "offset_m": 0.0,
+   "agreement_m": 0.4,
+   "common_days": 153,
    "points": 580
   },
   {
    "source": "SWOT",
    "role": "aligned",
-   "offset_m": 0.718,
+   "offset_m": -0.882,
    "agreement_m": 0.207,
    "common_days": 16,
-   "points": 57
+   "points": 58
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "official datum",
+   "shift_m": -1.6
   }
  ],
- "updated": "2026-12-23T08:17:30"
+ "updated": "2026-12-29T22:18:31"
 }

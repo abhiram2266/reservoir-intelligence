@@ -1,23 +1,22 @@
 {
  "reservoir_id": "gdw-7665",
  "name": "Bhairavanitippa",
- "updated": "2026-12-24T04:35:59",
+ "updated": "2026-12-29T22:36:13",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 585,
-    "all_dates": 1483,
+    "usable_dates": 588,
+    "all_dates": 1490,
     "first_year": 2015,
     "last_year": 2026
-   },
-   "seconds": 141.4
+   }
   },
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 112,
-    "pairs": 80,
+    "levels": 3591,
+    "pairs": 517,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -32,20 +31,23 @@
      },
      "CWC weekly bulletin": {
       "status": "not in CWC weekly bulletins"
+     },
+     "Uploaded": {
+      "status": "ok",
+      "points": 3583
      }
     }
-   },
-   "seconds": 8.2
+   }
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2023-2026"
+     "2017-2026"
     ],
     "comparisons": 0
    },
-   "seconds": 10.5
+   "seconds": 7.2
   },
   "catchment": {
    "status": "ok",
@@ -69,17 +71,17 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "585 usable dates, 2015-2026"
+    "detail": "588 usable dates, 2015-2026"
    },
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, Uploaded: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "80 pairs"
+    "detail": "517 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -94,7 +96,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "200.2 MCM"
+    "detail": "74.311 MCM"
    },
    {
     "data": "River discharge (gauge)",

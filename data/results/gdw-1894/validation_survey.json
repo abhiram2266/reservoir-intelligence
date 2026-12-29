@@ -23,10 +23,10 @@
     437.72,
     439.14
    ],
-   "area_diff_pct": -7.4,
-   "area_rmse_km2": 2.01,
-   "best_shift_m": 0.5,
-   "rmse_at_best_shift_km2": 0.84
+   "area_diff_pct": -12.7,
+   "area_rmse_km2": 2.75,
+   "best_shift_m": 0.9,
+   "rmse_at_best_shift_km2": 0.29
   }
  }
 }

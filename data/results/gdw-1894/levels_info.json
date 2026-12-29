@@ -23,17 +23,23 @@
  "alignment": [
   {
    "source": "SWOT",
-   "role": "reference datum",
-   "points": 169
+   "role": "longest record, on the official gauge's datum",
+   "points": 169,
+   "offset_m": -1.265
   },
   {
    "source": "CWC weekly bulletin",
    "role": "aligned",
-   "offset_m": 1.265,
+   "offset_m": 0.0,
    "agreement_m": 0.037,
    "common_days": 11,
    "points": 51
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "official datum",
+   "shift_m": -1.265
   }
  ],
- "updated": "2026-12-23T08:54:58"
+ "updated": "2026-12-29T22:18:30"
 }

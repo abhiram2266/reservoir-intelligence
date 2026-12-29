@@ -3,13 +3,13 @@
   "SWOT": {
    "status": "ok",
    "lake_id": 4530335233,
-   "points": 111
+   "points": 112
   },
   "DAHITI": {
    "status": "ok",
    "dahiti_id": 8974,
    "target": "Sathanur, Reservoir",
-   "points": 707
+   "points": 708
   },
   "CEA official": {
    "status": "not in CEA daily hydro reports"
@@ -26,13 +26,14 @@
  "alignment": [
   {
    "source": "DAHITI",
-   "role": "reference datum",
-   "points": 707
+   "role": "longest record, on the official gauge's datum",
+   "points": 708,
+   "offset_m": -2.608
   },
   {
    "source": "CWC weekly bulletin",
    "role": "aligned",
-   "offset_m": 2.608,
+   "offset_m": 0.0,
    "agreement_m": 0.231,
    "common_days": 69,
    "points": 237
@@ -40,11 +41,16 @@
   {
    "source": "SWOT",
    "role": "aligned",
-   "offset_m": 0.423,
+   "offset_m": -2.185,
    "agreement_m": 0.122,
    "common_days": 33,
-   "points": 111
+   "points": 112
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "official datum",
+   "shift_m": -2.608
   }
  ],
- "updated": "2026-12-18T22:48:08"
+ "updated": "2026-12-29T22:18:31"
 }
