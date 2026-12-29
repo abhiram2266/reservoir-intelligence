@@ -574,3 +574,11 @@ Before any area or score was seen: Kinkari's link corrected from GDW 5038 (Kumha
 **In the app (2026-12-29).** 67 dams corrected (was 63). Corrected surveyed dams (35): silt median 45.8 % model -> 31.3 %; all 81 surveyed: 45.6 % model -> 38.6 %
 (was 39.8 %); capacity today 8.2 -> 6.3 % (was 6.5 %); survey inside the 90 % range 88 %. Four of the state's surveys (Ravishankar Sagar, Murumsilli, Sikasar, Gondli)
 are in the register but not linked in the app, so they are not in these numbers.
+
+## Same-slice method with Tamil Nadu's daily reports: rule (2026-12-30, written before any score)
+Source: tnagriculture.in/ARS/home/reservoir/<date>, level (feet above the dam's own zero) and storage per dam (`scripts/tn_levels.py`; dates the site does not hold are dropped).
+- Dams: every surveyed app dam on the page whose listed full capacity is within 5 % of its ORIGINAL gross or usable capacity: Krishnaraja Sagar, Kabini, Hemavathy, Sathanur, Mettur, Parambikulam. Vaigai is out (172.5 against 194.8 MCM: probably lowered by a survey).
+- Level in metres = full level in metres - (full feet - level feet) x 0.3048, with the full level the app already uses. Checked against the app's own levels on the same days: median gap over 0.5 m = dam left out.
+- Table: monotone fit of storage on level, readings more than 3 % of capacity off the fit removed. Gross tables are shifted to usable storage by the original dead storage. Only dates whose listed capacity is the original one are used.
+- Method, checks and constants exactly as `satsilt.sliced` (cover 80 %, 3 images near full, table against start capacity 5 %). Nothing tuned.
+- Adopt for these dams only if, over the dams that pass the checks, the mean log error is lower than the app's now AND more dams get better than worse. At most six dams: weak evidence either way, to be reported as such. These dams have been scored before by other methods, so this is not an independent test.

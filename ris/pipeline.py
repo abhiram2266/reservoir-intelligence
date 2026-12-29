@@ -124,6 +124,8 @@ class Run:
     def step_storage(self):
         pairs = self._get("pairs", "pairs")
         if pairs is None or len(pairs) < storage.MIN_PAIRS_PER_ERA:
+            for f in ("curves.json", "capacity_change.csv", "storage_series.csv"):     # never leave an answer from older pairs
+                (store.folder(self.rid) / f).unlink(missing_ok=True)
             raise SkipStep(f"only {0 if pairs is None else len(pairs)} image/level pairs (need {storage.MIN_PAIRS_PER_ERA}+)")
         curves = storage.era_curves(pairs)
         store.write_json(self.rid, "curves", [c.to_dict() for c in curves])
