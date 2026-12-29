@@ -582,3 +582,12 @@ Source: tnagriculture.in/ARS/home/reservoir/<date>, level (feet above the dam's 
 - Table: monotone fit of storage on level, readings more than 3 % of capacity off the fit removed. Gross tables are shifted to usable storage by the original dead storage. Only dates whose listed capacity is the original one are used.
 - Method, checks and constants exactly as `satsilt.sliced` (cover 80 %, 3 images near full, table against start capacity 5 %). Nothing tuned.
 - Adopt for these dams only if, over the dams that pass the checks, the mean log error is lower than the app's now AND more dams get better than worse. At most six dams: weak evidence either way, to be reported as such. These dams have been scored before by other methods, so this is not an independent test.
+
+## Second independent test of the same-slice method, Andhra Pradesh: RULE (2026-12-30, written before any lake area or score was seen)
+Source: the state's public dashboard apwrims.ap.gov.in (no login): level -> storage table and daily level since about 2016 for some 120 reservoirs (`scripts/ap_tables.py`, `ap_levels.py`).
+- Dams: every surveyed Andhra dam outside the app whose listed design capacity is within 1 % of its original gross capacity: Raiwada, Thandava, Yeleru. Left out because the listed capacity is well below the
+  original (their table was lowered after a survey, so it would bring a survey in): Srisailam, Nagarjuna Sagar, Tungabhadra, Cumbum, Mylavaram.
+- The top of the table itself must also be within 5 % of the original gross capacity, otherwise the dam is left out.
+- Everything else frozen as in the Chhattisgarh test: `fresh_areas.dam`, up to 40 clear Sentinel-2 images 2016-2025 near a gauge reading; cover 80 %, 3 images near full; same sigma, nu, tau. Gross table shifted to usable by the original dead storage.
+- With only three dams this cannot pass or fail alone. It is POOLED with the 5 Chhattisgarh dams that passed the checks: the method stays in the app only if, over all of them, the mean log error is still lower
+  than the model alone and more dams get better than worse. Run once; the result stands whatever it is.

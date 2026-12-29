@@ -24,11 +24,12 @@ def cells(t):
 
 
 def get():
-    d, bad = dt.date.today() - dt.timedelta(days=STEP), 0
+    d, bad, now, t0 = dt.date.today() - dt.timedelta(days=STEP), 0, None, 0
     while d >= dt.date(2010, 1, 1):
         p = RAW / f"{d}.html"
         if not p.exists():
-            now, t = fetch(URL), fetch(f"{URL}/{d}")
+            if now is None or time.time() - t0 > 180: now, t0 = fetch(URL), time.time()      # today's page, refreshed every 3 minutes
+            t = fetch(f"{URL}/{d}")
             if t is None or now is None:
                 bad += 1; print(d, "no answer", flush=True)
                 if bad >= 5: print("STOP: five failures in a row", flush=True); return
