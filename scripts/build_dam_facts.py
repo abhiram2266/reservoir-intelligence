@@ -103,7 +103,34 @@ def build() -> pd.DataFrame:
                     "year": year, "year_source": "GDW" if pd.notna(yr) else "register",
                     "cap_mcm": None if cap is None else round(cap, 3), "cap_reason": why, "gdw_cap_mcm": gdw, "register_cap_mcm": reg,
                     "live_share": round(rl / rg, 4) if rg == rg and rl == rl and 0 < rl < rg else None})
-    return pd.DataFrame(out).sort_values("gdw_id")
+    return confirm_with_cwc(pd.DataFrame(out)).sort_values("gdw_id")
+
+
+def confirm_with_cwc(d: pd.DataFrame) -> pd.DataFrame:
+    """Raise a total capacity that is really only the usable part, or plainly impossible. Needs two proofs, never a sonar survey:
+    CWC's list (data/official/cwc_rsms_registry.json) gives a USABLE capacity of at least 99 % of our TOTAL and a total over 15 % larger;
+    and either the register's total is within 10 % of CWC's, or the satellite already sees over 90 % of our total.
+    CWC's list is never used to lower a figure: several of its totals are already reduced after sonar surveys.
+    Inputs: data/benchmark/cap_referee.csv (scripts/gap1/dsl_check.py, cap_referee.py)."""
+    p = OFF.parent / "benchmark" / "cap_referee.csv"
+    if not p.exists():
+        return d
+    for r in pd.read_csv(p).itertuples():
+        g = int(r.rid[4:]) if r.rid.startswith("gdw-") else None
+        row = d[d.gdw_id == g]; ours = float(row.cap_mcm.iloc[0]) if len(row) else r.ours
+        if g is None or r.km > 2 or not (r.cwc_live >= .99 * ours and r.cwc > 1.15 * ours):
+            continue
+        reg = float(row.register_cap_mcm.iloc[0]) if len(row) else np.nan
+        agree = reg == reg and abs(reg / r.cwc - 1) < .1
+        if not (agree or (r.seen_mcm > .9 * ours and r.rho >= .8)):
+            continue
+        new = {"cap_mcm": round(reg if agree else r.cwc, 3), "cap_reason": "usable only"}
+        if len(row):
+            d.loc[row.index, list(new)] = list(new.values())
+        else:
+            d = pd.concat([d, pd.DataFrame([{"gdw_id": g, "register_name": r.rsms, "match": "CWC list", "gdw_cap_mcm": ours, **new}])], ignore_index=True)
+        print("capacity raised:", r.name, ours, "->", new["cap_mcm"])
+    return d
 
 
 if __name__ == "__main__":

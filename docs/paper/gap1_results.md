@@ -471,3 +471,32 @@ were never used for satellite silt work (`fresh_candidates_raw.csv`: linked to a
 Changes to the rule, also made before scoring: images must show >= 90 % of the zone; at least 15 pairs instead of 20 (fewer images are read);
 and usable capacity measured today may not exceed the starting one by more than 15 % (impossible; seen in the 7 without looking at surveys).
 Everything else, including the PASS rule, stays as written above. The silt model used for each lake is the fold that never saw it.
+
+**FRESH TEST RESULT (run once, 33 dams: 28 new lakes, 5 app lakes): NOT MET, clearly worse.** Silt median 36.7 -> 61.4 %, mean 162 -> 205 %, mean log error
+0.622 -> 0.774, better on 11/33, p = 0.13; capacity today 6.4 -> 11.7 %. New lakes only: 34.5 -> 60.4 %. Not added to the app (34 more dams would have
+been corrected). It tests levels taken from space on mostly small dams (median about 55 MCM), not the official-level version in the app, but it
+is a warning for that one too, whose own evidence is weak (18/33, p = 0.20).
+Useful by-product: the silt model alone, on 28 lakes outside the app, held out: silt median 34.5 %.
+
+**Why the fresh test failed (`fresh_diagnose*.py`, survey used for diagnosis).** Register capacities match the survey's starting figures (median miss 0.0 %). Usable
+space from space-only levels misses by 13.4 % (bias -9.8 %), against about 3 % where the dam's own level records exist. With the sonar's usable space
+instead, silt error on these new dams is **14.7 %**: an independent repeat of the 15.0 % found on EXPLORE dams. Stretching the range with the 1984-2021
+water-frequency map helps little (`long_range.py`: 7.6 -> 6.9 % on dams with official levels). With trust learned leave-one-out (`trust_test.py`)
+space-only readings add nothing proven (36.7 -> 32.3 %, p = 0.26); readings with dam records keep their gain (45.8 -> 35.3 %, p = 0.40).
+
+## Official lowest usable levels (2026-12-29)
+CWC's RSMS list (via the open, MIT-licensed `wrislib` registry, copy in `data/official/cwc_rsms_registry.json`) gives the dead storage level of 102 dams;
+66 match app dams (`dsl_check.py`: within 40 km and same full level within 0.6 m), 61 of them had only our estimate. Capacities in the list are NOT
+used: several (Srisailam, Pong, Maithon) are already lowered by sonar surveys.
+**RULE, written before scoring:** lowest level = CEA-published, else RSMS dead storage level (if 0-150 m below full), else our estimate. Full level = CEA, else
+weekly bulletin, else RSMS. All checks and settings of the app stay the same. Adopt if, over all surveyed dams the new rule corrects, mean log silt error is
+not higher than with the old levels (old answer = what the app shows now). The lakes have been opened before, so this is a data correction with a
+check, not a locked test.
+
+**RESULT, official lowest levels: NOT ADOPTED by the rule.** 34 surveyed dams corrected under either set of levels: silt median 36.6 -> 36.6 %, mean log error
+0.439 -> 0.456, 4 better, 4 worse. Our estimates were already close on most dams; the loss is mainly Jai Samand (45 -> 213 %).
+
+**Wrong starting capacities found with the same list (`cap_referee.py`, `confirm_with_cwc` in `scripts/build_dam_facts.py`).** GDW gives the usable part, or an
+impossible figure, as the total. Raised only with two proofs, no survey: Indirasagar 9,750 -> 12,220 MCM (register and CWC agree), Mulshi 522.8 -> 752.8
+(register within 7 % of CWC), Kalamwadi 71 -> 664 (satellite already sees 537). Left alone, one source only: Panam, Doyang, Upper Wainganga; Kabini shows
+why (CWC list 722, sonar survey's starting figure 552.6). None of the three has a survey, so the accuracy table does not change.

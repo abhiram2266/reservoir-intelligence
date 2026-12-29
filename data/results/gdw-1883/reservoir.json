@@ -14,7 +14,7 @@
   "near_city": "Pune",
   "year_dam": 1927.0,
   "area_skm": 30.443,
-  "cap_mcm": 522.8,
+  "cap_mcm": 752.76,
   "catch_skm": 244.0,
   "elev_masl": 599.0,
   "depth_m": 17.2,
@@ -23,7 +23,8 @@
   "dis_avg_ls": 18161.0,
   "grand_id": 4761,
   "hylak_id": 15668,
-  "hybas_l12": 4121564600
+  "hybas_l12": 4121564600,
+  "cap_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

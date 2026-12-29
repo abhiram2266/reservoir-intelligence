@@ -14,7 +14,7 @@
   "near_city": "Malshiras",
   "year_dam": 1983.0,
   "area_skm": 20.933,
-  "cap_mcm": 71.0,
+  "cap_mcm": 664.0,
   "catch_skm": 199.0,
   "elev_masl": 634.0,
   "depth_m": 3.4,
@@ -23,7 +23,8 @@
   "dis_avg_ls": 13791.0,
   "grand_id": 4772,
   "hylak_id": 15713,
-  "hybas_l12": 4121577020
+  "hybas_l12": 4121577020,
+  "cap_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

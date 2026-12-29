@@ -14,7 +14,7 @@
   "near_city": "Khandwa",
   "year_dam": 2005.0,
   "area_skm": 810.749,
-  "cap_mcm": 9750.0,
+  "cap_mcm": 12220.0,
   "catch_skm": 62582.0,
   "elev_masl": 200.0,
   "depth_m": 12.0,
@@ -23,7 +23,8 @@
   "dis_avg_ls": 1253025.0,
   "grand_id": 6992,
   "hylak_id": 1427811,
-  "hybas_l12": 4120999360
+  "hybas_l12": 4120999360,
+  "cap_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

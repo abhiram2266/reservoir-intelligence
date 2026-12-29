@@ -181,3 +181,11 @@ def test_satellite_correction_moves_toward_a_good_reading_and_ignores_none():
     est = {"loss_mcm": 100.0, "dead_loss_mcm": 20.0}
     assert satsilt.correct("no-such-lake", est, 1970, 1000, 500, 2026.5, 800, None) is est        # no reading: model kept
     assert satsilt.correct("no-such-lake", est, 1970, 1000, 500, 2026.5, 800, None, "too large") is est
+
+
+def test_capacity_is_total_not_usable_part():
+    from ris.catalog import dam_facts
+    f = dam_facts()
+    assert f[6951]["cap_mcm"] == 12220 and f[1911]["cap_mcm"] == 664          # Indirasagar, Kalamwadi: two proofs each
+    assert f[1883]["cap_mcm"] == 752.76
+    assert 1950 not in f or f[1950]["cap_mcm"] < 600                          # Kabini: one list alone is not proof
