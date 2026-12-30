@@ -14,7 +14,7 @@
   "near_city": null,
   "year_dam": null,
   "area_skm": 25.572,
-  "cap_mcm": 484.9,
+  "cap_mcm": 97.69,
   "catch_skm": 75.0,
   "elev_masl": 27.0,
   "depth_m": 19.0,
@@ -23,7 +23,8 @@
   "dis_avg_ls": 624.0,
   "grand_id": 0,
   "hylak_id": 15746,
-  "hybas_l12": 4121118000
+  "hybas_l12": 4121118000,
+  "cap_source": "Andhra Pradesh reservoir list (design capacity)"
  },
  "polygon": {
   "type": "Polygon",

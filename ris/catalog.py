@@ -205,7 +205,8 @@ def get_reservoir(gdw_id: int) -> Reservoir:
     if fact:
         for flag, key in ((fact["cap_reason"] != "gdw", "cap_source"), (fact["year_source"] == "register", "year_source")):
             if flag:
-                attrs[key] = "National Register of Specified Dams 2025"
+                own = fact.get("cap_source") if key == "cap_source" else None
+                attrs[key] = own if isinstance(own, str) else "National Register of Specified Dams 2025"
     reg = _register_match().get(int(gdw_id))
     if reg is not None:
         attrs["dam_type"] = reg["dam_type"]

@@ -750,3 +750,15 @@ All 9 repairs: Sardar Sarovar is the only surveyed dam whose answer moves. 81 su
 - Pass: with the check, median miss <= 5 % and 90th percentile <= 15 % on at least 25 dams. Run once. A pass allows a silt test on dams with satellite levels only; it is not a silt result.
 
 **RESULT (run once, 2026-12-31): PASS.** With the safety check 49 dams: usable capacity within 3.6 % (median), 11.8 % (90th), bias -0.6 %. Without it 68 dams: 3.7 / 13.6 %. Left out: 24 where SWOT has not yet covered enough of the range, 17 without official levels, 7 not measurable with the gauge either. "Truth" here is the app's own gauge-based measurement, so this shows that satellite heights can stand in for a gauge; it says nothing yet about silt.
+
+## Impossible starting capacities, refereed by lake area x depth (2026-12-31, no survey)
+- `official_levels.py` found official full and lowest levels for 21 dams that had none (CWC list, Andhra's reservoir list). `new_levels_measure.py`: lake area near full x (full - lowest) is the most that can lie between those levels.
+- Kanigiri 484.9 MCM in GDW, at most 190 possible above the lowest level, Andhra's design capacity 97.69 (dead 0.28). Madduvalasa 394.5, at most 145, design 95.51 (dead 1.98). Sarvepalli 187.2, at most 61, design 49.27 (dead about 0). The small official dead storage cannot hold the difference. Two proofs each: the design figure is taken. Limit: the state could have revised its "design capacity"; no sign of it was found or excluded.
+- Mylavaram (283, at most 187; official 184) is NOT changed: its state table was lowered after a survey.
+- Same test on every dam with official levels: 8 starting usable capacities do not fit (Panchet 1.92 x, Tilaiya 1.52, Rihand 1.52, Periyar 1.31, Nagarjuna Sagar 1.19, Nanak Sagar 1.15, Tuirial 1.08, Sondur 1.07). Left alone until an original figure from another source is found.
+
+## Silt with the gauge hidden: RULE (2026-12-31, written before the run)
+- Dams: surveyed dams in `hidden_gauge.csv` that pass its safety check. Heights: SWOT minus the national gap (leave one out), official full and lowest levels, `satsilt.measured` with all its checks, then the app's own `correct`. Department tables are switched off so that every dam uses the same method.
+- Compared on the dams the hidden run corrects: (a) model alone, (b) hidden gauge, (c) with the gauge.
+- Pass: mean log silt error of (b) lower than (a), and median silt error of (b) not higher than (a). A pass puts the method in the app for dams with satellite heights only that have official levels and pass every check. Under 8 dams = too few to tell.
+- Limit: these surveys were opened before, so this checks the change of height source, not the method as a whole.

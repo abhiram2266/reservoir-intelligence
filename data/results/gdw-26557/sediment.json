@@ -1,14 +1,24 @@
 {
  "year_built": 2003.0,
- "rate_mcm_yr": 1.473539483637835,
- "original_mcm": 394.5,
+ "rate_mcm_yr": 0.7023413545140389,
+ "original_mcm": 95.51,
+ "original_source": "Andhra Pradesh reservoir list (design capacity)",
  "anchor": null,
  "kind": "modelled",
- "rate_lo_mcm_yr": 0.1775578899197435,
- "rate_hi_mcm_yr": 4.6461527172045916,
+ "rate_lo_mcm_yr": 0.08463040881878224,
+ "rate_hi_mcm_yr": 2.214521720601942,
  "range_kind": "90% range of the model's tested errors",
  "held_out": false,
  "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); typical error about 48%",
+ "dead_zone": {
+  "dead0_mcm": 1.98,
+  "dead_loss_mcm": 0.81,
+  "dead_fill": 0.41,
+  "dead_lo_mcm": 0.14,
+  "dead_hi_mcm": 1.59,
+  "dead_tier": "low",
+  "dead_typical_error_pct": 34.2
+ },
  "survey_check": null,
  "type": "III",
  "shape_factor_m": 1.73,
@@ -19,10 +29,12 @@
   83.55625,
   18.61807
  ],
+ "dead_share": 0.049,
+ "dead_share_source": "dead-zone model",
+ "mddl_depth_m": 6.4,
  "now_year": 2026,
- "loss_now_mcm": 33.9,
- "loss_now_lo_mcm": 4.1,
- "loss_now_hi_mcm": 106.9,
- "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the survey-free silt model (the dam's own survey is only a check)",
- "loss_max_mcm": 328.9
+ "loss_now_mcm": 16.2,
+ "loss_now_lo_mcm": 1.9,
+ "loss_now_hi_mcm": 50.9,
+ "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the survey-free silt model (the dam's own survey is only a check)"
 }

@@ -1,0 +1,22 @@
+rid,name,src,lname,km,cap,gross,live,full,low,had_full,seen_lo,seen_hi,n,sources,surveyed
+gdw-1773,Jirgo,CWC,Jirgo,0.5,150.8,151.0,147.0,98.2,86.0,98.2,29.363,97.86,314,CWC weekly bulletin|SWOT,False
+gdw-1798,Maithon (Maithon Reser,CWC,Maithon,0.5,845.03,566.0,471.0,146.3,132.59,146.3,137.73,149.94,466,CWC weekly bulletin|DAHITI|Government gauge (NWDP),True
+gdw-1905,Yerrakalva,Andhra,YERRAKALVA RESERVOIR,0.2,125.44,125.443,114.683,83.5,76.499,,76.685,82.85,379,SWOT|State gauge (Andhra Pradesh),True
+gdw-1909,Buggavagu,Andhra,BUGGAVAGU,2.5,96.4,97.976,49.894,144.506,137.861,,139.012,144.289,43,SWOT,False
+gdw-1912,Jurala,CWC,Priyadarshini Jurala,0.3,273.44,273.0,168.0,318.516,314.86,,314.807,319.276,45,SWOT,False
+gdw-1918,Gajuladinne,Andhra,GAJULADINNE PROJECT,0.4,148.8,127.426,109.02,376.998,370.5,,371.903,376.993,734,SWOT|State gauge (Andhra Pradesh),False
+gdw-1922,Saluli,CWC,Salaulim Dam,0.1,234.4,234.0,227.0,41.15,20.42,41.15,32.614,41.44,85,CWC weekly bulletin,True
+gdw-1928,Somasila,Andhra,Somasila Reservoir,0.2,2208.37,2208.71,1994.352,100.584,82.299,100.58,78.675,100.185,375,CWC weekly bulletin|DAHITI|SWOT|State gauge (Andhra Pradesh),False
+gdw-26113,Cumbhum Dam,Andhra,CUM BUM TANK,1.4,83.6,83.591,83.591,203.207,196.889,,195.277,199.943,59,SWOT,True
+gdw-26557,Madduvalasa Dam,Andhra,MADDUVALASA PROJECT,2.0,394.5,95.513,93.53,64.999,56.83,,58.829,65.877,118,SWOT,False
+gdw-341,Sriram Sagar,CWC,Sriramsagar,0.3,3172.0,3172.0,2300.0,332.54,307.85,332.54,319.784,332.54,324,CWC weekly bulletin|SWOT,True
+gdw-39584,Manar,CWC,Lower Manar,0.7,146.921,138.21,130.0,393.89,386.47,393.89,388.551,393.306,91,SWOT,True
+gdw-40154,Dam near Gomewakdi,CWC,Lower Dudhana,0.1,344.8,344.8,242.0,426.5,420.7,,421.039,425.688,100,SWOT,False
+gdw-7620,Dam near Sirsi,CWC,Meja,0.4,303.12,301.0,299.0,178.0,152.4,,164.185,178.347,204,SWOT,False
+gdw-7636,Dam near Balod,CWC,Tandula,0.2,312.25,322.0,312.0,332.2,320.45,,316.103,332.375,78,SWOT,False
+gdw-7656,Dam near Sarni Old,CWC,Lower Terna,0.2,121.188,121.19,91.0,604.4,599.5,,598.358,602.992,91,SWOT,False
+gdw-7660,Velugodu Balancing Res,Andhra,VELOGODU BALANCING RESERVOIR,0.4,479.97,479.97,462.13,264.719,248.001,,250.977,264.854,38,SWOT,False
+gdw-7663,Mylavaram Dam,Andhra,MYLAVARAM(PENNAR) RESERVOIR,0.6,283.0,184.059,167.352,201.65,189.0,,189.77,201.852,68,DAHITI,True
+gdw-7664,Kanigiri Reservoir,Andhra,KANIGIRI RESERVOIR,1.8,484.9,97.693,97.41,30.075,23.54,,26.78,29.811,24,SWOT,False
+gdw-7666,Kandaleru Balancing Re,CWC,Kandaleru,0.2,1926.39,1926.0,1792.0,85.0,60.0,85.0,60.565,83.478,351,CWC weekly bulletin|SWOT|State gauge (Andhra Pradesh),False
+gdw-7667,Sarvepalli Reservoir,Andhra,SARVEPALLI RESERVOIR,1.4,187.2,49.271,49.271,8.449,4.791,,6.008,8.113,401,Terrain shoreline (Copernicus DEM + NASADEM),False

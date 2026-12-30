@@ -103,7 +103,22 @@ def build() -> pd.DataFrame:
                     "year": year, "year_source": "GDW" if pd.notna(yr) else "register",
                     "cap_mcm": None if cap is None else round(cap, 3), "cap_reason": why, "gdw_cap_mcm": gdw, "register_cap_mcm": reg,
                     "live_share": round(rl / rg, 4) if rg == rg and rl == rl and 0 < rl < rg else None})
-    return confirm_with_cwc(pd.DataFrame(out)).sort_values("gdw_id")
+    return with_design(confirm_with_cwc(pd.DataFrame(out))).sort_values("gdw_id")
+
+
+def with_design(d: pd.DataFrame) -> pd.DataFrame:
+    """Official design capacity where GDW's cannot fit in the lake (area near full x depth, scripts/gap1/new_levels_measure.py).
+    Each case is listed with its proof in docs/paper/gap1_results.md; no survey."""
+    p = OFF / "design_capacity.csv"
+    for r in pd.read_csv(p).itertuples() if p.exists() else ():
+        new = {"cap_mcm": r.cap_mcm, "cap_reason": "does not fit the lake", "live_share": r.live_share, "cap_source": r.source}
+        i = d.index[d.gdw_id == r.gdw_id]
+        if len(i):
+            for k, v in new.items():
+                d.loc[i, k] = v
+        else:
+            d = pd.concat([d, pd.DataFrame([{"gdw_id": r.gdw_id, "register_name": r.name, "match": "design list", "year_source": "GDW", **new}])], ignore_index=True)
+    return d
 
 
 def confirm_with_cwc(d: pd.DataFrame) -> pd.DataFrame:
