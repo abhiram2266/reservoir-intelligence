@@ -675,3 +675,6 @@ dams, so it removes silt that really lies in the upper part. The unscaled satell
 table keep 0.07. Nothing is tuned.
 - k was seen for 20 dams in the previous test, together with their errors, so this is not blind. Many ideas have now been tried on these dams; one may win by luck. Pass mark therefore stricter than before.
 - Adopt only if, over the surveyed dams it changes, mean log silt error is lower, more dams get better than worse, AND a two-sided Wilcoxon test on the log errors gives p < 0.10. Run once.
+
+**RESULT, trust by table match (scored once): NOT adopted.** 18 surveyed dams change: 7 better, 11 worse, mean log 0.494 -> 0.592, all 81: median 38.1 -> 38.6 %. The match near full level does not tell how good a dam's silt reading is.
+Three formula ideas failed on 2026-12-30 (lowest levels of newly linked dams, area set on the table, trust by table match). No more formula variants on these dams; new work goes into official design figures and measurements.
