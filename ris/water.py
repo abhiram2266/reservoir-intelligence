@@ -265,6 +265,7 @@ def add_extra(res: Reservoir, info: dict) -> dict:
     from shapely.ops import unary_union
     g = shape(info["geojson"]).buffer(0)
     out = unary_union([g, shape(extra["geojson"]).buffer(0.0003)]).buffer(0)      # ~30 m overlap closes the seam
+    out = out.simplify(3 / 111320, preserve_topology=True)        # drops the rounded pixel corners (3 m, area < 0.15 %): 50,000 points made every request crawl
     info["zone_km2"] = round(info["zone_km2"] * out.area / g.area, 1)
     info["geojson"], info["extra_km2"] = out.__geo_interface__, extra.get("km2")
     b = out.bounds
