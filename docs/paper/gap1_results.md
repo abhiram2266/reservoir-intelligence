@@ -785,3 +785,5 @@ In the app (`satsilt.levels`, `satsilt.pairs`): dams whose heights come from SWO
 - Group A: surveyed dams that have official levels, those hidden. Group B: surveyed dams without official levels and with SWOT heights only, the real target.
 - Compared with the model alone on the dams that get corrected. Pass: over A and B together mean log silt error lower and median not higher than the model, AND group B alone not worse in mean log. A pass puts it in the app. Fewer than 5 dams in B = too few to tell, not adopted.
 - The surveys were opened in earlier work, so this supports, it does not prove.
+
+**RESULT (run once, 2026-12-31): FAIL, not adopted.** 26 dams: silt median 56.8 -> 43.1 %, mean log 0.638 -> 0.498, better at 16. Group A (official levels hidden, 20): 59.4 -> 43.1 %, 0.677 -> 0.491, 14 better. Group B (no official levels, 6): 26.6 -> 39.1 %, 0.510 -> 0.521, 2 better: the rule asked for B not to get worse. A is flattering: 13 of its dams were chosen by the same checks in earlier work.
