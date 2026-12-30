@@ -796,3 +796,5 @@ In the app (`satsilt.levels`, `satsilt.pairs`): dams whose heights come from SWO
 
 **RESULT (run once, 2026-12-31): FAIL, route closed.** 34 lakes outside the app: silt median 36.9 -> 49.1 %, mean log 0.607 -> 0.636, better at 14; capacity miss 4.7 -> 6.7 %. With sigma 0.07: 51.5 %, 0.640. Usable capacity to about 6 % is not enough when silt is about 10 % of the lake; official levels (3.6 %) are. The model alone keeps its accuracy on lakes outside the app (36.9 %).
 So: satellite heights WITH official levels stay in the app; levels estimated from space do not go in.
+- Wyra and Palair: official levels (KRMB, read through a search tool: 95.885 / 90.900 m and 439.31 / 422.31 ft) added to `found_levels.csv` under the adopted rule. Neither is corrected today: Wyra has 54 % of its space seen (80 % needed), Palair's highest heights stand 1.3 m above its full level. They are checked again whenever new data arrive.
+- Searches for official level tables of Madhya Pradesh, Telangana and Maharashtra (three, 2026-12-31) found none.
