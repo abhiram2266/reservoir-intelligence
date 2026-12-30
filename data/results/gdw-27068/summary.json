@@ -1,23 +1,22 @@
 {
  "reservoir_id": "gdw-27068",
  "name": "Dam near Purani Arwar",
- "updated": "2026-12-23T09:28:45",
+ "updated": "2026-12-30T12:31:48",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 1144,
-    "all_dates": 2120,
-    "first_year": 2015,
+    "usable_dates": 1464,
+    "all_dates": 2988,
+    "first_year": 1987,
     "last_year": 2026
-   },
-   "seconds": 127.8
+   }
   },
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 1026,
-    "pairs": 1026,
+    "levels": 1429,
+    "pairs": 1429,
     "sources": {
      "SWOT": {
       "status": "no SWOT prior lake found for this reservoir"
@@ -41,28 +40,29 @@
       "a0_km2": 0,
       "dem_error_m": 2.0,
       "status": "ok",
-      "images": 1026,
+      "images": 1429,
       "range_m": [
        368.01,
-       381.58
+       382.01
       ],
       "measured_above_m": null,
-      "points": 1026
+      "points": 1429
      }
     }
-   },
-   "seconds": 7.1
+   }
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2015-2016",
+     "1987-1996",
+     "1997-2003",
+     "2008-2016",
      "2017-2026"
     ],
-    "comparisons": 1
+    "comparisons": 3
    },
-   "seconds": 3.4
+   "seconds": 6.3
   },
   "catchment": {
    "status": "ok",
@@ -88,7 +88,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "1144 usable dates, 2015-2026"
+    "detail": "1464 usable dates, 1987-2026"
    },
    {
     "data": "Water levels",
@@ -98,7 +98,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "1026 pairs"
+    "detail": "1429 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -113,7 +113,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "256.4 MCM"
+    "detail": "47.9 MCM"
    },
    {
     "data": "River discharge (gauge)",

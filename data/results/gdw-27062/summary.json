@@ -1,17 +1,16 @@
 {
  "reservoir_id": "gdw-27062",
  "name": "Dam near Bheempura",
- "updated": "2026-12-23T09:28:04",
+ "updated": "2026-12-30T12:20:48",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 1104,
-    "all_dates": 2117,
-    "first_year": 2015,
+    "usable_dates": 1407,
+    "all_dates": 2975,
+    "first_year": 1987,
     "last_year": 2026
-   },
-   "seconds": 148.7
+   }
   },
   "levels": {
    "status": "ok",
@@ -34,8 +33,7 @@
       "status": "not in CWC weekly bulletins"
      }
     }
-   },
-   "seconds": 8.2
+   }
   },
   "storage": {
    "status": "ok",
@@ -45,7 +43,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 0.2
+   "seconds": 14.9
   },
   "catchment": {
    "status": "ok",
@@ -59,9 +57,7 @@
   "forecast": {
    "status": "ok",
    "info": {
-    "lines": [
-     "satellite"
-    ]
+    "lines": []
    },
    "seconds": 0.0
   }
@@ -71,7 +67,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "1104 usable dates, 2015-2026"
+    "detail": "1407 usable dates, 1987-2026"
    },
    {
     "data": "Water levels",
@@ -96,7 +92,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "187.6 MCM"
+    "detail": "24.69 MCM"
    },
    {
     "data": "River discharge (gauge)",

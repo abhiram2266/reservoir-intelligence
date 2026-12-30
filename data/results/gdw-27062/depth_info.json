@@ -1,16 +1,11 @@
 {
- "full_level_m": 361.13393775109523,
- "deep_source": "not measured (no altimeter or gauge levels; terrain levels stop at the lowest seen level)",
- "max_depth_m": 7.4,
- "mean_depth_m": 2.1,
- "measured_share": 1.0,
- "volume_mcm": 22.9,
- "lowest_seen_m": 352.0416666666667,
- "highest_seen_m": 361.13393775109523,
- "curve_volume_above_lowest_mcm": 25.6,
- "laser_fix": {
-  "applied": false,
-  "points": 0,
-  "reason": "too few dry laser points on the modelled bed"
- }
+ "full_level_m": 361.81831999999997,
+ "deep_source": "tangent of our area-level curve",
+ "max_depth_m": 5.6,
+ "mean_depth_m": 2.4,
+ "measured_share": 0.981,
+ "volume_mcm": 27.9,
+ "lowest_seen_m": 356.51104,
+ "highest_seen_m": 361.81831999999997,
+ "curve_volume_above_lowest_mcm": 26.1
 }
