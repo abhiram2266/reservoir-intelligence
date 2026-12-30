@@ -645,3 +645,6 @@ Kallada 1.1 km2. Nanak Sagar and Sarda Sagar have almost none outside (at most 0
   skipped because of its survey.
 - For all dams: the zone's top level is the official full level (CEA, else weekly bulletin) or the highest observed level, whichever is higher.
 - This repairs a measurement fault. It stays if the area ratio against the official tables moves nearer to 1 over the repaired dams (survey-free test). The silt score before and after is reported whatever it is.
+- Changed after looking at pictures, before any re-measurement or silt score: (1) the check now has the app's own guards (ground no lower than the lowest level - 10 m, nothing past another dam), so the river below a dam and neighbour lakes cannot enter;
+  (2) the three image sets are at least 9 days apart; (3) only patches at least 3 pixels (about 90 m) wide count. Reason: Bhakra showed 7.5 % "outside" that was only a thin rim of edge pixels along its long shore, while Vani Vilasa Sagar's 40 % is
+  plainly lake (`zone_picture.py`). The 3 % limit is unchanged.
