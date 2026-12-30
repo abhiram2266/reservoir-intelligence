@@ -30,8 +30,28 @@ def _mddl() -> dict[str, float]:
     return d
 
 
+SWOT_GAP_M = 0.47      # SWOT heights stand this far above the dams' own gauges (median of 116 dams, scripts/gap1/zero_gap.py)
+
+
+@lru_cache(1)
+def _found() -> dict[str, tuple[float, float]]:
+    """Official (full, lowest) levels of dams that have satellite heights only."""
+    p = ROOT / "data" / "official" / "found_levels.csv"
+    return {r.rid: (float(r.full), float(r.low)) for r in pd.read_csv(p).itertuples()} if p.exists() else {}
+
+
+def pairs(rid: str) -> pd.DataFrame | None:
+    """Level/area pairs on the dam's own gauge scale. SWOT-only dams with found levels are lowered by the national gap (hidden-gauge
+    test: usable space within 3.6 %); None when their highest heights do not meet the official full level."""
+    p = store.read_df(rid, "pairs", ["date"])
+    if p is None or not len(p) or rid not in _found() or set(p.level_source) != {"SWOT"}:
+        return p
+    p = p.assign(level_m=p.level_m - SWOT_GAP_M)
+    return p if -3 <= p.level_m.quantile(.99) - _found()[rid][0] <= .7 else None
+
+
 def levels(rid: str) -> tuple[float | None, float | None]:
-    """(full level, lowest usable level) from the CEA bulletin, else the CWC weekly bulletin."""
+    """(full level, lowest usable level) from the CEA bulletin, else the CWC weekly bulletin, else the official lists."""
     cea = ((store.read_json(rid, "levels_info") or {}).get("sources") or {}).get("CEA official") or {}
     wk = store.read_df(rid, "cwc_weekly", ["date"])
     frl, lo = cea.get("frl_m"), cea.get("mddl_m")
@@ -39,13 +59,15 @@ def levels(rid: str) -> tuple[float | None, float | None]:
         frl = float(wk.frl_m.dropna().median())
     if lo is not None and frl and not (frl - 150 < lo < frl):
         lo = None
+    if not frl and lo is None and rid in _found():
+        return _found()[rid]
     return frl, (lo if lo is not None else _mddl().get(rid))
 
 
 def measured(rid: str, live0: float | None) -> dict | None:
     """Usable capacity measured today, or None when there is no reading or it fails a check."""
     frl, lo = levels(rid)
-    pr = store.read_df(rid, "pairs", ["date"])
+    pr = pairs(rid)
     if not live0 or not frl or lo is None or not lo < frl or pr is None or not len(pr):
         return None
     p = pr[pr.date.dt.year >= pr.date.dt.year.max() - 9]
@@ -66,7 +88,7 @@ def sliced(rid: str, live0: float | None) -> dict | None:
     """Silt from the same slice of the lake, then and now: original storage between two levels (department's table) minus storage
     between them today (satellite areas on gauge days). Needs no lowest usable level; the unseen part below gets the same share.
     Rules and tests: docs/paper/gap1_results.md, "Same-slice method" (independent test on 5 unused dams: 25 -> 7 % median)."""
-    t = _tables().get(rid); pr = store.read_df(rid, "pairs", ["date"])
+    t = _tables().get(rid); pr = pairs(rid)
     if t is None or pr is None or not len(pr):
         return None
     full, cap = float(t.full_m.iloc[0]), float(t.live_mcm.iloc[-1])

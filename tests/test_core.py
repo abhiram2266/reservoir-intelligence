@@ -302,3 +302,13 @@ def test_split_tile_gives_every_pixel_once():
         got[r:r + a.shape[0], c:c + a.shape[1]] = a
         seen[r:r + a.shape[0], c:c + a.shape[1]] += 1
     assert (got == full).all() and (seen == 1).all() and limit["px"] <= 30
+
+
+def test_swot_only_dams_use_the_dam_scale(monkeypatch):
+    import pandas as pd
+    from ris import satsilt, store
+    df = pd.DataFrame({"date": pd.date_range("2024-01-01", periods=5), "level_m": [90., 92, 95, 98, 100.47], "area_km2": 1., "level_source": "SWOT"})
+    monkeypatch.setattr(store, "read_df", lambda *a, **k: df)
+    monkeypatch.setattr(satsilt, "_found", lambda: {"x": (100., 90.), "far": (110., 90.)})
+    assert abs(satsilt.pairs("x").level_m.max() - 100) < 1e-6 and satsilt.pairs("far") is None
+    assert satsilt.pairs("other").level_m.max() == 100.47

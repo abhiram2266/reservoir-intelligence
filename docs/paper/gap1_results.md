@@ -762,3 +762,7 @@ All 9 repairs: Sardar Sarovar is the only surveyed dam whose answer moves. 81 su
 - Compared on the dams the hidden run corrects: (a) model alone, (b) hidden gauge, (c) with the gauge.
 - Pass: mean log silt error of (b) lower than (a), and median silt error of (b) not higher than (a). A pass puts the method in the app for dams with satellite heights only that have official levels and pass every check. Under 8 dams = too few to tell.
 - Limit: these surveys were opened before, so this checks the change of height source, not the method as a whole.
+
+**RESULT (run once, 2026-12-31): PASS.** 29 surveyed dams, 13 corrected with the gauge hidden (20 with it). Silt median: model 54.6 %, hidden gauge 25.2 %, gauge 25.2 %; mean 72.7 / 32.3 / 35.3 %; mean log 0.623 / 0.339 / 0.315. Better than the model at 8 of 13: a small group of dams opened before, supporting evidence, not proof.
+In the app (`satsilt.levels`, `satsilt.pairs`): dams whose heights come from SWOT only, with official full and lowest levels in `data/official/found_levels.csv`; heights lowered by 0.47 m; safety check on the highest heights; all other checks as before.
+72 dams corrected (was 67): Jurala, Madduvalasa, Meja, Tandula (gdw-7636), Velugodu; none has a scored survey, so the 81-dam score is unchanged (median 38.1 %).
