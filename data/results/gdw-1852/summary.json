@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1852",
  "name": "Ravishankar Sagar",
- "updated": "2026-12-29T20:30:30",
+ "updated": "2026-12-30T08:50:14",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 1893,
-    "pairs": 248,
+    "levels": 2223,
+    "pairs": 419,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -34,7 +34,12 @@
       "status": "not in CEA daily hydro reports"
      },
      "CWC weekly bulletin": {
-      "status": "not in CWC weekly bulletins"
+      "status": "ok",
+      "name": "MAHANADI",
+      "points": 572,
+      "first": "2015-04-16",
+      "last": "2026-12-10",
+      "frl_m": 348.7
      },
      "Uploaded": {
       "status": "ok",
@@ -42,7 +47,7 @@
      }
     }
    },
-   "seconds": 6.3
+   "seconds": 9.5
   },
   "storage": {
    "status": "ok",
@@ -82,12 +87,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, Uploaded: ok"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok, Uploaded: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "248 pairs"
+    "detail": "419 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

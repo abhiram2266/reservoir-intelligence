@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1922",
  "name": "Saluli",
- "updated": "2026-12-23T09:16:09",
+ "updated": "2026-12-30T08:49:00",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 18,
-    "pairs": 10,
+    "levels": 116,
+    "pairs": 85,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -32,15 +32,15 @@
      },
      "CWC weekly bulletin": {
       "status": "ok",
-      "name": "SALAULIM",
-      "points": 0,
-      "first": "NaT",
-      "last": "NaT",
-      "frl_m": null
+      "name": "SALAULIM DAM",
+      "points": 116,
+      "first": "2024-08-22",
+      "last": "2026-12-10",
+      "frl_m": 41.15
      }
     }
    },
-   "seconds": 6.3
+   "seconds": 6.5
   },
   "storage": {
    "status": "ok",
@@ -85,8 +85,8 @@
    },
    {
     "data": "Image-level pairs for storage curves",
-    "status": "limited",
-    "detail": "10 pairs"
+    "status": "available",
+    "detail": "85 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

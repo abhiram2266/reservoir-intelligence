@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1956",
  "name": "Parambikulam",
- "updated": "2026-12-24T04:12:39",
+ "updated": "2026-12-30T08:49:01",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 48,
-    "pairs": 21,
+    "levels": 624,
+    "pairs": 271,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -31,11 +31,16 @@
       "status": "not in CEA daily hydro reports"
      },
      "CWC weekly bulletin": {
-      "status": "not in CWC weekly bulletins"
+      "status": "ok",
+      "name": "PARAMBIKULAM",
+      "points": 581,
+      "first": "2015-04-16",
+      "last": "2026-12-10",
+      "frl_m": 556.26
      }
     }
    },
-   "seconds": 6.5
+   "seconds": 6.1
   },
   "storage": {
    "status": "ok",
@@ -74,12 +79,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "21 pairs"
+    "detail": "271 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

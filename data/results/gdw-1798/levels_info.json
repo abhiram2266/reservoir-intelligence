@@ -15,7 +15,12 @@
    "status": "not in CEA daily hydro reports"
   },
   "CWC weekly bulletin": {
-   "status": "not in CWC weekly bulletins"
+   "status": "ok",
+   "name": "MAITHON",
+   "points": 580,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 146.3
   },
   "Uploaded": {
    "status": "ok",
@@ -27,6 +32,14 @@
    "source": "Government gauge (NWDP)",
    "role": "reference datum",
    "points": 1704
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": -0.003,
+   "agreement_m": 0.001,
+   "common_days": 188,
+   "points": 580
   },
   {
    "source": "DAHITI",
@@ -43,5 +56,5 @@
    "points": 50
   }
  ],
- "updated": "2026-12-29T19:27:46"
+ "updated": "2026-12-30T08:49:46"
 }

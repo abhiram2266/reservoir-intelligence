@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-39584",
  "name": "Manar",
- "updated": "2026-12-29T19:34:15",
+ "updated": "2026-12-30T08:49:03",
  "steps": {
   "water": {
    "status": "ok",
@@ -31,11 +31,16 @@
       "status": "not in CEA daily hydro reports"
      },
      "CWC weekly bulletin": {
-      "status": "not in CWC weekly bulletins"
+      "status": "ok",
+      "name": "LOWER MANAR",
+      "points": 15,
+      "first": "2026-08-27",
+      "last": "2026-12-10",
+      "frl_m": 393.89
      }
     }
    },
-   "seconds": 4.5
+   "seconds": 8.0
   },
   "storage": {
    "status": "ok",
@@ -74,7 +79,7 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",

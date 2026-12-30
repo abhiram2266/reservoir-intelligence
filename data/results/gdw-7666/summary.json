@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7666",
  "name": "Kandaleru Balancing Reservoir",
- "updated": "2026-12-29T22:39:36",
+ "updated": "2026-12-30T08:49:44",
  "steps": {
   "water": {
    "status": "ok",
@@ -15,8 +15,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3821,
-    "pairs": 349,
+    "levels": 3827,
+    "pairs": 351,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -30,14 +30,20 @@
       "status": "not in CEA daily hydro reports"
      },
      "CWC weekly bulletin": {
-      "status": "not in CWC weekly bulletins"
+      "status": "ok",
+      "name": "KANDALERU",
+      "points": 286,
+      "first": "2021-02-11",
+      "last": "2026-12-10",
+      "frl_m": 85.0
      },
      "Uploaded": {
       "status": "ok",
       "points": 3818
      }
     }
-   }
+   },
+   "seconds": 7.4
   },
   "storage": {
    "status": "ok",
@@ -76,12 +82,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins, Uploaded: ok"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok, Uploaded: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "349 pairs"
+    "detail": "351 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

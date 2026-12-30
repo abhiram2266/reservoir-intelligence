@@ -21,7 +21,12 @@
    "mddl_m": 445.62
   },
   "CWC weekly bulletin": {
-   "status": "not in CWC weekly bulletins"
+   "status": "ok",
+   "name": "GOBIND SAGAR",
+   "points": 578,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 512.06
   }
  },
  "alignment": [
@@ -29,6 +34,14 @@
    "source": "CEA official",
    "role": "reference datum",
    "points": 3540
+  },
+  {
+   "source": "CWC weekly bulletin",
+   "role": "aligned",
+   "offset_m": -0.07,
+   "agreement_m": 0.1,
+   "common_days": 491,
+   "points": 578
   },
   {
    "source": "DAHITI",
@@ -47,5 +60,5 @@
    "points": 109
   }
  ],
- "updated": "2026-12-29T19:32:14"
+ "updated": "2026-12-30T08:50:25"
 }

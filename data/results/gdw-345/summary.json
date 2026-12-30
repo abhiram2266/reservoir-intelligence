@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-345",
  "name": "Ujani",
- "updated": "2026-12-12T15:45:49",
+ "updated": "2026-12-30T08:49:45",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,26 +16,34 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 481,
-    "pairs": 174,
+    "levels": 1022,
+    "pairs": 368,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530185793,
-      "points": 220
+      "points": 223
      },
      "DAHITI": {
       "status": "ok",
       "dahiti_id": 11255,
       "target": "Ujani, Reservoir",
-      "points": 270
+      "points": 271
      },
      "CEA official": {
       "status": "not in CEA daily hydro reports"
+     },
+     "CWC weekly bulletin": {
+      "status": "ok",
+      "name": "BHIMA",
+      "points": 578,
+      "first": "2015-04-16",
+      "last": "2026-12-10",
+      "frl_m": 496.83
      }
     }
    },
-   "seconds": 5.6
+   "seconds": 8.0
   },
   "storage": {
    "status": "ok",
@@ -74,12 +82,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "174 pairs"
+    "detail": "368 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1816",
  "name": "Kangsabati Kumari",
- "updated": "2026-12-23T08:24:00",
+ "updated": "2026-12-30T08:49:44",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 100,
-    "pairs": 133,
+    "levels": 659,
+    "pairs": 584,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530687083,
-      "points": 100
+      "points": 101
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -31,11 +31,16 @@
       "status": "not in CEA daily hydro reports"
      },
      "CWC weekly bulletin": {
-      "status": "not in CWC weekly bulletins"
+      "status": "ok",
+      "name": "KANGSABATI",
+      "points": 571,
+      "first": "2015-04-16",
+      "last": "2026-12-10",
+      "frl_m": 134.14
      }
     }
    },
-   "seconds": 7.6
+   "seconds": 7.3
   },
   "storage": {
    "status": "ok",
@@ -74,12 +79,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "133 pairs"
+    "detail": "584 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

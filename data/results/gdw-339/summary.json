@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-339",
  "name": "Jayakwadi Stage 1 (Jayakwadi)",
- "updated": "2026-12-23T10:04:53",
+ "updated": "2026-12-30T08:49:44",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 275,
-    "pairs": 167,
+    "levels": 817,
+    "pairs": 377,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -34,11 +34,16 @@
       "status": "not in CEA daily hydro reports"
      },
      "CWC weekly bulletin": {
-      "status": "not in CWC weekly bulletins"
+      "status": "ok",
+      "name": "JAYAKWADI",
+      "points": 573,
+      "first": "2015-04-16",
+      "last": "2026-12-10",
+      "frl_m": 463.91
      }
     }
    },
-   "seconds": 10.7
+   "seconds": 8.6
   },
   "storage": {
    "status": "ok",
@@ -77,12 +82,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "167 pairs"
+    "detail": "377 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

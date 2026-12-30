@@ -626,3 +626,7 @@ capacity, then checked without surveys (`scripts/cwc_links_check.py`): bulletin 
 - All checks and constants of `ris/satsilt.py` stay as they are.
 - Surveyed dams affected: Sriram Sagar, Parambikulam, Manar, Salaulim, Maithon, Bhakra. Reported whatever comes out. The links stay because they are right; the satellite CORRECTION of newly corrected dams stays only if their mean log silt error is
   not higher than before. At most six dams: weak evidence either way.
+
+**RESULT, 14 linked dams (scored once): links KEPT, silt correction from them NOT adopted.** Level/area pairs: Sriram Sagar 9 -> 324, Parambikulam 21 -> 271, Salaulim 10 -> 85, Totladoh 58 -> 421, Hatnur 60 -> 406, Kangsabati 133 -> 584. With the lowest levels
+seven dams would be newly corrected, two of them surveyed: Parambikulam -7.4 -> -7.1 %, Sriram Sagar -39.8 -> -54.6 %; mean log of the two 0.292 -> 0.431, higher, so by the rule the lowest levels were not added and all seven keep the
+model figure. Manar, Salaulim and Maithon still fail the checks, Bhakra does not change. All 81 surveyed dams: median 38.1 %, unchanged.

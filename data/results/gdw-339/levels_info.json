@@ -15,23 +15,36 @@
    "status": "not in CEA daily hydro reports"
   },
   "CWC weekly bulletin": {
-   "status": "not in CWC weekly bulletins"
+   "status": "ok",
+   "name": "JAYAKWADI",
+   "points": 573,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 463.91
   }
  },
  "alignment": [
   {
-   "source": "SWOT",
+   "source": "CWC weekly bulletin",
    "role": "reference datum",
+   "points": 573
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.289,
+   "agreement_m": 0.101,
+   "common_days": 72,
    "points": 161
   },
   {
    "source": "DAHITI",
    "role": "aligned",
-   "offset_m": 0.046,
-   "agreement_m": 0.042,
-   "common_days": 17,
+   "offset_m": -0.244,
+   "agreement_m": 0.1,
+   "common_days": 53,
    "points": 123
   }
  ],
- "updated": "2026-12-23T10:04:40"
+ "updated": "2026-12-30T08:49:44"
 }

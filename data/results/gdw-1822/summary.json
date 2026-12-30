@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1822",
  "name": "Upper Wain Ganga (Bhimgarh Reservoir)",
- "updated": "2026-12-18T21:15:03",
+ "updated": "2026-12-30T08:50:14",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 243,
-    "pairs": 146,
+    "levels": 577,
+    "pairs": 338,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530487643,
-      "points": 109
+      "points": 110
      },
      "DAHITI": {
       "status": "ok",
@@ -34,11 +34,16 @@
       "status": "not in CEA daily hydro reports"
      },
      "CWC weekly bulletin": {
-      "status": "not in CWC weekly bulletins"
+      "status": "ok",
+      "name": "SANJAY SAROVAR",
+      "points": 362,
+      "first": "2019-08-08",
+      "last": "2026-12-10",
+      "frl_m": 519.38
      }
     }
    },
-   "seconds": 5.7
+   "seconds": 7.4
   },
   "storage": {
    "status": "ok",
@@ -77,12 +82,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "146 pairs"
+    "detail": "338 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

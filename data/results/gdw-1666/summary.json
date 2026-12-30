@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1666",
  "name": "Bhakra Dam (Govind)",
- "updated": "2026-12-29T19:32:24",
+ "updated": "2026-12-30T08:50:25",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3545,
-    "pairs": 854,
+    "levels": 3646,
+    "pairs": 881,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -40,11 +40,16 @@
       "mddl_m": 445.62
      },
      "CWC weekly bulletin": {
-      "status": "not in CWC weekly bulletins"
+      "status": "ok",
+      "name": "GOBIND SAGAR",
+      "points": 578,
+      "first": "2015-04-16",
+      "last": "2026-12-10",
+      "frl_m": 512.06
      }
     }
    },
-   "seconds": 9.0
+   "seconds": 17.3
   },
   "storage": {
    "status": "ok",
@@ -83,12 +88,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: ok, CEA official: ok, CWC weekly bulletin: not in CWC weekly bulletins"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: ok, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "854 pairs"
+    "detail": "881 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

@@ -3,7 +3,7 @@
   "SWOT": {
    "status": "ok",
    "lake_id": 4530687083,
-   "points": 100
+   "points": 101
   },
   "DAHITI": {
    "status": "no DAHITI target for this reservoir"
@@ -12,15 +12,28 @@
    "status": "not in CEA daily hydro reports"
   },
   "CWC weekly bulletin": {
-   "status": "not in CWC weekly bulletins"
+   "status": "ok",
+   "name": "KANGSABATI",
+   "points": 571,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 134.14
   }
  },
  "alignment": [
   {
-   "source": "SWOT",
+   "source": "CWC weekly bulletin",
    "role": "reference datum",
-   "points": 100
+   "points": 571
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.685,
+   "agreement_m": 0.101,
+   "common_days": 32,
+   "points": 101
   }
  ],
- "updated": "2026-12-23T08:23:49"
+ "updated": "2026-12-30T08:49:44"
 }

@@ -13,19 +13,25 @@
   },
   "CWC weekly bulletin": {
    "status": "ok",
-   "name": "SALAULIM",
-   "points": 0,
-   "first": "NaT",
-   "last": "NaT",
-   "frl_m": null
+   "name": "SALAULIM DAM",
+   "points": 116,
+   "first": "2024-08-22",
+   "last": "2026-12-10",
+   "frl_m": 41.15
   }
  },
  "alignment": [
   {
-   "source": "SWOT",
+   "source": "CWC weekly bulletin",
    "role": "reference datum",
+   "points": 116
+  },
+  {
+   "source": "SWOT",
+   "role": "not used (too few common days to align datums)",
+   "common_days": 3,
    "points": 18
   }
  ],
- "updated": "2026-12-23T09:15:57"
+ "updated": "2026-12-30T08:49:00"
 }

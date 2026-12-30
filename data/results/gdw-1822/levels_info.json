@@ -3,7 +3,7 @@
   "SWOT": {
    "status": "ok",
    "lake_id": 4530487643,
-   "points": 109
+   "points": 110
   },
   "DAHITI": {
    "status": "ok",
@@ -15,23 +15,36 @@
    "status": "not in CEA daily hydro reports"
   },
   "CWC weekly bulletin": {
-   "status": "not in CWC weekly bulletins"
+   "status": "ok",
+   "name": "SANJAY SAROVAR",
+   "points": 362,
+   "first": "2019-08-08",
+   "last": "2026-12-10",
+   "frl_m": 519.38
   }
  },
  "alignment": [
   {
-   "source": "DAHITI",
+   "source": "CWC weekly bulletin",
    "role": "reference datum",
+   "points": 362
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.597,
+   "agreement_m": 0.105,
+   "common_days": 43,
    "points": 138
   },
   {
    "source": "SWOT",
    "role": "aligned",
-   "offset_m": -0.118,
-   "agreement_m": 0.11,
-   "common_days": 8,
-   "points": 109
+   "offset_m": -0.659,
+   "agreement_m": 0.111,
+   "common_days": 40,
+   "points": 110
   }
  ],
- "updated": "2026-12-18T21:15:01"
+ "updated": "2026-12-30T08:50:14"
 }

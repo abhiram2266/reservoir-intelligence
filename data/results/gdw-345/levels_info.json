@@ -3,32 +3,48 @@
   "SWOT": {
    "status": "ok",
    "lake_id": 4530185793,
-   "points": 220
+   "points": 223
   },
   "DAHITI": {
    "status": "ok",
    "dahiti_id": 11255,
    "target": "Ujani, Reservoir",
-   "points": 270
+   "points": 271
   },
   "CEA official": {
    "status": "not in CEA daily hydro reports"
+  },
+  "CWC weekly bulletin": {
+   "status": "ok",
+   "name": "BHIMA",
+   "points": 578,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 496.83
   }
  },
  "alignment": [
   {
-   "source": "DAHITI",
+   "source": "CWC weekly bulletin",
    "role": "reference datum",
-   "points": 270
+   "points": 578
+  },
+  {
+   "source": "DAHITI",
+   "role": "aligned",
+   "offset_m": -0.39,
+   "agreement_m": 0.084,
+   "common_days": 45,
+   "points": 271
   },
   {
    "source": "SWOT",
    "role": "aligned",
-   "offset_m": -0.117,
-   "agreement_m": 0.071,
-   "common_days": 23,
-   "points": 220
+   "offset_m": -0.421,
+   "agreement_m": 0.083,
+   "common_days": 95,
+   "points": 223
   }
  ],
- "updated": "2026-12-10T17:09:23"
+ "updated": "2026-12-30T08:49:45"
 }

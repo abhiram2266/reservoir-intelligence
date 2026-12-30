@@ -12,15 +12,28 @@
    "status": "not in CEA daily hydro reports"
   },
   "CWC weekly bulletin": {
-   "status": "not in CWC weekly bulletins"
+   "status": "ok",
+   "name": "SRIRAMSAGAR",
+   "points": 574,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 332.54
   }
  },
  "alignment": [
   {
-   "source": "SWOT",
+   "source": "CWC weekly bulletin",
    "role": "reference datum",
+   "points": 574
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -1.94,
+   "agreement_m": 0.408,
+   "common_days": 10,
    "points": 19
   }
  ],
- "updated": "2026-12-29T19:33:51"
+ "updated": "2026-12-30T08:49:03"
 }
