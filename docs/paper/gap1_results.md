@@ -767,3 +767,10 @@ All 9 repairs: Sardar Sarovar is the only surveyed dam whose answer moves. 81 su
 In the app (`satsilt.levels`, `satsilt.pairs`): dams whose heights come from SWOT only, with official full and lowest levels in `data/official/found_levels.csv`; heights lowered by 0.47 m; safety check on the highest heights; all other checks as before.
 72 dams corrected (was 67): Jurala, Madduvalasa, Meja, Tandula (gdw-7636), Velugodu; none has a scored survey, so the 81-dam score is unchanged (median 38.1 %).
 - 103 dams still lack an official full or lowest level (31 in Maharashtra). India's dam register has no levels. Four searches for Maharashtra (2026-12-31) gave no official table; single figures from tertiary pages were not used.
+
+## Full and lowest level from space: PLAN (2026-12-31, written before any run; no survey used)
+103 dams have no official levels. Can satellite heights, lake areas and the dam's registered height replace them?
+- Dams: the ones in `zero_gap.csv` with official levels and measurable usable capacity (truth = the app's usable capacity between the official levels with its normal pairs). Split by GDW number: even = design, odd = locked.
+- Input: SWOT heights minus the national gap, lake areas of the last 10 years, dam height from the register / GDW. Nothing official.
+- On the design half any rule may be tried; all tries are reported. One rule is then frozen, written here and run once on the locked half.
+- Pass (locked): usable capacity miss median <= 7 % and 90th percentile <= 20 %. Reason for 7 %: the old space-only range missed by 13.4 %, and the hidden-gauge run with official levels by 3.6 %.
