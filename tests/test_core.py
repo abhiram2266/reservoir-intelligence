@@ -278,3 +278,10 @@ def test_split_fetch_halves_only_on_timeout():
         raise ee.EEException("Invalid geometry")
     with pytest.raises(ee.EEException):
         water.split_fetch(broken, date(2020, 1, 1), date(2021, 1, 1), {"days": 366})
+
+
+def test_contradicted_low_levels_are_replaced():
+    """Estimates the official readings prove wrong give way to CWC's level, or to none (never a guess)."""
+    from ris import satsilt
+    m = satsilt._mddl()
+    assert m["gdw-1789"] == 287.16 and m["gdw-1799"] is None and m["gdw-1868"] > 500

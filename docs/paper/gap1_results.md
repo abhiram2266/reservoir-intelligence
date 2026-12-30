@@ -709,3 +709,5 @@ Survey-free finding (`low_level_fix.py`): for 10 dams without a CEA level, the w
 - All other dams, checks and settings unchanged. The input is proven wrong, so the repair is kept whatever the score says; the score is reported.
 - Known beforehand: the 29 December test of official levels made Jai Samand worse (45 -> 213 %). It will probably get worse again. Its register usable capacity (404 MCM) also disagrees with the bulletin (296), which this rule does not touch.
 - Score: snapshot with old and with new levels on the same data, today, with 8 of the 9 boundary repairs in place (Sardar Sarovar still being measured).
+
+**RESULT (run once, 2026-12-30): no gain.** Same data, old -> new levels, 81 surveyed dams: silt median 38.1 -> 38.1 %, mean 112.9 -> 115.1 %, mean log 0.563 -> 0.574; within 10 % of capacity 64 -> 63 dams. Two surveyed dams change: Jai Samand 45 -> 213 % (newly corrected), Manikdoh -12 -> -21 %. Somasila loses its satellite correction. Kept, as the rule says, because the old levels were wrong. The 8 boundary repairs before it moved no surveyed dam at all (38.1 % before and after).

@@ -23,7 +23,11 @@ _F = np.exp(np.linspace(np.log(.002), np.log(.95), 800))
 @lru_cache(1)
 def _mddl() -> dict[str, float]:
     p = ROOT / "data" / "benchmark" / "gap1_mddl_est.csv"      # level at which the weekly bulletins report zero usable water
-    return pd.read_csv(p).set_index("rid").mddl_est.to_dict() if p.exists() else {}
+    d = pd.read_csv(p).set_index("rid").mddl_est.to_dict() if p.exists() else {}
+    f = ROOT / "data" / "official" / "low_level_fix.csv"        # estimates the official readings prove wrong: CWC's level, or none
+    if f.exists():
+        d.update({r.rid: (float(r.low_m) if r.low_m == r.low_m else None) for r in pd.read_csv(f).itertuples()})
+    return d
 
 
 def levels(rid: str) -> tuple[float | None, float | None]:
