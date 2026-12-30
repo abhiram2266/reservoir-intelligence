@@ -687,3 +687,15 @@ Three formula ideas failed on 2026-12-30 (lowest levels of newly linked dams, ar
 
 ## Very large lakes could not be re-measured (2026-12-30)
 - Sardar Sarovar takes about 20 s per image and Earth Engine stops a request after about 5 minutes, so one-year requests could not finish and were repeated. `water.split_fetch` halves a period that times out and keeps finished pieces on disk. Check on gdw-27068, January-June 2023: 67 of 67 images identical whole and split.
+
+## Near-empty dates with wet ground read as water (2026-12-30)
+- `low_water_check.py`: 58 dates at 21 dams; usable capacity changes by 0.13 % (median of 14 measurable), 0.5 % at most. Nothing changed.
+
+## Can we say which dams do not need a boat? Rule written before the test (2026-12-30)
+- Quantity: capacity today at full level, in % of the original capacity. Miss = |our silt - surveyed silt| / capacity.
+- Two groups, known without a survey: silt corrected by satellite, and model only.
+- Expected worst miss for a dam = Q(group) x our silt / capacity. Q = 90th percentile of |ours - survey| / ours over the OTHER surveyed dams in its group (leave one out).
+- Mark: "no boat needed for total capacity" if the expected worst miss is <= 10 %; otherwise "needs a boat".
+- Pass: at least 90 % of marked surveyed dams really miss by <= 10 %, at least 20 dams marked, and a higher share within 10 % than among unmarked dams. One run, no tuning. A fail is reported and nothing goes into the app.
+- Limits: these 81 dams were already used to develop the method, so this is not an independent test; the mark says nothing about silt volume error or where the silt lies.
+- Snapshot: `now.csv`, made before the nine boundary repairs.
