@@ -312,3 +312,32 @@ def test_swot_only_dams_use_the_dam_scale(monkeypatch):
     monkeypatch.setattr(satsilt, "_found", lambda: {"x": (100., 90.), "far": (110., 90.)})
     assert abs(satsilt.pairs("x").level_m.max() - 100) < 1e-6 and satsilt.pairs("far") is None
     assert satsilt.pairs("other").level_m.max() == 100.47
+
+
+def test_new_data_always_reaches_the_silt_answer(monkeypatch):
+    """No new image, levels last asked for two days ago: levels, storage and silt are still refreshed; an error is kept, not hidden."""
+    from datetime import datetime, timedelta
+    from types import SimpleNamespace
+    import pandas as pd
+    from ris import gee, monitor, pipeline, scene, store, water
+    saved = {"monitor": {"levels_checked": (datetime.now() - timedelta(days=2)).isoformat()}}
+    df = pd.DataFrame({"date": pd.to_datetime(["2026-12-01"]), "sensor": ["S2"], "level_m": [1.0], "area_km2": [1.0]})
+    monkeypatch.setattr(store, "read_json", lambda rid, n: saved.get(n))
+    monkeypatch.setattr(store, "write_json", lambda rid, n, d: saved.__setitem__(n, dict(d)))
+    monkeypatch.setattr(store, "read_df", lambda *a, **k: df)
+    monkeypatch.setattr(gee, "init", lambda: None)
+    monkeypatch.setattr(water, "image_dates", lambda *a, **k: [("2026-12-01", "S2")])
+    ran = []
+    monkeypatch.setattr(pipeline, "run", lambda res, steps: ran.append(steps) or {"steps": {"levels": {"status": "ok"}}})
+    monkeypatch.setattr(scene, "model", lambda res, refresh: ran.append("silt") or {"loss_now_mcm": 1})
+    s = monitor.check(SimpleNamespace(id="x"))
+    assert ran == [["levels", "storage"], "silt"] and s["silt"] == "ok" and s["newest_data"] == "2026-12-01"
+    monitor.check(SimpleNamespace(id="x"))
+    assert len(ran) == 2                                  # asked again only after a day
+
+    def boom(res, refresh):
+        raise ValueError("broken")
+    monkeypatch.setattr(scene, "model", boom)
+    st = {}
+    monitor.refresh_answer(SimpleNamespace(id="x"), st)
+    assert "broken" in st["silt"]

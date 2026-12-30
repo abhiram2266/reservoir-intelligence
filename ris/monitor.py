@@ -8,7 +8,9 @@ For one reservoir, ``check`` does this:
   3. if a new clear image is found, outlines the water on it and compares that outline with the
      previous one: land newly exposed (water that left), land newly flooded, and the change in
      water spread in km2 and %;
-  4. refreshes the water levels and storage built from the areas.
+  4. refreshes the water levels and storage built from the areas (also once a day when there is no new image, because
+     gauges and SWOT bring new levels on their own days);
+  5. works the silt answer out again from the refreshed data, so no page or check shows an old one.
 
 ``check_all`` runs this for every analysed reservoir; the server calls it every 5 hours.
 Everything is measured on the images: nothing is interpolated between them.
@@ -27,6 +29,7 @@ LOOKBACK_DAYS = 45        # Landsat Collection 2 scenes are published up to ~3 w
 MIN_CHANGE_KM2 = 0.01     # exposed / flooded patches smaller than this are edge noise, dropped
 EDGE_DEG = 0.0003         # ~30 m (one Landsat pixel): shoreline jitter between two images is removed
 HISTORY_KEEP = 60
+LEVELS_EVERY_H = 24       # new gauge / SWOT levels are asked for at least this often
 
 
 def _area_km2(geom) -> float:
@@ -80,6 +83,34 @@ def compare(prev: dict, now: dict) -> dict:
     }
 
 
+def _levels_due(state: dict) -> bool:
+    t = state.get("levels_checked")
+    return not t or datetime.now() - datetime.fromisoformat(t) >= timedelta(hours=LEVELS_EVERY_H)
+
+
+def refresh_answer(res: Reservoir, state: dict) -> None:
+    """New levels and storage, then the silt answer from them. Errors are recorded in `state`, never hidden."""
+    from . import pipeline, scene
+    now = datetime.now().isoformat(timespec="seconds")
+    try:
+        out = pipeline.run(res, steps=["levels", "storage"])
+        state["levels"] = {k: v.get("status") for k, v in out.get("steps", {}).items() if k in ("levels", "storage")}
+        if state["levels"].get("levels") != "error":
+            state["levels_checked"] = now
+    except Exception as e:  # noqa: BLE001 - the new areas are saved either way
+        state["levels"] = {"error": f"{type(e).__name__}: {str(e)[:160]}"}
+        return
+    try:
+        m = scene.model(res, refresh=True)
+        state["silt"] = "ok" if m else "no silt answer"
+        if m:
+            state["silt_updated"] = now
+    except Exception as e:  # noqa: BLE001
+        state["silt"] = f"error {type(e).__name__}: {str(e)[:160]}"
+    p = store.read_df(res.id, "pairs", ["date"])
+    state["newest_data"] = str(p.date.max().date()) if p is not None and len(p) else None
+
+
 def check(res: Reservoir, refresh_levels: bool = True, progress=None) -> dict:
     """Look for new images over one reservoir and fold them in. Returns the saved monitor state."""
     from . import gee, scene, water
@@ -101,6 +132,9 @@ def check(res: Reservoir, refresh_levels: bool = True, progress=None) -> dict:
                  latest_scene=max((d for d, _ in scenes), default=state.get("latest_scene")))
     if not new:
         state.update(new_images=0, new_usable=0, message="No new image since the last check")
+        if refresh_levels and _levels_due(state):
+            say(0.6, "Looking for new water levels")
+            refresh_answer(res, state)
         store.write_json(rid, "monitor", state)
         return state
 
@@ -135,15 +169,11 @@ def check(res: Reservoir, refresh_levels: bool = True, progress=None) -> dict:
             hist.append({k: v for k, v in ch.items() if k not in ("exposed", "flooded")})
             store.write_json(rid, "water_change_history", hist[-HISTORY_KEEP:])
         if refresh_levels:
-            say(0.7, "Updating water levels and storage")
-            from . import pipeline
-            try:
-                out = pipeline.run(res, steps=["levels", "storage"])
-                state["levels"] = {k: v.get("status") for k, v in out.get("steps", {}).items()
-                                   if k in ("levels", "storage")}
-            except Exception as e:  # noqa: BLE001 - the new areas are saved either way
-                state["levels"] = {"error": f"{type(e).__name__}: {str(e)[:160]}"}
+            say(0.7, "Updating water levels, storage and silt")
+            refresh_answer(res, state)
         state["updated"] = state["checked"]
+    elif refresh_levels and _levels_due(state):
+        refresh_answer(res, state)
     store.write_json(rid, "monitor", state)
     say(1.0, state["message"])
     return state
