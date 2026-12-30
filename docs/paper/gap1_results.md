@@ -711,3 +711,8 @@ Survey-free finding (`low_level_fix.py`): for 10 dams without a CEA level, the w
 - Score: snapshot with old and with new levels on the same data, today, with 8 of the 9 boundary repairs in place (Sardar Sarovar still being measured).
 
 **RESULT (run once, 2026-12-30): no gain.** Same data, old -> new levels, 81 surveyed dams: silt median 38.1 -> 38.1 %, mean 112.9 -> 115.1 %, mean log 0.563 -> 0.574; within 10 % of capacity 64 -> 63 dams. Two surveyed dams change: Jai Samand 45 -> 213 % (newly corrected), Manikdoh -12 -> -21 %. Somasila loses its satellite correction. Kept, as the rule says, because the old levels were wrong. The 8 boundary repairs before it moved no surveyed dam at all (38.1 % before and after).
+
+## Starting capacity conflicts: looked at, not changed (2026-12-30)
+- Jai Samand: GDW 566 MCM, India's register 415.25, CWC list 414.6. The app uses 566, and takes usable = register share x 566 = 404 against the bulletin's 296. This is the likely reason its satellite silt is far too high once the correct lowest level is used.
+- 32 matched dams have a register capacity more than 10 % off ours. Register and CWC agreeing does not show that a figure is the original: they also agree on Srisailam, Nagarjuna Sagar and Vaigai, whose figures were lowered for silt. The general swap already failed a locked test on 19 December. Nothing changed.
+- Needed: a dated design document per dam (project report, or a capacity printed before any survey).
