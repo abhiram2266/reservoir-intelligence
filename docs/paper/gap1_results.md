@@ -787,3 +787,9 @@ In the app (`satsilt.levels`, `satsilt.pairs`): dams whose heights come from SWO
 - The surveys were opened in earlier work, so this supports, it does not prove.
 
 **RESULT (run once, 2026-12-31): FAIL, not adopted.** 26 dams: silt median 56.8 -> 43.1 %, mean log 0.638 -> 0.498, better at 16. Group A (official levels hidden, 20): 59.4 -> 43.1 %, 0.677 -> 0.491, 14 better. Group B (no official levels, 6): 26.6 -> 39.1 %, 0.510 -> 0.521, 2 better: the rule asked for B not to get worse. A is flattering: 13 of its dams were chosen by the same checks in earlier work.
+
+## Levels from space on lakes outside the app, with trust set by the measured miss: RULE (2026-12-31, written before the run)
+- Why: `correct` treats a space-only reading as exactly as good as a gauge reading (sigma 0.07). The locked half shows an extra miss of 6.2 % (median). As the scale of a Student-t with nu = 2 that is 0.062 / 0.816 = 0.076; added in squares: sigma 0.103. No survey enters this number. NU and TAU unchanged.
+- Dams: surveyed lakes outside the app with SWOT heights and images (`data/benchmark/fresh`, capacity >= 10 MCM, not "too large"). Their surveys were opened on 29 December for another method (range seen only); this method and this sigma have never been run on them.
+- Method: frozen rule for the two levels (SWOT minus 0.47 m), its trust checks, images showing >= 90 % of the zone, 12+ pairs; the check against the 10-year largest area cannot be made (up to 40 images each) and is dropped. App checks as in `satsilt.measured`: 80 % of the space seen, 3+ areas in the top tenth, mean area not above the area near full. Silt model = the fold that never saw the lake.
+- Pass: mean log silt error lower AND median not higher than the model alone, on at least 8 lakes, more lakes better than worse. Sigma 0.07 is reported for information only. Run once. Pass = into the app for dams with satellite heights only; fail = closed.
