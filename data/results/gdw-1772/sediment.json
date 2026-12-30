@@ -2,6 +2,7 @@
  "year_built": 1671.0,
  "rate_mcm_yr": 0.05775547448512908,
  "original_mcm": 107.1,
+ "original_source": null,
  "anchor": null,
  "kind": "modelled",
  "rate_lo_mcm_yr": 0.006959392873257784,
@@ -20,8 +21,8 @@
  },
  "survey_check": null,
  "type": "II",
- "shape_factor_m": 2.88,
- "px_m2": 815.1130029845391,
+ "shape_factor_m": 3.29,
+ "px_m2": 815.0761629424146,
  "placement": "full",
  "contrast": 0.813,
  "main_inlet": [
@@ -30,11 +31,11 @@
  ],
  "dead_share": 0.273,
  "dead_share_source": "dead-zone model",
- "mddl_depth_m": 16.5,
+ "mddl_depth_m": 14.3,
  "now_year": 2026,
  "loss_now_mcm": 20.5,
  "loss_now_lo_mcm": 2.5,
  "loss_now_hi_mcm": 64.6,
  "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the survey-free silt model (the dam's own survey is only a check)",
- "loss_max_mcm": 57.7
+ "loss_max_mcm": 55.3
 }

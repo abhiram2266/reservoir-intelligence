@@ -1,23 +1,22 @@
 {
  "reservoir_id": "gdw-1772",
  "name": "Rajsamand",
- "updated": "2026-12-23T08:09:22",
+ "updated": "2026-12-30T12:10:24",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 1044,
-    "all_dates": 1524,
+    "usable_dates": 1055,
+    "all_dates": 1529,
     "first_year": 1987,
     "last_year": 2026
-   },
-   "seconds": 510.7
+   }
   },
   "levels": {
    "status": "ok",
    "info": {
     "levels": 111,
-    "pairs": 109,
+    "pairs": 108,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -34,8 +33,7 @@
       "status": "not in CWC weekly bulletins"
      }
     }
-   },
-   "seconds": 7.4
+   }
   },
   "storage": {
    "status": "ok",
@@ -45,7 +43,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 10.8
+   "seconds": 7.2
   },
   "catchment": {
    "status": "ok",
@@ -69,7 +67,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "1044 usable dates, 1987-2026"
+    "detail": "1055 usable dates, 1987-2026"
    },
    {
     "data": "Water levels",
@@ -79,7 +77,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "109 pairs"
+    "detail": "108 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

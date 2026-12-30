@@ -1,23 +1,22 @@
 {
  "reservoir_id": "gdw-1778",
  "name": "Sirsi",
- "updated": "2026-12-29T19:32:18",
+ "updated": "2026-12-30T12:12:42",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 783,
-    "all_dates": 2640,
+    "usable_dates": 793,
+    "all_dates": 2664,
     "first_year": 1988,
     "last_year": 2026
-   },
-   "seconds": 786.3
+   }
   },
   "levels": {
    "status": "ok",
    "info": {
     "levels": 469,
-    "pairs": 286,
+    "pairs": 284,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -39,8 +38,7 @@
       "frl_m": 217.93
      }
     }
-   },
-   "seconds": 4.4
+   }
   },
   "storage": {
    "status": "ok",
@@ -50,7 +48,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.7
+   "seconds": 7.4
   },
   "catchment": {
    "status": "ok",
@@ -74,7 +72,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "783 usable dates, 1988-2026"
+    "detail": "793 usable dates, 1988-2026"
    },
    {
     "data": "Water levels",
@@ -84,7 +82,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "286 pairs"
+    "detail": "284 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

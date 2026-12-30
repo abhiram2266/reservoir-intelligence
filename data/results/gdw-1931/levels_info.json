@@ -9,7 +9,7 @@
    "status": "ok",
    "dahiti_id": 10479,
    "target": "Vani Vilasa Sagara, Reservoir",
-   "points": 345
+   "points": 346
   },
   "CEA official": {
    "status": "not in CEA daily hydro reports"
@@ -35,7 +35,7 @@
    "offset_m": -1.189,
    "agreement_m": 0.521,
    "common_days": 83,
-   "points": 345
+   "points": 346
   },
   {
    "source": "SWOT",
@@ -46,5 +46,5 @@
    "points": 157
   }
  ],
- "updated": "2026-12-23T09:17:30"
+ "updated": "2026-12-30T11:11:01"
 }

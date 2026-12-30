@@ -1,28 +1,27 @@
 {
  "reservoir_id": "gdw-1770",
  "name": "Urmil",
- "updated": "2026-12-15T19:56:31",
+ "updated": "2026-12-30T12:07:30",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 1311,
-    "all_dates": 1970,
+    "usable_dates": 1312,
+    "all_dates": 1978,
     "first_year": 1988,
     "last_year": 2026
-   },
-   "seconds": 504.0
+   }
   },
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 101,
-    "pairs": 136,
+    "levels": 102,
+    "pairs": 138,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4520162363,
-      "points": 101
+      "points": 102
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -34,8 +33,7 @@
       "status": "not in CWC weekly bulletins"
      }
     }
-   },
-   "seconds": 17.5
+   }
   },
   "storage": {
    "status": "ok",
@@ -45,7 +43,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.1
+   "seconds": 7.3
   },
   "catchment": {
    "status": "ok",
@@ -69,7 +67,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "1311 usable dates, 1988-2026"
+    "detail": "1312 usable dates, 1988-2026"
    },
    {
     "data": "Water levels",
@@ -79,7 +77,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "136 pairs"
+    "detail": "138 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
