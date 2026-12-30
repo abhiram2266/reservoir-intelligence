@@ -748,3 +748,5 @@ All 9 repairs: Sardar Sarovar is the only surveyed dam whose answer moves. 81 su
 - Hidden run: only SWOT heights, lowered by the median gap of the OTHER dams; paired with the lake areas by the app's `pair_with_areas`; usable capacity between the official levels with `storage.live_capacity`, same settings; last 10 years.
 - Safety check that needs no gauge: the 99th percentile of the corrected heights must lie within -3 m and +0.7 m of the official full level. Results are reported with and without it.
 - Pass: with the check, median miss <= 5 % and 90th percentile <= 15 % on at least 25 dams. Run once. A pass allows a silt test on dams with satellite levels only; it is not a silt result.
+
+**RESULT (run once, 2026-12-31): PASS.** With the safety check 49 dams: usable capacity within 3.6 % (median), 11.8 % (90th), bias -0.6 %. Without it 68 dams: 3.7 / 13.6 %. Left out: 24 where SWOT has not yet covered enough of the range, 17 without official levels, 7 not measurable with the gauge either. "Truth" here is the app's own gauge-based measurement, so this shows that satellite heights can stand in for a gauge; it says nothing yet about silt.
