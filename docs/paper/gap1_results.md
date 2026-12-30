@@ -630,3 +630,8 @@ capacity, then checked without surveys (`scripts/cwc_links_check.py`): bulletin 
 **RESULT, 14 linked dams (scored once): links KEPT, silt correction from them NOT adopted.** Level/area pairs: Sriram Sagar 9 -> 324, Parambikulam 21 -> 271, Salaulim 10 -> 85, Totladoh 58 -> 421, Hatnur 60 -> 406, Kangsabati 133 -> 584. With the lowest levels
 seven dams would be newly corrected, two of them surveyed: Parambikulam -7.4 -> -7.1 %, Sriram Sagar -39.8 -> -54.6 %; mean log of the two 0.292 -> 0.431, higher, so by the rule the lowest levels were not added and all seven keep the
 model figure. Manar, Salaulim and Maithon still fail the checks, Bhakra does not change. All 81 surveyed dams: median 38.1 %, unchanged.
+
+## Where the remaining error sits (2026-12-30, diagnosis only, `error_split.py`)
+50 surveyed dams have a gross and a live loss for the same survey year. Median miss of total silt 36 %; the usable part contributes 33 points and the bottom part 21 (they partly cancel). With a perfect bottom part the median would be 33 %, with a
+perfect usable part 21 %. In 31 of 50 dams the usable part is the larger miss, also among corrected dams (18 of 27). So the usable-part measurement is the better place to work, not the bottom part. Sriram Sagar (no separate live survey) looks like a
+bottom-part case: its satellite storage above 320 m is 2,394 MCM against 2,125 in the bulletin's own table, but that does not generalise.
