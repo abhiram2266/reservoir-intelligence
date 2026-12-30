@@ -616,3 +616,13 @@ today cannot exceed the original. Allow the correction when measured usable spac
 among the ten gets worse by more than 1 point.
 
 **RESULT: NOT adopted.** Two of ten qualify: Almatti +199 -> +56 %, Konar -59 -> -76 %. Konar gets worse by more than 1 point, so the exclusion stays.
+
+## Weekly bulletin dams that were never linked: RULE (2026-12-30, written before any silt score was computed)
+75 of the 182 dam names in the CWC weekly bulletins were not linked to an app dam. Most are dams the app does not hold, but 14 are app dams the name match missed: joined words (SRIRAMSAGAR), dams on a state border
+(Maithon, Parambikulam), another name (Ujani = BHIMA, Totladoh = PENCH, Hatnur = UPPER TAPI, Ravishankar Sagar = MAHANADI, Bhimgarh = SANJAY SAROVAR, Bhakra = GOBIND SAGAR), or a wrong hand link (Salaulim). Found by name, full level and
+capacity, then checked without surveys (`scripts/cwc_links_check.py`): bulletin gauge against the satellite or gauge levels already held on common days (rank match 0.89-1.00 on 13; Manar only 6 common days near full), and against measured lake area.
+- All 14 are linked by hand in `ris/links.py`. This is a data repair: gauge readings and the official full level. Bulletin capacities are NOT used as the original capacity.
+- Lowest usable level for the newly linked dams: the method that made `gap1_mddl_est.csv`, unchanged (lowest fifth of the readings, at least 8, level fitted on usable storage, value at zero). Rows of other dams are not touched.
+- All checks and constants of `ris/satsilt.py` stay as they are.
+- Surveyed dams affected: Sriram Sagar, Parambikulam, Manar, Salaulim, Maithon, Bhakra. Reported whatever comes out. The links stay because they are right; the satellite CORRECTION of newly corrected dams stays only if their mean log silt error is
+  not higher than before. At most six dams: weak evidence either way.

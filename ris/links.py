@@ -46,7 +46,20 @@ LINKS: dict[int, dict[str, str | None]] = {
 CWC_WEEKLY: dict[int, str | None] = {
     1952: "LOWER BHAWANI",        # Bhavanisagar dam on the Bhavani
     1914: "GHATAPRABHA",          # Hidkal dam
-    1922: "SALAULIM",
+    1922: "SALAULIM DAM",
+    341: "SRIRAMSAGAR",           # the next 13: checked against satellite levels in scripts/cwc_links_check.py
+    1956: "PARAMBIKULAM",         # Kerala dam listed under Tamil Nadu
+    39584: "LOWER MANAR",
+    1798: "MAITHON",              # on the Jharkhand / West Bengal border
+    345: "BHIMA",                 # Ujani
+    339: "JAYAKWADI",
+    7666: "KANDALERU",
+    1816: "KANGSABATI",
+    1852: "MAHANADI",             # Ravishankar Sagar
+    1838: "PENCH",                # Totladoh
+    1822: "SANJAY SAROVAR",       # Bhimgarh / Upper Wainganga
+    1846: "UPPER TAPI",           # Hatnur
+    1666: "GOBIND SAGAR",         # Bhakra
     1802: "MAHI BAJAJ SAGAR",
     7277: "ATAL SAGAR",           # Madikheda dam
     1790: "MAYURAKSHI",           # Massanjore dam
