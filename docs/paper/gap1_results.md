@@ -723,3 +723,8 @@ Source: Sinha & Rao, "A study for optimum utilization of the Damodar water resou
 - Model, satellite checks (80 % seen, seen near full, mean area) and constants unchanged. The "too large" block is lifted for these four because the figure is no longer a register replacement.
 - Adopt if the mean log silt error over the four is not higher than now. All four are reported.
 - Known beforehand: today's errors (-67, -59, -49, -8 %), and, from checking that the table is the original, that the survey book's starting capacities are close to it for Konar (281) and Maithon (813) but not for Tilaiya (335) and Panchet (489), whose surveys seem to reach a higher level. So this is a data correction with a check, not an independent test.
+
+**RESULT (run once, 2026-12-31): NOT ADOPTED.** Mean log silt error over the four 0.690 -> 0.891. Tilaiya -67 -> -85 %, Konar -59 -> -43 %, Maithon -49 -> -50 %, Panchet -8 -> -32 %. The app is unchanged.
+- All four hold more silt than our model gives (model alone, new inputs: 0.973).
+- Tilaiya and Panchet: the surveys start from a larger capacity (335, 489) than dead + conservation (217, 411), so they probably also count silt above the full level, which neither the table nor the gauge-based measurement covers. Not confirmed.
+- Maithon has too little of its usable range measured to be corrected.
