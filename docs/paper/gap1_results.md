@@ -701,3 +701,11 @@ Three formula ideas failed on 2026-12-30 (lowest levels of newly linked dams, ar
 - Snapshot: `now.csv`, made before the nine boundary repairs.
 
 **Result: FAIL (run once, 2026-12-30).** 19 dams marked (needed 20); 17 of 19 = 89.5 % within 10 % (needed 90 %). Unmarked: 47 of 62 = 75.8 %. All 81: 79.0 %; median miss 3.7 % marked, 4.6 % unmarked. Wrongly marked: Sarda Sagar (miss 23.1 %) and Kallada (25.9 %), both model only, both with far more silt than the model gives. The rule was not adjusted and nothing goes into the app. A new try needs new information about model-only dams, not another threshold on these 81.
+
+## Estimated lowest levels that the official readings contradict: RULE (2026-12-30, written before any score)
+Survey-free finding (`low_level_fix.py`): for 10 dams without a CEA level, the weekly bulletin reports usable water well below our estimated "lowest usable level" (Jai Samand 112 of 205 readings; Tenughat's estimate lies above its full level). Cause: a free parabola through the lowest readings.
+- Contradicted = at least 5 readings and 2 % of all readings more than 0.3 m below the estimate, with median usable water above 2 % of the largest reported; or the estimate is not below full level.
+- Replacement: CWC's official dead storage level (RSMS list, `rsms_match.csv`) when the readings do not contradict it: Sarda Sagar 183.70, Sirsi 207.26, Jai Samand 287.16, Mandira 193.55, Manikdoh 681.99, Tuirial 68.00. Otherwise no lowest level, so no satellite correction: Jirgo, Tenughat, Narayanapura, Somasila. A re-fitted level was looked at and is not used (2-5 m too low on four of six dams).
+- All other dams, checks and settings unchanged. The input is proven wrong, so the repair is kept whatever the score says; the score is reported.
+- Known beforehand: the 29 December test of official levels made Jai Samand worse (45 -> 213 %). It will probably get worse again. Its register usable capacity (404 MCM) also disagrees with the bulletin (296), which this rule does not touch.
+- Score: snapshot with old and with new levels on the same data, today, with 8 of the 9 boundary repairs in place (Sardar Sarovar still being measured).
