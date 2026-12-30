@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7666",
  "name": "Kandaleru Balancing Reservoir",
- "updated": "2026-12-30T08:49:44",
+ "updated": "2026-12-30T09:42:25",
  "steps": {
   "water": {
    "status": "ok",
@@ -42,8 +42,7 @@
       "points": 3818
      }
     }
-   },
-   "seconds": 7.4
+   }
   },
   "storage": {
    "status": "ok",
@@ -53,7 +52,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.2
+   "seconds": 24.1
   },
   "catchment": {
    "status": "ok",

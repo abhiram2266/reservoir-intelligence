@@ -36,7 +36,9 @@ def setup(res):
         if any(abs((d - x).days) < 9 for x in days): continue      # three separate image sets, not one counted three times
         c = ee.ImageCollection("COPERNICUS/S2_SR_HARMONIZED").filterBounds(near).filterDate(str((d - pd.Timedelta(days=4)).date()), str((d + pd.Timedelta(days=5)).date())).filter(ee.Filter.lt("CLOUDY_PIXEL_PERCENTAGE", 8))
         if gee.getinfo_retry(c.size()) == 0: continue
-        w = c.median().normalizedDifference(["B3", "B11"]).gt(0).unmask(0); pas = w.And(ok).Or(inz)
+        nd = c.median().normalizedDifference(["B3", "B11"]); seen = gee.getinfo_retry(nd.mask().gt(0).unmask(0).updateMask(inz).rename("s").reduceRegion(ee.Reducer.mean(), poly, 100, maxPixels=1e9))["s"] or 0
+        if seen < .97: continue      # the images must show the whole lake (Hatnur: the part at the dam was off the picture)
+        w = nd.gt(0).unmask(0); pas = w.And(ok).Or(inz)
         out = ee.Image(1).updateMask(pas).cumulativeCost(inz.selfMask(), 3000).lt(3000).unmask(0).And(inz.Not())
         out = out.reproject("EPSG:3857", None, 30).focalMin(1.5, "square", "pixels").focalMax(1.5, "square", "pixels").And(inz.Not())      # patches 3+ pixels wide only: a thin rim is edge pixels, not lake
         ims.append((w.And(inz), out)); days.append(d)

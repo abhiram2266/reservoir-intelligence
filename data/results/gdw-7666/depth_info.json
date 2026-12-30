@@ -1,11 +1,11 @@
 {
- "full_level_m": 83.42613,
+ "full_level_m": 83.42595,
  "deep_source": "tangent of our area-level curve",
  "max_depth_m": 30.3,
  "mean_depth_m": 13.9,
- "measured_share": 0.785,
- "volume_mcm": 1598.3,
- "lowest_seen_m": 61.015,
- "highest_seen_m": 83.42613,
- "curve_volume_above_lowest_mcm": 1371.1
+ "measured_share": 0.788,
+ "volume_mcm": 1595.3,
+ "lowest_seen_m": 61.025,
+ "highest_seen_m": 83.42595,
+ "curve_volume_above_lowest_mcm": 1370.5
 }

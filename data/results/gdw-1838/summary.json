@@ -1,17 +1,16 @@
 {
  "reservoir_id": "gdw-1838",
  "name": "Totladoh",
- "updated": "2026-12-30T08:50:14",
+ "updated": "2026-12-30T09:55:07",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 907,
-    "all_dates": 1978,
+    "usable_dates": 909,
+    "all_dates": 1983,
     "first_year": 1988,
     "last_year": 2026
-   },
-   "seconds": 1138.3
+   }
   },
   "levels": {
    "status": "ok",
@@ -39,18 +38,18 @@
       "frl_m": 490.0
      }
     }
-   },
-   "seconds": 7.6
+   }
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2023-2026"
+     "2015-2016",
+     "2017-2026"
     ],
-    "comparisons": 0
+    "comparisons": 1
    },
-   "seconds": 10.5
+   "seconds": 22.4
   },
   "catchment": {
    "status": "ok",
@@ -64,7 +63,9 @@
   "forecast": {
    "status": "ok",
    "info": {
-    "lines": []
+    "lines": [
+     "satellite"
+    ]
    },
    "seconds": 0.0
   }
@@ -74,7 +75,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "907 usable dates, 1988-2026"
+    "detail": "909 usable dates, 1988-2026"
    },
    {
     "data": "Water levels",

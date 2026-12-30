@@ -1,17 +1,16 @@
 {
  "reservoir_id": "gdw-1852",
  "name": "Ravishankar Sagar",
- "updated": "2026-12-30T08:50:14",
+ "updated": "2026-12-30T09:51:13",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 522,
-    "all_dates": 1912,
+    "usable_dates": 526,
+    "all_dates": 1925,
     "first_year": 2015,
     "last_year": 2026
-   },
-   "seconds": 583.2
+   }
   },
   "levels": {
    "status": "ok",
@@ -46,8 +45,7 @@
       "points": 1690
      }
     }
-   },
-   "seconds": 9.5
+   }
   },
   "storage": {
    "status": "ok",
@@ -58,7 +56,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 8.5
+   "seconds": 26.9
   },
   "catchment": {
    "status": "ok",
@@ -72,7 +70,9 @@
   "forecast": {
    "status": "ok",
    "info": {
-    "lines": []
+    "lines": [
+     "satellite"
+    ]
    },
    "seconds": 0.0
   }
@@ -82,7 +82,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "522 usable dates, 2015-2026"
+    "detail": "526 usable dates, 2015-2026"
    },
    {
     "data": "Water levels",

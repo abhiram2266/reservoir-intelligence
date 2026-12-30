@@ -648,3 +648,5 @@ Kallada 1.1 km2. Nanak Sagar and Sarda Sagar have almost none outside (at most 0
 - Changed after looking at pictures, before any re-measurement or silt score: (1) the check now has the app's own guards (ground no lower than the lowest level - 10 m, nothing past another dam), so the river below a dam and neighbour lakes cannot enter;
   (2) the three image sets are at least 9 days apart; (3) only patches at least 3 pixels (about 90 m) wide count. Reason: Bhakra showed 7.5 % "outside" that was only a thin rim of edge pixels along its long shore, while Vani Vilasa Sagar's 40 % is
   plainly lake (`zone_picture.py`). The 3 % limit is unchanged.
+- Also changed before any re-measurement or silt score: an image set must show at least 97 % of the zone. Hatnur's 3.3 % was wrong: its images did not cover the lake at the dam, and the "outside" water was a little more river upstream. Every dam where an
+  image showed less than 85 % of the zone as water, or with fewer than three sets, is checked again with this guard. Sirsi and Rajsamand were confirmed on photos.
