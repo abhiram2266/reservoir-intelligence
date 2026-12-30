@@ -728,3 +728,7 @@ Source: Sinha & Rao, "A study for optimum utilization of the Damodar water resou
 - All four hold more silt than our model gives (model alone, new inputs: 0.973).
 - Tilaiya and Panchet: the surveys start from a larger capacity (335, 489) than dead + conservation (217, 411), so they probably also count silt above the full level, which neither the table nor the gauge-based measurement covers. Not confirmed.
 - Maithon has too little of its usable range measured to be corrected.
+
+## Boundary repairs: final score (2026-12-31)
+Sardar Sarovar re-measured: median area near full (136 m and above) 277.6 -> 303.4 km2 (bulletin table 309); level/area match 0.970 -> 0.971. Silt error -43.8 -> -49.1 %, as predicted before the repair; kept, because the lake is now measured whole.
+All 9 repairs: Sardar Sarovar is the only surveyed dam whose answer moves. 81 surveyed dams: silt median 38.1 % before and after, mean log 0.574 -> 0.575, capacity within 10 % at 63 dams before and after. The repairs correct the lakes; they do not lower the silt error.

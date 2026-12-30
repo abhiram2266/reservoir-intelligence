@@ -20,12 +20,12 @@
  "satellite": {
   "level_lo_m": 110.84,
   "level_hi_m": 138.68,
-  "live_mcm": 5873.8,
-  "live_p05_mcm": 5860.7,
-  "live_p95_mcm": 5893.5,
-  "measured_mcm": 5859.6,
-  "extended_mcm": 14.2,
-  "measured_share": 0.998,
+  "live_mcm": 5993.7,
+  "live_p05_mcm": 5971.3,
+  "live_p95_mcm": 6013.2,
+  "measured_mcm": 5978.3,
+  "extended_mcm": 15.4,
+  "measured_share": 0.997,
   "observed_levels_m": [
    110.84,
    138.63
@@ -34,28 +34,28 @@
    2017,
    2026
   ],
-  "pairs": 460
+  "pairs": 459
  },
  "comparison": {
   "survey_live_now_mcm": 5470.9,
   "survey_year": 2024,
-  "satellite_live_mcm": 5873.8,
-  "difference_pct": 7.4,
-  "satellite_loss_since_built_mcm": -113.8,
+  "satellite_live_mcm": 5993.7,
+  "difference_pct": 9.6,
+  "satellite_loss_since_built_mcm": -233.7,
   "survey_loss_mcm": 289.09,
-  "satellite_loss_rate_mcm_yr": -3.67
+  "satellite_loss_rate_mcm_yr": -7.54
  },
  "deep": {
   "check_L1": null,
-  "source": "power-law shape to the riverbed (exponent 4.4)",
+  "source": "power-law shape to the riverbed (exponent 2.0)",
   "bottom_level_m": -21.32,
-  "dead_mcm": 3460.0,
+  "dead_mcm": 6684.3,
   "live_below_seen_mcm": 0.0,
-  "satellite_gross_mcm": 9333.8,
+  "satellite_gross_mcm": 12678.0,
   "gross_comparison": {
    "survey_gross_now_mcm": 8249.0,
    "survey_year": 2024,
-   "difference_pct": 13.2
+   "difference_pct": 53.7
   },
   "lakes3d_live_difference_pct": -96.0
  }

@@ -1,23 +1,22 @@
 {
  "reservoir_id": "gdw-334",
  "name": "Sardar Sarovar",
- "updated": "2026-12-29T19:34:08",
+ "updated": "2026-12-30T21:53:39",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 774,
-    "all_dates": 3729,
+    "usable_dates": 823,
+    "all_dates": 3740,
     "first_year": 1989,
     "last_year": 2026
-   },
-   "seconds": 13331.3
+   }
   },
   "levels": {
    "status": "ok",
    "info": {
     "levels": 3354,
-    "pairs": 460,
+    "pairs": 459,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -45,8 +44,7 @@
       "frl_m": 138.68
      }
     }
-   },
-   "seconds": 7.4
+   }
   },
   "storage": {
    "status": "ok",
@@ -56,7 +54,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 9.6
+   "seconds": 9.4
   },
   "catchment": {
    "status": "ok",
@@ -80,7 +78,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "774 usable dates, 1989-2026"
+    "detail": "823 usable dates, 1989-2026"
    },
    {
     "data": "Water levels",
@@ -90,7 +88,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "460 pairs"
+    "detail": "459 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
