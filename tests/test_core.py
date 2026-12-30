@@ -243,3 +243,17 @@ def test_official_gauge_is_the_zero_point():
         al = (store.read_json(rid, "levels_info") or {}).get("alignment") or []
         assert not any(n["role"] == "aligned" and n["source"].startswith(levels.OFFICIAL) and abs(n["offset_m"]) > 0.3
                        for n in al[1:] if not al[0]["source"].startswith(levels.OFFICIAL)), rid
+
+
+def test_zone_takes_in_water_seen_after_the_old_map(tmp_path, monkeypatch):
+    """Lake water found beyond the 1984-2021 water map joins the boundary, and its area and box grow with it."""
+    from shapely.geometry import box, shape
+    from types import SimpleNamespace
+    from ris import store, water
+    saved = {"zone_extra": {"geojson": box(1, 0, 1.5, 1).__geo_interface__, "km2": 50}}
+    monkeypatch.setattr(store, "read_json", lambda rid, n: saved.get(n))
+    monkeypatch.setattr(store, "write_json", lambda rid, n, d: saved.__setitem__(n, d))
+    z = water.add_extra(SimpleNamespace(id="x"), {"geojson": box(0, 0, 1, 1).__geo_interface__, "zone_km2": 100.0, "bbox": [0, 0, 1, 1]})
+    assert 149 < z["zone_km2"] < 151 and z["bbox"][2] > 1.5 and shape(z["geojson"]).geom_type == "Polygon"
+    saved.pop("zone_extra")
+    assert water.add_extra(SimpleNamespace(id="x"), {"geojson": box(0, 0, 1, 1).__geo_interface__, "zone_km2": 100.0})["zone_km2"] == 100.0

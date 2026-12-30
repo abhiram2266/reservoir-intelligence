@@ -94,8 +94,13 @@ def _top_level(res: Reservoir, poly) -> dict:
     if lv is not None and "source" in lv:
         lv = lv[lv.source != "Satellite shoreline"]
         if len(lv) >= 10:
-            return {"top_m": float(lv.level_m.quantile(0.995)), "source": "highest observed level", "final": True,
-                    "low_m": float(lv.level_m.quantile(0.005))}
+            top, source = float(lv.level_m.quantile(0.995)), "highest observed level"
+            wk = store.read_df(res.id, "cwc_weekly", ["date"])      # official full level of the weekly bulletin, when higher
+            if wk is not None and "frl_m" in wk and wk.frl_m.notna().any():
+                full = float(wk.frl_m.dropna().median()) + ((store.read_json(res.id, "datum") or {}).get("offset_m") or 0.0)
+                if full > top:
+                    top, source = full, "official full level (weekly bulletin)"
+            return {"top_m": top, "source": source, "final": True, "low_m": float(lv.level_m.quantile(0.005))}
     mx = ee.Image(JRC).select("max_extent").unmask(0)
     edge = mx.eq(1).And(mx.focalMin(1.5, "square", "pixels").eq(0))
     dem = ee.ImageCollection(DEM_ID).select("DEM").mosaic()
@@ -246,7 +251,26 @@ def zone_info(res: Reservoir, poly) -> dict:  # noqa: C901
                 below_m=ZONE_BELOW_M, datum_offset_m=dz_now)
     info["geojson"] = zone_shape.__geo_interface__
     store.write_json(res.id, "zone", info)
-    return _apply_cut(res, info)
+    return add_extra(res, _apply_cut(res, info))
+
+
+def add_extra(res: Reservoir, info: dict) -> dict:
+    """Join lake water seen by Sentinel-2 beyond the JRC 1984-2021 maximum (zone_extra.json, scripts/extend_zone.py): some
+    lakes filled higher after 2021 than ever before (Vani Vilasa Sagar: a third of the full lake was outside)."""
+    from . import store
+    extra = store.read_json(res.id, "zone_extra")
+    if not extra or not extra.get("geojson") or not info.get("geojson"):
+        return info
+    from shapely.geometry import shape
+    from shapely.ops import unary_union
+    g = shape(info["geojson"]).buffer(0)
+    out = unary_union([g, shape(extra["geojson"]).buffer(0.0003)]).buffer(0)      # ~30 m overlap closes the seam
+    info["zone_km2"] = round(info["zone_km2"] * out.area / g.area, 1)
+    info["geojson"], info["extra_km2"] = out.__geo_interface__, extra.get("km2")
+    b = out.bounds
+    info["bbox"] = [b[0] - 0.01, b[1] - 0.01, b[2] + 0.01, b[3] + 0.01]
+    store.write_json(res.id, "zone", info)
+    return info
 
 
 def _apply_cut(res: Reservoir, info: dict) -> dict:
