@@ -650,3 +650,13 @@ Kallada 1.1 km2. Nanak Sagar and Sarda Sagar have almost none outside (at most 0
   plainly lake (`zone_picture.py`). The 3 % limit is unchanged.
 - Also changed before any re-measurement or silt score: an image set must show at least 97 % of the zone. Hatnur's 3.3 % was wrong: its images did not cover the lake at the dam, and the "outside" water was a little more river upstream. Every dam where an
   image showed less than 85 % of the zone as water, or with fewer than three sets, is checked again with this guard. Sirsi and Rajsamand were confirmed on photos.
+
+## Satellite area set on the official table at the top of the lake: RULE (2026-12-30, written before any score)
+Idea: silt hardly changes the lake's area near full level, so in the top quarter of the usable range the satellite area should equal the area implied by the dam's ORIGINAL level/storage table (weekly bulletin). A gap there is a measuring
+bias (edges, plants) and is assumed to hold lower down too.
+- Only dams the app corrects with `satsilt.measured` and whose bulletin capacity is within 5 % of the starting usable capacity (a table lowered after a survey is refused, as before).
+- Table storage by level = median of the bulletin readings per 0.1 m, made monotone. k = table storage in the top quarter / satellite storage in the same quarter (`storage.live_capacity`, last 10 years). Needs 8+ bulletin levels and 4+ satellite areas there;
+  k outside 0.8-1.25 means something else is wrong: no change.
+- Today's usable capacity x k; everything after that as in the app (same sigma, nu, tau). Nothing tuned.
+- Known weakness, stated beforehand: silt that did settle in the top quarter is hidden by this step, so losses could come out too low.
+- Adopt only if, over the surveyed dams it changes, mean log silt error is lower AND more dams get better than worse. These lakes were opened before: supporting evidence only.
