@@ -668,3 +668,10 @@ dams, so it removes silt that really lies in the upper part. The unscaled satell
   whole-lake images were used. Still to look at: Sardar Sarovar, Hipparagi, Velugodu, Bhairavanitippa, Sarvepalli. Judging by eye was not in the first rule; it can only take a dam out, and every such case is listed here.
 - **Last five candidates (written before they were re-measured).** Repair: Sardar Sarovar (side arms and shore plainly outside; bulletin table 309 km2 near full against 275 measured), Velugodu, Bhairavanitippa. Not repaired: Sarvepalli (flooded fields outside
   the bund, 123 % "outside"), Hipparagi (river). Expected beforehand: Sardar Sarovar's silt error, now -44 %, will probably get worse, because a larger measured lake means less silt. It is repaired all the same.
+
+## Trust each satellite reading by how well it meets the official table: RULE (2026-12-30, written before any score)
+`satsilt.fuse` gives every reading the same error (sigma 0.07 of capacity). The mismatch near full level is a survey-free sign of how good a dam's reading is: k = table storage / satellite storage in the top quarter of the usable range, as in
+`top_scale_test.py`, same conditions but without the 0.8-1.25 limit (a very bad k should count, not be dropped). New error for that dam = sqrt(0.07^2 + ((k - 1) x usable / total capacity)^2). The reading itself is NOT changed. Dams without a usable
+table keep 0.07. Nothing is tuned.
+- k was seen for 20 dams in the previous test, together with their errors, so this is not blind. Many ideas have now been tried on these dams; one may win by luck. Pass mark therefore stricter than before.
+- Adopt only if, over the surveyed dams it changes, mean log silt error is lower, more dams get better than worse, AND a two-sided Wilcoxon test on the log errors gives p < 0.10. Run once.
