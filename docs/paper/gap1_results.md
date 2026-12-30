@@ -635,3 +635,13 @@ model figure. Manar, Salaulim and Maithon still fail the checks, Bhakra does not
 50 surveyed dams have a gross and a live loss for the same survey year. Median miss of total silt 36 %; the usable part contributes 33 points and the bottom part 21 (they partly cancel). With a perfect bottom part the median would be 33 %, with a
 perfect usable part 21 %. In 31 of 50 dams the usable part is the larger miss, also among corrected dams (18 of 27). So the usable-part measurement is the better place to work, not the bottom part. Sriram Sagar (no separate live survey) looks like a
 bottom-part case: its satellite storage above 320 m is 2,394 MCM against 2,125 in the bulletin's own table, but that does not generalise.
+
+## Lake water outside the saved boundary: RULE (2026-12-30, written before any silt score)
+Survey-free finding: against the slope of the bulletins' level/storage tables the satellite area is right on the whole (115 dams, median ratio 0.99) but clearly low on some. Cause seen in Sentinel-2 images (`zone_check.py`): the boundary (zone) is the JRC
+maximum water of 1984-2021 below the top level, and that top level is the highest OBSERVED level even where an official full level exists. Vani Vilasa Sagar, 653 m in 2025: 23-26 km2 of joined water outside a 57 km2 zone; Hatnur 2-3.5, Sondur 0.5-1.1,
+Kallada 1.1 km2. Nanak Sagar and Sarda Sagar have almost none outside (at most 0.8 km2), so their low area has another cause.
+- Every app dam is checked the same way: water joined to the lake in the three clear image sets on its highest-level days since 2017, on ground no more than 3 m above the full level.
+- Repair for every dam where the median of the three is at least 3 % of the water inside: the zone is extended by water seen outside in at least two of the three, cut at other dams as before, and the areas are measured again. No dam is picked or
+  skipped because of its survey.
+- For all dams: the zone's top level is the official full level (CEA, else weekly bulletin) or the highest observed level, whichever is higher.
+- This repairs a measurement fault. It stays if the area ratio against the official tables moves nearer to 1 over the repaired dams (survey-free test). The silt score before and after is reported whatever it is.
