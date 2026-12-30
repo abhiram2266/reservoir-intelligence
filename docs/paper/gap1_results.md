@@ -699,3 +699,5 @@ Three formula ideas failed on 2026-12-30 (lowest levels of newly linked dams, ar
 - Pass: at least 90 % of marked surveyed dams really miss by <= 10 %, at least 20 dams marked, and a higher share within 10 % than among unmarked dams. One run, no tuning. A fail is reported and nothing goes into the app.
 - Limits: these 81 dams were already used to develop the method, so this is not an independent test; the mark says nothing about silt volume error or where the silt lies.
 - Snapshot: `now.csv`, made before the nine boundary repairs.
+
+**Result: FAIL (run once, 2026-12-30).** 19 dams marked (needed 20); 17 of 19 = 89.5 % within 10 % (needed 90 %). Unmarked: 47 of 62 = 75.8 %. All 81: 79.0 %; median miss 3.7 % marked, 4.6 % unmarked. Wrongly marked: Sarda Sagar (miss 23.1 %) and Kallada (25.9 %), both model only, both with far more silt than the model gives. The rule was not adjusted and nothing goes into the app. A new try needs new information about model-only dams, not another threshold on these 81.
