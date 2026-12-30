@@ -742,3 +742,9 @@ All 9 repairs: Sardar Sarovar is the only surveyed dam whose answer moves. 81 su
 - Water-release records: the Andhra download has level and storage only, no daily flows. Dropped.
 - `zero_gap.py`: SWOT minus the dam's own gauge, 5+ shared readings, 116 dams within 6 m (4 left out as another lake or another zero). Median gap +0.47 m. Typical mismatch 0.54 m uncorrected, 0.27 m after taking off the national median of the other dams; nearest neighbours are no better (0.28-0.41). The 90th percentile hardly moves (1.91 -> 1.88 m): some gauges have their own zero, and that cannot be seen at a dam without a gauge.
 - Use: official full / lowest levels could be read on the satellite scale at dams with satellite levels only. Not in the app; needs a rule and a test with gauges hidden first.
+
+## Satellite heights in place of a gauge: HIDDEN-GAUGE RULE (2026-12-31, written before the run; no survey used)
+- Dams: official full and lowest level, own gauge record, SWOT record with a zero gap within 6 m (`zero_gap.csv`), and usable capacity measurable with the app's normal pairs ("truth" here). 
+- Hidden run: only SWOT heights, lowered by the median gap of the OTHER dams; paired with the lake areas by the app's `pair_with_areas`; usable capacity between the official levels with `storage.live_capacity`, same settings; last 10 years.
+- Safety check that needs no gauge: the 99th percentile of the corrected heights must lie within -3 m and +0.7 m of the official full level. Results are reported with and without it.
+- Pass: with the check, median miss <= 5 % and 90th percentile <= 15 % on at least 25 dams. Run once. A pass allows a silt test on dams with satellite levels only; it is not a silt result.
