@@ -737,3 +737,8 @@ All 9 repairs: Sardar Sarovar is the only surveyed dam whose answer moves. 81 su
 - 54 of 81 surveyed dams: the survey's starting capacity is within 5 % of ours; silt median miss 33.3 %. The other 27: 42.1 %. The two groups may differ in other ways too, so this is not proof of cause.
 - The difference can come from a wrong starting capacity on our side or from a survey that covers another part of the lake (other top level). Which one applies was not established per dam. The survey figures are used here only as a check and must not become inputs.
 - A fix needs the original design capacity from a source that is not a survey.
+
+## Release records, and the gap between satellite heights and dam gauges (2026-12-31, no survey, no silt score)
+- Water-release records: the Andhra download has level and storage only, no daily flows. Dropped.
+- `zero_gap.py`: SWOT minus the dam's own gauge, 5+ shared readings, 116 dams within 6 m (4 left out as another lake or another zero). Median gap +0.47 m. Typical mismatch 0.54 m uncorrected, 0.27 m after taking off the national median of the other dams; nearest neighbours are no better (0.28-0.41). The 90th percentile hardly moves (1.91 -> 1.88 m): some gauges have their own zero, and that cannot be seen at a dam without a gauge.
+- Use: official full / lowest levels could be read on the satellite scale at dams with satellite levels only. Not in the app; needs a rule and a test with gauges hidden first.
