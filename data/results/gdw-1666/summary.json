@@ -1,17 +1,16 @@
 {
  "reservoir_id": "gdw-1666",
  "name": "Bhakra Dam (Govind)",
- "updated": "2026-12-30T08:50:25",
+ "updated": "2026-12-30T10:08:58",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
     "usable_dates": 1264,
-    "all_dates": 3007,
+    "all_dates": 3016,
     "first_year": 1989,
     "last_year": 2026
-   },
-   "seconds": 2533.7
+   }
   },
   "levels": {
    "status": "ok",
@@ -48,18 +47,18 @@
       "frl_m": 512.06
      }
     }
-   },
-   "seconds": 17.3
+   }
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2016-2026"
+     "2015-2016",
+     "2017-2026"
     ],
-    "comparisons": 0
+    "comparisons": 1
    },
-   "seconds": 10.4
+   "seconds": 10.6
   },
   "catchment": {
    "status": "ok",
@@ -73,7 +72,9 @@
   "forecast": {
    "status": "ok",
    "info": {
-    "lines": []
+    "lines": [
+     "satellite"
+    ]
    },
    "seconds": 0.0
   }
@@ -130,6 +131,10 @@
   "level_name": "Level 1 - Satellite monitoring"
  },
  "recommendations": [
+  {
+   "text": "Storage is being lost in the satellite-observed level range; confirm with the next official capacity survey.",
+   "evidence": "Satellite trend: about 6.8 MCM per year lost (lower bound)."
+  },
   {
    "text": "Account for upstream dams when estimating sediment inflow.",
    "evidence": "6 dams lie upstream and trap part of the sediment before it arrives."

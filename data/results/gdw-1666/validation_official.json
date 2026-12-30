@@ -5,9 +5,9 @@
   511.54
  ],
  "official_storage_in_range_mcm": 5696.3,
- "satellite_storage_in_range_mcm": 5490.7,
+ "satellite_storage_in_range_mcm": 5489.7,
  "difference_pct": -3.6,
- "bias_mcm": 22.0,
- "rmse_mcm": 103.6,
+ "bias_mcm": 21.8,
+ "rmse_mcm": 104.0,
  "error_pct_of_range": 1.8
 }

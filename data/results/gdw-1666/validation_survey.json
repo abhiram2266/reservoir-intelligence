@@ -20,47 +20,47 @@
  "satellite": {
   "level_lo_m": 445.62,
   "level_hi_m": 513.59,
-  "live_mcm": 6243.5,
-  "live_p05_mcm": 5963.6,
-  "live_p95_mcm": 6544.5,
-  "measured_mcm": 5198.9,
-  "extended_mcm": 1044.7,
-  "measured_share": 0.833,
+  "live_mcm": 6242.9,
+  "live_p05_mcm": 5955.0,
+  "live_p95_mcm": 6527.3,
+  "measured_mcm": 5196.0,
+  "extended_mcm": 1046.9,
+  "measured_share": 0.832,
   "observed_levels_m": [
-   458.62,
+   458.66,
    510.56
   ],
   "years": [
    2017,
    2026
   ],
-  "pairs": 848
+  "pairs": 857
  },
  "comparison": {
   "survey_live_now_mcm": 6061.3,
   "survey_year": 2022,
-  "satellite_live_mcm": 6243.5,
+  "satellite_live_mcm": 6242.9,
   "difference_pct": 3.0,
-  "satellite_loss_since_built_mcm": 1192.5,
+  "satellite_loss_since_built_mcm": 1193.1,
   "survey_loss_mcm": 1374.69,
-  "satellite_loss_rate_mcm_yr": 18.93
+  "satellite_loss_rate_mcm_yr": 18.94
  },
  "deep": {
   "check_L1": {
    "levels_m": [
-    479.52,
-    507.7
+    479.46,
+    507.64
    ],
-   "area_diff_pct": -7.1,
-   "area_rmse_km2": 8.83,
-   "best_shift_m": 6.1,
-   "rmse_at_best_shift_km2": 4.09
+   "area_diff_pct": -7.0,
+   "area_rmse_km2": 8.74,
+   "best_shift_m": 6.0,
+   "rmse_at_best_shift_km2": 4.06
   },
   "source": "power-law shape to the riverbed (exponent 4.9)",
   "bottom_level_m": 290.59,
-  "dead_mcm": 1029.8,
-  "live_below_seen_mcm": 621.7,
-  "satellite_gross_mcm": 7273.3,
+  "dead_mcm": 1029.6,
+  "live_below_seen_mcm": 623.8,
+  "satellite_gross_mcm": 7272.5,
   "gross_comparison": {
    "survey_gross_now_mcm": 7358.6,
    "survey_year": 2022,
