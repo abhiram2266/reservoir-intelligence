@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import logging
 import math
 import os
 from concurrent.futures import ThreadPoolExecutor
@@ -14,6 +15,7 @@ from shapely.geometry.base import BaseGeometry
 from .config import GEE_PROJECT, GEE_SERVICE_ACCOUNT_JSON
 
 _initialised = False
+log = logging.getLogger("ris.gee")
 
 
 class GEENotReady(RuntimeError):
@@ -156,6 +158,22 @@ def env_ok() -> dict[str, bool]:
             "credentials_file": os.path.exists(os.path.expanduser("~/.config/earthengine/credentials"))}
 
 
+def split_tile(fetch: Callable[..., Any], r0: int, c0: int, th: int, tw: int, limit: dict) -> list[tuple]:
+    """[(row, column, pixels)] for one tile. Earth Engine stops a request after a few minutes and the same tile would time out
+    again, so it is cut in four and the smaller size is remembered in `limit`. Same pixel grid, same values."""
+    if max(th, tw) > limit["px"]:
+        a, b = (th + 1) // 2, (tw + 1) // 2
+        parts = [(r0, c0, a, b), (r0, c0 + b, a, tw - b), (r0 + a, c0, th - a, b), (r0 + a, c0 + b, th - a, tw - b)]
+        return [x for q in parts if q[2] > 0 and q[3] > 0 for x in split_tile(fetch, *q, limit)]
+    try:
+        return [(r0, c0, fetch(r0, c0, th, tw))]
+    except (ee.EEException, TimeoutError) as e:
+        if max(th, tw) <= 16 or "timed out" not in str(e).lower():
+            raise
+        limit["px"] = min(limit["px"], (max(th, tw) + 1) // 2)
+    return split_tile(fetch, r0, c0, th, tw, limit)
+
+
 def download_int16(img: ee.Image, bbox: list[float], step_m: float = 30.0, max_pixels: float = 3e6,
                    tile_px: int = 1024) -> dict:
     """Download an int16 image over a lon/lat box as numpy arrays, in tiles (Earth Engine caps one request
@@ -171,20 +189,25 @@ def download_int16(img: ee.Image, bbox: list[float], step_m: float = 30.0, max_p
     bands = img.bandNames().getInfo()
     out = {b: np.full((h, w), -32768, np.int16) for b in bands}
 
-    def one(job):
-        r0, c0 = job
-        tw, th = min(tile_px, w - c0), min(tile_px, h - r0)
-        arr = call_retry(lambda: ee.data.computePixels({
+    def fetch(r0, c0, th, tw):
+        return call_retry(lambda: ee.data.computePixels({
             "expression": img, "fileFormat": "NUMPY_NDARRAY",
             "grid": {"dimensions": {"width": tw, "height": th}, "crsCode": "EPSG:4326",
                      "affineTransform": {"scaleX": step, "shearX": 0, "translateX": minx + c0 * step,
-                                         "shearY": 0, "scaleY": -step, "translateY": maxy - r0 * step}}}))
-        return r0, c0, arr
+                                         "shearY": 0, "scaleY": -step, "translateY": maxy - r0 * step}}}), split_timeouts=True)
 
-    jobs = [(r, c) for r in range(0, h, tile_px) for c in range(0, w, tile_px)]
+    jobs = [(r, c, min(tile_px, h - r), min(tile_px, w - c)) for r in range(0, h, tile_px) for c in range(0, w, tile_px)]
+    limit, done = {"px": tile_px}, [0]
+
+    def one(job):
+        got = split_tile(fetch, *job, limit)
+        done[0] += 1
+        log.info("tile %d/%d (pieces of %d px)", done[0], len(jobs), limit["px"])
+        return got
     with ThreadPoolExecutor(2) as ex:
-        for r0, c0, arr in ex.map(one, jobs):
-            for b in bands:
-                a = np.asarray(arr[b])
-                out[b][r0:r0 + a.shape[0], c0:c0 + a.shape[1]] = a
+        for pieces in ex.map(one, jobs):
+            for r0, c0, arr in pieces:
+                for b in bands:
+                    a = np.asarray(arr[b])
+                    out[b][r0:r0 + a.shape[0], c0:c0 + a.shape[1]] = a
     return out | {"step": step, "bbox": [minx, miny, maxx, maxy]}

@@ -285,3 +285,20 @@ def test_contradicted_low_levels_are_replaced():
     from ris import satsilt
     m = satsilt._mddl()
     assert m["gdw-1789"] == 287.16 and m["gdw-1799"] is None and m["gdw-1868"] > 500
+
+
+def test_split_tile_gives_every_pixel_once():
+    import ee
+    import numpy as np
+    from ris import gee
+    full = np.arange(100 * 70).reshape(100, 70)
+
+    def fetch(r, c, h, w):
+        if max(h, w) > 30:
+            raise ee.EEException("Computation timed out.")
+        return full[r:r + h, c:c + w]
+    seen, got, limit = np.zeros_like(full), np.zeros_like(full), {"px": 512}
+    for r, c, a in gee.split_tile(fetch, 0, 0, 100, 70, limit):
+        got[r:r + a.shape[0], c:c + a.shape[1]] = a
+        seen[r:r + a.shape[0], c:c + a.shape[1]] += 1
+    assert (got == full).all() and (seen == 1).all() and limit["px"] <= 30
