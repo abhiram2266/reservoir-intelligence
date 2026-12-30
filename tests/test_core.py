@@ -257,3 +257,24 @@ def test_zone_takes_in_water_seen_after_the_old_map(tmp_path, monkeypatch):
     assert 149 < z["zone_km2"] < 151 and z["bbox"][2] > 1.5 and shape(z["geojson"]).geom_type == "Polygon"
     saved.pop("zone_extra")
     assert water.add_extra(SimpleNamespace(id="x"), {"geojson": box(0, 0, 1, 1).__geo_interface__, "zone_km2": 100.0})["zone_km2"] == 100.0
+
+
+def test_split_fetch_halves_only_on_timeout():
+    """Every day is fetched exactly once however often the server times out; other errors are not swallowed."""
+    from datetime import date, timedelta
+    import ee
+    import pytest
+    from ris import water
+
+    def fetch(a, b):
+        if (b - a).days > 40:
+            raise ee.EEException("Computation timed out.")
+        return [{"d": a + timedelta(days=i)} for i in range((b - a).days)]
+    limit = {"days": 366}
+    got = [r["d"] for r in water.split_fetch(fetch, date(2020, 1, 1), date(2021, 1, 1), limit)]
+    assert got == [date(2020, 1, 1) + timedelta(days=i) for i in range(366)] and limit["days"] <= 46
+
+    def broken(a, b):
+        raise ee.EEException("Invalid geometry")
+    with pytest.raises(ee.EEException):
+        water.split_fetch(broken, date(2020, 1, 1), date(2021, 1, 1), {"days": 366})

@@ -112,22 +112,25 @@ _RETRYABLE = ("too many concurrent", "rate limit", "quota", "timed out", "intern
               "too many requests", "capacity exceeded", "deadline exceeded", "429", "503")
 
 
-def getinfo_retry(obj: Any, tries: int = TRIES) -> Any:
+def getinfo_retry(obj: Any, tries: int = TRIES, split_timeouts: bool = False) -> Any:
     """getInfo with exponential back-off for Earth Engine's temporary 'too busy' errors.
-    `obj` may also be a zero-argument callable (e.g. a computePixels request)."""
+    `obj` may also be a zero-argument callable (e.g. a computePixels request).
+    split_timeouts: raise "timed out" at once, for callers that ask again in smaller pieces."""
     if callable(obj) and not hasattr(obj, "getInfo"):
         return call_retry(obj, tries)
     raw = _ORIGINAL_GETINFO or type(obj).getInfo              # the unwrapped call: no retries inside retries
-    return call_retry(lambda: raw(obj), tries)
+    return call_retry(lambda: raw(obj), tries, split_timeouts)
 
 
-def call_retry(fn: Callable[[], Any], tries: int = TRIES) -> Any:
+def call_retry(fn: Callable[[], Any], tries: int = TRIES, split_timeouts: bool = False) -> Any:
     import random
     import time
     for attempt in range(tries):
         try:
             return fn()
         except (ee.EEException, ConnectionError, TimeoutError) as e:
+            if split_timeouts and "timed out" in str(e).lower():
+                raise
             # dropped connections (e.g. SSL EOF) are always worth another try
             if attempt == tries - 1 or (isinstance(e, ee.EEException)
                                         and not any(k in str(e).lower() for k in _RETRYABLE)):

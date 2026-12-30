@@ -32,6 +32,7 @@ from .config import (GAPFILL_OCC_PERCENTILE, MIN_CLEAR_FRACTION, MNDWI_THRESHOLD
                      REGION_BUFFER_M, START_YEAR)
 
 JRC = "JRC/GSW1_4/GlobalSurfaceWater"
+PARTS = pathlib.Path(__file__).resolve().parents[1] / "data" / "raw" / "water_parts"
 S2_SR = "COPERNICUS/S2_SR_HARMONIZED"
 S2_CS = "GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED"
 
@@ -433,29 +434,77 @@ def _stats(img: ee.Image, geo: Geo, sensor: str) -> ee.Feature:
                                        "threshold_occ": wb.get("threshold_occ")})
 
 
+def _period(sensor: str, geo: Geo, start: str, end: str) -> ee.FeatureCollection:
+    return daily_mosaics(collection(sensor, geo, start, end)).map(lambda im: _stats(im, geo, sensor))
+
+
 def _year_chunk(args: tuple[str, int, Geo]) -> ee.FeatureCollection:
     sensor, year, geo = args
-    col = daily_mosaics(collection(sensor, geo, f"{year}-01-01", f"{year + 1}-01-01"))
-    return col.map(lambda im: _stats(im, geo, sensor))
+    return _period(sensor, geo, f"{year}-01-01", f"{year + 1}-01-01")
+
+
+def split_fetch(fetch, start: date, end: date, limit: dict) -> list[dict]:
+    """Rows for [start, end). Earth Engine stops any request after ~5 minutes; asking again for the same period can never
+    work on a very large lake (Sardar Sarovar: ~20 s per image), so a period that times out is halved and the shorter
+    length is remembered in `limit` for the periods that follow. Same images, same measurement, same rows."""
+    days = (end - start).days
+    if days > limit["days"]:
+        mid = start + timedelta(days=days // 2)
+        return split_fetch(fetch, start, mid, limit) + split_fetch(fetch, mid, end, limit)
+    try:
+        return fetch(start, end)
+    except (ee.EEException, TimeoutError) as e:
+        if days <= 2 or "timed out" not in str(e).lower():
+            raise
+        limit["days"] = min(limit["days"], (days + 1) // 2)
+    return split_fetch(fetch, start, end, limit)
 
 
 def area_timeseries(res: Reservoir, start_year: int = START_YEAR, end_year: int | None = None,
                     progress=None) -> pd.DataFrame:
     """Water area for every image date. Columns: date, sensor, area_km2 (gap-filled),
-    area_visible_km2, clear_frac, usable."""
+    area_visible_km2, clear_frac, usable. Finished periods are kept on disk until the whole series is done, so a run
+    that is cut off (network, power) carries on where it stopped."""
+    import hashlib
+    import shutil
+    from concurrent.futures import ThreadPoolExecutor
+    from . import store
     geo = geo_for(res)
-    end_year = end_year or date.today().year
-    jobs = [(s, y, geo) for s, (_, _, y0, y1) in SENSORS.items()
+    today = date.today()
+    end_year = end_year or today.year
+    jobs = [(s, y) for s, (_, _, y0, y1) in SENSORS.items()
             for y in range(max(start_year, y0), min(end_year, y1) + 1)]
-    rows: list[dict] = []
-    done = 0
-    for batch_start in range(0, len(jobs), 16):
-        batch = jobs[batch_start:batch_start + 16]
-        for fc in gee.getinfo_parallel(_year_chunk, batch, workers=3):
-            rows += [f["properties"] for f in fc["features"]]
-        done += len(batch)
+    zone = json.dumps((store.read_json(res.id, "zone") or {}).get("geojson"), sort_keys=True)
+    parts = PARTS / f"{res.id}-{hashlib.md5((zone + WATER_TEST + str(geo.scale)).encode()).hexdigest()[:10]}"
+    parts.mkdir(parents=True, exist_ok=True)
+    limit, done = {"days": 366}, [0]
+
+    def one(job: tuple[str, int]) -> list[dict]:
+        sensor, year = job
+
+        def fetch(a: date, b: date) -> list[dict]:
+            f = parts / f"{sensor}_{a}_{b}.json"
+            if f.exists():
+                return json.loads(f.read_text(encoding="utf8"))
+            fc = gee.getinfo_retry(_period(sensor, geo, a.isoformat(), b.isoformat()), split_timeouts=True)
+            got = [x["properties"] for x in fc["features"]]
+            if b <= today - timedelta(days=30):           # newer periods can still gain images
+                tmp = f.with_suffix(".tmp")
+                tmp.write_text(json.dumps(got), encoding="utf8")
+                tmp.replace(f)
+            return got
+        old = sorted((int((date.fromisoformat(p.stem.split("_")[-1]) - date.fromisoformat(p.stem.split("_")[-2])).days)
+                      for p in parts.glob("*.json")), reverse=True)
+        if old and limit["days"] == 366:
+            limit["days"] = max(old[0], 2)                 # start from the longest period that worked before
+        rows = split_fetch(fetch, date(year, 1, 1), date(year + 1, 1, 1), limit)
+        done[0] += 1
         if progress:
-            progress(done / len(jobs), f"satellite images: {done}/{len(jobs)} sensor-years")
+            progress(done[0] / len(jobs), f"satellite images: {done[0]}/{len(jobs)} sensor-years")
+        return rows
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        rows = [r for chunk in pool.map(one, jobs) for r in chunk]
+    shutil.rmtree(parts, ignore_errors=True)
     return _frame(rows)
 
 

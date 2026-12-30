@@ -678,3 +678,12 @@ table keep 0.07. Nothing is tuned.
 
 **RESULT, trust by table match (scored once): NOT adopted.** 18 surveyed dams change: 7 better, 11 worse, mean log 0.494 -> 0.592, all 81: median 38.1 -> 38.6 %. The match near full level does not tell how good a dam's silt reading is.
 Three formula ideas failed on 2026-12-30 (lowest levels of newly linked dams, area set on the table, trust by table match). No more formula variants on these dams; new work goes into official design figures and measurements.
+
+## Usable capacity from the weekly bulletin: looked at, not used (2026-12-30)
+- 20 linked dams have no usable capacity in our file, or one smaller than the water the bulletin says was stored (Tenughat: 26 MCM in the register, 460-563 MCM stored).
+- The bulletin prints a usable capacity for all 20, but it is not always the original: Hemavathy's 927 MCM is near the surveyed 921, not the original 1,013; Vaigai's and Darna's are lowered too. Filling from it could leak survey results into our answer, so nothing was filled. The survey book was used here only to check for that leak.
+- No confirmed original split was found by search for Mula, Hemavathy, Kaddam, Tenughat or Vaigai. Kaddam's 4.82 TMC is reported both as the design usable part and as what silt has left. Tenughat's published 224 MCM does not agree with the register or the bulletin.
+- No score was run; the silt error is unchanged.
+
+## Very large lakes could not be re-measured (2026-12-30)
+- Sardar Sarovar takes about 20 s per image and Earth Engine stops a request after about 5 minutes, so one-year requests could not finish and were repeated. `water.split_fetch` halves a period that times out and keeps finished pieces on disk. Check on gdw-27068, January-June 2023: 67 of 67 images identical whole and split.
