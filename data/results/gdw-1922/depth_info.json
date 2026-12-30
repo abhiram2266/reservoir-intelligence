@@ -1,11 +1,11 @@
 {
- "full_level_m": 45.18864309055274,
- "deep_source": "not measured (no altimeter or gauge levels; terrain levels stop at the lowest seen level)",
- "max_depth_m": 8.0,
- "mean_depth_m": 4.3,
- "measured_share": 1.0,
- "volume_mcm": 20.6,
- "lowest_seen_m": 37.219194656419745,
- "highest_seen_m": 45.18864309055274,
- "curve_volume_above_lowest_mcm": 137.8
+ "full_level_m": 41.44,
+ "deep_source": "power-law shape to the riverbed (exponent 3.3)",
+ "max_depth_m": 38.6,
+ "mean_depth_m": 10.0,
+ "measured_share": 0.447,
+ "volume_mcm": 217.5,
+ "lowest_seen_m": 32.66,
+ "highest_seen_m": 41.44,
+ "curve_volume_above_lowest_mcm": 126.3
 }

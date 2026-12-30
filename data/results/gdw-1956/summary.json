@@ -1,17 +1,16 @@
 {
  "reservoir_id": "gdw-1956",
  "name": "Parambikulam",
- "updated": "2026-12-30T08:49:01",
+ "updated": "2026-12-30T08:52:50",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 437,
-    "all_dates": 995,
+    "usable_dates": 438,
+    "all_dates": 999,
     "first_year": 2015,
     "last_year": 2026
-   },
-   "seconds": 106.6
+   }
   },
   "levels": {
    "status": "ok",
@@ -39,18 +38,18 @@
       "frl_m": 556.26
      }
     }
-   },
-   "seconds": 6.1
+   }
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2023-2026"
+     "2015-2016",
+     "2017-2026"
     ],
-    "comparisons": 0
+    "comparisons": 1
    },
-   "seconds": 10.5
+   "seconds": 22.4
   },
   "catchment": {
    "status": "ok",
@@ -64,7 +63,9 @@
   "forecast": {
    "status": "ok",
    "info": {
-    "lines": []
+    "lines": [
+     "satellite"
+    ]
    },
    "seconds": 0.0
   }
@@ -74,7 +75,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "437 usable dates, 2015-2026"
+    "detail": "438 usable dates, 2015-2026"
    },
    {
     "data": "Water levels",

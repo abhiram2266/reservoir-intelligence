@@ -1,17 +1,16 @@
 {
  "reservoir_id": "gdw-1922",
  "name": "Saluli",
- "updated": "2026-12-30T08:49:00",
+ "updated": "2026-12-30T09:00:27",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 658,
-    "all_dates": 1291,
+    "usable_dates": 659,
+    "all_dates": 1296,
     "first_year": 1989,
     "last_year": 2026
-   },
-   "seconds": 601.4
+   }
   },
   "levels": {
    "status": "ok",
@@ -39,8 +38,7 @@
       "frl_m": 41.15
      }
     }
-   },
-   "seconds": 6.5
+   }
   },
   "storage": {
    "status": "ok",
@@ -50,7 +48,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 12.0
+   "seconds": 7.3
   },
   "catchment": {
    "status": "ok",
@@ -64,9 +62,7 @@
   "forecast": {
    "status": "ok",
    "info": {
-    "lines": [
-     "satellite"
-    ]
+    "lines": []
    },
    "seconds": 0.0
   }
@@ -76,7 +72,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "658 usable dates, 1989-2026"
+    "detail": "659 usable dates, 1989-2026"
    },
    {
     "data": "Water levels",

@@ -1,17 +1,16 @@
 {
  "reservoir_id": "gdw-1798",
  "name": "Maithon (Maithon Reservoir)",
- "updated": "2026-12-30T08:49:46",
+ "updated": "2026-12-30T09:02:41",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 1035,
-    "all_dates": 3305,
+    "usable_dates": 1037,
+    "all_dates": 3311,
     "first_year": 1987,
     "last_year": 2026
-   },
-   "seconds": 2176.2
+   }
   },
   "levels": {
    "status": "ok",
@@ -46,8 +45,7 @@
       "points": 1704
      }
     }
-   },
-   "seconds": 8.6
+   }
   },
   "storage": {
    "status": "ok",
@@ -84,7 +82,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "1035 usable dates, 1987-2026"
+    "detail": "1037 usable dates, 1987-2026"
    },
    {
     "data": "Water levels",

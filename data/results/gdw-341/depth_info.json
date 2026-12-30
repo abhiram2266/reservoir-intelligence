@@ -1,16 +1,11 @@
 {
- "full_level_m": 338.775,
- "deep_source": "3D-LAKES L2 (shift +0.0 m)",
- "max_depth_m": 20.7,
- "mean_depth_m": 5.7,
- "measured_share": 0.701,
- "volume_mcm": 2121.2,
- "lowest_seen_m": 334.21000000000004,
- "highest_seen_m": 338.775,
- "curve_volume_above_lowest_mcm": 1262.9,
- "laser_fix": {
-  "applied": false,
-  "points": 0,
-  "reason": "too few dry laser points on the modelled bed"
- }
+ "full_level_m": 332.54,
+ "deep_source": "power-law shape to the riverbed (exponent 9.3)",
+ "max_depth_m": 32.4,
+ "mean_depth_m": 7.4,
+ "measured_share": 0.768,
+ "volume_mcm": 2761.3,
+ "lowest_seen_m": 320.2156,
+ "highest_seen_m": 332.54,
+ "curve_volume_above_lowest_mcm": 2384.0
 }

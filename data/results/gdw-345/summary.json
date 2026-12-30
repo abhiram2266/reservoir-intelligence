@@ -1,17 +1,16 @@
 {
  "reservoir_id": "gdw-345",
  "name": "Ujani",
- "updated": "2026-12-30T08:49:45",
+ "updated": "2026-12-30T09:12:14",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
     "usable_dates": 567,
-    "all_dates": 1498,
+    "all_dates": 1505,
     "first_year": 2015,
     "last_year": 2026
-   },
-   "seconds": 1036.8
+   }
   },
   "levels": {
    "status": "ok",
@@ -42,18 +41,18 @@
       "frl_m": 496.83
      }
     }
-   },
-   "seconds": 8.0
+   }
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2015-2026"
+     "2015-2016",
+     "2017-2026"
     ],
-    "comparisons": 0
+    "comparisons": 1
    },
-   "seconds": 8.9
+   "seconds": 7.6
   },
   "catchment": {
    "status": "ok",
@@ -67,7 +66,9 @@
   "forecast": {
    "status": "ok",
    "info": {
-    "lines": []
+    "lines": [
+     "satellite"
+    ]
    },
    "seconds": 0.0
   }
