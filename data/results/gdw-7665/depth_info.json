@@ -1,11 +1,11 @@
 {
- "full_level_m": 504.4211712,
+ "full_level_m": 504.437904,
  "deep_source": "flat (no always-wet area)",
  "max_depth_m": 7.9,
  "mean_depth_m": 3.8,
- "measured_share": 0.989,
- "volume_mcm": 58.6,
+ "measured_share": 0.948,
+ "volume_mcm": 65.2,
  "lowest_seen_m": 496.55,
- "highest_seen_m": 504.4211712,
- "curve_volume_above_lowest_mcm": 55.8
+ "highest_seen_m": 504.437904,
+ "curve_volume_above_lowest_mcm": 58.1
 }

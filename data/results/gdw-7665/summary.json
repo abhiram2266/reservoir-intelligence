@@ -1,14 +1,14 @@
 {
  "reservoir_id": "gdw-7665",
  "name": "Bhairavanitippa",
- "updated": "2026-12-29T22:36:13",
+ "updated": "2026-12-30T16:50:45",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 588,
-    "all_dates": 1490,
-    "first_year": 2015,
+    "usable_dates": 809,
+    "all_dates": 2110,
+    "first_year": 1988,
     "last_year": 2026
    }
   },
@@ -16,7 +16,7 @@
    "status": "ok",
    "info": {
     "levels": 3591,
-    "pairs": 517,
+    "pairs": 521,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -47,7 +47,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.2
+   "seconds": 7.1
   },
   "catchment": {
    "status": "ok",
@@ -71,7 +71,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "588 usable dates, 2015-2026"
+    "detail": "809 usable dates, 1988-2026"
    },
    {
     "data": "Water levels",
@@ -81,7 +81,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "517 pairs"
+    "detail": "521 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
