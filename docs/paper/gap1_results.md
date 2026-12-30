@@ -732,3 +732,8 @@ Source: Sinha & Rao, "A study for optimum utilization of the Damodar water resou
 ## Boundary repairs: final score (2026-12-31)
 Sardar Sarovar re-measured: median area near full (136 m and above) 277.6 -> 303.4 km2 (bulletin table 309); level/area match 0.970 -> 0.971. Silt error -43.8 -> -49.1 %, as predicted before the repair; kept, because the lake is now measured whole.
 All 9 repairs: Sardar Sarovar is the only surveyed dam whose answer moves. 81 surveyed dams: silt median 38.1 % before and after, mean log 0.574 -> 0.575, capacity within 10 % at 63 dams before and after. The repairs correct the lakes; they do not lower the silt error.
+
+## Do the surveys start from the same capacity as we do? (2026-12-31, diagnosis only)
+- 54 of 81 surveyed dams: the survey's starting capacity is within 5 % of ours; silt median miss 33.3 %. The other 27: 42.1 %. The two groups may differ in other ways too, so this is not proof of cause.
+- The difference can come from a wrong starting capacity on our side or from a survey that covers another part of the lake (other top level). Which one applies was not established per dam. The survey figures are used here only as a check and must not become inputs.
+- A fix needs the original design capacity from a source that is not a survey.
