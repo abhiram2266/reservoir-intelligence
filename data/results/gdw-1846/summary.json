@@ -1,17 +1,16 @@
 {
  "reservoir_id": "gdw-1846",
  "name": "Hatnur",
- "updated": "2026-12-30T08:50:14",
+ "updated": "2026-12-30T10:04:23",
  "steps": {
   "water": {
    "status": "ok",
    "info": {
-    "usable_dates": 635,
-    "all_dates": 1553,
+    "usable_dates": 636,
+    "all_dates": 1560,
     "first_year": 2015,
     "last_year": 2026
-   },
-   "seconds": 558.2
+   }
   },
   "levels": {
    "status": "ok",
@@ -39,18 +38,18 @@
       "frl_m": 214.0
      }
     }
-   },
-   "seconds": 6.4
+   }
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2023-2026"
+     "2015-2016",
+     "2017-2026"
     ],
-    "comparisons": 0
+    "comparisons": 1
    },
-   "seconds": 14.0
+   "seconds": 22.4
   },
   "catchment": {
    "status": "ok",
@@ -64,7 +63,9 @@
   "forecast": {
    "status": "ok",
    "info": {
-    "lines": []
+    "lines": [
+     "satellite"
+    ]
    },
    "seconds": 0.0
   }
@@ -74,7 +75,7 @@
    {
     "data": "Satellite images (Landsat, Sentinel-2)",
     "status": "available",
-    "detail": "635 usable dates, 2015-2026"
+    "detail": "636 usable dates, 2015-2026"
    },
    {
     "data": "Water levels",
@@ -121,6 +122,10 @@
   "level_name": "Level 1 - Satellite monitoring"
  },
  "recommendations": [
+  {
+   "text": "Storage is being lost in the satellite-observed level range; confirm with the next official capacity survey.",
+   "evidence": "Satellite trend: about 0.6 MCM per year lost (lower bound)."
+  },
   {
    "text": "Account for upstream dams when estimating sediment inflow.",
    "evidence": "90 dams lie upstream and trap part of the sediment before it arrives."

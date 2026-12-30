@@ -660,3 +660,6 @@ bias (edges, plants) and is assumed to hold lower down too.
 - Today's usable capacity x k; everything after that as in the app (same sigma, nu, tau). Nothing tuned.
 - Known weakness, stated beforehand: silt that did settle in the top quarter is hidden by this step, so losses could come out too low.
 - Adopt only if, over the surveyed dams it changes, mean log silt error is lower AND more dams get better than worse. These lakes were opened before: supporting evidence only.
+
+**RESULT, area set on the table at the top (scored once): NOT adopted.** 20 surveyed dams change: 4 better, 16 worse, mean log 0.481 -> 0.653, median 29.4 -> 44.8 % (all 81: 38.1 -> 42.1 %). The weakness stated beforehand is the likely reason: the factor is above 1 in most
+dams, so it removes silt that really lies in the upper part. The unscaled satellite area stays.
