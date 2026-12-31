@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-347",
  "name": "Singur",
- "updated": "2026-12-31T00:39:06",
+ "updated": "2026-12-31T09:05:10",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.5
+   "seconds": 7.5
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.5
+   "seconds": 2.6
   },
   "catchment": {
    "status": "ok",

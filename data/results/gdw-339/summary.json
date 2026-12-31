@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-339",
  "name": "Jayakwadi Stage 1 (Jayakwadi)",
- "updated": "2026-12-31T00:23:09",
+ "updated": "2026-12-31T09:04:30",
  "steps": {
   "water": {
    "status": "ok",
@@ -42,7 +42,7 @@
      }
     }
    },
-   "seconds": 5.3
+   "seconds": 6.0
   },
   "storage": {
    "status": "ok",
@@ -53,7 +53,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.9
+   "seconds": 10.7
   },
   "catchment": {
    "status": "ok",

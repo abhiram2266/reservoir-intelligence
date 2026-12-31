@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-356",
  "name": "Tungabhadra",
- "updated": "2026-12-31T00:56:21",
+ "updated": "2026-12-31T09:05:55",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 860,
-    "pairs": 396,
+    "levels": 856,
+    "pairs": 394,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -43,7 +43,7 @@
      }
     }
    },
-   "seconds": 5.4
+   "seconds": 8.9
   },
   "storage": {
    "status": "ok",
@@ -54,7 +54,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.8
+   "seconds": 10.4
   },
   "catchment": {
    "status": "ok",
@@ -88,7 +88,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "396 pairs"
+    "detail": "394 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-336",
  "name": "Hirakud",
- "updated": "2026-12-31T00:16:32",
+ "updated": "2026-12-31T09:04:39",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3948,
+    "levels": 3947,
     "pairs": 741,
     "sources": {
      "SWOT": {
@@ -56,7 +56,7 @@
      }
     }
    },
-   "seconds": 9.2
+   "seconds": 22.9
   },
   "storage": {
    "status": "ok",
@@ -69,7 +69,7 @@
     ],
     "comparisons": 3
    },
-   "seconds": 6.5
+   "seconds": 19.4
   },
   "catchment": {
    "status": "ok",

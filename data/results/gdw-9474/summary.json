@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-9474",
  "name": "Pagara",
- "updated": "2026-12-31T01:35:46",
+ "updated": "2026-12-31T09:08:43",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.2
+   "seconds": 7.4
   },
   "storage": {
    "status": "ok",

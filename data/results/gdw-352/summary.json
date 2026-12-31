@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-352",
  "name": "Almatti",
- "updated": "2026-12-31T00:46:29",
+ "updated": "2026-12-31T09:05:51",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3584,
+    "levels": 3582,
     "pairs": 352,
     "sources": {
      "SWOT": {
@@ -49,7 +49,7 @@
      }
     }
    },
-   "seconds": 11.6
+   "seconds": 29.6
   },
   "storage": {
    "status": "ok",
@@ -59,7 +59,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 5.0
+   "seconds": 5.7
   },
   "catchment": {
    "status": "ok",

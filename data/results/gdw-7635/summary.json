@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7635",
  "name": "Dam near Manori",
- "updated": "2026-12-31T01:26:06",
+ "updated": "2026-12-31T09:07:36",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 90,
+    "levels": 89,
     "pairs": 56,
     "sources": {
      "SWOT": {
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.2
+   "seconds": 9.2
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.2
+   "seconds": 4.8
   },
   "catchment": {
    "status": "ok",

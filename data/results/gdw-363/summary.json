@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-363",
  "name": "Linganamakki",
- "updated": "2026-12-31T00:58:54",
+ "updated": "2026-12-31T09:06:20",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3630,
+    "levels": 3629,
     "pairs": 408,
     "sources": {
      "SWOT": {
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 7.7
+   "seconds": 26.6
   },
   "storage": {
    "status": "ok",
@@ -57,7 +57,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 5.5
+   "seconds": 8.8
   },
   "catchment": {
    "status": "ok",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7338",
  "name": "Hipparagi Barrage",
- "updated": "2026-12-31T01:19:03",
+ "updated": "2026-12-31T09:06:59",
  "steps": {
   "water": {
    "status": "ok",
@@ -47,7 +47,7 @@
      }
     }
    },
-   "seconds": 0.2
+   "seconds": 1.0
   },
   "storage": {
    "status": "ok",
@@ -58,7 +58,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 0.5
+   "seconds": 2.2
   },
   "catchment": {
    "status": "ok",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7667",
  "name": "Sarvepalli Reservoir",
- "updated": "2026-12-31T01:34:08",
+ "updated": "2026-12-31T09:08:33",
  "steps": {
   "water": {
    "status": "ok",
@@ -53,7 +53,7 @@
      }
     }
    },
-   "seconds": 4.0
+   "seconds": 9.6
   },
   "storage": {
    "status": "ok",
@@ -63,7 +63,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.3
+   "seconds": 2.5
   },
   "catchment": {
    "status": "ok",

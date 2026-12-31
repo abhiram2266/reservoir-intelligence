@@ -22,7 +22,6 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2016-11-22,76.229,L8,0.852,484.34,CWC weekly bulletin,2
 2016-12-08,78.69,L8,1.0,484.54,CWC weekly bulletin,0
 2016-12-16,75.765,L7,0.896,484.25,CWC weekly bulletin,1
-2017-01-01,72.463,L7,0.96,491.08,DAHITI,0
 2017-01-17,68.233,L7,0.96,483.33,CWC weekly bulletin,2
 2017-02-02,53.761,L7,0.961,482.37,CWC weekly bulletin,0
 2017-02-10,52.502,L8,1.0,482.26,CWC weekly bulletin,1
@@ -366,7 +365,6 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2026-03-06,120.268,S2,1.0,487.255,DAHITI,2
 2026-03-11,115.137,S2,1.0,488.02,CWC weekly bulletin,1
 2026-03-16,114.9,S2,1.0,486.44599999999997,SWOT,2
-2026-03-21,108.395,S2,1.0,479.89,CWC weekly bulletin,2
 2026-03-26,104.979,S2,1.0,487.23,CWC weekly bulletin,1
 2026-03-31,97.584,S2,1.0,485.849,DAHITI,0
 2026-04-02,96.604,S2,1.0,486.87,CWC weekly bulletin,0

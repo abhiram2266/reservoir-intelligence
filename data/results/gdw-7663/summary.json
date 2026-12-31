@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7663",
  "name": "Mylavaram Dam",
- "updated": "2026-12-31T01:33:05",
+ "updated": "2026-12-31T09:08:23",
  "steps": {
   "water": {
    "status": "ok",
@@ -15,8 +15,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 177,
-    "pairs": 101,
+    "levels": 172,
+    "pairs": 99,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -37,7 +37,7 @@
      }
     }
    },
-   "seconds": 5.3
+   "seconds": 9.6
   },
   "storage": {
    "status": "ok",
@@ -81,7 +81,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "101 pairs"
+    "detail": "99 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

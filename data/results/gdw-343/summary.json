@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-343",
  "name": "Nizam Sagar",
- "updated": "2026-12-31T00:29:36",
+ "updated": "2026-12-31T09:04:58",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 394,
+    "levels": 393,
     "pairs": 273,
     "sources": {
      "SWOT": {
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 3.9
+   "seconds": 4.3
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.3
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",

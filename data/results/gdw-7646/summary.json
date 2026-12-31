@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7646",
  "name": "Shirota  Lake",
- "updated": "2026-12-31T01:28:40",
+ "updated": "2026-12-31T09:07:52",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 59,
+    "levels": 58,
     "pairs": 37,
     "sources": {
      "SWOT": {
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 3.9
+   "seconds": 5.2
   },
   "storage": {
    "status": "ok",
@@ -43,7 +43,7 @@
     "eras": [],
     "comparisons": 0
    },
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "catchment": {
    "status": "ok",

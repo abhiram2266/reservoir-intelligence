@@ -1,4 +1,11 @@
 {
  "status": "not analysed",
- "checked": "2026-12-31T04:01:52"
+ "checked": "2026-12-31T04:01:52",
+ "levels": {
+  "levels": "ok",
+  "storage": "skipped"
+ },
+ "levels_checked": "2026-12-31T12:06:09",
+ "silt": "no silt answer",
+ "newest_data": null
 }

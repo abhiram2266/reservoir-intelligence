@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-39585",
  "name": "Katepurna",
- "updated": "2026-12-31T01:03:06",
+ "updated": "2026-12-31T09:06:34",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.0
+   "seconds": 9.6
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.1
+   "seconds": 3.2
   },
   "catchment": {
    "status": "ok",

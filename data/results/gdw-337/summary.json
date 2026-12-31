@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-337",
  "name": "Ukai (Ukal)",
- "updated": "2026-12-31T00:20:50",
+ "updated": "2026-12-31T09:04:50",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3698,
+    "levels": 3696,
     "pairs": 829,
     "sources": {
      "SWOT": {
@@ -49,7 +49,7 @@
      }
     }
    },
-   "seconds": 8.7
+   "seconds": 27.8
   },
   "storage": {
    "status": "ok",
@@ -60,7 +60,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 5.4
+   "seconds": 18.4
   },
   "catchment": {
    "status": "ok",

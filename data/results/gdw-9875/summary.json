@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-9875",
  "name": "Itiadoh",
- "updated": "2026-12-31T01:36:20",
+ "updated": "2026-12-31T09:08:47",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 69,
-    "pairs": 49,
+    "levels": 66,
+    "pairs": 47,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 3.7
+   "seconds": 6.8
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.3
+   "seconds": 2.5
   },
   "catchment": {
    "status": "ok",
@@ -81,7 +81,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "49 pairs"
+    "detail": "47 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

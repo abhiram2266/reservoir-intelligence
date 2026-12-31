@@ -27,6 +27,7 @@
    "rmse_m": 0.79
   }
  },
+ "impossible_readings_dropped": 1,
  "alignment": [
   {
    "source": "Satellite shoreline",
@@ -56,5 +57,5 @@
    "shift_m": 2.591
   }
  ],
- "updated": "2026-12-31T01:06:04"
+ "updated": "2026-12-31T09:06:43"
 }

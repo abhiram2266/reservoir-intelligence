@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7277",
  "name": "Madikheda",
- "updated": "2026-12-31T01:15:16",
+ "updated": "2026-12-31T09:06:57",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.3
+   "seconds": 4.6
   },
   "storage": {
    "status": "ok",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-367",
  "name": "Mettur",
- "updated": "2026-12-31T08:45:32",
+ "updated": "2026-12-31T09:06:27",
  "steps": {
   "water": {
    "status": "ok",
@@ -53,7 +53,7 @@
      }
     }
    },
-   "seconds": 72.8
+   "seconds": 23.7
   },
   "storage": {
    "status": "ok",
@@ -66,7 +66,7 @@
     ],
     "comparisons": 3
    },
-   "seconds": 17.7
+   "seconds": 7.5
   },
   "catchment": {
    "status": "ok",

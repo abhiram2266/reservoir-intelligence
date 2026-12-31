@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7640",
  "name": "Tansa Dam",
- "updated": "2026-12-31T01:27:41",
+ "updated": "2026-12-31T09:07:50",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 3.7
+   "seconds": 5.5
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.3
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",

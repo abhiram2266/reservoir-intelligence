@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7659",
  "name": "Chandoli Dam",
- "updated": "2026-12-31T01:32:31",
+ "updated": "2026-12-31T09:08:14",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.5
+   "seconds": 6.0
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.4
+   "seconds": 2.5
   },
   "catchment": {
    "status": "ok",

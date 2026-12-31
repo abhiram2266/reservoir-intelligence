@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-5189",
  "name": "Pothundy",
- "updated": "2026-12-31T01:05:52",
+ "updated": "2026-12-31T09:06:44",
  "steps": {
   "water": {
    "status": "error",
@@ -31,7 +31,7 @@
      }
     }
    },
-   "seconds": 3.8
+   "seconds": 6.6
   },
   "storage": {
    "status": "ok",
@@ -41,7 +41,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.1
+   "seconds": 2.7
   },
   "catchment": {
    "status": "ok",

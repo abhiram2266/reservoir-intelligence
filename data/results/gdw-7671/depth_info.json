@@ -1,16 +1,19 @@
 {
- "full_level_m": 14.484071883095595,
- "deep_source": "not measured (no altimeter or gauge levels; terrain levels stop at the lowest seen level)",
- "max_depth_m": 1.1,
- "mean_depth_m": 0.6,
- "measured_share": 1.0,
- "volume_mcm": 5.1,
- "lowest_seen_m": 13.441228772579981,
- "highest_seen_m": 14.484071883095595,
- "curve_volume_above_lowest_mcm": 17.9,
+ "full_level_m": 14.73664,
+ "deep_source": "tangent of our area-level curve",
+ "max_depth_m": 22.2,
+ "mean_depth_m": 8.1,
+ "measured_share": 0.355,
+ "volume_mcm": 188.0,
+ "lowest_seen_m": 12.37684,
+ "highest_seen_m": 14.73664,
+ "curve_volume_above_lowest_mcm": 47.2,
  "laser_fix": {
   "applied": false,
-  "points": 0,
-  "reason": "too few dry laser points on the modelled bed"
+  "points": 42,
+  "passes": 1,
+  "median_gap_m": 11.36,
+  "needed_scale": 2.04,
+  "reason": "ICESat-2 dry-ground heights and the area-level curve disagree about the deep part (keeping the volume would deepen it 2.0x); the uncorrected map is kept"
  }
 }

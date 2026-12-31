@@ -23,6 +23,7 @@
    "frl_m": 497.74
   }
  },
+ "impossible_readings_dropped": 4,
  "alignment": [
   {
    "source": "CWC weekly bulletin",
@@ -46,5 +47,5 @@
    "points": 146
   }
  ],
- "updated": "2026-12-31T00:56:18"
+ "updated": "2026-12-31T09:05:45"
 }

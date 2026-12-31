@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-6953",
  "name": "Niradevghar",
- "updated": "2026-12-31T01:12:13",
+ "updated": "2026-12-31T09:06:52",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 460,
-    "pairs": 311,
+    "levels": 458,
+    "pairs": 309,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.7
+   "seconds": 5.9
   },
   "storage": {
    "status": "ok",
@@ -84,7 +84,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "311 pairs"
+    "detail": "309 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

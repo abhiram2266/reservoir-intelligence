@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7337",
  "name": "North Koel",
- "updated": "2026-12-31T01:15:33",
+ "updated": "2026-12-31T09:06:56",
  "steps": {
   "water": {
    "status": "ok",
@@ -43,7 +43,7 @@
      }
     }
    },
-   "seconds": 0.2
+   "seconds": 1.0
   },
   "storage": {
    "status": "skipped",

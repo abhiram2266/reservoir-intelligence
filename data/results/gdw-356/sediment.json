@@ -12,8 +12,8 @@
  "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; corrected by the usable space satellites measure today (typical error 35% on 33 checked dams, early result)",
  "satellite_check": {
   "model_only_mcm": 818.1,
-  "satellite_mcm": 765.8,
-  "seen_share": 1.0
+  "satellite_mcm": 765.6,
+  "seen_share": 0.999
  },
  "dead_zone": {
   "dead0_mcm": 221.54,

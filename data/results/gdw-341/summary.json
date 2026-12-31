@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-341",
  "name": "Sriram Sagar",
- "updated": "2026-12-31T00:29:02",
+ "updated": "2026-12-31T09:04:48",
  "steps": {
   "water": {
    "status": "ok",
@@ -15,7 +15,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 591,
+    "levels": 590,
     "pairs": 324,
     "sources": {
      "SWOT": {
@@ -39,7 +39,7 @@
      }
     }
    },
-   "seconds": 4.5
+   "seconds": 6.3
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.6
+   "seconds": 7.8
   },
   "catchment": {
    "status": "ok",

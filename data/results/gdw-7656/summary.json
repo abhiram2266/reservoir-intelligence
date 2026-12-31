@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7656",
  "name": "Dam near Sarni Old",
- "updated": "2026-12-31T01:29:47",
+ "updated": "2026-12-31T09:08:02",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.2
+   "seconds": 6.5
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.2
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",

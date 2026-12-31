@@ -15,6 +15,7 @@
    "status": "not in CWC weekly bulletins"
   }
  },
+ "impossible_readings_dropped": 1,
  "alignment": [
   {
    "source": "SWOT",
@@ -22,5 +23,5 @@
    "points": 90
   }
  ],
- "updated": "2026-12-31T01:26:04"
+ "updated": "2026-12-31T09:07:30"
 }

@@ -29,6 +29,7 @@
    "frl_m": 105.16
   }
  },
+ "impossible_readings_dropped": 2,
  "alignment": [
   {
    "source": "CEA official",
@@ -60,5 +61,5 @@
    "points": 82
   }
  ],
- "updated": "2026-12-31T00:20:45"
+ "updated": "2026-12-31T09:04:32"
 }

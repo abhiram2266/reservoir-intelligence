@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-39578",
  "name": "Parvati Reservoir",
- "updated": "2026-12-23T08:51:09",
+ "updated": "2026-12-31T09:06:16",
  "steps": {
   "water": {
    "status": "error",
@@ -31,12 +31,12 @@
      }
     }
    },
-   "seconds": 7.2
+   "seconds": 5.0
   },
   "storage": {
    "status": "skipped",
    "reason": "only 0 image/level pairs (need 8+)",
-   "seconds": 0.0
+   "seconds": 0.3
   }
  },
  "availability": {

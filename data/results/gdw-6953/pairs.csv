@@ -177,8 +177,6 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2024-03-04,7.933,S2,1.0,650.213,SWOT,2
 2024-03-07,7.777,L9,1.0,650.15,CWC weekly bulletin,0
 2024-03-09,7.869,S2,1.0,649.893,SWOT,0
-2024-03-14,7.673,S2,1.0,657.25,CWC weekly bulletin,0
-2024-03-15,7.764,L8,1.0,657.25,CWC weekly bulletin,1
 2024-03-19,7.675,S2,1.0,649.4,CWC weekly bulletin,2
 2024-03-23,7.825,L9,1.0,649.3800000000001,SWOT,1
 2024-03-24,7.678,S2,1.0,649.3800000000001,SWOT,2

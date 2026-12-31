@@ -14,7 +14,7 @@
   "near_city": "Vidisha",
   "year_dam": 1976.0,
   "area_skm": 34.539,
-  "cap_mcm": 252.8,
+  "cap_mcm": 278.03,
   "catch_skm": 737.0,
   "elev_masl": 454.0,
   "depth_m": 7.3,
@@ -24,7 +24,8 @@
   "grand_id": 4868,
   "hylak_id": 15538,
   "hybas_l12": 4120969930,
-  "dam_type": "earthen"
+  "dam_type": "earthen",
+  "cap_source": "Dam register 278.03 MCM; its usable part (252.1) equals the state's daily report (252.13)"
  },
  "polygon": {
   "type": "Polygon",

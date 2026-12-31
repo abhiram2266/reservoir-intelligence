@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7628",
  "name": "Panam Dam",
- "updated": "2026-12-31T01:39:41",
+ "updated": "2026-12-31T09:07:25",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 75,
-    "pairs": 48,
+    "levels": 647,
+    "pairs": 369,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -31,21 +31,27 @@
       "status": "not in CEA daily hydro reports"
      },
      "CWC weekly bulletin": {
-      "status": "not in CWC weekly bulletins"
+      "status": "ok",
+      "name": "PANAM",
+      "points": 580,
+      "first": "2015-04-16",
+      "last": "2026-12-10",
+      "frl_m": 127.41
      }
     }
    },
-   "seconds": 4.3
+   "seconds": 6.4
   },
   "storage": {
    "status": "ok",
    "info": {
     "eras": [
-     "2023-2026"
+     "2015-2016",
+     "2017-2026"
     ],
-    "comparisons": 0
+    "comparisons": 1
    },
-   "seconds": 7.2
+   "seconds": 7.1
   },
   "catchment": {
    "status": "ok",
@@ -82,12 +88,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+    "detail": "SWOT: ok, DAHITI: no DAHITI target for this reservoir, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: ok"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "48 pairs"
+    "detail": "369 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

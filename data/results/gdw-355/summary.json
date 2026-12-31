@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-355",
  "name": "Srisailam (Srisailam Reservoir)",
- "updated": "2026-12-31T00:54:21",
+ "updated": "2026-12-31T09:06:04",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3613,
+    "levels": 3612,
     "pairs": 409,
     "sources": {
      "SWOT": {
@@ -49,7 +49,7 @@
      }
     }
    },
-   "seconds": 9.1
+   "seconds": 33.9
   },
   "storage": {
    "status": "ok",
@@ -60,7 +60,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 5.5
+   "seconds": 12.6
   },
   "catchment": {
    "status": "ok",

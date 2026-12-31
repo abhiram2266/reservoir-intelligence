@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-38907",
  "name": "Dam near Obra",
- "updated": "2026-12-23T09:10:11",
+ "updated": "2026-12-31T09:06:09",
  "steps": {
   "water": {
    "status": "error",
@@ -12,13 +12,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 130,
+    "levels": 131,
     "pairs": 0,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4520174273,
-      "points": 130
+      "points": 131
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -31,7 +31,7 @@
      }
     }
    },
-   "seconds": 7.6
+   "seconds": 5.8
   },
   "storage": {
    "status": "skipped",
@@ -69,7 +69,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "259.8 MCM"
+    "detail": "211.0 MCM"
    },
    {
     "data": "River discharge (gauge)",

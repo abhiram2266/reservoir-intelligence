@@ -12,15 +12,28 @@
    "status": "not in CEA daily hydro reports"
   },
   "CWC weekly bulletin": {
-   "status": "not in CWC weekly bulletins"
+   "status": "ok",
+   "name": "PANAM",
+   "points": 580,
+   "first": "2015-04-16",
+   "last": "2026-12-10",
+   "frl_m": 127.41
   }
  },
  "alignment": [
   {
-   "source": "SWOT",
+   "source": "CWC weekly bulletin",
    "role": "reference datum",
+   "points": 580
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.379,
+   "agreement_m": 0.049,
+   "common_days": 28,
    "points": 75
   }
  ],
- "updated": "2026-12-31T01:24:37"
+ "updated": "2026-12-31T09:07:18"
 }

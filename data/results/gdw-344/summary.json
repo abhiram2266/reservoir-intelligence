@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-344",
  "name": "Balimela",
- "updated": "2026-12-31T00:31:36",
+ "updated": "2026-12-31T09:05:32",
  "steps": {
   "water": {
    "status": "ok",
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 7.9
+   "seconds": 25.1
   },
   "storage": {
    "status": "ok",
@@ -57,7 +57,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 5.3
+   "seconds": 13.4
   },
   "catchment": {
    "status": "ok",

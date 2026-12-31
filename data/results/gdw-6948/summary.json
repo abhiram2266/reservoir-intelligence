@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-6948",
  "name": "Bhama Asakhed",
- "updated": "2026-12-31T01:06:31",
+ "updated": "2026-12-31T09:06:45",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.2
+   "seconds": 7.9
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "catchment": {
    "status": "ok",

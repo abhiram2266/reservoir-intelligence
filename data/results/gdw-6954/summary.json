@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-6954",
  "name": "Omkareshwar",
- "updated": "2026-12-31T08:44:39",
+ "updated": "2026-12-31T09:06:54",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 8.9
+   "seconds": 4.9
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 27.5
+   "seconds": 0.1
   },
   "catchment": {
    "status": "ok",

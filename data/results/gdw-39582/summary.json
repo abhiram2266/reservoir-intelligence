@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-39582",
  "name": "Rajiv Sagar Dam",
- "updated": "2026-12-31T01:02:22",
+ "updated": "2026-12-31T09:06:20",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.3
+   "seconds": 6.7
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "catchment": {
    "status": "ok",
