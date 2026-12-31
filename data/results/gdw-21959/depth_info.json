@@ -1,26 +1,12 @@
 {
  "full_level_m": 86.35,
- "deep_source": "power-law shape to the riverbed (exponent 3.7, set by our capacity answer)",
- "max_depth_m": 39.1,
+ "deep_source": "power-law shape to the riverbed (exponent 3.0, set by our capacity answer)",
+ "max_depth_m": 38.6,
  "mean_depth_m": 12.9,
  "measured_share": 0.646,
  "volume_mcm": 644.8,
- "lowest_seen_m": 70.179,
+ "lowest_seen_m": 70.181,
  "highest_seen_m": 86.35,
- "curve_volume_above_lowest_mcm": 548.5,
+ "curve_volume_above_lowest_mcm": 548.4,
  "capacity_goal_mcm": 644.8,
- "volume_before_mcm": 654.5,
- "laser_fix": {
-  "applied": true,
-  "points": 14,
-  "passes": 3,
-  "median_gap_m": 16.48,
-  "cells_changed_share": 0.4527,
-  "volume_moved_mcm": 35.4,
-  "volume_put_back_mcm": 35.4,
-  "volume_dropped_mcm": 0.0,
-  "deep_scaled_by": 1.105,
-  "note": "modelled deep bed shaped by the dry-ground heights ICESat-2 measured near its tracks, then scaled to keep the volume the area-level curve gives (no cell deeper than the model's deepest)"
- },
- "max_depth_before_laser_m": 39.1
-}
+ "volume_before_mcm": 641.0,

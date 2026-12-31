@@ -12,7 +12,7 @@
  "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); typical error about 48%",
  "survey_check": null,
  "type": "I",
- "shape_factor_m": 3.66,
+ "shape_factor_m": 3.55,
  "px_m2": 814.6997427078845,
  "placement": "even (no river inlet found)",
  "now_year": 2026,

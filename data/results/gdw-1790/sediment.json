@@ -11,8 +11,8 @@
  "held_out": false,
  "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); typical error about 48%",
  "survey_check": null,
- "type": "II",
- "shape_factor_m": 3.44,
+ "type": "I",
+ "shape_factor_m": 3.51,
  "px_m2": 820.9284453796748,
  "placement": "full",
  "contrast": 0.813,
@@ -25,5 +25,5 @@
  "loss_now_lo_mcm": 8.7,
  "loss_now_hi_mcm": 226.6,
  "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the survey-free silt model (the dam's own survey is only a check)",
- "loss_max_mcm": 253.6
+ "loss_max_mcm": 254.2
 }

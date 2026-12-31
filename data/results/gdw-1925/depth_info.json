@@ -9,13 +9,13 @@
  "highest_seen_m": 32.374,
  "curve_volume_above_lowest_mcm": 80.3,
  "capacity_goal_mcm": 330.8,
- "volume_before_mcm": 386.8,
+ "volume_before_mcm": 383.0,
  "laser_fix": {
   "applied": false,
   "points": 700,
   "passes": 3,
-  "median_gap_m": 11.59,
-  "needed_scale": 3.14,
+  "median_gap_m": 11.75,
+  "needed_scale": 3.15,
   "reason": "ICESat-2 dry-ground heights and the area-level curve disagree about the deep part (keeping the volume would deepen it 3.1x); the uncorrected map is kept"
  }
 }

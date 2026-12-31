@@ -266,12 +266,31 @@ def names() -> list[str]:
     return sorted(t.name.unique()) if t is not None else []
 
 
+FOOT = 0.3048
+
+
+def undo_feet(d: pd.DataFrame) -> pd.DataFrame:
+    """Some bulletins turn a level that is already in metres from "feet" into metres once more (Omkareshwar and Jirgo from May 2026:
+    59.494 m printed for 195.19 m). Undone only where the printed level lies below everything else the dam has shown by more than
+    5 m and dividing by 0.3048 puts it back inside the dam's own range."""
+    if len(d) < 10 or d.frl_m.isna().all():
+        return d
+    full, x = float(d.frl_m.median()), d.level_m / FOOT
+    odd = (d.level_m < .33 * full) & (x <= full + .5)
+    rest = d.level_m[~odd]
+    if not odd.any() or len(rest) < 10:
+        return d
+    low = float(rest.min())
+    fix = odd & (d.level_m < low - 5) & (x >= low - 1)
+    return d.assign(level_m=d.level_m.where(~fix, x.round(2)))
+
+
 def series(name: str) -> pd.DataFrame:
     t = load_table()
     if t is None:
         return pd.DataFrame()
-    return t[t.name == name][["date", "level_m", "frl_m", "live_bcm", "live_cap_bcm"]].sort_values("date") \
-        .reset_index(drop=True)
+    return undo_feet(t[t.name == name][["date", "level_m", "frl_m", "live_bcm", "live_cap_bcm"]].sort_values("date")
+                     .reset_index(drop=True))
 
 
 def _norm(s: str) -> str:

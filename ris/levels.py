@@ -243,6 +243,22 @@ def consistent(df: pd.DataFrame, window_days: int = 16, min_tol_m: float = 1.0) 
 
 
 # ----------------------------------------------------------------------------------- DAHITI
+def drop_jumps(d: pd.DataFrame, jump_m: float = 6.0, days: int = 45) -> pd.DataFrame:
+    """Drop single impossible readings, whatever the source: more than jump_m from the middle of the three readings before AND of
+    the three after (all within `days`), while those two agree within half of that. A real rise or fall is never like this."""
+    if d is None or len(d) < 6:
+        return d
+    d = d.sort_values("date").reset_index(drop=True)
+    t, v = pd.to_datetime(d.date).to_numpy("datetime64[D]").astype(int), d.level_m.to_numpy(float)
+    keep = np.ones(len(d), bool)
+    for i in range(len(d)):
+        b, a = [j for j in range(max(0, i - 3), i) if t[i] - t[j] <= days], [j for j in range(i + 1, min(len(d), i + 4)) if t[j] - t[i] <= days]
+        if len(b) >= 2 and len(a) >= 2:
+            mb, ma = np.median(v[b]), np.median(v[a])
+            keep[i] = not (abs(mb - ma) <= jump_m / 2 and abs(v[i] - mb) > jump_m and abs(v[i] - ma) > jump_m)
+    return d[keep].reset_index(drop=True)
+
+
 def find_dahiti_target(res: Reservoir) -> dict | None:
     cached = store.read_json(res.id, "dahiti_target")
     if cached is not None:
@@ -437,6 +453,10 @@ def collect(res: Reservoir, uploaded: pd.DataFrame | None = None) -> tuple[pd.Da
         frames.append(uploaded)
         info["sources"]["Uploaded"] = {"status": "ok", "points": len(uploaded)}
     levels, notes = align_sources(frames)
+    n0 = len(levels)
+    levels = drop_jumps(levels)
+    if len(levels) < n0:
+        info["impossible_readings_dropped"] = n0 - len(levels)
     info["alignment"] = notes
     info["updated"] = datetime.utcnow().isoformat(timespec="seconds")
     return levels, info

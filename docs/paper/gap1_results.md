@@ -843,3 +843,17 @@ Why 51 of 117 maps could not reach the capacity answer: two faults, found withou
 - **Judge 1, no survey:** ICESat-2 heights on dry ground inside the outline (dry that day by the level record; dams whose levels came from the laser left out; at least 30 points), against each map before any laser reshaping. The median over dams of the median height miss must fall, and more dams must get better than worse.
 - **Judge 2, surveys only as a check:** the surveyed dams with a capacity answer. Median and mean log volume miss may not rise, and no more dams may be over 25 % off.
 - Adopt B if it meets both; else A if it meets both; else nothing changes. Run once. This changes the maps, not the silt answers.
+
+**RESULT (`map_upper_test.py`, run once): B FAILS judge 1, A ADOPTED.** 136 dams with laser points, 73 surveyed dams with a capacity answer.
+| | median laser miss | better / worse dams | survey: median miss | mean log | over 25 % off | within 10 % |
+|---|---|---|---|---|---|---|
+| before | 2.30 m | | 7.7 % | 0.171 | 12 | 42 |
+| A | 2.29 m | 31 / 17 | 6.9 % | 0.168 | 12 | 46 |
+| B | 1.96 m | 55 / 71 | 6.9 % | 0.135 | 8 | 46 |
+- B looks better on the surveys but makes the laser heights worse at more dams than it helps, so by the rule it is not used. A's gain is small: it repairs a plain bug.
+- Found on the way: 51 saved maps are OUT OF DATE, drawn when only terrain levels existed or before the levels changed by over 1 m (Pavana held 4 MCM). Checked afterwards: without them the verdict is the same (A 25 / 12, B 45 / 58). They need new satellite grids.
+
+## Impossible water levels: DATA REPAIR (2026-12-31, written before any score)
+- The weekly bulletins turned levels already in metres "from feet into metres" once more: Jirgo 26, Meja 30, Omkareshwar 5, Chandan 1, Tuirial 1 readings, most from May 2026 on (59.494 printed for 195.19 m). Undone where the printed level is over 5 m below all others of the dam and dividing by 0.3048 puts it back in range (`cwcweekly.undo_feet`).
+- Single readings over 6 m from the middle of the three before and of the three after, while those two agree within 3 m, are dropped whatever the source (`levels.drop_jumps`): about 60 dams, mostly one to six readings each.
+- These are errors in the data, not a choice of method, so they stay in whatever the score does; the score after it is reported either way.

@@ -51,3 +51,34 @@ def test_map_holds_the_capacity_answer():
     assert abs(q - 4) < .05 and np.isnan(out[-1])
     assert np.array_equal(out[:500], depth[:500]) and abs(np.nanmax(out) - np.nanmax(depth)) < .1
     assert match_capacity(depth, 10.0, 2.0, 1.0, 1.0)[1] > 7.9             # impossible goal: stops at the limit
+
+
+def test_dry_land_is_not_deep_water(monkeypatch):
+    """Ground inside the outline that is almost never wet gets depth 0 (it used to get the depth of the lowest seen level)."""
+    import numpy as np, pandas as pd
+    from types import SimpleNamespace
+    from ris import depthmap
+    f = np.full((30, 30), 1000, dtype=np.int16); f[:, :10] = 0; f[:, 10:15] = 500
+    z = np.full((30, 30), int(950 - depthmap.Z_OFFSET_DM), dtype=np.int16)
+    raw = {"z": z, "f": f, "zone": np.ones((30, 30), np.int16), "bbox": [77.0, 12.0, 77.0 + 30 * .00027, 12.0 + 30 * .00027], "step": .00027}
+    monkeypatch.setattr(depthmap.gee, "init", lambda: None)
+    monkeypatch.setattr(depthmap, "_cached_grid", lambda *a: raw)
+    monkeypatch.setattr(depthmap, "apply_capacity", lambda res, g: g)
+    lv = np.linspace(90, 100, 40)
+    pairs = pd.DataFrame({"date": pd.date_range("2020-01-01", periods=40, freq="20D"), "level_m": lv, "area_km2": .3 + .04 * (lv - 90)})
+    g = depthmap.build(SimpleNamespace(id="test-none", lat=12.0, lon=77.0, attrs={"dam_hgt_m": 30.0}), pairs, 100.0, measured_only=False)
+    assert np.allclose(g["depth"][:, :10], 0) and np.allclose(g["depth"][5:25, 11:14], 5, atol=.2) and (g["depth"][:, 16:] > 9).all()
+
+
+def test_bad_level_readings():
+    import numpy as np, pandas as pd
+    from ris.cwcweekly import undo_feet
+    from ris.levels import drop_jumps
+    t = pd.date_range("2026-01-01", periods=30, freq="7D"); lv = np.linspace(196, 191, 30)
+    bad = lv.copy(); bad[20:25] = np.round(lv[20:25] * .3048, 3)
+    d = undo_feet(pd.DataFrame({"date": t, "level_m": bad, "frl_m": 196.6}))
+    assert np.allclose(d.level_m, lv, atol=.01)
+    deep = pd.DataFrame({"date": t, "level_m": np.linspace(46, 12, 30), "frl_m": 46.3})          # a real deep draw-down stays
+    assert undo_feet(deep).equals(deep)
+    one = lv.copy(); one[10] = 150; fill = np.r_[np.full(15, 180.), np.full(15, 192.)]            # one slip goes, a real rise stays
+    assert len(drop_jumps(pd.DataFrame({"date": t, "level_m": one}))) == 29 and len(drop_jumps(pd.DataFrame({"date": t, "level_m": fill}))) == 30

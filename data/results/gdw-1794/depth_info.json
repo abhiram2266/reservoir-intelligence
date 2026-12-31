@@ -1,24 +1,19 @@
 {
  "full_level_m": 426.146,
- "deep_source": "power-law shape to the riverbed (exponent 4.8)",
- "max_depth_m": 50.1,
+ "deep_source": "power-law shape to the riverbed (exponent 5.1)",
+ "max_depth_m": 49.5,
  "mean_depth_m": 14.3,
  "measured_share": 0.165,
- "volume_mcm": 323.1,
- "lowest_seen_m": 417.0384,
- "highest_seen_m": 426.146,
- "curve_volume_above_lowest_mcm": 148.0,
+ "volume_mcm": 324.0,
+ "lowest_seen_m": 416.2616,
+ "highest_seen_m": 426.41836,
+ "curve_volume_above_lowest_mcm": 156.4,
  "laser_fix": {
-  "applied": true,
-  "points": 152,
-  "passes": 5,
-  "median_gap_m": 5.82,
-  "cells_changed_share": 0.8686,
-  "volume_moved_mcm": 80.2,
-  "volume_put_back_mcm": 80.2,
-  "volume_dropped_mcm": 0.0,
-  "deep_scaled_by": 1.337,
-  "note": "modelled deep bed shaped by the dry-ground heights ICESat-2 measured near its tracks, then scaled to keep the volume the area-level curve gives (no cell deeper than the model's deepest)"
- },
- "max_depth_before_laser_m": 50.1
+  "applied": false,
+  "points": 228,
+  "passes": 7,
+  "median_gap_m": 7.17,
+  "needed_scale": 2.03,
+  "reason": "ICESat-2 dry-ground heights and the area-level curve disagree about the deep part (keeping the volume would deepen it 2.0x); the uncorrected map is kept"
+ }
 }

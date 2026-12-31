@@ -143,11 +143,62 @@ def _cached_grid(res: Reservoir, pairs: pd.DataFrame, z_low: float, refresh: boo
     return g
 
 
-def build(res: Reservoir, pairs: pd.DataFrame, full_level_m: float | None = None,
-          refresh: bool = False, measured_only: bool | None = None) -> dict | None:
-    """Depth grid for the whole reservoir (dict of numpy arrays + metadata), or None."""
+def _deep_rank(res: Reservoir, g: dict, deep: np.ndarray, px_m: float) -> np.ndarray:
+    """How deep each always-wet pixel should lie relative to the others: far from the shore and close to the dam = deep."""
     from scipy import ndimage
-    gee.init()
+    dist = ndimage.distance_transform_edt(deep) * px_m
+    rr, cc = np.nonzero(deep)
+    to_dam = np.hypot(rr - (g["bbox"][3] - res.lat) / g["step"], cc - (res.lon - g["bbox"][0]) / g["step"])
+    return dist[deep] / max(float(dist[deep].max()), 1e-6) + DAM_WEIGHT * (1 - to_dam / max(float(to_dam.max()), 1e-6))
+
+
+def _bed_on_curve(res: Reservoir, g: dict, f: np.ndarray, zone: np.ndarray, curve: storage.Curve, z_low: float, frl: float,
+                  px_m: float, measured_only: bool) -> tuple[np.ndarray, np.ndarray, str]:
+    """Bed height of every pixel so that the map has the measured area at every level: pixels are ranked from wettest to driest
+    (always-wet ones by _deep_rank) and each gets the level at which the curve reaches that much area. Returns the bed, the
+    mask of pixels that were really measured, and the source of the unseen part."""
+    from scipy import ndimage
+    deep, some = zone & (f >= F_MAX), zone & (f > F_MIN) & (f < F_MAX)
+    # wet share takes few distinct values: neighbours decide between equal ones, so no stripes appear
+    key = ndimage.median_filter(f, size=3) + .01 * ndimage.gaussian_filter(np.where(zone, f, 0.0), 2)
+    key = np.where(deep, 0.0, np.minimum(key, 1.02))
+    if deep.any():
+        key[deep] = 2.0 + _deep_rank(res, g, deep, px_m)
+    k = key[zone]
+    order = np.argsort(-k, kind="stable")
+    px_km2 = px_m ** 2 / 1e6
+    c = np.empty(len(k))
+    c[order] = (np.arange(len(k)) + .5) * px_km2                        # area at least as wet as this pixel
+    total = len(k) * px_km2
+    top = max(min(frl, curve.zmax), z_low + .01)
+    z = np.linspace(z_low, top, 200)
+    a = np.maximum.accumulate(np.clip(curve.area(z), 1e-6, None))
+    a = a * min(1.0, total / a[-1])                                     # the map cannot hold water outside its outline
+    if frl > top:
+        z, a = np.append(z, frl), np.append(a, max(total, a[-1]))
+    b = np.interp(c, a, z, right=frl)
+    low = c < a[0]
+    if measured_only:
+        b[low] = np.nan
+        source = "not measured (no altimeter or gauge levels; terrain levels stop at the lowest seen level)"
+    else:
+        zs, frac, source = _deep_profile(res, curve, z_low, frl)
+        o = np.argsort(frac)
+        b[low] = np.interp(c[low] / a[0], frac[o], zs[o])
+    bed = np.full(f.shape, np.nan)
+    bed[zone] = b
+    return bed, some & (np.nan_to_num(bed, nan=-1e9) > z_low), source
+
+
+def build(res: Reservoir, pairs: pd.DataFrame, full_level_m: float | None = None,
+          refresh: bool = False, measured_only: bool | None = None, upper: str = "A") -> dict | None:
+    """Depth grid for the whole reservoir (dict of numpy arrays + metadata), or None.
+    `upper` is for scripts/gap1/map_upper_test.py: "A" = used in the app; "now" = before 2026-12-31, when almost-never-wet ground
+    was drawn as deep as the lowest seen level; "B" = every pixel follows the measured curve (failed the laser check)."""
+    from scipy import ndimage
+    from . import store
+    if refresh or not (store.folder(res.id) / "depth_raw.npz").exists():
+        gee.init()
     if pairs is None or len(pairs) < 12:
         return None
     pairs = pairs.assign(date=pd.to_datetime(pairs.date))
@@ -169,9 +220,10 @@ def build(res: Reservoir, pairs: pd.DataFrame, full_level_m: float | None = None
     bed = np.where(draw, zmeas, np.nan)
     source = "flat (no always-wet area)"
     if measured_only is None:
-        from . import store
         measured_only = bool((store.read_json(res.id, "levels_info") or {}).get("terrain_only"))
-    if measured_only:
+    if upper == "B":
+        bed, draw, source = _bed_on_curve(res, g, f, zone, curve, z_low, frl, px_m, measured_only)
+    elif measured_only:
         # levels came from terrain only: nothing was measured below the lowest level, so the always-wet
         # part stays empty ("not measured") instead of being modelled
         source = "not measured (no altimeter or gauge levels; terrain levels stop at the lowest seen level)"
@@ -197,6 +249,8 @@ def build(res: Reservoir, pairs: pd.DataFrame, full_level_m: float | None = None
     else:
         bed[deep] = z_low
     bed[~zone] = np.nan
+    if upper == "A":
+        bed[zone & (f <= F_MIN)] = frl      # almost never wet: at or above full level, not deep water
     if not measured_only:
         bed[zone & np.isnan(bed)] = z_low
     depth = np.where(zone, np.clip(frl - bed, 0, None), np.nan).astype(np.float32)
