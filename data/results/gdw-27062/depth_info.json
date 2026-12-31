@@ -1,13 +1,14 @@
 {
  "full_level_m": 361.81831999999997,
- "deep_source": "tangent of our area-level curve",
- "max_depth_m": 5.6,
+ "deep_source": "tangent of our area-level curve; made shallower because the lake cannot hold more than it was built for",
+ "max_depth_m": 5.3,
  "mean_depth_m": 2.4,
  "measured_share": 0.981,
  "volume_mcm": 27.0,
  "lowest_seen_m": 356.51104,
  "highest_seen_m": 361.81831999999997,
  "curve_volume_above_lowest_mcm": 26.1,
+ "volume_before_mcm": 27.0,
  "laser_fix": {
   "applied": false,
   "points": 0,

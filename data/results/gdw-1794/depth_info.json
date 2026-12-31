@@ -1,19 +1,20 @@
 {
  "full_level_m": 426.146,
- "deep_source": "power-law shape to the riverbed (exponent 5.1)",
- "max_depth_m": 49.5,
- "mean_depth_m": 14.3,
+ "deep_source": "power-law shape to the riverbed (exponent 5.1); made shallower because the lake cannot hold more than it was built for",
+ "max_depth_m": 19.8,
+ "mean_depth_m": 9.8,
  "measured_share": 0.165,
- "volume_mcm": 324.0,
+ "volume_mcm": 221.5,
  "lowest_seen_m": 416.2616,
  "highest_seen_m": 426.41836,
  "curve_volume_above_lowest_mcm": 156.4,
+ "volume_before_mcm": 324.0,
  "laser_fix": {
   "applied": false,
   "points": 228,
   "passes": 7,
-  "median_gap_m": 7.17,
-  "needed_scale": 2.03,
-  "reason": "ICESat-2 dry-ground heights and the area-level curve disagree about the deep part (keeping the volume would deepen it 2.0x); the uncorrected map is kept"
+  "median_gap_m": 5.3,
+  "needed_scale": 1.53,
+  "reason": "ICESat-2 dry-ground heights and the area-level curve disagree about the deep part (keeping the volume would deepen it 1.5x); the uncorrected map is kept"
  }
 }

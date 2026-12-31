@@ -1,19 +1,20 @@
 {
  "full_level_m": 14.73664,
- "deep_source": "tangent of our area-level curve",
- "max_depth_m": 22.2,
- "mean_depth_m": 8.1,
+ "deep_source": "tangent of our area-level curve; made shallower because the lake cannot hold more than it was built for",
+ "max_depth_m": 4.3,
+ "mean_depth_m": 2.6,
  "measured_share": 0.355,
- "volume_mcm": 188.0,
+ "volume_mcm": 60.4,
  "lowest_seen_m": 12.37684,
  "highest_seen_m": 14.73664,
  "curve_volume_above_lowest_mcm": 47.2,
+ "volume_before_mcm": 188.0,
  "laser_fix": {
   "applied": false,
   "points": 42,
   "passes": 1,
-  "median_gap_m": 11.36,
-  "needed_scale": 2.04,
-  "reason": "ICESat-2 dry-ground heights and the area-level curve disagree about the deep part (keeping the volume would deepen it 2.0x); the uncorrected map is kept"
+  "median_gap_m": 2.81,
+  "needed_scale": 2.94,
+  "reason": "ICESat-2 dry-ground heights and the area-level curve disagree about the deep part (keeping the volume would deepen it 2.9x); the uncorrected map is kept"
  }
 }

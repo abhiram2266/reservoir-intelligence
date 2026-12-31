@@ -27,8 +27,8 @@
   "in_range": true,
   "independent": true
  },
- "type": "III",
- "shape_factor_m": 2.45,
+ "type": "II",
+ "shape_factor_m": 3.49,
  "px_m2": 862.7339629711223,
  "placement": "full",
  "contrast": 0.813,
@@ -38,13 +38,13 @@
  ],
  "dead_share": 0.016,
  "dead_share_source": "dead-zone model",
- "mddl_depth_m": 8.3,
+ "mddl_depth_m": 11.2,
  "now_year": 2026,
- "loss_now_mcm": 8.5,
+ "loss_now_mcm": 4.8,
  "loss_now_lo_mcm": 3.3,
- "loss_now_hi_mcm": 8.5,
+ "loss_now_hi_mcm": 4.8,
  "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the survey-free silt model (the dam's own survey is only a check)",
- "loss_max_mcm": 8.5,
+ "loss_max_mcm": 4.8,
  "loss_model_mcm": 27.0,
- "loss_capped": "the yearly rate carried forward gives 27 MCM, but satellites measure at least 51 MCM of space still there today, so at most 9 MCM is lost"
+ "loss_capped": "the yearly rate carried forward gives 27 MCM, but satellites measure at least 54 MCM of space still there today, so at most 5 MCM is lost"
 }

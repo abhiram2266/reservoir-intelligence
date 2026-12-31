@@ -12,7 +12,7 @@
  "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); typical error about 48%",
  "survey_check": null,
  "type": "III",
- "shape_factor_m": 2.01,
+ "shape_factor_m": 2.45,
  "px_m2": 833.6308545205228,
  "placement": "full",
  "contrast": 0.813,

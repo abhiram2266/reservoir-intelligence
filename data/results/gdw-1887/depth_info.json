@@ -1,13 +1,14 @@
 {
  "full_level_m": 209.49424000000002,
- "deep_source": "power-law shape to the riverbed (exponent 2.6)",
- "max_depth_m": 13.8,
- "mean_depth_m": 4.4,
+ "deep_source": "power-law shape to the riverbed (exponent 2.6); made shallower because the lake cannot hold more than it was built for",
+ "max_depth_m": 10.9,
+ "mean_depth_m": 3.9,
  "measured_share": 0.414,
- "volume_mcm": 92.2,
+ "volume_mcm": 82.5,
  "lowest_seen_m": 205.82596,
  "highest_seen_m": 209.49424000000002,
  "curve_volume_above_lowest_mcm": 56.8,
+ "volume_before_mcm": 92.2,
  "laser_fix": {
   "applied": false,
   "points": 6,

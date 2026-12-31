@@ -28,7 +28,7 @@
   "independent": true
  },
  "type": "II",
- "shape_factor_m": 3.3,
+ "shape_factor_m": 3.34,
  "px_m2": 1869.729680096794,
  "placement": "full",
  "contrast": 0.813,
@@ -38,7 +38,7 @@
  ],
  "dead_share": 0.385,
  "dead_share_source": "dead-zone model",
- "mddl_depth_m": 12.8,
+ "mddl_depth_m": 11.5,
  "now_year": 2026,
  "loss_now_mcm": 440.3,
  "loss_now_lo_mcm": 53.1,

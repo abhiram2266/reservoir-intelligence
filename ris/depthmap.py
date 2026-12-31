@@ -288,16 +288,35 @@ def match_capacity(depth: np.ndarray, seen_m: float, p: float, px_km2: float, go
     return out, q
 
 
+def limit_to_design(res: Reservoir, g: dict, px_km2: float) -> dict:
+    """Without a capacity answer of our own: a lake cannot hold more than it was built for, so the part below the lowest seen
+    level is made shallower in proportion (to a tenth at most) until the map fits. Nothing measured moves."""
+    from .catalog import dam_facts
+    cap = res.attrs.get("cap_mcm")
+    why = (dam_facts().get(int(res.id.split("-")[1])) or {}).get("cap_reason") if res.id.startswith("gdw-") else "impossible"
+    if not cap or why == "impossible" or g.get("measured_only") or g["volume_mcm"] <= cap:
+        return g
+    seen = g["full_level_m"] - g["lowest_seen_m"]
+    below = np.clip(np.nan_to_num(g["depth"]) - seen, 0, None)
+    deep = float(below.sum()) * px_km2
+    if deep <= 0:
+        return g
+    k = float(np.clip(1 - (g["volume_mcm"] - cap) / deep, .1, 1))
+    d = (g["depth"] - (1 - k) * below).astype(np.float32)
+    return {**g, "depth": d, "volume_mcm": float(np.nansum(d)) * px_km2, "volume_before_mcm": round(float(g["volume_mcm"]), 1),
+            "deep_source": (g.get("deep_source") or "") + "; made shallower because the lake cannot hold more than it was built for"}
+
+
 def apply_capacity(res: Reservoir, g: dict) -> dict:
     """match_capacity on a built grid, with our own survey-free capacity today; the grid is unchanged without one."""
     import re
     from . import scene
     m = re.match(r"power-law shape to the riverbed \(exponent ([\d.]+)\)", g.get("deep_source") or "")
     goal = scene.capacity_today(res) if m and not g.get("measured_only") else None
-    if not goal:
-        return g
     lat = (g["bbox"][1] + g["bbox"][3]) / 2
     px = (g["step"] * 111.32) ** 2 * np.cos(np.radians(lat))
+    if not goal:
+        return limit_to_design(res, g, px)
     d, q = match_capacity(g["depth"], g["full_level_m"] - g["lowest_seen_m"], float(m[1]), px, goal)
     return {**g, "depth": d.astype(np.float32), "volume_mcm": float(np.nansum(d)) * px,
             "deep_source": f"power-law shape to the riverbed (exponent {q:.1f}, set by our capacity answer)",

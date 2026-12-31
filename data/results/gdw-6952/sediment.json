@@ -20,8 +20,8 @@
   "dead_typical_error_pct": 34.2
  },
  "survey_check": null,
- "type": "II",
- "shape_factor_m": 2.7,
+ "type": "III",
+ "shape_factor_m": 2.1,
  "px_m2": 829.537026078602,
  "placement": "full",
  "contrast": 0.813,
@@ -31,11 +31,11 @@
  ],
  "dead_share": 0.508,
  "dead_share_source": "dead-zone model",
- "mddl_depth_m": 6.1,
+ "mddl_depth_m": 12.3,
  "now_year": 2026,
  "loss_now_mcm": 19.2,
  "loss_now_lo_mcm": 2.3,
  "loss_now_hi_mcm": 60.6,
  "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the survey-free silt model (the dam's own survey is only a check)",
- "loss_max_mcm": 103.3
+ "loss_max_mcm": 103.8
 }

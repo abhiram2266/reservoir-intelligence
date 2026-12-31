@@ -1,20 +1,15 @@
 {
  "year_built": 1967.0,
- "rate_mcm_yr": 6.304579428521364,
+ "rate_mcm_yr": 4.592068744917182,
  "original_mcm": 2310.0,
  "original_source": null,
  "anchor": null,
  "kind": "modelled",
- "rate_lo_mcm_yr": 1.5015713337421663,
- "rate_hi_mcm_yr": 10.170902814711964,
+ "rate_lo_mcm_yr": 0.553333009239064,
+ "rate_hi_mcm_yr": 14.47905055391855,
  "range_kind": "90% range of the model's tested errors",
  "held_out": true,
- "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; corrected by the usable space satellites measure today (typical error 35% on 33 checked dams, early result)",
- "satellite_check": {
-  "model_only_mcm": 273.2,
-  "satellite_mcm": 392.7,
-  "seen_share": 0.966
- },
+ "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; typical error about 48%",
  "dead_zone": {
   "dead0_mcm": 366.83,
   "dead_loss_mcm": 99.73,
@@ -27,30 +22,30 @@
  "survey_check": {
   "year": 2023,
   "survey_mcm": 546.22,
-  "ours_mcm": 375.1,
-  "error_pct": -31.3,
+  "ours_mcm": 273.2,
+  "error_pct": -50.0,
   "in_range": true,
   "independent": true,
   "survey_dead_mcm": 227.6,
   "ours_dead_mcm": 99.7,
   "dead_error_pct": -56.2
  },
- "type": "III",
- "shape_factor_m": 1.8,
- "px_m2": 831.8517601655727,
+ "type": "II",
+ "shape_factor_m": 2.54,
+ "px_m2": 831.8501442727068,
  "placement": "full",
  "contrast": 0.813,
  "main_inlet": [
   77.94375,
   22.4881
  ],
- "dead_share": 0.266,
+ "dead_share": 0.365,
  "dead_share_source": "dead-zone model",
- "mddl_depth_m": 11.4,
+ "mddl_depth_m": 18.8,
  "now_year": 2026,
- "loss_now_mcm": 372.0,
- "loss_now_lo_mcm": 88.6,
- "loss_now_hi_mcm": 600.1,
+ "loss_now_mcm": 270.9,
+ "loss_now_lo_mcm": 32.6,
+ "loss_now_hi_mcm": 854.3,
  "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the survey-free silt model (the dam's own survey is only a check)",
- "loss_max_mcm": 937.2
+ "loss_max_mcm": 879.4
 }

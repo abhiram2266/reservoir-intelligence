@@ -1,16 +1,18 @@
 {
- "full_level_m": 602.752809439691,
- "deep_source": "not measured (no altimeter or gauge levels; terrain levels stop at the lowest seen level)",
- "max_depth_m": 3.2,
- "mean_depth_m": 1.5,
- "measured_share": 1.0,
- "volume_mcm": 19.4,
- "lowest_seen_m": 599.6352264668451,
- "highest_seen_m": 602.752809439691,
- "curve_volume_above_lowest_mcm": 68.8,
+ "full_level_m": 604.4,
+ "deep_source": "power-law shape to the riverbed (exponent 8.0, set by our capacity answer)",
+ "max_depth_m": 21.2,
+ "mean_depth_m": 5.2,
+ "measured_share": 0.554,
+ "volume_mcm": 153.6,
+ "lowest_seen_m": 598.366,
+ "highest_seen_m": 602.9484,
+ "curve_volume_above_lowest_mcm": 93.3,
+ "capacity_goal_mcm": 103.8,
+ "volume_before_mcm": 169.2,
  "laser_fix": {
   "applied": false,
-  "points": 0,
+  "points": 6,
   "reason": "too few dry laser points on the modelled bed"
  }
 }

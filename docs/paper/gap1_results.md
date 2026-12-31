@@ -898,3 +898,11 @@ Why 51 of 117 maps could not reach the capacity answer: two faults, found withou
 **RESULT (run once).** 62 app dams have a CWC level. Satellite correction: 26 -> 51 dams (71 with stored-water records). 82 surveyed dams, silt median: 38.0 % with stored-water records, 43.5 % without, **40.0 %** with published levels
 (mean log .572 / .640 / .612; within 10 %: 13 / 14 / 15; within 25 %: 29 / 26 / 29). Capacity median error 5.4 / 6.4 / 6.0 %, within 10 %: 60 / 53 / 56. The 23 surveyed dams corrected: 30.8 %, model alone 44.9 %.
 Seven surveyed dams change against the clean version: Barna, Tandula, Bhatghar, Mani, Sathanur better; Majalgaon (4 -> 7 %) and Sriram Sagar (-40 -> -55 %) worse. These surveys had been opened before, so this is a check, not a locked test.
+
+## Maps that hold more than the dam was built for: RULE (2026-12-31, written before any score)
+- Case: our capacity answer is missing or doubtful, so nothing limits the unseen deep part, and the map holds more than the starting (design) capacity (Veeranam 188 MCM against 41).
+- Rule: only the part below the lowest seen level is made shallower, in proportion, until the map holds the design capacity; it keeps at least a tenth of its depth. Nothing measured moves. Starting sizes marked "impossible" are not used as a limit.
+- Physical limit, no survey needed. Checked once afterwards against the surveyed dams it touches; withdrawn if their mean log volume miss gets worse.
+
+**RESULT (run once): KEPT.** Five surveyed dams touched: Matatila +17 -> -5 %, Konar +73 -> +18 %, Almatti +8 -> +4 %, Cumbhum +87 -> +81 %, Maithon +63 -> +63 %; mean log miss .382 -> .268. Veeranam 188 -> 60 MCM (47 of it measured).
+51 of the 53 out-of-date maps are redrawn; Singur and Bargi wait for the Earth Engine quota of 1 January 2027 (the job hung on Singur).

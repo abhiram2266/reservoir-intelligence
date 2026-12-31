@@ -20,8 +20,8 @@
   "dead_typical_error_pct": 12.4
  },
  "survey_check": null,
- "type": "II",
- "shape_factor_m": 2.57,
+ "type": "III",
+ "shape_factor_m": 2.33,
  "px_m2": 810.7887335871399,
  "placement": "full",
  "contrast": 0.813,
