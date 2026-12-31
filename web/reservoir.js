@@ -373,7 +373,8 @@ async function changeBlock(box, rid) {
     };
     paint(null, null);                       // the outlines straight away; the day photos when they are ready
     if (photoBox.checked) Promise.all([photo(c.from_sensor, c.from_date), photo(c.to_sensor, c.to_date)])
-      .then(([pa, pb]) => { if ((pa && pa.url) || (pb && pb.url)) paint(pa && pa.url ? pa : null, pb && pb.url ? pb : null); });
+      .then(([pa, pb]) => { if (window.RIS_ONLINE && !(pa && pb)) return;      // a photo on one side only would mislead
+        if ((pa && pa.url) || (pb && pb.url)) paint(pa && pa.url ? pa : null, pb && pb.url ? pb : null); });
   };
   photoBox.onchange = () => draw(cur);
   const tell = (c) => {

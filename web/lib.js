@@ -63,7 +63,7 @@ export function seg(options, value, onChange) {
 }
 
 export function legendBar(palette, lo, hi, label) {
-  return `<div class="legend"><div class="bar" style="background:linear-gradient(90deg,${palette.map((c) => (c.startsWith('#') ? c : '#' + c)).join(',')})"></div>
+  return `<div class="scale"><div class="ramp" style="background:linear-gradient(90deg,${palette.map((c) => (c.startsWith('#') ? c : '#' + c)).join(',')})"></div>
     <div class="ends"><span>${lo}</span><span>${label}</span><span>${hi}</span></div></div>`;
 }
 
