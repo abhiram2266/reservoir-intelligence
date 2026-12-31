@@ -13,52 +13,52 @@
  ],
  "rain_points": 5,
  "inflow_mcm_yr": 58993.3,
- "trap_efficiency": 0.85,
+ "trap_efficiency": 0.848,
  "rating_b": 1.8,
- "rating_a": 0.050897888423568176,
- "loss_mcm_yr": 27.144760429367075,
- "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; typical error about 48%",
+ "rating_a": 0.045870722705287796,
+ "loss_mcm_yr": 24.41254865429114,
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; corrected by the usable space satellites measure today",
  "loss_kind": "modelled",
  "events": [
   {
    "start": "2024-08-01",
    "end": "2024-08-13",
-   "mud_t": 16357510.152148155,
+   "mud_t": 14741884.89105726,
    "peak_flow_m3s": 14420.15,
    "rain_mm": null
   },
   {
    "start": "2025-07-28",
    "end": "2025-08-02",
-   "mud_t": 5764915.638099833,
+   "mud_t": 5195517.040982114,
    "peak_flow_m3s": 12160.86,
    "rain_mm": null
   },
   {
    "start": "2024-09-13",
    "end": "2024-09-16",
-   "mud_t": 5619436.211848156,
+   "mud_t": 5064406.564150917,
    "peak_flow_m3s": 15380.54,
    "rain_mm": null
   },
   {
    "start": "2026-09-28",
    "end": "2026-10-01",
-   "mud_t": 5271097.56378002,
+   "mud_t": 4750473.19622618,
    "peak_flow_m3s": 16329.51,
    "rain_mm": 95.24
   },
   {
    "start": "2026-09-02",
    "end": "2026-09-05",
-   "mud_t": 3798690.0451508174,
+   "mud_t": 3423494.8266294836,
    "peak_flow_m3s": 11640.26,
    "rain_mm": null
   },
   {
    "start": "2026-08-26",
    "end": "2026-08-28",
-   "mud_t": 2911131.8713445934,
+   "mud_t": 2623600.4471875085,
    "peak_flow_m3s": 11480.54,
    "rain_mm": null
   }
@@ -67,22 +67,22 @@
   {
    "year": 2024,
    "rain_mm": null,
-   "mud_t": 44851006.79865117,
-   "space_lost_m3": 31769928.12432715,
+   "mud_t": 40421089.35429341,
+   "space_lost_m3": 28572177.60667314,
    "days": 366.0
   },
   {
    "year": 2025,
    "rain_mm": null,
-   "mud_t": 31791900.909600668,
-   "space_lost_m3": 22519592.734407,
+   "mud_t": 28651826.55049021,
+   "space_lost_m3": 20252919.701909147,
    "days": 365.0
   },
   {
    "year": 2026,
    "rain_mm": 310.74,
-   "mud_t": 32207355.267299358,
-   "space_lost_m3": 22813877.211504247,
+   "mud_t": 29026246.634091865,
+   "space_lost_m3": 20517583.45291307,
    "days": 359.0
   }
  ],

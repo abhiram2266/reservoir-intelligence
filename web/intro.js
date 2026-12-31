@@ -17,7 +17,7 @@ export async function intro(app) {
     <aside class="side">
       <div class="side-india">
         <h1>Reservoir Intelligence</h1>
-        <p>How much water India's dams can still hold, measured from space and checked against official surveys.</p>
+        <p>How much water India's dams can still hold, measured from space.</p>
         <div class="facts" data-india-facts></div>
         <div class="legend"><span><i class="d1"></i>Dam</span><span><i class="d2"></i>Analysed reservoir</span></div>
         <p class="hint">Select a state to see its dams.</p>

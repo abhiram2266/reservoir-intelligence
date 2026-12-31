@@ -265,7 +265,7 @@ def main():
     keep = "max-age=0, must-revalidate"
     (out / "vercel.json").write_text(json.dumps({"rewrites": [{"source": "/api/r/:rid/hero-photo", "destination": "/d/:rid/hero.webp"}, {"source": "/view/:rid/:mode", "destination": "/view.html"}],
                                                  "headers": [{"source": "/(.*)", "headers": [{"key": "X-Content-Type-Options", "value": "nosniff"}, {"key": "Cache-Control", "value": keep}]}]}, indent=1))
-    for name, fn in (("benchmark", A.benchmark), ("reservoirs", A.reservoirs), ("live/india", A.live_india), ("india/dams", A.india_dams)): 
+    for name, fn in (("reservoirs", A.reservoirs), ("live/india", A.live_india), ("india/dams", A.india_dams)): 
         j = call(fn)
         if name == "reservoirs": j = [r for r in j if r["rid"] in ids]
         if name == "india/dams": j = only_these(j, set(ids))

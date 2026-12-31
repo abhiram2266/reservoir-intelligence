@@ -31,33 +31,83 @@
  ],
  "rain_points": 5,
  "inflow_mcm_yr": 3303.6,
- "trap_efficiency": 0.935,
+ "trap_efficiency": 0.938,
  "rating_b": 1.8,
- "rating_a": null,
- "loss_mcm_yr": null,
- "loss_source": null,
- "loss_kind": null,
- "events": [],
+ "rating_a": 1.1476546815417517,
+ "loss_mcm_yr": 6.645304217662107,
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment)",
+ "loss_kind": "modelled",
+ "events": [
+  {
+   "start": "2024-10-18",
+   "end": "2024-10-29",
+   "mud_t": 4298932.265743962,
+   "peak_flow_m3s": 2224.06,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-10-26",
+   "end": "2025-11-01",
+   "mud_t": 2455967.7360272533,
+   "peak_flow_m3s": 2583.9500000000003,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-08-20",
+   "end": "2025-08-23",
+   "mud_t": 823273.8615184093,
+   "peak_flow_m3s": 942.2900000000001,
+   "rain_mm": null
+  },
+  {
+   "start": "2024-12-02",
+   "end": "2024-12-04",
+   "mud_t": 694544.9182124137,
+   "peak_flow_m3s": 1434.0,
+   "rain_mm": null
+  },
+  {
+   "start": "2024-08-24",
+   "end": "2024-08-26",
+   "mud_t": 485804.2728767423,
+   "peak_flow_m3s": 792.79,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-12-03",
+   "end": "2025-12-04",
+   "mud_t": 421194.87801183143,
+   "peak_flow_m3s": 1227.13,
+   "rain_mm": null
+  },
+  {
+   "start": "2024-09-03",
+   "end": "2024-09-04",
+   "mud_t": 354449.84058241785,
+   "peak_flow_m3s": 930.18,
+   "rain_mm": null
+  }
+ ],
  "years": [
   {
    "year": 2024,
    "rain_mm": null,
-   "mud_t": null,
-   "space_lost_m3": null,
+   "mud_t": 9652895.924872776,
+   "space_lost_m3": 7541468.632633429,
    "days": 366.0
   },
   {
    "year": 2025,
    "rain_mm": null,
-   "mud_t": null,
-   "space_lost_m3": null,
+   "mud_t": 7358758.734708017,
+   "space_lost_m3": 5749139.802690785,
    "days": 365.0
   },
   {
    "year": 2026,
    "rain_mm": 165.27999999999997,
-   "mud_t": null,
-   "space_lost_m3": null,
+   "mud_t": 23731.586484016487,
+   "space_lost_m3": 18540.65520489869,
    "days": 359.0
   }
  ],

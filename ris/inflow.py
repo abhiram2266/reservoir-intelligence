@@ -7,8 +7,8 @@ Free sources, no key, no Earth Engine (so it can run every day for every reservo
   river cell of the 5 km GloFAS grid near the inlet), summed over inlets.
 * Mud: a sediment rating curve, mud(t/day) = a * Q^b (the standard way to turn river flow into sediment
   load). The exponent b = RATING_B is the typical value for Indian rivers; the factor a is set so that the
-  yearly total equals the space this reservoir is losing per year (sediment.json: a CWC resurvey where one
-  exists, else our model) - the yearly amount is anchored, the daily split follows the river flow.
+  yearly total equals the space this reservoir is losing per year (sediment.json: our own silt estimate, never the dam's
+  boat survey) - the yearly amount is anchored, the daily split follows the river flow.
 * Space lost: mud trapped (Brune trap efficiency) / dry density of settled mud.
 
 Everything here is labelled an estimate: the daily split is modelled, only the yearly total is anchored.
@@ -176,7 +176,7 @@ def brune(capacity_mcm: float | None, inflow_mcm_yr: float | None) -> float:
 def mud(d: pd.DataFrame, loss_mcm_yr: float, trap: float) -> tuple[pd.DataFrame, float]:
     """Add daily mud (tonnes in) per river (mud_1, ...) and in all (mud_t), and space lost (m3). Each river's
     mud follows its own flow (a * Q^b); one factor a for the reservoir, set so a typical year's total equals
-    the measured/modelled yearly loss. Returns (table, a)."""
+    the modelled yearly loss. Returns (table, a)."""
     rivers = sorted((c for c in d.columns if c.startswith("flow_") and c != "flow_m3s"), key=lambda c: int(c[5:]))
     if not rivers:
         rivers = ["flow_m3s"]
@@ -217,12 +217,8 @@ def build(rid: str, refresh_all: bool = False) -> dict | None:
     are not known yet; with no yearly silt loss known, rain and flow are kept and mud is left blank."""
     catch = store.read_json(rid, "catchment") or {}
     inlets = [i for i in (store.read_json(rid, "inlets") or []) if (i.get("share_of_dam_catchment") or 0) >= MIN_INLET_SHARE]
-    sed = store.read_json(rid, "sediment") or {}
     if not catch.get("geojson") or not inlets:
         return None
-    rate = sed.get("rate_mcm_yr")          # no yearly silt loss known: rain and flow still kept, mud left blank
-    if rate and sed.get("loss_capped") and sed.get("year_built") and sed.get("now_year", 0) > sed["year_built"]:
-        rate = sed["loss_now_mcm"] / (sed["now_year"] - sed["year_built"])   # held to today's measured space
     info = store.read_json(rid, "inflow") or {}
     end = (date.today() - timedelta(days=1)).isoformat()
     old = None if refresh_all else store.read_df(rid, "inflow_daily", ["date"])
@@ -247,7 +243,24 @@ def build(rid: str, refresh_all: bool = False) -> dict | None:
         d = pd.concat([keep[keep.date < pd.Timestamp(start)], new], ignore_index=True)
     else:
         d = new
+    return _finish(rid, d, cells, len(pts), date.today().isoformat())
 
+
+def rescale(rid: str) -> dict | None:
+    """Redo the mud from the saved river flow after our silt estimate changed (no download)."""
+    info, d = store.read_json(rid, "inflow"), store.read_df(rid, "inflow_daily", ["date"])
+    if not info or d is None or not len(d):
+        return None
+    d = d[["date"] + [c for c in d.columns if c == "rain_mm" or c.startswith("flow_")]]
+    return _finish(rid, d, info.get("cells"), info.get("rain_points"), info.get("updated"))
+
+
+def _finish(rid: str, d: pd.DataFrame, cells, n_points, updated) -> dict:
+    """Mud, events and yearly totals from daily rain and flow, tied to our own yearly silt estimate; saved."""
+    sed = store.read_json(rid, "sediment") or {}
+    rate = sed.get("rate_mcm_yr")          # no yearly silt loss known: rain and flow still kept, mud left blank
+    if rate and sed.get("loss_capped") and sed.get("year_built") and sed.get("now_year", 0) > sed["year_built"]:
+        rate = sed["loss_now_mcm"] / (sed["now_year"] - sed["year_built"])   # held to today's measured space
     inflow_mcm_yr = float(d.flow_m3s.mean() * 86400 * 365.25 / 1e6) if d.flow_m3s.notna().any() else None
     cap = (store.read_json(rid, "depth_info") or {}).get("volume_mcm") or sed.get("original_mcm")
     trap = brune(cap, inflow_mcm_yr)
@@ -265,7 +278,7 @@ def build(rid: str, refresh_all: bool = False) -> dict | None:
     events.sort(key=lambda e: -e["mud_t"])
     yr = d.assign(y=d.date.dt.year).groupby("y").agg(rain_mm=("rain_mm", lambda x: x.sum(min_count=1)), mud_t=("mud_t", lambda x: x.sum(min_count=1)),
                                                       space_lost_m3=("space_lost_m3", lambda x: x.sum(min_count=1)), days=("date", "size"))
-    out = {"updated": date.today().isoformat(), "cells": cells, "rain_points": len(pts),
+    out = {"updated": updated, "cells": cells, "rain_points": n_points,
            "inflow_mcm_yr": round(inflow_mcm_yr, 1) if inflow_mcm_yr else None, "trap_efficiency": round(trap, 3),
            "rating_b": RATING_B, "rating_a": a, "loss_mcm_yr": float(rate) if rate else None,
            "loss_source": sed.get("source"), "loss_kind": sed.get("kind"),

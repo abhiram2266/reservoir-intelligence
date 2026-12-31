@@ -16,8 +16,8 @@
  "trap_efficiency": 0.0,
  "rating_b": 1.8,
  "rating_a": null,
- "loss_mcm_yr": 0.24831920244203118,
- "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); typical error about 48%",
+ "loss_mcm_yr": 0.12425515028202457,
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); corrected by the usable space satellites measure today",
  "loss_kind": "modelled",
  "events": [],
  "years": [

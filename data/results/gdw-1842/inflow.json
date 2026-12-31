@@ -16,8 +16,8 @@
  "trap_efficiency": 0.0,
  "rating_b": 1.8,
  "rating_a": null,
- "loss_mcm_yr": 0.4027777777777778,
- "loss_source": "no survey: typical Indian sediment yield, 5.7 ha-m per 100 km2 of catchment a year (median of 399 CWC surveys) x 62,987 km2",
+ "loss_mcm_yr": 0.3799939829540873,
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment)",
  "loss_kind": "modelled",
  "events": [],
  "years": [

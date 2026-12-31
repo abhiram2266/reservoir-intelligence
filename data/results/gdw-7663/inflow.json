@@ -13,38 +13,38 @@
  ],
  "rain_points": 5,
  "inflow_mcm_yr": 1525.1,
- "trap_efficiency": 0.925,
+ "trap_efficiency": 0.856,
  "rating_b": 1.8,
- "rating_a": 0.24763152044785533,
- "loss_mcm_yr": 0.4169230769230769,
- "loss_source": "CWC survey 2021: 22 MCM lost since 1969",
- "loss_kind": "observed",
+ "rating_a": 0.8046195483034582,
+ "loss_mcm_yr": 1.2541781780195471,
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out",
+ "loss_kind": "modelled",
  "events": [
   {
    "start": "2024-10-18",
    "end": "2024-10-30",
-   "mud_t": 288469.7210116853,
+   "mud_t": 937313.5382760077,
    "peak_flow_m3s": 675.08,
    "rain_mm": null
   },
   {
    "start": "2025-08-15",
    "end": "2025-08-24",
-   "mud_t": 142203.5488803693,
+   "mud_t": 462056.5066205505,
    "peak_flow_m3s": 541.0,
    "rain_mm": null
   },
   {
    "start": "2024-08-22",
    "end": "2024-08-29",
-   "mud_t": 121043.28642215225,
+   "mud_t": 393301.28196126316,
    "peak_flow_m3s": 621.3,
    "rain_mm": null
   },
   {
    "start": "2025-10-26",
    "end": "2025-10-27",
-   "mud_t": 21274.896163403766,
+   "mud_t": 69127.6995361564,
    "peak_flow_m3s": 388.94,
    "rain_mm": null
   }
@@ -53,22 +53,22 @@
   {
    "year": 2024,
    "rain_mm": null,
-   "mud_t": 628558.7214425929,
-   "space_lost_m3": 484423.62163283746,
+   "mud_t": 2042351.610225791,
+   "space_lost_m3": 1457231.7264203567,
    "days": 366.0
   },
   {
    "year": 2025,
    "rain_mm": null,
-   "mud_t": 453389.4927562038,
-   "space_lost_m3": 349422.53221331636,
+   "mud_t": 1473180.9916898252,
+   "space_lost_m3": 1051124.6296187376,
    "days": 365.0
   },
   {
    "year": 2026,
    "rain_mm": 171.51999999999998,
-   "mud_t": 1194.0045294030178,
-   "space_lost_m3": 920.2067820361128,
+   "mud_t": 3879.6328649237585,
+   "space_lost_m3": 2768.1443632543665,
    "days": 359.0
   }
  ],

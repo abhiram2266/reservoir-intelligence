@@ -347,3 +347,17 @@ def test_new_data_always_reaches_the_silt_answer(monkeypatch):
     st = {}
     monitor.refresh_answer(SimpleNamespace(id="x"), st)
     assert "broken" in st["silt"]
+
+
+def test_mud_follows_our_silt_estimate_not_a_boat_survey(tmp_path, monkeypatch):
+    """The yearly mud is tied to our own silt answer (sediment.json), also when it is redone from saved river flow."""
+    import pandas as pd
+    from ris import inflow, store
+    d = pd.DataFrame({"date": pd.date_range("2025-01-01", "2025-12-31"), "rain_mm": 1.0, "flow_m3s": 50.0})
+    J = {"inflow": {"cells": [], "rain_points": 1, "updated": "x", "loss_mcm_yr": 9.0, "loss_source": "CWC survey 2015"},
+         "sediment": {"rate_mcm_yr": 2.0, "source": "silt model", "kind": "modelled", "original_mcm": 100.0}}
+    monkeypatch.setattr(store, "read_json", lambda r, n: J.get(n)); monkeypatch.setattr(store, "read_df", lambda *a: d)
+    monkeypatch.setattr(store, "write_json", lambda r, n, v: J.__setitem__(n, v)); monkeypatch.setattr(store, "write_df", lambda *a: None)
+    out = inflow.rescale("x")
+    assert out["loss_mcm_yr"] == 2.0 and out["loss_source"] == "silt model"
+    assert abs(sum(y["space_lost_m3"] for y in out["years"]) / 2e6 - 1) < 1e-6

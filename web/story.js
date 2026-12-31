@@ -1,6 +1,6 @@
 // Home: what the project is and what it has measured, set in type. No 3D. Big condensed words carry the page;
 // a ribbon of text runs like a river and bends as the page scrolls. Every figure is read live from the
-// server's own checks (/api/benchmark, /api/india/dams); nothing here is typed in by hand.
+// server's own checks (/api/india/dams); nothing here is typed in by hand.
 import { api, fmt } from './lib.js';
 import { HOW_HTML, howSection } from './how.js';
 
@@ -14,7 +14,7 @@ const PAGE = `
     <a href="#s-intro" data-for="s-intro"><i>I.</i><span>Intro</span></a>
     <a href="#s-why" data-for="s-why"><i>II.</i><span>Why</span></a>
     <a href="#s-how" data-for="s-how"><i>III.</i><span>How</span></a>
-    <a href="#s-proof" data-for="s-proof"><i>IV.</i><span>Proof</span></a>
+    <a href="#s-proof" data-for="s-proof"><i>IV.</i><span>Coverage</span></a>
     <a href="#s-open" data-for="s-open"><i>V.</i><span>Open</span></a>
   </nav>
 
@@ -56,8 +56,8 @@ const PAGE = `
 ${HOW_HTML}
 
   <section id="s-proof" class="h-proof">
-    <div class="lead"><p class="kicker">Checked against official surveys</p>
-      <p class="say">Before any number is shown for a new reservoir, the method is tested on reservoirs that already have an official survey.</p></div>
+    <div class="lead"><p class="kicker">What is covered</p>
+      <p class="say">Every reservoir here is worked out the same way, from the same free satellite records.</p></div>
     <div class="figs" data-figs></div>
   </section>
 
@@ -126,11 +126,10 @@ export async function story(app) {
   stopPrev = stop;
   window.addEventListener('hashchange', stop);
 
-  const [gsapMod, stMod, india, bench, osm, pics] = await Promise.all([
+  const [gsapMod, stMod, india, osm, pics] = await Promise.all([
     import(GSAP_URL).catch(() => null),
     import(ST_URL).catch(() => null),
     api('/api/india/dams').catch(() => null),           // the same large reservoirs the map shows
-    api('/api/benchmark').catch(() => null),
     fetch('/static/geo/osm_dams.json').then((r) => r.json()).catch(() => null),
     fetch('/static/img/home/index.json').then((r) => r.json()).catch(() => []),
   ]);
@@ -154,13 +153,11 @@ export async function story(app) {
       <span><b>${p.name}</b><i>${ll(p)}</i></span></a>`).join('')}</div>`).join('');
 
   // ---------------------------------------------------------------- figures: live from the server's own checks
-  const st = bench?.stats || {}, sm = india?.summary || {};
+  const sm = india?.summary || {};
   const mapped = sm.total_dams || 0;
   const figs = [
-    st.median_abs_pct != null && { v: st.median_abs_pct, d: 1, u: '%', t: `median difference from official capacity surveys, across ${st.checked} surveyed reservoirs` },
-    st.history_median_err_m != null && { v: st.history_median_err_m, d: 2, u: ' m', t: `median error of water levels read from old satellite images, against official daily gauge records${st.history_checked ? ` at ${st.history_checked} reservoirs` : ''}` },
-    mapped && { v: mapped, d: 0, u: '', t: `large reservoirs on the India map (${sm.min_km2 || 10} km² of water or more, plus every one analysed)` },
-    sm.analysed != null && { v: sm.analysed, d: 0, u: '', t: 'reservoirs analysed so far; any other can be opened from the map' },
+    sm.analysed != null && { v: sm.analysed, d: 0, u: '', t: 'reservoirs worked out so far; open any of them from the map' },
+    sm.total_cap_mcm && { v: sm.total_cap_mcm / 1000, d: 0, u: '', t: 'billion cubic metres of water the reservoirs on the map were built to hold' },
   ].filter(Boolean);
   page.querySelector('[data-figs]').innerHTML = figs.map((f) => `<div class="fig">
     <b>${fmt(f.v, f.d)}${f.u}</b><span>${f.t}</span></div>`).join('');
@@ -168,9 +165,7 @@ export async function story(app) {
   // the ribbons say the same live figures in words
   const sep = ' — ';
   const said = [
-    st.median_abs_pct != null && `${fmt(st.median_abs_pct, 1)}% from official surveys`,
-    st.history_median_err_m != null && `${fmt(st.history_median_err_m, 2)} m water level error`,
-    mapped && `${fmt(mapped, 0)} large reservoirs mapped`,
+    mapped && mapped !== sm.analysed && `${fmt(mapped, 0)} large reservoirs mapped`,
     sm.analysed != null && `${sm.analysed} reservoirs analysed`,
     'satellite record since 1984',
     'free public data only',

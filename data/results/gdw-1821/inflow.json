@@ -22,80 +22,80 @@
  ],
  "rain_points": 5,
  "inflow_mcm_yr": 479.5,
- "trap_efficiency": 0.899,
+ "trap_efficiency": 0.896,
  "rating_b": 1.8,
- "rating_a": 1.9969692733269422,
+ "rating_a": 2.004010540576363,
  "loss_mcm_yr": 0.2489205495993413,
- "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; typical error about 48%",
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out",
  "loss_kind": "modelled",
  "events": [
   {
    "start": "2024-08-03",
    "end": "2024-08-10",
-   "mud_t": 179654.7203345811,
+   "mud_t": 180288.17870341634,
    "peak_flow_m3s": 331.04,
    "rain_mm": null
   },
   {
    "start": "2026-07-22",
    "end": "2026-07-26",
-   "mud_t": 97996.01082611452,
+   "mud_t": 98341.54248292075,
    "peak_flow_m3s": 194.32,
    "rain_mm": null
   },
   {
    "start": "2026-08-21",
    "end": "2026-08-28",
-   "mud_t": 78634.53962440253,
+   "mud_t": 78911.80318370015,
    "peak_flow_m3s": 160.05999999999997,
    "rain_mm": null
   },
   {
    "start": "2026-09-27",
    "end": "2026-09-29",
-   "mud_t": 55830.98678085892,
+   "mud_t": 56027.84554277065,
    "peak_flow_m3s": 208.37,
    "rain_mm": 156.58
   },
   {
    "start": "2025-07-07",
    "end": "2025-07-08",
-   "mud_t": 53434.005977788656,
+   "mud_t": 53622.41304109311,
    "peak_flow_m3s": 207.94,
    "rain_mm": null
   },
   {
    "start": "2026-09-02",
    "end": "2026-09-04",
-   "mud_t": 44094.44238950987,
+   "mud_t": 44249.918368647726,
    "peak_flow_m3s": 161.35,
    "rain_mm": null
   },
   {
    "start": "2024-07-26",
    "end": "2024-07-26",
-   "mud_t": 29308.874185013952,
+   "mud_t": 29412.216594270212,
    "peak_flow_m3s": 215.26999999999998,
    "rain_mm": null
   },
   {
    "start": "2025-07-27",
    "end": "2025-07-28",
-   "mud_t": 20797.528196811283,
+   "mud_t": 20870.85979791155,
    "peak_flow_m3s": 124.11,
    "rain_mm": null
   },
   {
    "start": "2026-07-30",
    "end": "2026-07-31",
-   "mud_t": 19763.883040489694,
+   "mud_t": 19833.57003279005,
    "peak_flow_m3s": 119.35,
    "rain_mm": null
   },
   {
    "start": "2024-08-18",
    "end": "2024-08-18",
-   "mud_t": 10419.643539472221,
+   "mud_t": 10456.382960446332,
    "peak_flow_m3s": 121.45,
    "rain_mm": null
   }
@@ -104,22 +104,22 @@
   {
    "year": 2024,
    "rain_mm": null,
-   "mud_t": 422222.9869293943,
-   "space_lost_m3": 316283.8449632926,
+   "mud_t": 423711.73536910646,
+   "space_lost_m3": 316283.84496329265,
    "days": 366.0
   },
   {
    "year": 2025,
    "rain_mm": null,
-   "mud_t": 242369.78082412825,
-   "space_lost_m3": 181557.25423538996,
+   "mud_t": 243224.37103879038,
+   "space_lost_m3": 181557.25423539,
    "days": 365.0
   },
   {
    "year": 2026,
    "rain_mm": 296.7199999999999,
-   "mud_t": 472278.52981821104,
-   "space_lost_m3": 353780.04970983183,
+   "mud_t": 473943.77293888933,
+   "space_lost_m3": 353780.04970983195,
    "days": 359.0
   }
  ],

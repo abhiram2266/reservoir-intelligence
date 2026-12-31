@@ -9,7 +9,7 @@
  "rate_hi_mcm_yr": 2.275600292060894,
  "range_kind": "90% range of the model's tested errors",
  "held_out": true,
- "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; typical error about 48%",
+ "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out",
  "dead_zone": {
   "dead0_mcm": 52.97,
   "dead_loss_mcm": 21.94,

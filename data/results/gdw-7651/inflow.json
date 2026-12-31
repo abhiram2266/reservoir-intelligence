@@ -13,33 +13,83 @@
  ],
  "rain_points": 5,
  "inflow_mcm_yr": 606.8,
- "trap_efficiency": 0.882,
+ "trap_efficiency": 0.857,
  "rating_b": 1.8,
- "rating_a": null,
- "loss_mcm_yr": null,
- "loss_source": null,
- "loss_kind": null,
- "events": [],
+ "rating_a": 2.7003321812360577,
+ "loss_mcm_yr": 0.3180424803071554,
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment)",
+ "loss_kind": "modelled",
+ "events": [
+  {
+   "start": "2024-07-20",
+   "end": "2024-07-31",
+   "mud_t": 163858.02631875678,
+   "peak_flow_m3s": 133.59,
+   "rain_mm": null
+  },
+  {
+   "start": "2026-09-25",
+   "end": "2026-09-30",
+   "mud_t": 158134.19440586088,
+   "peak_flow_m3s": 236.68,
+   "rain_mm": 315.4
+  },
+  {
+   "start": "2025-08-27",
+   "end": "2025-08-30",
+   "mud_t": 96459.4908475926,
+   "peak_flow_m3s": 214.28,
+   "rain_mm": null
+  },
+  {
+   "start": "2026-08-25",
+   "end": "2026-08-28",
+   "mud_t": 70088.19052016962,
+   "peak_flow_m3s": 164.2,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-07-26",
+   "end": "2025-07-29",
+   "mud_t": 44708.08224232669,
+   "peak_flow_m3s": 110.43,
+   "rain_mm": null
+  },
+  {
+   "start": "2026-08-01",
+   "end": "2026-08-02",
+   "mud_t": 23884.336237705713,
+   "peak_flow_m3s": 111.2,
+   "rain_mm": null
+  },
+  {
+   "start": "2024-09-12",
+   "end": "2024-09-12",
+   "mud_t": 9872.800578124517,
+   "peak_flow_m3s": 95.38,
+   "rain_mm": null
+  }
+ ],
  "years": [
   {
    "year": 2024,
    "rain_mm": null,
-   "mud_t": null,
-   "space_lost_m3": null,
+   "mud_t": 401788.905166119,
+   "space_lost_m3": 286819.202833993,
    "days": 366.0
   },
   {
    "year": 2025,
    "rain_mm": null,
-   "mud_t": null,
-   "space_lost_m3": null,
+   "mud_t": 489266.7751809855,
+   "space_lost_m3": 349265.75778031757,
    "days": 365.0
   },
   {
    "year": 2026,
    "rain_mm": 540.2800000000001,
-   "mud_t": null,
-   "space_lost_m3": null,
+   "mud_t": 573255.5468873504,
+   "space_lost_m3": 409221.6008563379,
    "days": 359.0
   }
  ],

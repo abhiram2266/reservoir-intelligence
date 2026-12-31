@@ -183,11 +183,11 @@ async function inShort(el, rid, R) {
     const typ = full.length ? full[Math.floor(full.length / 2)] : null;
     const kind = typ && Y.mud_t != null ? (Y.mud_t > 1.3 * typ ? 'a heavy year so far' : Y.mud_t < 0.6 * typ ? 'a light year so far' : 'a normal year so far') : '';
     if (Y.mud_t == null) out.push(['Mud coming in', mudWhy(F)]);
-    else out.push(['Mud coming in', `About <b>${tn(Y.mud_t || 0)}</b> of mud has come in this year${kind ? ` — ${kind}` : ''}${typ ? ` (a normal year brings ${tn(typ)})` : ''}. Estimate from river flow; the yearly amount matches the dam's real silt loss.`]);
+    else out.push(['Mud coming in', `About <b>${tn(Y.mud_t || 0)}</b> of mud has come in this year${kind ? ` — ${kind}` : ''}${typ ? ` (a normal year brings ${tn(typ)})` : ''}. Estimate from river flow; the yearly amount is tied to our silt estimate.`]);
   }
   if (H.original_mcm && H.lost_mcm) {
     const pct = 100 * H.lost_mcm / H.original_mcm, yrs = H.year_built ? new Date().getFullYear() - H.year_built : null;
-    out.push(['Space lost to silt', `Since it was built${H.year_built ? ` in ${H.year_built}` : ''}, the dam has lost about <b>${fmt(pct, 0)}%</b> of its space to mud (${fmt(H.lost_mcm, 0)} of ${fmt(H.original_mcm, 0)} million m³)${yrs ? `, about ${fmt(pct / yrs, 2)}% a year` : ''}. Estimated by our model, without using any boat survey.${H.survey_check ? ` (Check: the CWC sonar survey of ${H.survey_check.year} found ${fmt(H.survey_check.survey_mcm, 0)} million m³ lost; our model said ${fmt(H.survey_check.ours_mcm, 0)} for that year.)` : ''}${H.lost_model_mcm ? ` Carrying the old rate forward would say ${fmt(100 * H.lost_model_mcm / H.original_mcm, 0)}%, but satellites measure more space still in the dam today, so it is held to that.` : ''}`]);
+    out.push(['Space lost to silt', `Since it was built${H.year_built ? ` in ${H.year_built}` : ''}, the dam has lost about <b>${fmt(pct, 0)}%</b> of its space to mud (${fmt(H.lost_mcm, 0)} of ${fmt(H.original_mcm, 0)} million m³)${yrs ? `, about ${fmt(pct / yrs, 2)}% a year` : ''}. Estimated by our model.`]);
   }
   if (!out.length) return;
   const b = block('In short');
@@ -202,7 +202,6 @@ async function overview(el, rid, R) {
   const ch = block('What changed', 'The lake’s edge today next to an earlier date, both measured on satellite photos.');
   el.append(ch); await changeBlock(ch, rid);
   const mp = block('On the map'); el.append(mp); await mapBlock(mp, rid, R);
-  if (R.trust.length) trustBlock(el, R.trust);
 }
 
 function levelBlock(el, L, hd) {
@@ -216,7 +215,6 @@ function levelBlock(el, L, hd) {
   if (S) {
     const d = S.change_since_gauge_m;
     b.append(h(`<p class="satnow"><span class="pulse on" aria-hidden="true"></span><b>${fmt(S.level_m, 2)} m</b> on ${dstr(S.date)}`
-      + `${S.level_pm_m != null ? ` <span class="muted">±${fmt(S.level_pm_m, 2)} m</span>` : ''}`
       + `${S.share_full != null ? ` · about ${fmt(100 * Math.min(S.share_full, 1.2), 0)}% full` : ''}`
       + ` · ${Math.abs(d) < 0.05 ? 'no change' : `${d > 0 ? 'up' : 'down'} ${fmt(Math.abs(d), 2)} m`} since the gauge reading`
       + `<br><span class="small muted">From the ${S.sensor === 'S2' ? 'Sentinel-2' : 'Landsat'} photo of that day: the measured water area (${fmt(S.area_km2, 1)} km²) read off this reservoir's own area-level curve. Newer than the last gauge reading.</span></p>`));
@@ -565,14 +563,6 @@ async function mapBlock(box, rid, R) {
   draw();
 }
 
-// --- how sure: one line per result, the evidence one click away
-function trustBlock(el, T) {
-  const b = block('How sure we are', 'Each result is graded by how well it was checked against an independent measurement. Open one to see the evidence.');
-  b.append(h(`<ul class="trust2">${T.map((t) => `<li><details><summary>${grade(t.grade)}<span class="r">${esc(t.result)}</span></summary>
-    <p>${esc(t.evidence)}</p></details></li>`).join('')}</ul>`));
-  el.append(b);
-}
-
 // ------------------------------------------------------------------------------------------ water
 const LASER = ['#fbeccd', '#e3a35a', '#9c5b1c'];      // one hue, light = low (near the water), dark = high
 
@@ -591,7 +581,7 @@ async function water(el, rid) {
     series: order.filter((g) => groups[g]).map((g, i) => ({ name: g, type: 'scatter', symbolSize: 4.5, data: groups[g], itemStyle: { color: SERIES[i], opacity: 0.85 } })),
   });
   el.append(h(`<section><h2>Water level</h2><p class="muted">Official daily readings where published, satellite radar altimetry (SWOT, DAHITI), and, before gauges were online, levels read from the shoreline in old images.</p>
-    <div class="panel"><div id="wl" class="chart"></div></div><p class="small muted" id="hc"></p></section>`));
+    <div class="panel"><div id="wl" class="chart"></div></div></section>`));
   const bySrc = {};
   for (const r of W.levels) (bySrc[r.source] = bySrc[r.source] || []).push([r.date, r.level_m]);
   // Daily gauges and the image record are continuous; altimetry passes are sparse snapshots, so draw them as dots.
@@ -602,8 +592,6 @@ async function water(el, rid) {
   if (W.history.length) series.push({ name: 'From old shorelines', type: 'scatter', symbolSize: 4, data: W.history.map((r) => [r.date, r.level_cal_m]), itemStyle: { color: C.silt, opacity: 0.8 } });
   chart(document.getElementById('wl'), { xAxis: { type: 'time' }, yAxis: { type: 'value', name: 'm', nameLocation: 'end', nameGap: 12, scale: true },
     tooltip: { valueFormatter: (v) => `${fmt(v, 2)} m` }, dataZoom: [{ type: 'inside' }], series });
-  const hc = W.history_check;
-  if (hc && hc.median_abs_error_m != null) document.getElementById('hc').innerHTML = `${tag('Satellite')}Old-shoreline levels agree with gauge readings to ${fmt(hc.median_abs_error_m, 2)} m typically (${hc.matched_days} days compared; ${fmt(100 * hc.share_within_1m, 0)}% within 1 m).`;
 }
 
 
@@ -614,29 +602,25 @@ async function storage(el, rid) {
   if (v.comparison) {
     const c = v.comparison;
     el.append(h(`<section><h2>Usable storage today</h2><div class="nums">
-      ${num('Satellite estimate', fmt(v.satellite.live_mcm), 'MCM', `5–95%: ${fmt(v.satellite.live_p05_mcm)}–${fmt(v.satellite.live_p95_mcm)}`, 'Satellite')}
-      ${num(`CWC survey ${c.survey_year}`, fmt(c.survey_live_now_mcm), 'MCM', 'official, live storage', 'Observed')}
-      ${num('Difference', pct(c.difference_pct), '', `${fmt(100 * v.satellite.measured_share, 0)}% of the range seen by satellite`)}
+      ${num('Satellite estimate', fmt(v.satellite.live_mcm), 'MCM', 'live storage', 'Satellite')}
       ${c.satellite_loss_rate_mcm_yr != null ? num('Loss rate (satellite)', fmt(c.satellite_loss_rate_mcm_yr, 1), 'MCM/yr', 'live storage', 'Satellite') : ''}
     </div></section>`));
   }
-  el.append(h(`<section><h2>Area at each water level</h2><p class="muted">Each dot is one image paired with that day's water level. The fitted curve gives the volume between any two levels; curves from different periods show storage lost in between. The dashed line, where shown, is the area the official daily storage table implies (how much storage rises per metre): a check from a different source.</p>
+  el.append(h(`<section><h2>Area at each water level</h2><p class="muted">Each dot is one image paired with that day's water level. The fitted curve gives the volume between any two levels; curves from different periods show storage lost in between.</p>
     <div class="panel"><div id="al" class="chart" style="height:380px"></div></div></section>`));
   const curves = S.curves || [];
   const eraOf = (d) => { const y = new Date(d).getFullYear(); return curves.find((c) => y >= c.start && y <= c.end); };
   const series = curves.map((c, i) => ({ name: c.era, type: 'scatter', symbolSize: 4, itemStyle: { color: SERIES[i], opacity: 0.55 },
     data: S.pairs.filter((p) => eraOf(p.date) === c).map((p) => [p.level_m, p.area_km2]) }));
   curves.forEach((c, i) => series.push({ name: c.era, type: 'line', showSymbol: false, data: c.points, lineStyle: { width: 1.8, color: SERIES[i] }, itemStyle: { color: SERIES[i] }, tooltip: { show: false } }));
-  if (S.official_area) series.push({ name: 'Implied by official storage table', type: 'line', showSymbol: false, data: S.official_area.points,
-    lineStyle: { width: 1.2, type: [5, 4], color: '#cfcfcf' }, itemStyle: { color: '#cfcfcf' }, tooltip: { show: false }, z: 6 });
   chart(document.getElementById('al'), { tooltip: { trigger: 'item', formatter: (p) => `${p.seriesName}<br>${fmt(p.value[0], 2)} m: <b>${fmt(p.value[1], 1)} km²</b>` },
     xAxis: { type: 'value', name: 'Water level (m)', nameLocation: 'middle', scale: true }, yAxis: { type: 'value', name: 'km²', nameLocation: 'end', nameGap: 12, scale: true }, series });
   if (S.change.length) {
     el.append(h(`<section><h2>Storage lost between periods</h2><table><thead><tr><th>From</th><th>To</th><th class="n">Level range</th>
-      <th class="n">Volume then</th><th class="n">Volume later</th><th class="n">Lost</th><th class="n">90% range</th><th class="n">Per year</th></tr></thead><tbody>
+      <th class="n">Volume then</th><th class="n">Volume later</th><th class="n">Lost</th><th class="n">Per year</th></tr></thead><tbody>
       ${S.change.map((r) => `<tr><td>${r.from_era}</td><td>${r.to_era}</td><td class="n">${fmt(r.level_lo_m, 1)}–${fmt(r.level_hi_m, 1)} m</td>
         <td class="n">${fmt(r.volume_old_mcm)}</td><td class="n">${fmt(r.volume_new_mcm)}</td><td class="n">${fmt(r.loss_mcm)}</td>
-        <td class="n muted">${fmt(r.loss_p05_mcm)} to ${fmt(r.loss_p95_mcm)}</td><td class="n">${fmt(r.loss_rate_mcm_per_year, 1)}</td></tr>`).join('')}</tbody></table>
+        <td class="n">${fmt(r.loss_rate_mcm_per_year, 1)}</td></tr>`).join('')}</tbody></table>
       <p class="small muted">${tag('Satellite')}Only the level range both periods saw is compared, so this is a lower bound; silt below the lowest level seen is not counted here. A negative loss means no loss was detected within the noise.</p></section>`));
   }
 }
@@ -695,8 +679,8 @@ async function inflowBlock(el, rid) {
     sec.append(h(`<div><h3>Biggest mud events</h3><ol class="mudev">${ev.map((e) => `<li><b>${dstr(e.start)}${e.end !== e.start ? ` – ${dstr(e.end)}` : ''}</b>: ${t(e.mud_t)}, river up to ${fmt(e.peak_flow_m3s, 0)} m³/s${e.rain_mm != null ? `, ${fmt(e.rain_mm, 0)} mm of rain` : ''}</li>`).join('')}</ol></div>`));
   }
   sec.append(h(`<p class="small muted">How this is worked out: rain from Open-Meteo averaged over the catchment; river flow from the GloFAS river model at ${F.inlets} river inlet${F.inlets > 1 ? 's' : ''}${noMud ? '.' : `; mud from the river flow (more water carries much more mud: mud grows with flow to the power ${F.rating_b}).`}
-    ${noMud ? '' : `The yearly total is fixed to the space this dam really loses each year — ${esc(F.loss_source || 'our sediment model')}${F.loss_kind === 'observed' ? ' (measured)' : ' (estimated)'} — about ${fmt(F.loss_mcm_yr, 1)} million m³ a year, with ${fmt(100 * F.trap_efficiency, 0)}% of the mud staying in the dam.
-    So the yearly amount is checked; the day-by-day split is an estimate.`} Updated every day.</p>`));
+    ${noMud ? '' : `The yearly total is set by the space this dam loses each year in our estimate — ${esc(F.loss_source || 'our sediment model')}${F.loss_kind === 'observed' ? ' (measured)' : ' (estimated)'} — about ${fmt(F.loss_mcm_yr, 1)} million m³ a year, with ${fmt(100 * F.trap_efficiency, 0)}% of the mud staying in the dam.
+    The day-by-day split is an estimate too.`} Updated every day.</p>`));
 
   const RNG = [['3M', 92], ['1Y', 366], ['All', Infinity]];
   let rng = '1Y';
@@ -771,11 +755,9 @@ async function sediment(el, rid, R) {
         'fill-extrusion-color': ['interpolate', ['linear'], ['get', 't'], ...stops], 'fill-extrusion-height': ['*', ['get', 't'], 0.025 * extent / tmax], 'fill-extrusion-opacity': 0.9 } }]);
       popups(map, 'sd:c', (p) => `About <b>${(+p.t).toFixed(1)} m</b> of silt<br>modelled`);
     }
-    const ck = M.survey_check;
-    const range = M.loss_now_lo_mcm != null ? ` The amount comes from our silt model (trained on 438 CWC sonar surveys${M.held_out ? ', with this dam\'s own survey left out' : ''}; ${M.satellite_check ? `corrected by the usable space satellites measure today: the model alone said ${fmt(M.satellite_check.model_only_mcm)} MCM, the satellites alone ${fmt(M.satellite_check.satellite_mcm)} MCM; typical error 31% on 23 checked dams` : 'typical error about 48%'}): 90% likely ${fmt(M.loss_now_lo_mcm)}–${fmt(M.loss_now_hi_mcm)} MCM today.` + (M.dead_zone ? ` Below the lowest usable level: about ${fmt(M.dead_zone.dead_loss_mcm)} MCM (${Math.round(100 * M.dead_zone.dead_fill)}% of that zone full; ${M.dead_zone.dead_tier === 'high' ? 'reliable, typical error 12%' : 'typical error 34%'}).` : '') : '';
-    const chk = M.check ? ` Checked against measured bed change ${M.check.eras[0]} to ${M.check.eras[1]}: <b>${esc(M.check.verdict)}</b>.` : ' Not checked against a measurement at this lake.';
-    const check = ck ? ` <b>Check against a real survey (not used by the model):</b> the CWC sonar survey of ${ck.year} found ${fmt(ck.survey_mcm)} MCM lost; our estimate for ${ck.year} is ${fmt(ck.ours_mcm)} MCM (${ck.error_pct > 0 ? '+' : ''}${fmt(ck.error_pct, 0)}%, ${ck.in_range ? 'inside' : 'outside'} our 90% range)${ck.survey_dead_mcm != null ? `; below the lowest usable level the survey found ${fmt(ck.survey_dead_mcm)} and we estimate ${fmt(ck.ours_dead_mcm)} MCM (${ck.dead_error_pct > 0 ? '+' : ''}${fmt(ck.dead_error_pct, 0)}%)` : ''}.` : '';
-    intro.innerHTML = `<div class="note"><b>Modelled. This dam's own boat survey is not used, but the silt model learned from surveys of other dams.</b> Where it sits is our own estimate: ${M.dead_share != null ? `${Math.round(100 * M.dead_share)}% of it below the lowest usable level (from our bottom-part model), ` : ''}spread across the lake by a model that learned from satellite-laser measurements of how lake beds rose in 71 lakes (tested on lakes it never saw: about as good as the standard engineering curves, not better).${range}${check}${chk} <a href="/view/${rid}/sheet" target="_blank" rel="noopener">Open the survey-style sheet</a>.</div>`;
+    const how = ` The amount comes from our silt model${M.satellite_check ? ', corrected by the usable space satellites measure today' : ''}.`
+      + (M.dead_zone ? ` Below the lowest usable level: about ${fmt(M.dead_zone.dead_loss_mcm)} MCM (${Math.round(100 * M.dead_zone.dead_fill)}% of that zone full).` : '');
+    intro.innerHTML = `<div class="note"><b>Modelled. This dam's own boat survey is not used, but the silt model learned from surveys of other dams.</b> Where it sits is our own estimate: ${M.dead_share != null ? `${Math.round(100 * M.dead_share)}% of it below the lowest usable level (from our bottom-part model), ` : ''}spread across the lake by a model that learned from satellite-laser measurements of how lake beds rose in 71 lakes.${how} <a href="/view/${rid}/sheet" target="_blank" rel="noopener">Open the survey-style sheet</a>.</div>`;
     ctl.innerHTML = `<div class="row"><span>Year</span><b style="color:${C.ink}">${year}</b></div>
       <input type="range" id="yr" min="${Math.round(M.year_built) + 1}" max="${first.end}" value="${year}">
       ${num(`Lost to silt by ${year}`, fmt(D.loss_mcm), 'MCM', M.original_mcm ? `${fmt(100 * D.loss_mcm / M.original_mcm, 1)}% of ${fmt(M.original_mcm)} MCM${R.head && R.head.cap_source ? ' (capacity from official Indian dam records)' : ''}` : '', 'Modelled')}
@@ -787,9 +769,6 @@ async function sediment(el, rid, R) {
   const now = M.now_year;
   const ser = [{ name: 'Lost to silt', type: 'line', showSymbol: false, data: first.series.map((s) => [s.year, s.loss_mcm]), lineStyle: { color: C.silt, width: 1.6 }, itemStyle: { color: C.silt }, areaStyle: fade(C.silt, 0.18),
     markLine: { silent: true, symbol: 'none', label: { color: C.faint, formatter: 'today', fontSize: 11 }, lineStyle: { color: '#3a3a3a', type: 'dashed', width: 1 }, data: [{ xAxis: now }] } }];
-  if (M.anchor) ser.push({ name: 'CWC survey', type: 'scatter', symbolSize: 11, data: [[M.anchor.year, M.anchor.loss_mcm]], itemStyle: { color: C.ink, borderColor: C.abyss, borderWidth: 2 } });
-  if (M.rate_lo_mcm_yr) ser.push({ name: 'Likely range', type: 'line', showSymbol: false, data: yrs.map((y) => [y, Math.max(0, M.rate_hi_mcm_yr * (y - M.year_built))]), lineStyle: { color: C.silt, type: 'dotted', width: 1 }, itemStyle: { color: C.silt } },
-    { name: 'Likely range', type: 'line', showSymbol: false, data: yrs.map((y) => [y, Math.max(0, M.rate_lo_mcm_yr * (y - M.year_built))]), lineStyle: { color: C.silt, type: 'dotted', width: 1 } });
   chart(document.getElementById('sl'), { xAxis: { type: 'value', min: yrs[0], max: yrs[yrs.length - 1], axisLabel: { formatter: (v) => String(v) } },
     yAxis: { type: 'value', name: 'MCM', nameLocation: 'end', nameGap: 12, max: M.original_mcm ? Math.round(M.original_mcm) : null },
     tooltip: { valueFormatter: (v) => `${fmt(v)} MCM`, axisPointer: { type: 'line' } }, series: ser });
@@ -808,9 +787,6 @@ async function future(el, rid) {
     const left = (r) => ys.map((y) => [y, Math.max(0, M.original_mcm - Math.min(r * (y - M.year_built), 0.95 * M.original_mcm))]);
     ser.push({ name: 'Capacity left', type: 'line', showSymbol: false, data: left(M.rate_mcm_yr), lineStyle: { color: C.water, width: 1.6 }, itemStyle: { color: C.water }, areaStyle: fade(C.water, 0.16),
       markLine: { silent: true, symbol: 'none', label: { color: C.faint, formatter: 'today', fontSize: 11 }, lineStyle: { color: '#3a3a3a', type: 'dashed', width: 1 }, data: [{ xAxis: M.now_year }] } });
-    if (M.rate_lo_mcm_yr) ser.push({ name: 'Likely range', type: 'line', showSymbol: false, data: left(M.rate_hi_mcm_yr), lineStyle: { color: C.water, type: 'dotted', width: 1 }, itemStyle: { color: C.water } },
-      { name: 'Likely range', type: 'line', showSymbol: false, data: left(M.rate_lo_mcm_yr), lineStyle: { color: C.water, type: 'dotted', width: 1 } });
-    if (M.anchor) ser.push({ name: 'CWC survey', type: 'scatter', symbolSize: 11, data: [[M.anchor.year, M.original_mcm - M.anchor.loss_mcm]], itemStyle: { color: C.ink, borderColor: C.abyss, borderWidth: 2 } });
   }
   chart(document.getElementById('fc'), { xAxis: { type: 'value', min: M ? Math.round(M.year_built) : null, max: 2100, axisLabel: { formatter: String } },
     yAxis: { type: 'value', name: 'MCM', nameLocation: 'end', nameGap: 12, min: 0 }, tooltip: { valueFormatter: (v) => `${fmt(v)} MCM` }, series: ser });
@@ -820,8 +796,8 @@ async function future(el, rid) {
       ${half ? num('Half the storage gone', half > 2300 ? 'after 2300' : `about ${Math.round(half)}`, '', 'at that rate', 'Projected') : ''}</div>`));
   }
   if (f && f.lines && Object.keys(f.lines).length) {
-    el.append(h(`<section><h3>Other estimates of the rate</h3><table><thead><tr><th>Method</th><th class="n">Rate (MCM/yr)</th><th class="n">Range</th><th>Note</th></tr></thead><tbody>
-      ${Object.values(f.lines).map((l) => `<tr><td>${esc(l.method)}</td><td class="n">${fmt(l.rate.rate, 1)}</td><td class="n muted">${fmt(l.rate.rate_lo, 1)} to ${fmt(l.rate.rate_hi, 1)}</td><td class="muted">${esc(l.kind_note || '')}</td></tr>`).join('')}
+    el.append(h(`<section><h3>Other estimates of the rate</h3><table><thead><tr><th>Method</th><th class="n">Rate (MCM/yr)</th><th>Note</th></tr></thead><tbody>
+      ${Object.values(f.lines).map((l) => `<tr><td>${esc(l.method)}</td><td class="n">${fmt(l.rate.rate, 1)}</td><td class="muted">${esc(l.kind_note || '')}</td></tr>`).join('')}
       </tbody></table></section>`));
   }
 }

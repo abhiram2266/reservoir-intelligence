@@ -167,8 +167,6 @@ def _capacity_table(beds, px_m2, frl, mddl_d, design_mcm):
         csv.append(f"{frl - d:.2f},{d:.2f}," + ",".join(f"{ar:.3f},{v:.3f}" for ar, v in zip(areas, vols)))
     note = (f"Design gross capacity in the dam register: {design_mcm:,.0f} MCM. Volumes here are integrated from the "
             f"RIS depth map, so the original column can differ from the design figure. ") if design_mcm else ""
-    note += ("Totals at the full level, the usable part and the bottom part were tested against CWC sonar surveys; "
-             "levels in between could not be checked, because the surveys publish totals only.")
     href = "data:text/csv;charset=utf-8," + "%0A".join(r.replace(",", "%2C").replace(" ", "%20") for r in csv)
     return ('<table class="cap"><caption>Elevation – area – capacity (MCM = million m³, area in km²)</caption>'
             f'<thead><tr><th rowspan="2">Level (m)</th><th colspan="2">Area</th><th colspan="{len(beds)}">Capacity</th>'
@@ -359,7 +357,6 @@ def build(res) -> str | None:
     zero_txt = ", ".join(f"{html.escape(l.split(' (')[0])} {z:,.1f} m" for l, z in zero) + f" ({zwhere})"
 
     loss = scene.loss_at(sed, now)
-    lo, hi = sed.get("loss_now_lo_mcm"), sed.get("loss_now_hi_mcm")
     a = res.attrs or {}
     how_much = (sed.get("source") or "")
     dz = sed.get("dead_zone") or {}
@@ -369,25 +366,14 @@ def build(res) -> str | None:
             ("Built", f"{int(sed['year_built'])}"), ("Full level", f"{frl:,.1f} m"),
             ("New zero level (bed at the dam)", zero_txt),
             ("Lowest usable level", f"{frl - mddl_d:,.1f} m (estimated)" if mddl_d is not None else "–"),
-            ("Silt now", f"{loss:,.0f} MCM" + (f" (90% range {lo:,.0f}–{hi:,.0f})" if lo is not None and hi is not None else "")),
+            ("Silt now", f"{loss:,.0f} MCM (estimated)"),
             ("Share below lowest usable level", f"{100 * sed['dead_share']:.0f}% ({sed.get('dead_share_source')})" if sed.get("dead_share") is not None else "–"),
             ("Amount from", html.escape(how_much)),
-            ("Placement", "learned from laser-measured bed rise on 71 lakes; tested as good as the standard USBR curves, not better"),
+            ("Placement", "learned from laser-measured bed rise on 71 lakes"),
             ("Sheet made", date.today().isoformat())]
-    ck = sed.get("survey_check")
-    if ck:
-        txt = (f"CWC sonar survey {ck['year']} (NOT used by the model): {ck['survey_mcm']:,.0f} MCM lost; our estimate for "
-               f"{ck['year']}: {ck['ours_mcm']:,.0f} MCM ({ck['error_pct']:+.0f}%; "
-               f"{'inside' if ck['in_range'] else 'outside'} our 90% range)")
-        if ck.get("survey_dead_mcm") is not None:
-            txt += (f". Below the lowest usable level: survey {ck['survey_dead_mcm']:,.0f}, ours {ck['ours_dead_mcm']:,.0f} MCM "
-                    f"({ck['dead_error_pct']:+.0f}%)")
-        rows.insert(8, ("Check against a real survey", txt))
-    if dz.get("dead_tier"):
-        rows.insert(7, ("Bottom-part reliability", f"{dz['dead_tier']} (typical error about {dz.get('dead_typical_error_pct')}%)"))
     block = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows)
     stamp = ("MODEL ESTIMATE — made without a boat survey of this dam. The silt model learned from surveys of other dams. "
-             + ("This dam's sonar survey is shown only as a check." if ck else "Check with a sonar survey before design use."))
+             "Not for design use on its own.")
     return PAGE.format(name=html.escape(res.name or rid), d1=d1, d2=d2, table=table, block=block, stamp=stamp,
                        curves=curves, summary=summary)
 

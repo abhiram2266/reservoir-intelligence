@@ -9,7 +9,7 @@
  "rate_hi_mcm_yr": 5.981111607596923,
  "range_kind": "90% range of the model's tested errors",
  "held_out": false,
- "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); typical error about 48%",
+ "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment)",
  "survey_check": null,
  "type": "II",
  "shape_factor_m": 3.25,

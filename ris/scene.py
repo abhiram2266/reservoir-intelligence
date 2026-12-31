@@ -283,8 +283,8 @@ def sediment_volume(res: Reservoir) -> dict | None:
                "range_kind": "90% range of the model's tested errors", "held_out": est.get("held_out", False),
                "source": f"silt model trained on 438 CWC sonar surveys (age, capacity, catchment)"
                          + (", with this dam's own survey left out" if est.get("held_out") else "")
-                         + ("; corrected by the usable space satellites measure today (typical error 31% on 23 checked dams)"
-                            if est.get("corrected") else f"; typical error about {est['typical_error_pct']}%")}
+                         + ("; corrected by the usable space satellites measure today"
+                            if est.get("corrected") else "")}
         if est.get("corrected"):
             out["satellite_check"] = {"model_only_mcm": round(est["model_only_mcm"], 1),
                                       "satellite_mcm": round(est["satellite_loss_mcm"], 1), "seen_share": est["seen_share"]}

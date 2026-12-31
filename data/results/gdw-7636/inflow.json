@@ -13,33 +13,83 @@
  ],
  "rain_points": 5,
  "inflow_mcm_yr": 470.6,
- "trap_efficiency": 0.948,
+ "trap_efficiency": 0.947,
  "rating_b": 1.8,
- "rating_a": null,
- "loss_mcm_yr": null,
- "loss_source": null,
- "loss_kind": null,
- "events": [],
+ "rating_a": 1.9221901652178202,
+ "loss_mcm_yr": 0.34230141332140573,
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); corrected by the usable space satellites measure today",
+ "loss_kind": "modelled",
+ "events": [
+  {
+   "start": "2024-07-23",
+   "end": "2024-08-06",
+   "mud_t": 406586.248114978,
+   "peak_flow_m3s": 313.05,
+   "rain_mm": null
+  },
+  {
+   "start": "2026-09-26",
+   "end": "2026-09-30",
+   "mud_t": 176186.83583322552,
+   "peak_flow_m3s": 278.25,
+   "rain_mm": 226.7
+  },
+  {
+   "start": "2025-07-09",
+   "end": "2025-07-13",
+   "mud_t": 136171.04179333601,
+   "peak_flow_m3s": 276.97,
+   "rain_mm": null
+  },
+  {
+   "start": "2026-08-25",
+   "end": "2026-08-27",
+   "mud_t": 54074.919421291546,
+   "peak_flow_m3s": 174.79,
+   "rain_mm": null
+  },
+  {
+   "start": "2026-07-31",
+   "end": "2026-08-02",
+   "mud_t": 51774.256974008444,
+   "peak_flow_m3s": 177.24,
+   "rain_mm": null
+  },
+  {
+   "start": "2026-09-01",
+   "end": "2026-09-01",
+   "mud_t": 12568.63566556449,
+   "peak_flow_m3s": 131.74,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-09-29",
+   "end": "2025-09-29",
+   "mud_t": 10634.40904459723,
+   "peak_flow_m3s": 120.06,
+   "rain_mm": null
+  }
+ ],
  "years": [
   {
    "year": 2024,
    "rain_mm": null,
-   "mud_t": null,
-   "space_lost_m3": null,
+   "mud_t": 503977.9668347773,
+   "space_lost_m3": 397931.34865141613,
    "days": 366.0
   },
   {
    "year": 2025,
    "rain_mm": null,
-   "mud_t": null,
-   "space_lost_m3": null,
+   "mud_t": 363067.92394530243,
+   "space_lost_m3": 286671.4779913952,
    "days": 365.0
   },
   {
    "year": 2026,
    "rain_mm": 326.1,
-   "mud_t": null,
-   "space_lost_m3": null,
+   "mud_t": 441940.98780298745,
+   "space_lost_m3": 348948.1383586675,
    "days": 359.0
   }
  ],

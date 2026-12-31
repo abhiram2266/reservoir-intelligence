@@ -17,7 +17,7 @@
  "rating_b": 1.8,
  "rating_a": 0.6323116127308619,
  "loss_mcm_yr": 11.23051280249419,
- "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); typical error about 48%",
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment)",
  "loss_kind": "modelled",
  "events": [
   {

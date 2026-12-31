@@ -13,33 +13,62 @@
  ],
  "rain_points": 5,
  "inflow_mcm_yr": 553.6,
- "trap_efficiency": 0.754,
+ "trap_efficiency": 0.774,
  "rating_b": 1.8,
- "rating_a": null,
- "loss_mcm_yr": null,
- "loss_source": null,
- "loss_kind": null,
- "events": [],
+ "rating_a": 0.21542284253661373,
+ "loss_mcm_yr": 0.06645203758313399,
+ "loss_source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment)",
+ "loss_kind": "modelled",
+ "events": [
+  {
+   "start": "2024-08-07",
+   "end": "2024-08-20",
+   "mud_t": 51266.483182741445,
+   "peak_flow_m3s": 347.34,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-07-19",
+   "end": "2025-07-29",
+   "mud_t": 33799.8016597868,
+   "peak_flow_m3s": 270.64,
+   "rain_mm": null
+  },
+  {
+   "start": "2025-08-27",
+   "end": "2025-09-03",
+   "mud_t": 26405.036673764032,
+   "peak_flow_m3s": 233.42,
+   "rain_mm": null
+  },
+  {
+   "start": "2024-09-14",
+   "end": "2024-09-14",
+   "mud_t": 2304.5581751909003,
+   "peak_flow_m3s": 173.18,
+   "rain_mm": null
+  }
+ ],
  "years": [
   {
    "year": 2024,
    "rain_mm": null,
-   "mud_t": null,
-   "space_lost_m3": null,
+   "mud_t": 100356.44318370162,
+   "space_lost_m3": 64696.738404145486,
    "days": 366.0
   },
   {
    "year": 2025,
    "rain_mm": null,
-   "mud_t": null,
-   "space_lost_m3": null,
+   "mud_t": 105802.0216370127,
+   "space_lost_m3": 68207.33676212253,
    "days": 365.0
   },
   {
    "year": 2026,
    "rain_mm": 11.32,
-   "mud_t": null,
-   "space_lost_m3": null,
+   "mud_t": 403.509061536547,
+   "space_lost_m3": 260.1299863741277,
    "days": 359.0
   }
  ],

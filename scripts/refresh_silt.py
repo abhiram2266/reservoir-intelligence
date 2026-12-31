@@ -6,10 +6,10 @@ ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
 
 
 def one(rid):
-    from ris import catalog, scene, store
+    from ris import catalog, inflow, scene, store
     a = (store.read_json(rid, "sediment") or {}).get("loss_now_mcm")
     try:
-        m = scene.model(catalog.get_reservoir(int(rid[4:])), refresh=True)
+        m = scene.model(catalog.get_reservoir(int(rid[4:])), refresh=True); inflow.rescale(rid)      # the mud follows the silt answer
         return rid, a, m and m["loss_now_mcm"], ""
     except Exception as e:  # noqa: BLE001
         return rid, a, None, f"PROBLEM {type(e).__name__}: {str(e)[:120]}"

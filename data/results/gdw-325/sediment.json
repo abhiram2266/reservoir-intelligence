@@ -9,7 +9,7 @@
  "rate_hi_mcm_yr": 20.704639396885845,
  "range_kind": "90% range of the model's tested errors",
  "held_out": true,
- "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; corrected by the usable space satellites measure today (typical error 31% on 23 checked dams)",
+ "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; corrected by the usable space satellites measure today",
  "satellite_check": {
   "model_only_mcm": 1148.9,
   "satellite_mcm": 143.1,
