@@ -71,6 +71,16 @@ def steps(c):
     return out
 
 
+def dots(laser):
+    """Laser points as bare columns; shim.js makes the map points again."""
+    if laser.get("geojson"):
+        F = laser.pop("geojson")["features"]; days = sorted({f["properties"]["d"] for f in F})
+        laser["dots"] = {"x": [round(f["geometry"]["coordinates"][0] * 1e5) for f in F], "y": [round(f["geometry"]["coordinates"][1] * 1e5) for f in F],
+                         "h": [f["properties"]["h"] for f in F], "d": [days.index(f["properties"]["d"]) for f in F], "days": days}
+        for k in "xy": laser["dots"][k] = [a - b for a, b in zip(laser["dots"][k], [0] + laser["dots"][k])]
+    return laser
+
+
 def look_back(rid, now, months):
     """The change since about `months` earlier, from the saved shoreline nearest that day (within the app's own limit)."""
     from datetime import date as D
@@ -115,6 +125,23 @@ def slim(page):
     return re.sub(r"data:image/png;base64,[A-Za-z0-9+/=]+", lambda m: shrink({"url": m[0]}, 1200, 60)["url"], page)
 
 
+def steps16(block):
+    """A block of rounded heights as differences between neighbours, high bytes first: half the size, nothing lost.
+    view.html turns it back into the same float32 block. Blocks that do not fit are left as they are."""
+    import numpy as np
+    raw = base64.b64decode(block)
+    if len(raw) % 4: return block
+    a = np.frombuffer(raw, "<f4"); bad = ~np.isfinite(a)
+    for s in (2, 16):
+        v = np.where(bad, 0, a) * s
+        if np.isinf(a).any() or np.abs(v).max() > 16000 or not (v == np.round(v)).all(): continue
+        v = v.astype(np.int32); idx = np.maximum.accumulate(np.where(bad, 0, np.arange(len(v)))); v = np.where(bad, v[idx], v)       # gaps repeat the last value
+        d = np.diff(v, prepend=0).astype(np.int16); d = ((d << 1) ^ (d >> 15)).astype("<u2")
+        out = np.concatenate([(d >> 8).astype(np.uint8), (d & 255).astype(np.uint8), np.packbits(bad)])
+        return {"s": s, "n": len(v), "d": base64.b64encode(out.tobytes()).decode()}
+    return block
+
+
 def share(pages):
     """The 3D pages carry the same terrain: keep each long block once."""
     blocks = []
@@ -122,7 +149,8 @@ def share(pages):
     def one(m):
         if m[1] not in blocks: blocks.append(m[1])
         return f'"@@{blocks.index(m[1])}@@"'
-    return {"blocks": blocks, **{k: re.sub(r'"([A-Za-z0-9+/]{2000,}={0,2})"', one, v) for k, v in pages.items()}}
+    out = {k: re.sub(r'"([A-Za-z0-9+/]{2000,}={0,2})"', one, v) for k, v in pages.items()}
+    return {"blocks": [steps16(b) for b in blocks], **out}
 
 
 def hide(o):
@@ -175,10 +203,11 @@ def dam(job):
             for d, s in days:
                 f = folder / "photos" / f"{d}_{s}.png"
                 if f.exists() and f.with_suffix(".json").exists():
-                    (out / f"day_{d}.webp").write_bytes(webp(f, 640, 42))
+                    (out / f"day_{d}.webp").write_bytes(webp(f, 500, 34))
                     core["photos"][f"{d}_{s}"] = {"url": f"/d/{rid}/day_{d}.webp", "coordinates": json.loads(f.with_suffix(".json").read_text())["corners"], "date": d, "sensor": s}
             k = f"{wn['date']}_{wn['sensor']}"
             if k in core["photos"]: core["photos"][k]["faded"] = f"/d/{rid}/now.webp"
+        core["laser"] = dots(core["laser"])
         core["monitor"]["day_photos"] = len(core["photos"]) > 1
         core["geo"], core["monitor"], core["head"] = tidy(lighter(core["geo"])), tidy(lighter(core["monitor"])), core["head"]
         put(out / "core.gz", core)
@@ -191,13 +220,22 @@ def dam(job):
                 h, c = call(A.sediment, {"year": y}, rid=rid), tidy(call(A.sediment, {"year": y, "style": "cells"}, rid=rid), 3)
                 S.setdefault("cells", c["cells"]); S["pal_heat"], S["pal_cells"] = h["palette"], c["palette"]
                 same = [f["geometry"] for f in c["cells"]["features"]] == [f["geometry"] for f in S["cells"]["features"]]
-                S["years"][y] = {"loss_mcm": h["loss_mcm"], "heat": shrink(h["overlay"], 700), "cells": [f["properties"]["t"] for f in c["cells"]["features"]] if same else c["cells"]}
+                S["years"][y] = {"loss_mcm": h["loss_mcm"], "heat": shrink(h["overlay"], 560, 45), "cells": [f["properties"]["t"] for f in c["cells"]["features"]] if same else c["cells"]}
             put(out / "silt.gz", S)
         page = lambda mode: A.view3d(NS(path_params={"rid": rid, "mode": mode}, query_params={})).body.decode()  # noqa: E731
         put(out / "three.gz", share({m: coarse(page(m)) for m in ("bed", "timeline")})); put(out / "sheet.gz", {"blocks": [], "sheet": slim(page("sheet"))})
         return rid, None
     except Exception as e:  # noqa: BLE001
         return rid, f"{type(e).__name__}: {str(e)[:200]}"
+
+
+def lean(static):
+    """Files only the removed India page used go; the home page pictures are saved a little smaller."""
+    from PIL import Image
+    for n in ("india_outline.geojson", "india_places.json", "india_rivers.geojson", "india_states.geojson"): (static / "geo" / n).unlink(missing_ok=True)
+    for f in (static / "img").rglob("*.jpg"):
+        b = io.BytesIO(); Image.open(f).convert("RGB").save(b, "JPEG", quality=74, optimize=True, progressive=True)
+        if b.tell() < f.stat().st_size: f.write_bytes(b.getvalue())
 
 
 def swap(t, a, b):
@@ -211,6 +249,7 @@ def main():
     from server import api as A
     for p in ("static", "d"): shutil.rmtree(out / p, ignore_errors=True)          # keeps .vercel (the project link)
     out.mkdir(parents=True, exist_ok=True); shutil.copytree(ROOT / "web", out / "static")
+    lean(out / "static")
     ids = only or [r for r in store.processed_ids() if store.exists(r, "water_now")]          # nothing to show without an outline; day = f"{date.today():%d %b %Y}"
     h = (ROOT / "web/index.html").read_text(encoding="utf-8")
     (out / "index.html").write_text(swap(h, "</head>", '<script src="/shim.js"></script>\n</head>'), encoding="utf-8"); (out / "static/index.html").unlink()

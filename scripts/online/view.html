@@ -1,7 +1,15 @@
 <!DOCTYPE html><meta charset="utf-8"><body style="background:#000;color:#8a8a8a;font-family:sans-serif"><p id="m">Loading…</p>
 <script src="/shim.js"></script><script>
 const [, , rid, mode] = location.pathname.split('/');
+const block = (b) => {                       // see steps16 in build.py
+  if (typeof b === 'string') return b;
+  const u = Uint8Array.from(atob(b.d), (c) => c.charCodeAt(0)), n = b.n, f = new Float32Array(n); let v = 0;
+  for (let i = 0; i < n; i++) { const z = (u[i] << 8) | u[n + i]; v += (z >> 1) ^ -(z & 1);
+    f[i] = (u[2 * n + (i >> 3)] >> (7 - (i & 7))) & 1 ? NaN : v / b.s; }
+  const o = new Uint8Array(f.buffer); let s = ''; for (let i = 0; i < o.length; i += 32768) s += String.fromCharCode(...o.subarray(i, i + 32768));
+  return btoa(s);
+};
 unzipSaved(`/d/${rid}/${mode === 'sheet' ? 'sheet' : 'three'}.gz`).then((s) => {
-  const j = JSON.parse(s), t = j[mode].replace(/@@(\d+)@@/g, (_, i) => j.blocks[i]); document.open(); document.write(t); document.close(); })
+  const j = JSON.parse(s), B = j.blocks.map(block), t = j[mode].replace(/@@(\d+)@@/g, (_, i) => B[i]); document.open(); document.write(t); document.close(); })
   .catch(() => { document.getElementById('m').textContent = 'This page is not in the online copy.'; });
 </script>

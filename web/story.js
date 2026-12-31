@@ -71,7 +71,7 @@ ${HOW_HTML}
   <section id="s-open" class="h-open">
     <a class="big-link" href="#/map"><span class="roll" data-t="Open the map"><span>Open the map</span></span></a>
     <div class="end">
-      <p class="sub">Every dam in India on one map. Choose a state, then a reservoir, to see its measured history. Or go straight to <a href="#/all">all analysed reservoirs</a>.</p>
+      <p class="sub">India’s large reservoirs on one map. Choose a state, then a reservoir, to see its measured history. Or go straight to <a href="#/all">all analysed reservoirs</a>.</p>
       <dl class="src">
         <div><dt>Water extent</dt><dd>Landsat 5–9, Sentinel-2</dd></div>
         <div><dt>Water level</dt><dd>Satellite altimetry, official daily records</dd></div>

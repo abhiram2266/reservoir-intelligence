@@ -29,7 +29,7 @@ export async function reservoirPage(app, rid, section) {
   R.live = L && L.available ? L : null;
   app.append(hero(R));
   if (!R.analysed) return notAnalysed(app, rid);
-  app.append(h(`<nav class="sections">${SECTIONS.map(([k, t]) => `<a href="#/r/${rid}/${k}" class="${k === section ? 'on' : ''}">${t}</a>`).join('')}</nav>`));
+  app.append(h(`<nav class="sections">${SECTIONS.filter(([k]) => k !== '3d' || R.has.depth_info).map(([k, t]) => `<a href="#/r/${rid}/${k}" class="${k === section ? 'on' : ''}">${t}</a>`).join('')}</nav>`));
   const body = h('<div class="sec enter"></div>'); app.append(body);
   const fn = { overview, water, storage, three: threeD, sediment, future, methods }[section === '3d' ? 'three' : section] || overview;
   await fn(body, rid, R);
@@ -653,7 +653,7 @@ async function threeD(el, rid, R) {
          <iframe class="viewer" src="/view/${rid}/timeline?h=880" style="height:890px" title="The bed as built, today and in future years"></iframe>`;
   };
   const bar = h('<div style="margin:24px 0 16px"></div>');
-  bar.append(seg([['bed', 'Underwater bed'], ['time', 'As built, today and future']], 'bed', show));
+  if (R.has.sediment) bar.append(seg([['bed', 'Underwater bed'], ['time', 'As built, today and future']], 'bed', show));
   if (R.has.sediment) bar.append(h(`<a class="btn ghost" style="margin-left:12px;text-decoration:none" href="/view/${rid}/sheet" target="_blank" rel="noopener">Open survey-style sheet</a>`));
   el.append(bar);
   el.append(frame); show('bed');

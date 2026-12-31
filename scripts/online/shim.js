@@ -52,6 +52,9 @@
       const C = await pack(`${d}/core.gz`);
       if (tail === 'photo') { const ph = (C.photos || {})[`${Q.get('date')}_${Q.get('sensor')}`]; return ph ? reply(ph) : reply({ error: 'not in this copy' }, 404); }
       const j = C[tail || 'head'];
+      if (tail === 'laser' && j && j.dots) { const o = j.dots; let x = 0, y = 0; delete j.dots;
+        j.geojson = { type: 'FeatureCollection', features: o.h.map((h, i) => { x += o.x[i]; y += o.y[i];
+          return { type: 'Feature', geometry: { type: 'Point', coordinates: [x / 1e5, y / 1e5] }, properties: { h, d: o.days[o.d[i]] } }; }) }; }
       return j ? reply(j, j.error ? 404 : 200) : reply({ error: 'not in this copy' }, 404);
     } catch { return reply({ error: 'This dam is not in the online copy' }, 404); }
   }
