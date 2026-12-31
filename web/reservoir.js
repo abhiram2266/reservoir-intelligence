@@ -820,9 +820,10 @@ async function future(el, rid) {
 // ------------------------------------------------------------------------------------------ methods
 async function methods(el, rid, R) {
   const M = await api(`/api/r/${rid}/methods`);
+  const advice = (M.recommendations || []).filter((r) => !/boat|capacity survey/i.test(r.text || r));      // the point is to manage without a boat
   el.append(h(`<section><h2>How these results were made</h2>
     <p>Water area comes from every clear Landsat and Sentinel-2 image since 1985, with the water outlined by its spectral signature and gaps under cloud filled from the 40-year JRC water history. Water levels come from official daily bulletins, satellite radar (SWOT, DAHITI), and, for the years before, from where the shoreline sat on steep stable banks. Pairing each image's water area with that day's level gives the area at every level; integrating gives volume. Comparing curves from different periods shows storage lost in between.</p>
-    <p>The depth map places each pixel of the zone that dries out at the water level at which it is wet half the time. The part that is always under water cannot be seen and is modelled from the shape of the curve, deeper towards the dam. The silt total comes from our silt model, which learned from boat surveys of other dams, corrected by satellite measurements where those are good enough. A dam's own survey is only used as a check.</p>
+    <p>The depth map places each pixel of the zone that dries out at the water level at which it is wet half the time. The part that is always under water cannot be seen and is modelled from the shape of the curve, deeper towards the dam. The silt total comes from our silt model, which learned from boat surveys of other dams, corrected by satellite measurements where those are good enough. A dam's own boat survey is never used to make its numbers.</p>
     <h3>Processing steps</h3><table><thead><tr><th>Step</th><th>Status</th><th class="n">Seconds</th><th>Notes</th></tr></thead><tbody>
     ${Object.entries(M.steps || {}).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v.status === 'error' ? 'not finished' : esc(v.status)}</td><td class="n">${v.seconds ?? ''}</td><td class="muted small">${v.status === 'error' ? 'Did not finish in the last run; it is tried again on the next one.' : esc(v.reason || JSON.stringify(v.info || {}).slice(0, 140))}</td></tr>`).join('')}
     </tbody></table><p class="small muted">Last updated ${esc(M.updated || '')} UTC.</p>
@@ -830,6 +831,6 @@ async function methods(el, rid, R) {
     ${R && R.availability ? `<h3>Data behind this page</h3><table><tbody>${R.availability.items.map((i) => `<tr>
       <td style="width:28px;color:${i.status === 'available' ? C.ink : i.status === 'limited' ? C.mist : C.faint}">${i.status === 'available' ? '●' : i.status === 'limited' ? '◐' : '○'}</td>
       <td>${esc(i.data)}</td><td class="muted">${esc(i.detail)}</td></tr>`).join('')}</tbody></table>` : ''}
-    ${M.recommendations && M.recommendations.length ? `<h3>What would make this better</h3><ul>${M.recommendations.map((r) => `<li>${esc(typeof r === 'string' ? r : r.text || JSON.stringify(r))}</li>`).join('')}</ul>` : ''}
+    ${advice.length ? `<h3>Good to know</h3><ul>${advice.map((r) => `<li>${esc(typeof r === 'string' ? r : r.text || JSON.stringify(r))}</li>`).join('')}</ul>` : ''}
   </section>`));
 }
