@@ -1,0 +1,173 @@
+"""Build the online saved copy of the app (static files, no server) for Vercel. Nothing is downloaded.
+usage: build.py <out folder> [--only gdw-1,gdw-2]      then: npx vercel deploy --prod <out folder>
+Every answer is the app's own (server/api.py), only packed: pictures as WebP, coordinates to about 1 m, 3D heights to 1/2 m."""
+import base64, gzip, io, json, os, re, shutil, sys, time, warnings; warnings.filterwarnings("ignore")
+from concurrent.futures import ProcessPoolExecutor
+from datetime import date
+from pathlib import Path
+from types import SimpleNamespace as NS
+os.environ.update(RIS_LIVE="0", RIS_MONITOR="0")
+ROOT = Path(__file__).resolve().parents[2]; HERE = Path(__file__).parent; sys.path.insert(0, str(ROOT))
+PRIVATE = re.compile(r"[A-Za-z]:(?:\\\\|\\|/)+Users(?:\\\\|\\|/)+[^\"'<>\s,;)]*")
+LEAK = re.compile(rb"abhik|salman|@gmail|[A-Za-z]:[\\/]+Users", re.I)
+
+
+def call(fn, q=None, **path):
+    r = fn(NS(path_params=path, query_params=q or {}))
+    j = json.loads(r.body)
+    return j
+
+
+def tidy(o, rec=None):
+    """Coordinates to 5 decimals, plain readings to `rec` decimals."""
+    if isinstance(o, dict):
+        return {k: (coords(v) if k == "coordinates" else tidy(v, rec)) for k, v in o.items()}
+    if isinstance(o, list): return [tidy(v, rec) for v in o]
+    return round(o, rec) if rec is not None and isinstance(o, float) else o
+
+
+def coords(v): return [coords(x) for x in v] if isinstance(v, list) else round(v, 5)
+
+
+def webp(src, px, q=60):
+    from PIL import Image
+    im = Image.open(io.BytesIO(src) if isinstance(src, bytes) else src); im.thumbnail((px, px), Image.LANCZOS)
+    b = io.BytesIO(); im.save(b, "WEBP", quality=q, method=6, alpha_quality=60); return b.getvalue()
+
+
+def shrink(ov, px, q=55):
+    if ov and str(ov.get("url", "")).startswith("data:"):
+        ov["url"] = "data:image/webp;base64," + base64.b64encode(webp(base64.b64decode(ov["url"].split(",", 1)[1]), px, q)).decode()
+    return ov
+
+
+def coarse(page):
+    """3D pages hold heights as base64 float32; round them (1/2 m heights, 1/16 m thin layers) so they pack well."""
+    import numpy as np
+
+    def one(m):
+        raw = base64.b64decode(m[1])
+        if len(raw) % 4: return m[0]
+        a = np.frombuffer(raw, "<f4"); f = a[np.isfinite(a)]
+        if not len(f) or np.abs(f).max() > 9000 or (np.abs(f[f != 0]).min() if (f != 0).any() else 1) < 1e-20: return m[0]
+        s = 2 if np.percentile(np.abs(f), 90) > 20 else 16
+        return '"' + base64.b64encode((np.round(a * s) / s).astype("<f4").tobytes()).decode() + '"'
+    return re.sub(r'"([A-Za-z0-9+/]{2000,}={0,2})"', one, page)
+
+
+def lighter(o):
+    """Shorelines drawn from 10 m pixels: drop corners that move the line by less than about 1/1500 of the lake's width (at least 8 m)."""
+    from shapely.geometry import mapping, shape
+    if isinstance(o, dict):
+        if o.get("type") in ("Polygon", "MultiPolygon") and len(str(o["coordinates"])) > 20000:
+            g = shape(o); b = g.bounds; tol = max(8e-5, max(b[2] - b[0], b[3] - b[1]) / 1500)
+            s = g.simplify(tol)
+            if s.geom_type == "MultiPolygon":
+                from shapely.geometry import MultiPolygon
+                big = [q for q in s.geoms if q.area > (2 * tol) ** 2]; s = MultiPolygon(big) if big else s
+            return json.loads(json.dumps(mapping(s)))
+        return {k: lighter(v) for k, v in o.items()}
+    return [lighter(v) for v in o] if isinstance(o, list) and o and isinstance(o[0], (dict, list)) else o
+
+
+def share(pages):
+    """The 3D pages carry the same terrain: keep each long block once."""
+    blocks = []
+
+    def one(m):
+        if m[1] not in blocks: blocks.append(m[1])
+        return f'"@@{blocks.index(m[1])}@@"'
+    return {"blocks": blocks, **{k: re.sub(r'"([A-Za-z0-9+/]{2000,}={0,2})"', one, v) for k, v in pages.items()}}
+
+
+def put(p, data):
+    s = data if isinstance(data, str) else json.dumps(data, separators=(",", ":"), ensure_ascii=False)
+    s = PRIVATE.sub("[file]", s)
+    if LEAK.search(s.encode()): raise RuntimeError(f"personal text left in {p.name}: {LEAK.search(s.encode())[0]}")
+    p.parent.mkdir(parents=True, exist_ok=True); p.write_bytes(gzip.compress(s.encode(), 9, mtime=0))
+
+
+def dam(job):
+    rid, out = job; out = Path(out) / "d" / rid
+    try:
+        from ris import scene, store
+        from server import api as A
+        A._memo.clear()
+        head = call(A.reservoir, rid=rid); core = {"head": tidy(head)}
+        if not head.get("analysed"):
+            put(out / "core.gz", core); return rid, None
+        for k, fn, rec in (("water", A.water, 3), ("live", A.live, 3), ("inflow", A.inflow, 3), ("storage", A.storage, None), ("geo", A.geo, None), ("measured", A.measured, None),
+                           ("forecast", A.forecast, None), ("methods", A.methods, None), ("rivers", A.rivers, None), ("laser", A.laser, None), ("monitor", A.monitor_one, None)):
+            core[k] = tidy(call(fn, rid=rid), rec)
+        core["methods"]["files"] = []
+        for k in ("pairs", "series"): core["storage"][k] = tidy(core["storage"].get(k), 3)
+        if core["monitor"].get("change"): core["monitor"]["change"].pop("to_geojson", None)          # the page falls back to today's outline
+        wn, folder = core["geo"].get("water_now") or {}, store.folder(rid)
+        if core["geo"].get("photo"): (out).mkdir(parents=True, exist_ok=True); (out / "hero.webp").write_bytes(webp(folder / "basin3d_photo.jpg", 1100, 58))
+        ph = folder / "photos" / f"{wn.get('date')}_{wn.get('sensor')}.png"
+        if wn and ph.exists() and ph.with_suffix(".json").exists():
+            try: src = A._faded_photo(rid, ph)
+            except Exception: src = ph  # noqa: BLE001
+            (out / "now.webp").write_bytes(webp(src, 1000, 55))
+            core["photo"] = {"url": f"/d/{rid}/now.webp", "coordinates": json.loads(ph.with_suffix(".json").read_text())["corners"], "date": wn["date"], "sensor": wn["sensor"]}
+        core["geo"], core["monitor"], core["head"] = tidy(lighter(core["geo"])), tidy(lighter(core["monitor"])), core["head"]
+        put(out / "core.gz", core)
+        if store.exists(rid, "depth_info"): put(out / "depth.gz", (lambda d: shrink(d, 900) if d.get("url") else d)(tidy(call(A.depth_overlay, rid=rid))))
+        s = call(A.sediment, rid=rid)
+        if "error" in s: put(out / "silt.gz", s)
+        else:
+            now, b = s["year"], int(s["meta"]["year_built"]); S = {k: s[k] for k in ("meta", "end", "series")}; S["years"] = {}
+            for y in sorted({(b + now) // 2, now, 2050, 2100}):
+                h, c = call(A.sediment, {"year": y}, rid=rid), tidy(call(A.sediment, {"year": y, "style": "cells"}, rid=rid), 3)
+                S.setdefault("cells", c["cells"]); S["pal_heat"], S["pal_cells"] = h["palette"], c["palette"]
+                same = [f["geometry"] for f in c["cells"]["features"]] == [f["geometry"] for f in S["cells"]["features"]]
+                S["years"][y] = {"loss_mcm": h["loss_mcm"], "heat": shrink(h["overlay"], 700), "cells": [f["properties"]["t"] for f in c["cells"]["features"]] if same else c["cells"]}
+            put(out / "silt.gz", S)
+        C = {}
+        for m in (12, 24):
+            c = call(A.compare_one, rid=rid, months=m)
+            if c.get("available"): c.pop("to_geojson", None)
+            if c.get("available") is not None: C[m] = tidy(lighter(c))
+        put(out / "compare.gz", C)
+        page = lambda mode: A.view3d(NS(path_params={"rid": rid, "mode": mode}, query_params={})).body.decode()  # noqa: E731
+        put(out / "three.gz", share({m: coarse(page(m)) for m in ("bed", "timeline")})); put(out / "sheet.gz", {"blocks": [], "sheet": page("sheet")})
+        return rid, None
+    except Exception as e:  # noqa: BLE001
+        return rid, f"{type(e).__name__}: {str(e)[:200]}"
+
+
+def swap(t, a, b):
+    if t.count(a) != 1: raise RuntimeError(f"page text changed, fix build.py: {a[:60]!r} found {t.count(a)} times")
+    return t.replace(a, b)
+
+
+def main():
+    out = Path(sys.argv[1]); only = sys.argv[3].split(",") if "--only" in sys.argv else None
+    from ris import store
+    from server import api as A
+    for p in ("static", "d"): shutil.rmtree(out / p, ignore_errors=True)          # keeps .vercel (the project link)
+    out.mkdir(parents=True, exist_ok=True); shutil.copytree(ROOT / "web", out / "static")
+    ids = only or store.processed_ids(); day = f"{date.today():%d %b %Y}"
+    h = (ROOT / "web/index.html").read_text(encoding="utf-8")
+    (out / "index.html").write_text(swap(h, "</head>", '<script src="/shim.js"></script>\n</head>'), encoding="utf-8"); (out / "static/index.html").unlink()
+    (out / "shim.js").write_text((HERE / "shim.js").read_text(encoding="utf-8").replace("__SAVED__", day), encoding="utf-8"); shutil.copy(HERE / "view.html", out / "view.html")
+    f = out / "static/reservoir.js"; f.write_text(swap(f.read_text(encoding="utf-8"), "New photos are looked for every ${D ? D.every_hours : 5} hours; last look", "This online copy is saved data; last look"), encoding="utf-8")
+    keep = "max-age=0, must-revalidate"
+    (out / "vercel.json").write_text(json.dumps({"rewrites": [{"source": "/api/r/:rid/hero-photo", "destination": "/d/:rid/hero.webp"}, {"source": "/view/:rid/:mode", "destination": "/view.html"}],
+                                                 "headers": [{"source": "/(.*)", "headers": [{"key": "X-Content-Type-Options", "value": "nosniff"}, {"key": "Cache-Control", "value": keep}]}]}, indent=1))
+    for name, fn in (("benchmark", A.benchmark), ("reservoirs", A.reservoirs), ("live/india", A.live_india), ("india/dams", A.india_dams)): put(out / "d" / f"{name}.gz", call(fn))
+    R = call(A.reservoirs); done = {r for r in ids if store.exists(r, "summary")}
+    put(out / "d/search.gz", [{"gdw_id": int(r["rid"][4:]) if r["rid"].startswith("gdw-") else None, "rid": r["rid"], "name": r["name"], "river": r["river"], "state": r["state"], "cap_mcm": r["cap_mcm"], "analysed": r["rid"] in done} for r in R])
+    t = time.time(); bad = []
+    with ProcessPoolExecutor(5) as ex:
+        for i, (rid, e) in enumerate(ex.map(dam, [(r, str(out)) for r in ids]), 1):
+            if e: bad.append((rid, e)); print("PROBLEM", rid, e, flush=True)
+            if i % 100 == 0: print(i, "of", len(ids), round(time.time() - t), "s", flush=True)
+    F = [p for p in out.rglob("*") if p.is_file() and ".vercel" not in p.parts]
+    leak = [str(p) for p in F if p.suffix not in (".gz", ".webp", ".jpg", ".png") and LEAK.search(p.read_bytes())]
+    kinds = {}
+    for p in F: k = p.name if "d" in p.relative_to(out).parts[:1] else "app"; kinds[k] = kinds.get(k, 0) + p.stat().st_size
+    print("BUILD DONE", len(ids), "dams,", len(bad), "problems,", len(F), "files,", round(sum(p.stat().st_size for p in F) / 1e6, 1), "MB", {k: round(v / 1e6, 2) for k, v in sorted(kinds.items(), key=lambda x: -x[1])[:12]}, "LEAKS", leak)
+
+
+if __name__ == "__main__": main()

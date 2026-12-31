@@ -24,16 +24,6 @@
   <nav class="links"><a href="#/map">Map</a><a href="#/india">India</a><a href="#/all">All reservoirs</a></nav>
 </header>
 <main id="app" tabindex="-1"></main>
-<script type="module">
-  // Debug: show router state and app content
-  console.log('[debug] Hash: ' + location.hash);
-  console.log('[debug] a value: ' + (location.hash.split('/')[1] || 'undefined'));
-  // Wait a moment then check app content
-  setTimeout(() => {
-    const app = document.getElementById('app');
-    console.log('[debug] app innerHTML: ' + (app ? app.innerHTML.substring(0, 200) : 'no app'));
-  }, 500);
-</script>
 <script type="module" src="/static/app.js"></script>
 </body>
 </html>

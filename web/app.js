@@ -38,6 +38,7 @@ function showSync(S) {
   pill.classList.toggle('busy', S.state === 'running');
   pill.textContent = S.state === 'running' ? `Updating to the latest data: ${S.done} of ${S.total} dams`
     : S.state === 'failed' ? 'Could not update just now; showing the last saved data'
+    : S.state === 'saved' ? `Saved copy, ${S.saved_on}`
     : S.state === 'done' ? `Latest data, checked ${t}` : '';
   pill.title = S.message || '';
 }
