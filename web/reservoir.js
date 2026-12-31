@@ -2,7 +2,7 @@
 import { api, post, forget, chart, base, C, SERIES, fmt, pct, esc, tag, grade, fade, h, num, seg, legendBar } from './lib.js';
 import { map3d, setLayers, popups, hovers, attribution } from './map.js';
 
-const SECTIONS = [['overview', 'Overview'], ['water', 'Water'], ['storage', 'Storage'], ['3d', '3D'],
+const SECTIONS = [['overview', 'Overview'], ['sheet', 'Survey sheet'], ['water', 'Water'], ['storage', 'Storage'], ['3d', '3D'],
   ['sediment', 'Sediment'], ['future', 'Future'], ['methods', 'Methods & data']];
 const SENSOR = { L5: 'Landsat 5/7', L7: 'Landsat 5/7', L8: 'Landsat 8/9', L9: 'Landsat 8/9', S2: 'Sentinel-2' };
 const dstr = (d) => (d ? new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '');
@@ -29,9 +29,9 @@ export async function reservoirPage(app, rid, section) {
   R.live = L && L.available ? L : null;
   app.append(hero(R));
   if (!R.analysed) return notAnalysed(app, rid);
-  app.append(h(`<nav class="sections">${SECTIONS.filter(([k]) => k !== '3d' || R.has.depth_info).map(([k, t]) => `<a href="#/r/${rid}/${k}" class="${k === section ? 'on' : ''}">${t}</a>`).join('')}</nav>`));
+  app.append(h(`<nav class="sections">${SECTIONS.filter(([k]) => (k !== '3d' || R.has.depth_info) && (k !== 'sheet' || (R.has.depth_info && R.has.sediment))).map(([k, t]) => `<a href="#/r/${rid}/${k}" class="${k === section ? 'on' : ''}">${t}</a>`).join('')}</nav>`));
   const body = h('<div class="sec enter"></div>'); app.append(body);
-  const fn = { overview, water, storage, three: threeD, sediment, future, methods }[section === '3d' ? 'three' : section] || overview;
+  const fn = { overview, sheet, water, storage, three: threeD, sediment, future, methods }[section === '3d' ? 'three' : section] || overview;
   await fn(body, rid, R);
 }
 
@@ -623,6 +623,21 @@ async function storage(el, rid) {
         <td class="n">${fmt(r.loss_rate_mcm_per_year, 1)}</td></tr>`).join('')}</tbody></table>
       <p class="small muted">${tag('Satellite')}Only the level range both periods saw is compared, so this is a lower bound; silt below the lowest level seen is not counted here. A negative loss means no loss was detected within the noise.</p></section>`));
   }
+}
+
+// ------------------------------------------------------------------------------------------ survey sheet
+// The chart, title block, level-area-capacity table and curves a boat survey hands over, filled by our own results.
+async function sheet(el, rid, R) {
+  if (!R.has.depth_info || !R.has.sediment) { el.append(h('<div class="empty"><h2>No survey sheet yet</h2><p>It needs this reservoir\'s depth map and silt estimate first.</p></div>')); return; }
+  el.append(h(`<section><h2>Survey sheet</h2><p class="muted">What a boat survey hands over: the bed chart with depths, the silt laid down, the capacity at every level, the curves, and the years ahead. Here it is worked out from satellites and our models, with no boat on this lake.</p>
+    <p><a class="btn ghost" style="text-decoration:none" href="/view/${rid}/sheet" target="_blank" rel="noopener">Open full page to print</a></p></section>`));
+  const f = h(`<iframe class="viewer" src="/view/${rid}/sheet" style="height:900px" title="Survey sheet"></iframe>`); el.append(f);
+  const fit = () => {                                  // as tall as the sheet itself, so there is one scroll bar only
+    if (!f.isConnected) { clearInterval(tick); return; }
+    const m = f.contentDocument && f.contentDocument.querySelector('main');
+    if (m && Math.abs(m.offsetHeight + 4 - f.offsetHeight) > 3) f.style.height = `${m.offsetHeight + 4}px`;
+  };
+  const tick = setInterval(fit, 400);
 }
 
 // ------------------------------------------------------------------------------------------ 3D
