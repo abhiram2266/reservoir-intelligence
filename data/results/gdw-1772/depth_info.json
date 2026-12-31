@@ -1,11 +1,18 @@
 {
  "full_level_m": 559.58506,
- "deep_source": "power-law shape to the riverbed (exponent 4.0)",
+ "deep_source": "power-law shape to the riverbed (exponent 8.0, set by our capacity answer)",
  "max_depth_m": 33.5,
- "mean_depth_m": 7.8,
+ "mean_depth_m": 6.1,
  "measured_share": 0.348,
- "volume_mcm": 119.7,
+ "volume_mcm": 93.4,
  "lowest_seen_m": 554.9137999999999,
  "highest_seen_m": 559.58506,
- "curve_volume_above_lowest_mcm": 57.5
+ "curve_volume_above_lowest_mcm": 57.5,
+ "capacity_goal_mcm": 86.6,
+ "volume_before_mcm": 119.7,
+ "laser_fix": {
+  "applied": false,
+  "points": 0,
+  "reason": "too few dry laser points on the modelled bed"
+ }
 }

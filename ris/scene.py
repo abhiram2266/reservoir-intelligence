@@ -253,6 +253,19 @@ def _estimate(res: Reservoir, b, cap, catch, year: float, key: str | None) -> di
     return satsilt.correct(res.id, e, float(b), float(cap), float(catch), year, live, key, why)
 
 
+def capacity_today(res: Reservoir) -> float | None:
+    """Our survey-free capacity today (MCM): starting capacity minus our silt answer; None when either is missing or doubtful."""
+    from .catalog import dam_facts
+    a, cap = res.attrs, res.attrs.get("cap_mcm")
+    why = (dam_facts().get(int(res.id.split("-")[1])) or {}).get("cap_reason") if res.id.startswith("gdw-") else "unknown"
+    catch = (store.read_json(res.id, "catchment") or {}).get("area_km2") or a.get("catch_skm")
+    if why in ("too large", "unknown") or not (a.get("year_dam") and cap and catch):
+        return None
+    d = date.today()
+    e = _estimate(res, a["year_dam"], cap, catch, d.year + d.timetuple().tm_yday / 365.25, lake_key(res))
+    return float(cap) - float(e["loss_mcm"]) if e and e.get("loss_mcm") is not None and e["loss_mcm"] < cap else None
+
+
 def sediment_volume(res: Reservoir) -> dict | None:
     """Storage lost to sediment over time, from OUR survey-free model for every dam:
     {"year_built", "rate_mcm_yr", "source", "kind", "anchor", "survey_check"}. A dam's own sonar survey is never

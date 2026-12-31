@@ -510,7 +510,8 @@ def trust(rid: str) -> list[dict]:
         if gross and di.get("volume_mcm"):
             diff = 100 * (di["volume_mcm"] / gross - 1)
             rows.append({"result": "Deep part (always under water)",
-                         "evidence": f"depth-map volume {diff:+.0f}% vs CWC gross storage",
+                         "evidence": f"depth-map volume {diff:+.0f}% vs CWC gross storage"
+                                     + ("; its total is set by our own capacity answer, not measured there" if di.get("capacity_goal_mcm") else ""),
                          "grade": _grade(abs(diff) <= 10, abs(diff) <= 25)})
         else:
             rows.append({"result": "Deep part (always under water)",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-334",
  "name": "Sardar Sarovar",
- "updated": "2026-12-31T01:37:31",
+ "updated": "2026-12-31T02:42:11",
  "steps": {
   "water": {
    "status": "ok",
@@ -54,7 +54,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 9.6
+   "seconds": 9.5
   },
   "catchment": {
    "status": "ok",

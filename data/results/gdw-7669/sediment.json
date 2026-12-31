@@ -38,7 +38,7 @@
  "placement": "even (no river inlet found)",
  "dead_share": 0.239,
  "dead_share_source": "dead-zone model",
- "mddl_depth_m": 16.5,
+ "mddl_depth_m": 16.4,
  "now_year": 2026,
  "loss_now_mcm": 30.7,
  "loss_now_lo_mcm": 11.5,

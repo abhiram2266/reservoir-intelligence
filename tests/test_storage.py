@@ -39,3 +39,15 @@ def test_curve_volume_units():
 def test_insufficient_data_returns_none():
     assert storage.fit_curve([1, 2, 3], [1, 2, 3]) is None
     assert storage.bootstrap_change(pd.DataFrame(_pairs([2020], 0, np.random.default_rng(0)))).empty
+
+
+def test_map_holds_the_capacity_answer():
+    """The hidden bed bends to the wanted volume; the measured part and the deepest point stay."""
+    import numpy as np
+    from ris.depthmap import match_capacity
+    t = ((np.arange(2000) + .5) / 2000) ** (1 / 2.0)                       # power-law bed, exponent 2
+    depth = np.concatenate([np.linspace(0, 10, 500), 10 + 40 * (1 - t), [np.nan]])
+    out, q = match_capacity(depth, 10.0, 2.0, 1.0, 10 * 2000 + 2500 + 40 * 2000 / 5)
+    assert abs(q - 4) < .05 and np.isnan(out[-1])
+    assert np.array_equal(out[:500], depth[:500]) and abs(np.nanmax(out) - np.nanmax(depth)) < .1
+    assert match_capacity(depth, 10.0, 2.0, 1.0, 1.0)[1] > 7.9             # impossible goal: stops at the limit

@@ -31,7 +31,7 @@
   "dead_error_pct": 180.8
  },
  "type": "III",
- "shape_factor_m": 2.05,
+ "shape_factor_m": 1.83,
  "px_m2": 870.0176452206574,
  "placement": "full",
  "contrast": 0.813,
@@ -41,7 +41,7 @@
  ],
  "dead_share": 0.325,
  "dead_share_source": "dead-zone model",
- "mddl_depth_m": 14.1,
+ "mddl_depth_m": 14.6,
  "now_year": 2026,
  "loss_now_mcm": 53.9,
  "loss_now_lo_mcm": 6.5,

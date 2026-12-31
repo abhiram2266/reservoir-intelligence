@@ -203,10 +203,51 @@ def build(res: Reservoir, pairs: pd.DataFrame, full_level_m: float | None = None
     px_km2 = (g["step"] * 111.32) ** 2 * np.cos(np.radians(lat))
     vol_map = float(np.nansum(depth) * px_km2)
     vol_curve = float(curve.volume(z_low, min(frl, curve.zmax)))
-    return {"depth": depth, "measured": draw.astype(np.uint8), "bbox": g["bbox"], "step": g["step"],
-            "full_level_m": frl, "deep_source": source, "volume_mcm": vol_map,
-            "lowest_seen_m": z_low, "highest_seen_m": z_high,
-            "curve_volume_above_lowest_mcm": vol_curve, "measured_only": bool(measured_only)}
+    return apply_capacity(res, {
+        "depth": depth, "measured": draw.astype(np.uint8), "bbox": g["bbox"], "step": g["step"],
+        "full_level_m": frl, "deep_source": source, "volume_mcm": vol_map,
+        "lowest_seen_m": z_low, "highest_seen_m": z_high,
+        "curve_volume_above_lowest_mcm": vol_curve, "measured_only": bool(measured_only)})
+
+
+P_RANGE = (1.0, 8.0)   # allowed exponents of the deep part's power-law shape
+
+
+def match_capacity(depth: np.ndarray, seen_m: float, p: float, px_km2: float, goal_mcm: float) -> tuple[np.ndarray, float]:
+    """Bend the power-law bed below the lowest seen level (depth `seen_m`) so that the map holds `goal_mcm`; returns the new
+    depth grid and exponent. Nothing above that level moves and the deepest point stays. The slope of the area curve at its
+    lowest end, which set the exponent before, is unstable (Sardar Sarovar 4.4 -> 2.0 after a boundary repair). 50 surveyed
+    dams: median volume miss 12.2 -> 6.1 % (docs/paper/gap1_results.md, "Volume of the depth maps")."""
+    deep = np.nan_to_num(depth, nan=-1.0) > seen_m + .01
+    h = float(np.nanmax(depth)) - seen_m
+    if not deep.any() or h <= .5:
+        return depth, p
+    t = np.clip(1 - (depth[deep].astype(float) - seen_m) / h, 0, 1)
+    above = float(np.nansum(np.minimum(depth, seen_m))) * px_km2
+    vol = lambda q: above + float((h * (1 - t ** (p / q))).sum()) * px_km2  # noqa: E731
+    lo, hi = P_RANGE                                                  # the volume falls as the exponent grows
+    for _ in range(50):
+        q = (lo + hi) / 2
+        lo, hi = (q, hi) if vol(q) > goal_mcm else (lo, q)
+    out = depth.copy()
+    out[deep] = seen_m + h * (1 - t ** (p / q))
+    return out, q
+
+
+def apply_capacity(res: Reservoir, g: dict) -> dict:
+    """match_capacity on a built grid, with our own survey-free capacity today; the grid is unchanged without one."""
+    import re
+    from . import scene
+    m = re.match(r"power-law shape to the riverbed \(exponent ([\d.]+)\)", g.get("deep_source") or "")
+    goal = scene.capacity_today(res) if m and not g.get("measured_only") else None
+    if not goal:
+        return g
+    lat = (g["bbox"][1] + g["bbox"][3]) / 2
+    px = (g["step"] * 111.32) ** 2 * np.cos(np.radians(lat))
+    d, q = match_capacity(g["depth"], g["full_level_m"] - g["lowest_seen_m"], float(m[1]), px, goal)
+    return {**g, "depth": d.astype(np.float32), "volume_mcm": float(np.nansum(d)) * px,
+            "deep_source": f"power-law shape to the riverbed (exponent {q:.1f}, set by our capacity answer)",
+            "capacity_goal_mcm": round(goal, 1), "volume_before_mcm": round(float(g["volume_mcm"]), 1)}
 
 
 def nice_step(max_depth: float) -> float:
@@ -226,7 +267,8 @@ def save(rid: str, g: dict) -> None:
         "max_depth_m": round(float(np.nanmax(g["depth"])), 1), "mean_depth_m": round(float(np.nanmean(g["depth"])), 1),
         "measured_share": round(float(g["measured"][ok].mean()), 3), "volume_mcm": round(g["volume_mcm"], 1),
         "lowest_seen_m": g["lowest_seen_m"], "highest_seen_m": g["highest_seen_m"],
-        "curve_volume_above_lowest_mcm": round(g["curve_volume_above_lowest_mcm"], 1)})
+        "curve_volume_above_lowest_mcm": round(g["curve_volume_above_lowest_mcm"], 1),
+        **{k: g[k] for k in ("capacity_goal_mcm", "volume_before_mcm") if k in g}})
 
 
 def load(rid: str) -> dict | None:
@@ -321,7 +363,24 @@ def _hillshade(h: np.ndarray, px_m: float, az: float = 315, alt: float = 45) -> 
     return np.clip(np.cos(z) * np.cos(slope) + np.sin(z) * np.sin(slope) * np.cos(a - aspect), 0, 1)
 
 
-def basin3d(rid: str, refresh: bool = False) -> dict | None:
+def _saved_land(folder, bb: list[float], H: int, W: int):
+    """(land heights, photo, relief) of an earlier basin3d with the same frame, so a changed bed needs no download."""
+    import json as _json
+    from PIL import Image
+    try:
+        m = _json.loads((folder / "basin3d.json").read_text())
+        if not np.allclose(m["bounds"], bb, atol=1e-9) or "relief_m" not in m:
+            return None
+        e = np.asarray(Image.open(folder / "basin3d_elev.png").convert("RGB"), float)
+        ph = np.asarray(Image.open(folder / "basin3d_photo.jpg").convert("RGB"), float)
+    except (OSError, ValueError, KeyError):
+        return None
+    if e.shape[:2] != (H, W) or ph.shape[:2] != (H * TEX_FACTOR, W * TEX_FACTOR):
+        return None
+    return e[..., 0] * 256 + e[..., 1] + e[..., 2] / 256 - 32768, ph, m
+
+
+def basin3d(rid: str, refresh: bool = False, keep_land: bool = False) -> dict | None:
     """Everything a 3D view needs from a saved depth map, cached in the results folder: elevation
     (Terrarium PNG: bed inside the reservoir, smoothed ground outside) and two textures, 3x finer than the
     mesh - basin3d_photo.jpg (Sentinel-2 true colour, natural shadows only) and basin3d_tex.jpg (the same
@@ -338,7 +397,6 @@ def basin3d(rid: str, refresh: bool = False) -> dict | None:
     g = load(rid)
     if g is None:
         return None
-    gee.init()
     d, meas = g["depth"], g["measured"]
     minx, miny, maxx, maxy = g["bbox"]
     ok = ~np.isnan(d)
@@ -350,7 +408,12 @@ def basin3d(rid: str, refresh: bool = False) -> dict | None:
     pad = BASIN_PAD * max(x1 - x0, y1 - y0)
     bb = [x0 - pad, y0 - pad, x1 + pad, y1 + pad]
     step = max(s0, max(bb[2] - bb[0], bb[3] - bb[1]) / BASIN_PX)
-    land = _land_grid(bb, step)
+    old = _saved_land(folder, bb, *Image.open(folder / "basin3d_elev.png").size[::-1]) if keep_land and (folder / "basin3d_elev.png").exists() else None
+    if keep_land and old is None:
+        return None
+    if old is None:
+        gee.init()
+    land = old[0] if old else _land_grid(bb, step)
     H, W = land.shape
     # depth grid sampled onto the 3D grid (nearest cell; block-mean would blur the shoreline)
     cy = ((maxy - (bb[3] - (np.arange(H) + 0.5) * step)) / s0).astype(int)
@@ -362,7 +425,7 @@ def basin3d(rid: str, refresh: bool = False) -> dict | None:
     dz = (store.read_json(rid, "datum") or {}).get("offset_m", 0.0)    # gauge datum -> sea level
     frl = float(g["full_level_m"]) + dz
     bed = ndimage.median_filter(np.where(wet, frl - dd, frl), size=3)
-    elev = np.where(wet, bed, ndimage.gaussian_filter(land, 1.0))
+    elev = np.where(wet, bed, land if old else ndimage.gaussian_filter(land, 1.0))
     # texture TEX_FACTOR x finer than the mesh: a sharp photo on a light mesh is what makes it look real
     ts = step / TEX_FACTOR
     TH, TW = H * TEX_FACTOR, W * TEX_FACTOR
@@ -373,8 +436,10 @@ def basin3d(rid: str, refresh: bool = False) -> dict | None:
     tdd = np.where(tin, d[tyc[:, None], txc[None, :]], np.nan).astype(np.float32)
     tmm = np.where(tin, meas[tyc[:, None], txc[None, :]], 0)
     twet = ~np.isnan(tdd)
-    photo = _land_colour(bb, ts)
-    if photo is not None:
+    photo = old[1] if old else _land_colour(bb, ts)
+    if old:
+        pass
+    elif photo is not None:
         photo = np.asarray(Image.fromarray(photo.astype(np.uint8)).resize((TW, TH), Image.BILINEAR), float)
     else:      # no imagery: plain land, shaded from the terrain
         lat = (bb[1] + bb[3]) / 2
@@ -393,11 +458,11 @@ def basin3d(rid: str, refresh: bool = False) -> dict | None:
     lon_w, lat_w = bb[0] + (wc + 0.5) * step, bb[3] - (wr + 0.5) * step
     view = [float(np.percentile(lon_w, 3)), float(np.percentile(lat_w, 3)),
             float(np.percentile(lon_w, 97)), float(np.percentile(lat_w, 97))] if len(wr) else [float(v) for v in bb]
-    relief = float(np.nanpercentile(land, 98) - np.nanpercentile(land, 2))
+    relief = float(old[2]["relief_m"]) if old else float(np.nanpercentile(land, 98) - np.nanpercentile(land, 2))
     meta = {"bounds": [float(v) for v in bb], "view_bounds": view, "datum_offset_m": dz, "full_level_m": frl, "relief_m": round(relief),
             # default height stretch: mountains need little, plains need more to show any shape
             "exaggeration": 1 if relief > 1500 else 2 if relief > 600 else 3 if relief > 200 else 5, "bed_min_m": round(float(np.nanmin(bed[wet])), 1) if wet.any() else frl,
-            "land_max_m": round(float(np.nanmax(land)), 1), "max_depth_m": round(vmax, 1),
+            "land_max_m": old[2]["land_max_m"] if old else round(float(np.nanmax(land)), 1), "max_depth_m": round(vmax, 1),
             "deep_source": g.get("deep_source"), "measured_share": g.get("measured_share"),
             "zone_geojson": (store.read_json(rid, "zone") or {}).get("geojson")}
     meta_p.write_text(_json.dumps(meta))

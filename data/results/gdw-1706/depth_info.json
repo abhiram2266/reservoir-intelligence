@@ -1,13 +1,15 @@
 {
  "full_level_m": 261.03016,
- "deep_source": "power-law shape to the riverbed (exponent 4.1)",
+ "deep_source": "power-law shape to the riverbed (exponent 8.0, set by our capacity answer)",
  "max_depth_m": 18.3,
- "mean_depth_m": 5.0,
+ "mean_depth_m": 4.9,
  "measured_share": 0.806,
- "volume_mcm": 84.4,
+ "volume_mcm": 82.9,
  "lowest_seen_m": 253.466,
  "highest_seen_m": 261.03016,
  "curve_volume_above_lowest_mcm": 64.6,
+ "capacity_goal_mcm": 79.5,
+ "volume_before_mcm": 84.4,
  "laser_fix": {
   "applied": false,
   "points": 0,
