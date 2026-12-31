@@ -798,3 +798,10 @@ In the app (`satsilt.levels`, `satsilt.pairs`): dams whose heights come from SWO
 So: satellite heights WITH official levels stay in the app; levels estimated from space do not go in.
 - Wyra and Palair: official levels (KRMB, read through a search tool: 95.885 / 90.900 m and 439.31 / 422.31 ft) added to `found_levels.csv` under the adopted rule. Neither is corrected today: Wyra has 54 % of its space seen (80 % needed), Palair's highest heights stand 1.3 m above its full level. They are checked again whenever new data arrive.
 - Searches for official level tables of Madhya Pradesh, Telangana and Maharashtra (three, 2026-12-31) found none.
+
+## Then against now: PLAN (2026-12-31, written before any old/new comparison was run; no survey used at this stage)
+- Data: GROWL v1.0 (CC-BY 4.0, doi 10.6084/m9.figshare.31225405), CWC gauge levels from 1991-2002 on, mostly monthly means. Levels only; its storage column is not used. Day levels from monthly means miss our own daily gauges by 0.09 m (median, October-May, 47 gauges), 0.37 m in the monsoon, so only October-May days are used with monthly records.
+- 47 dams have 12+ usable lake areas up to 2007 with such a level (`growl_feasible.py`). Stations are accepted only when they agree with our own gauge on common days (median gap under 0.3 m); others are dropped (wrong dam or other zero point).
+- Quantity: usable volume between two levels seen in both periods = integral of area over level, 2000-2007 against 2017-2026, same lake boundary, same water method. The loss is silt measured at the same dam, with no starting capacity, no department table and no survey.
+- Checks that need no survey, before any score: (1) noise, from random halves of the same period; (2) sensor effect, Landsat 5/7 against Landsat 8/9 and Sentinel-2 at the same level in years when both flew. If the sensor effect or the noise is as large as the loss, the method stops here.
+- Only after that is the scoring rule written, once, and then the survey comparison is run once.
