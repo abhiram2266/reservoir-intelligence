@@ -882,3 +882,9 @@ Why 51 of 117 maps could not reach the capacity answer: two faults, found withou
 **Halali (gdw-1804):** the state's daily report of 29/09/2018 gives lowest 448.95 m, full 459.61 m, usable 252.13 MCM. Its same-day levels are 0.75-0.8 m under our satellite level in both 2017 and 2018, so that dam's own gap (0.78 m) is used. The register's total 278.03 x its usable share is the same 252.1, so our starting 252.8 was the usable part: 278.03 now. No survey exists there.
 
 **Depth maps as saved, after A:** 50 surveyed dams with a capacity-matched map: median volume miss 7.3 -> 6.6 %, mean log 0.145 -> 0.148, within 10 % 31 -> 33, over 25 % off 8 -> 8. 76 of 117 maps now meet the capacity answer within 5 % (66 before).
+
+## Stored-water records taken out of the app (2026-12-31, user's rule, not a test)
+- Rule: no boat-survey record and no stored-water figure or table may be an input. This was applied without looking at any survey score.
+- Found in the app: (1) the same-slice method read Chhattisgarh's level / stored-water tables; (2) lowest usable levels not published by CEA were worked out from the stored-water figures in the CWC weekly bulletins (`gap1_mddl_est.csv`). Both switched off in `ris/satsilt.py`; officially published levels stay.
+- Effect: dams with the satellite correction 71 -> 26 (of 770 with a silt answer). Scores printed above this section include those records and no longer describe the app.
+- STILL THERE: the base silt model is trained on CWC survey records of other dams (438 surveys; a dam's own is held out). All 770 answers rest on it, 26 of them corrected by satellites. The national-yield fallback in `ris/scene.py` also comes from those surveys, and sigma / nu / tau were set after surveys had been opened.

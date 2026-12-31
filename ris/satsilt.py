@@ -22,12 +22,10 @@ _F = np.exp(np.linspace(np.log(.002), np.log(.95), 800))
 
 @lru_cache(1)
 def _mddl() -> dict[str, float]:
-    p = ROOT / "data" / "benchmark" / "gap1_mddl_est.csv"      # level at which the weekly bulletins report zero usable water
-    d = pd.read_csv(p).set_index("rid").mddl_est.to_dict() if p.exists() else {}
-    f = ROOT / "data" / "official" / "low_level_fix.csv"        # estimates the official readings prove wrong: CWC's level, or none
-    if f.exists():
-        d.update({r.rid: (float(r.low_m) if r.low_m == r.low_m else None) for r in pd.read_csv(f).itertuples()})
-    return d
+    """Officially published lowest usable levels. Levels worked out from the bulletins' stored-water figures (gap1_mddl_est.csv)
+    are not read: no stored-water record may enter an answer (user's rule, 2026-12-31)."""
+    f = ROOT / "data" / "official" / "low_level_fix.csv"
+    return {r.rid: float(r.low_m) for r in pd.read_csv(f).itertuples() if r.low_m == r.low_m} if f.exists() else {}
 
 
 SWOT_GAP_M = 0.47      # SWOT heights stand this far above the dams' own gauges (median of 116 dams, scripts/gap1/zero_gap.py)
@@ -93,7 +91,8 @@ def _tables() -> dict[str, pd.DataFrame]:
 
 
 def sliced(rid: str, live0: float | None) -> dict | None:
-    """Silt from the same slice of the lake, then and now: original storage between two levels (department's table) minus storage
+    """NOT USED BY THE APP since 2026-12-31: it reads the department's stored-water table. Kept for the old test scripts only.
+    Silt from the same slice of the lake, then and now: original storage between two levels (department's table) minus storage
     between them today (satellite areas on gauge days). Needs no lowest usable level; the unseen part below gets the same share.
     Rules and tests: docs/paper/gap1_results.md, "Same-slice method" (independent test on 5 unused dams: 25 -> 7 % median)."""
     t = _tables().get(rid); pr = pairs(rid)
@@ -127,7 +126,7 @@ def correct(rid: str, est: dict | None, year_built: float, cap: float, catch: fl
     """The model estimate `est` for `year`, corrected by the satellites where they can be trusted (est unchanged otherwise)."""
     if not est or est.get("dead_loss_mcm") is None or cap_reason == "too large":
         return est
-    m = sliced(rid, live0) or measured(rid, live0)
+    m = measured(rid, live0)
     if not m:
         return est
     then = siltmodel.estimate(year_built, cap, catch, m["year"], live0, key) if m["year"] > year_built else None

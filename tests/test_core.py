@@ -280,11 +280,17 @@ def test_split_fetch_halves_only_on_timeout():
         water.split_fetch(broken, date(2020, 1, 1), date(2021, 1, 1), {"days": 366})
 
 
-def test_contradicted_low_levels_are_replaced():
-    """Estimates the official readings prove wrong give way to CWC's level, or to none (never a guess)."""
+def test_no_stored_water_record_enters_the_silt_answer(monkeypatch):
+    """Lowest levels are the published ones only, and the department's stored-water table is never read (user's rule)."""
     from ris import satsilt
     m = satsilt._mddl()
-    assert m["gdw-1789"] == 287.16 and m["gdw-1799"] is None and m["gdw-1868"] > 500
+    assert m["gdw-1789"] == 287.16 and "gdw-1799" not in m and "gdw-1868" not in m
+
+    def forbidden(*a):
+        raise AssertionError("stored-water table read")
+    monkeypatch.setattr(satsilt, "_tables", forbidden)
+    est = {"loss_mcm": 10.0, "dead_loss_mcm": 2.0}
+    assert satsilt.correct("gdw-1821", est, 1980.0, 151.2, 300.0, 2026.0, 140.0, None) is not None
 
 
 def test_split_tile_gives_every_pixel_once():
