@@ -217,7 +217,7 @@ def match_capacity(depth: np.ndarray, seen_m: float, p: float, px_km2: float, go
     """Bend the power-law bed below the lowest seen level (depth `seen_m`) so that the map holds `goal_mcm`; returns the new
     depth grid and exponent. Nothing above that level moves and the deepest point stays. The slope of the area curve at its
     lowest end, which set the exponent before, is unstable (Sardar Sarovar 4.4 -> 2.0 after a boundary repair). 50 surveyed
-    dams: median volume miss 12.2 -> 6.1 % (docs/paper/gap1_results.md, "Volume of the depth maps")."""
+    dams: median volume miss 12.2 -> 7.3 % (docs/paper/gap1_results.md, "Volume of the depth maps")."""
     deep = np.nan_to_num(depth, nan=-1.0) > seen_m + .01
     h = float(np.nanmax(depth)) - seen_m
     if not deep.any() or h <= .5:
