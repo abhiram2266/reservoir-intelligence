@@ -1,11 +1,13 @@
 {
  "full_level_m": 108.33028,
- "deep_source": "3D-LAKES L2 (shift -2.5 m)",
+ "deep_source": "power-law shape to the riverbed (exponent 1.0, set by our capacity answer)",
  "max_depth_m": 29.0,
- "mean_depth_m": 18.9,
+ "mean_depth_m": 16.5,
  "measured_share": 0.462,
- "volume_mcm": 51.9,
+ "volume_mcm": 45.2,
  "lowest_seen_m": 93.27098000000001,
  "highest_seen_m": 108.33028,
- "curve_volume_above_lowest_mcm": 34.7
+ "curve_volume_above_lowest_mcm": 34.7,
+ "capacity_goal_mcm": 45.5,
+ "volume_before_mcm": 43.9
 }

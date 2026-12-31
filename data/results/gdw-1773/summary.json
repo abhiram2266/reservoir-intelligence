@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1773",
  "name": "Jirgo",
- "updated": "2026-12-30T22:43:34",
+ "updated": "2026-12-31T08:44:55",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 461,
+    "levels": 460,
     "pairs": 314,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4520098763,
-      "points": 130
+      "points": 131
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -40,15 +40,17 @@
      }
     }
    },
-   "seconds": 4.0
+   "seconds": 12.0
   },
   "storage": {
    "status": "ok",
    "info": {
-    "eras": [],
+    "eras": [
+     "2019-2026"
+    ],
     "comparisons": 0
    },
-   "seconds": 0.0
+   "seconds": 41.5
   },
   "catchment": {
    "status": "ok",

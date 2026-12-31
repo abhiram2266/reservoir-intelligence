@@ -18,8 +18,8 @@
   "in_range": true,
   "independent": true
  },
- "type": "II",
- "shape_factor_m": 2.88,
+ "type": "III",
+ "shape_factor_m": 2.15,
  "px_m2": 886.219812388791,
  "placement": "full",
  "contrast": 0.813,

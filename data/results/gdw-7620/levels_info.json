@@ -12,15 +12,28 @@
    "status": "not in CEA daily hydro reports"
   },
   "CWC weekly bulletin": {
-   "status": "not in CWC weekly bulletins"
+   "status": "ok",
+   "name": "MEJA",
+   "points": 301,
+   "first": "2020-10-12",
+   "last": "2026-12-10",
+   "frl_m": 178.0
   }
  },
  "alignment": [
   {
-   "source": "SWOT",
+   "source": "CWC weekly bulletin",
    "role": "reference datum",
+   "points": 301
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -0.659,
+   "agreement_m": 0.213,
+   "common_days": 99,
    "points": 252
   }
  ],
- "updated": "2026-12-31T01:22:47"
+ "updated": "2026-12-31T08:44:28"
 }

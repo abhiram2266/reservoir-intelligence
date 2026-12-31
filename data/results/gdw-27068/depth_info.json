@@ -2,10 +2,23 @@
  "full_level_m": 381.638804249955,
  "deep_source": "not measured (no altimeter or gauge levels; terrain levels stop at the lowest seen level)",
  "max_depth_m": 9.8,
- "mean_depth_m": 2.3,
- "measured_share": 1.0,
+ "mean_depth_m": 2.2,
+ "measured_share": 0.942,
  "volume_mcm": 40.6,
  "lowest_seen_m": 369.19444444444446,
- "highest_seen_m": 381.638804249955,
- "curve_volume_above_lowest_mcm": 39.5
+ "highest_seen_m": 381.6386879164416,
+ "curve_volume_above_lowest_mcm": 39.5,
+ "laser_fix": {
+  "applied": true,
+  "points": 31,
+  "passes": 3,
+  "median_gap_m": 0.54,
+  "cells_changed_share": 0.3278,
+  "volume_moved_mcm": 0.0,
+  "volume_put_back_mcm": 0.0,
+  "volume_dropped_mcm": 0.0,
+  "deep_scaled_by": 0.0,
+  "note": "modelled deep bed shaped by the dry-ground heights ICESat-2 measured near its tracks, then scaled to keep the volume the area-level curve gives (no cell deeper than the model's deepest)"
+ },
+ "max_depth_before_laser_m": 9.8
 }

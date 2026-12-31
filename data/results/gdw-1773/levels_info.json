@@ -3,7 +3,7 @@
   "SWOT": {
    "status": "ok",
    "lake_id": 4520098763,
-   "points": 130
+   "points": 131
   },
   "DAHITI": {
    "status": "no DAHITI target for this reservoir"
@@ -20,6 +20,7 @@
    "frl_m": 98.2
   }
  },
+ "impossible_readings_dropped": 2,
  "alignment": [
   {
    "source": "CWC weekly bulletin",
@@ -29,11 +30,11 @@
   {
    "source": "SWOT",
    "role": "aligned",
-   "offset_m": 0.08,
-   "agreement_m": 0.112,
+   "offset_m": 0.088,
+   "agreement_m": 0.111,
    "common_days": 56,
-   "points": 130
+   "points": 131
   }
  ],
- "updated": "2026-12-30T22:43:34"
+ "updated": "2026-12-31T08:44:13"
 }
