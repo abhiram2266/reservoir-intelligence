@@ -238,6 +238,13 @@ def lean(static):
         if b.tell() < f.stat().st_size: f.write_bytes(b.getvalue())
 
 
+def only_these(j, ids):
+    """The map's dams and its totals, for the dams that are online."""
+    F = j["geojson"]["features"] = [f for f in j["geojson"]["features"] if f["properties"]["rid"] in ids]; P = [f["properties"] for f in F]
+    j["summary"].update(total_dams=len(P), total_cap_mcm=round(sum(p.get("cap") or 0 for p in P)), analysed=sum(bool(p.get("an")) for p in P))
+    return j
+
+
 def swap(t, a, b):
     if t.count(a) != 1: raise RuntimeError(f"page text changed, fix build.py: {a[:60]!r} found {t.count(a)} times")
     return t.replace(a, b)
@@ -250,7 +257,7 @@ def main():
     for p in ("static", "d"): shutil.rmtree(out / p, ignore_errors=True)          # keeps .vercel (the project link)
     out.mkdir(parents=True, exist_ok=True); shutil.copytree(ROOT / "web", out / "static")
     lean(out / "static")
-    ids = only or [r for r in store.processed_ids() if store.exists(r, "water_now")]          # nothing to show without an outline; day = f"{date.today():%d %b %Y}"
+    ids = only or [r for r in store.processed_ids() if store.exists(r, "water_now") and store.exists(r, "sediment") and store.exists(r, "depth_info")]     # complete dams only (user, 2026-12-31); day = f"{date.today():%d %b %Y}"
     h = (ROOT / "web/index.html").read_text(encoding="utf-8")
     (out / "index.html").write_text(swap(h, "</head>", '<script src="/shim.js"></script>\n</head>'), encoding="utf-8"); (out / "static/index.html").unlink()
     (out / "shim.js").write_text((HERE / "shim.js").read_text(encoding="utf-8").replace("__SAVED__", f"{date.today():%d %b %Y}"), encoding="utf-8"); shutil.copy(HERE / "view.html", out / "view.html")
@@ -261,6 +268,7 @@ def main():
     for name, fn in (("benchmark", A.benchmark), ("reservoirs", A.reservoirs), ("live/india", A.live_india), ("india/dams", A.india_dams)): 
         j = call(fn)
         if name == "reservoirs": j = [r for r in j if r["rid"] in ids]
+        if name == "india/dams": j = only_these(j, set(ids))
         put(out / "d" / f"{name}.gz", j)
     R = [r for r in call(A.reservoirs) if r["rid"] in ids]; done = {r for r in ids if store.exists(r, "summary")}
     put(out / "d/search.gz", [{"gdw_id": int(r["rid"][4:]) if r["rid"].startswith("gdw-") else None, "rid": r["rid"], "name": r["name"], "river": r["river"], "state": r["state"], "cap_mcm": r["cap_mcm"], "analysed": r["rid"] in done} for r in R])
