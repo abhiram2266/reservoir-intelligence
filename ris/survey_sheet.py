@@ -423,6 +423,7 @@ table{{border-collapse:collapse;width:100%;background:var(--paper)}} th,td{{bord
 .cap th{{background:#f1f3f0;font-weight:600}} .sum small{{color:#4b5a63}} .life{{margin-top:0}}
 @media (max-width:760px){{.curves{{grid-template-columns:1fr}}}}
 @media print{{body{{background:#fff}} main{{padding:0}} .sheet{{break-inside:avoid}}}}
+@media (max-width:640px){{header{{flex-direction:column;align-items:flex-start;gap:12px}}table{{display:block;overflow-x:auto}}}}
 </style></head><body><main>
 <header><div><h1>{name}</h1><p>Survey-style sheet produced by RIS from satellite data and models</p></div><div class="stamp">{stamp}</div></header>
 {d1}{d2}

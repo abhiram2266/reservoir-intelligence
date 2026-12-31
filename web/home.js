@@ -145,7 +145,7 @@ export async function home(app) {
 export async function allReservoirs(app) {
   const list = await api('/api/reservoirs');
   app.append(h(`<section><h1>All analysed reservoirs</h1>
-    <p class="muted">${list.length} reservoirs have results. To add another, find it with the search box and choose Analyse.</p>
+    <p class="muted">${list.length} reservoirs have results.${window.RIS_ONLINE ? '' : ' To add another, find it with the search box and choose Analyse.'}</p>
     <table id="at"><thead><tr><th>Reservoir</th><th>River</th><th>State</th><th class="n">Built</th><th class="n">Original capacity</th></tr></thead>
     <tbody>${list.map((r) => `<tr class="click" data-rid="${r.rid}"><td>${esc(r.name)}</td><td class="muted">${esc(r.river || '')}</td>
       <td class="muted">${esc(r.state || '')}</td><td class="n">${r.year ? Math.round(r.year) : '–'}</td><td class="n">${fmt(r.cap_mcm, 0, 'MCM')}</td></tr>`).join('')}</tbody></table></section>`));

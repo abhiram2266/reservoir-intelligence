@@ -160,7 +160,7 @@ tr.click { cursor: pointer; } tr.click:hover td { background: var(--basin); colo
 iframe.viewer { width: 100%; border: 1px solid var(--rule); border-radius: var(--radius); display: block; background: var(--abyss); }
 
 @media (max-width: 900px) {
-  .bar { gap: 14px; padding: 10px 16px; } .links { display: none; }
+  .bar { gap: 14px; padding: 10px 16px; flex-wrap: wrap; } .links { gap: 18px; }
   main { padding: 28px 16px 64px; }
   .rhead, .hero, .split, .cols2 { grid-template-columns: 1fr; }
   .trust .t { grid-template-columns: 1fr; gap: 4px; }
@@ -633,3 +633,10 @@ body { overflow-x: clip; }
 .inshort dt { color: #8a959b; font-size: .92rem; }
 .inshort dd { margin: 0; font-size: 1.05rem; line-height: 1.55; }
 @media (max-width: 640px) { .inshort div { grid-template-columns: 1fr; gap: 2px; } }
+
+/* phones: wide tables scroll inside themselves, the map page text sits on a dark panel, the bar takes two rows */
+@media (max-width: 900px) {
+  #app table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .side { background: linear-gradient(0deg, rgba(0,0,0,.92) 80%, rgba(0,0,0,0)); }
+}
+@media (max-width: 640px) { .bar .search { order: 3; flex: 1 0 100%; } }
