@@ -1,7 +1,7 @@
 // Router, search box, and the two top-level pages (accuracy home, all reservoirs).
 import { api, post, forget, esc, fmt, h, disposeCharts } from './lib.js';
 import { disposeMaps } from './map.js';
-import { home, allReservoirs } from './home.js';
+import { allReservoirs } from './home.js';
 import { reservoirPage } from './reservoir.js';
 import { intro } from './intro.js';
 import { story } from './story.js';
@@ -17,7 +17,6 @@ async function route() {
   try {
     if (a === 'r' && rid) await reservoirPage(app, rid, section || 'overview');
     else if (a === 'all') await allReservoirs(app);
-    else if (a === 'india') await home(app);
     else if (a === 'map') await intro(app);
     else await story(app);
   } catch (e) {
