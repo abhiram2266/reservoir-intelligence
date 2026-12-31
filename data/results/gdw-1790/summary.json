@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1790",
  "name": "Massanjore",
- "updated": "2026-12-23T08:14:23",
+ "updated": "2026-12-30T22:47:00",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 690,
+    "levels": 691,
     "pairs": 573,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530728693,
-      "points": 132
+      "points": 133
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 7.1
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 13.7
+   "seconds": 3.0
   },
   "catchment": {
    "status": "ok",

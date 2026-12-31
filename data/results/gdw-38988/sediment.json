@@ -2,6 +2,7 @@
  "year_built": 2016.0,
  "rate_mcm_yr": 2.067706553938964,
  "original_mcm": 210.3,
+ "original_source": null,
  "anchor": null,
  "kind": "modelled",
  "rate_lo_mcm_yr": 0.24915356308216946,
@@ -13,7 +14,12 @@
  "type": "III",
  "shape_factor_m": 2.18,
  "px_m2": 821.5415246568962,
- "placement": "even (no river inlet found)",
+ "placement": "full",
+ "contrast": 0.813,
+ "main_inlet": [
+  75.92997,
+  24.10337
+ ],
  "now_year": 2026,
  "loss_now_mcm": 20.7,
  "loss_now_lo_mcm": 2.5,

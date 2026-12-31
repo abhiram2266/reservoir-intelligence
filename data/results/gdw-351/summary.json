@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-351",
  "name": "Nagarjuna Sagar (Nagarjuna)",
- "updated": "2026-12-23T13:04:27",
+ "updated": "2026-12-31T00:43:22",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3507,
+    "levels": 3508,
     "pairs": 427,
     "sources": {
      "SWOT": {
@@ -33,9 +33,9 @@
      "CEA official": {
       "status": "ok",
       "name": "NAGARJUN SAGAR",
-      "points": 3365,
+      "points": 3366,
       "first": "2017-05-07",
-      "last": "2026-12-22",
+      "last": "2026-12-23",
       "frl_m": 179.83,
       "mddl_m": 150.88
      },
@@ -49,7 +49,7 @@
      }
     }
    },
-   "seconds": 25.5
+   "seconds": 9.4
   },
   "storage": {
    "status": "ok",
@@ -60,7 +60,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 25.8
+   "seconds": 5.5
   },
   "catchment": {
    "status": "ok",

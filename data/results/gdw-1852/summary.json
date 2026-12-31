@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1852",
  "name": "Ravishankar Sagar",
- "updated": "2026-12-30T09:51:13",
+ "updated": "2026-12-30T23:14:03",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
    "status": "ok",
    "info": {
     "levels": 2223,
-    "pairs": 419,
+    "pairs": 420,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -45,7 +45,8 @@
       "points": 1690
      }
     }
-   }
+   },
+   "seconds": 4.8
   },
   "storage": {
    "status": "ok",
@@ -56,7 +57,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 26.9
+   "seconds": 2.9
   },
   "catchment": {
    "status": "ok",
@@ -92,7 +93,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "419 pairs"
+    "detail": "420 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

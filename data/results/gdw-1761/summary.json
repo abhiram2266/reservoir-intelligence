@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1761",
  "name": "Umrong",
- "updated": "2026-12-23T08:07:36",
+ "updated": "2026-12-30T22:42:18",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 7.1
+   "seconds": 3.8
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 10.9
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",
@@ -99,7 +99,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "78.5 MCM"
+    "detail": "172.2 MCM"
    },
    {
     "data": "River discharge (gauge)",

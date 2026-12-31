@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7673",
  "name": "Idamalayar",
- "updated": "2026-12-24T04:37:20",
+ "updated": "2026-12-31T01:35:20",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3655,
+    "levels": 3656,
     "pairs": 422,
     "sources": {
      "SWOT": {
@@ -30,9 +30,9 @@
      "CEA official": {
       "status": "ok",
       "name": "IDAMALAYAR",
-      "points": 3554,
+      "points": 3555,
       "first": "2016-10-01",
-      "last": "2026-12-22",
+      "last": "2026-12-23",
       "frl_m": 169.0,
       "mddl_m": 114.99
      },
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 24.2
+   "seconds": 7.1
   },
   "storage": {
    "status": "ok",
@@ -57,7 +57,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 24.9
+   "seconds": 5.4
   },
   "catchment": {
    "status": "ok",
@@ -122,7 +122,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "492.9 MCM"
+    "detail": "1090.0 MCM"
    },
    {
     "data": "River discharge (gauge)",

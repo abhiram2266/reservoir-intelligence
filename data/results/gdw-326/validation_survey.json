@@ -58,9 +58,9 @@
   },
   "source": "power-law shape to the riverbed (exponent 4.9)",
   "bottom_level_m": 180.22,
-  "dead_mcm": 2788.4,
+  "dead_mcm": 2788.5,
   "live_below_seen_mcm": 557.0,
-  "satellite_gross_mcm": 7942.7,
+  "satellite_gross_mcm": 7942.8,
   "gross_comparison": {
    "survey_gross_now_mcm": 9020.0,
    "survey_year": 2003,

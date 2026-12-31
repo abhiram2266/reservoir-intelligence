@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7434",
  "name": "Rengali",
- "updated": "2026-12-18T22:38:26",
+ "updated": "2026-12-31T01:22:33",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3644,
+    "levels": 3650,
     "pairs": 515,
     "sources": {
      "SWOT": {
@@ -33,9 +33,9 @@
      "CEA official": {
       "status": "ok",
       "name": "RENGALI",
-      "points": 3530,
+      "points": 3536,
       "first": "2016-10-01",
-      "last": "2026-12-17",
+      "last": "2026-12-23",
       "frl_m": 123.44,
       "mddl_m": 109.72
      },
@@ -49,7 +49,7 @@
      }
     }
    },
-   "seconds": 10.3
+   "seconds": 9.1
   },
   "storage": {
    "status": "ok",
@@ -60,7 +60,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 5.7
+   "seconds": 5.5
   },
   "catchment": {
    "status": "ok",
@@ -111,7 +111,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "6811.8 MCM"
+    "detail": "5150.0 MCM"
    },
    {
     "data": "River discharge (gauge)",

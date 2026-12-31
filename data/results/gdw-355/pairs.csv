@@ -111,7 +111,7 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2020-04-23,81.327,S2,1.0,248.2,CWC weekly bulletin,0
 2020-05-02,79.015,L8,0.932,247.86,CWC weekly bulletin,2
 2020-05-08,79.795,S2,0.995,247.68,CWC weekly bulletin,2
-2020-05-13,74.975,S2,1.0,247.6445,DAHITI,0
+2020-05-13,74.975,S2,1.0,247.6415,DAHITI,0
 2020-05-23,75.68,S2,1.0,247.5,CWC weekly bulletin,2
 2020-05-28,77.936,S2,1.0,247.35,CWC weekly bulletin,0
 2020-06-02,73.878,S2,0.995,247.31,CEA official,0
@@ -407,4 +407,4 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2026-11-28,97.924,S2,0.975,251.09,CEA official,0
 2026-12-05,89.652,L9,0.866,250.36,CEA official,0
 2026-12-13,82.958,S2,1.0,249.6,CEA official,0
-2026-12-18,81.299,S2,0.96,249.3,CEA official,1
+2026-12-18,81.299,S2,0.96,249.2,CEA official,0

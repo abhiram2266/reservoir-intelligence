@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1925",
  "name": "Kadra",
- "updated": "2026-12-29T21:53:57",
+ "updated": "2026-12-30T23:46:37",
  "steps": {
   "water": {
    "status": "ok",
@@ -37,7 +37,8 @@
       "points": 838
      }
     }
-   }
+   },
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
@@ -47,7 +48,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.1
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",

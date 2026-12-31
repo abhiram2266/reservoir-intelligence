@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-352",
  "name": "Almatti",
- "updated": "2026-12-23T10:21:06",
+ "updated": "2026-12-31T00:46:29",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3582,
+    "levels": 3584,
     "pairs": 352,
     "sources": {
      "SWOT": {
@@ -33,9 +33,9 @@
      "CEA official": {
       "status": "ok",
       "name": "ALMATTI",
-      "points": 3470,
+      "points": 3472,
       "first": "2016-10-01",
-      "last": "2026-12-21",
+      "last": "2026-12-23",
       "frl_m": 519.62,
       "mddl_m": 505.97
      },
@@ -49,7 +49,7 @@
      }
     }
    },
-   "seconds": 26.7
+   "seconds": 11.6
   },
   "storage": {
    "status": "ok",
@@ -59,7 +59,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 23.2
+   "seconds": 5.0
   },
   "catchment": {
    "status": "ok",
@@ -108,7 +108,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "6430.0 MCM"
+    "detail": "3485.0 MCM"
    },
    {
     "data": "River discharge (gauge)",

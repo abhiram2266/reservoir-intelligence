@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1896",
  "name": "Osman Sagar",
- "updated": "2026-12-18T21:31:05",
+ "updated": "2026-12-30T23:34:59",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 5.4
+   "seconds": 3.7
   },
   "storage": {
    "status": "ok",

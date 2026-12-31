@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-10346",
- "name": "Dam near Dargamitta",
- "updated": "2026-12-15T14:46:08",
+ "name": "Nellore Tank",
+ "updated": "2026-12-31T01:39:44",
  "steps": {
   "water": {
    "status": "ok",
@@ -53,7 +53,7 @@
      }
     }
    },
-   "seconds": 4.4
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
@@ -64,7 +64,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 5.0
+   "seconds": 0.1
   },
   "catchment": {
    "status": "ok",
@@ -80,6 +80,12 @@
    "info": {
     "lines": []
    },
+   "seconds": 0.0
+  },
+  "sediment": {
+   "status": "error",
+   "reason": "AttributeError: 'Run' object has no attribute 'step_sediment'",
+   "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\pipeline.py\", line 380, in run\n    info = getattr(self, f\"step_{name}\")()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'Run' object has no attribute 'step_sediment'\n",
    "seconds": 0.0
   }
  },
@@ -108,12 +114,12 @@
    {
     "data": "Catchment (HydroBASINS)",
     "status": "available",
-    "detail": "54,610 km\u00b2"
+    "detail": "32 km\u00b2"
    },
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "245.6 MCM"
+    "detail": "23.7 MCM"
    },
    {
     "data": "River discharge (gauge)",

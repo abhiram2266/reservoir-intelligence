@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1643",
  "name": "Thein Dam",
- "updated": "2026-12-29T19:32:25",
+ "updated": "2026-12-30T22:33:18",
  "steps": {
   "water": {
    "status": "ok",
@@ -41,7 +41,7 @@
      }
     }
    },
-   "seconds": 7.7
+   "seconds": 13.4
   },
   "storage": {
    "status": "ok",
@@ -52,7 +52,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 10.8
+   "seconds": 5.7
   },
   "catchment": {
    "status": "ok",

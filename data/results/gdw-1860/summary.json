@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1860",
  "name": "Erai (Erai Reservoir)",
- "updated": "2026-12-29T19:32:48",
+ "updated": "2026-12-30T23:16:29",
  "steps": {
   "water": {
    "status": "ok",
@@ -17,7 +17,7 @@
    "status": "ok",
    "info": {
     "levels": 97,
-    "pairs": 66,
+    "pairs": 67,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 3.8
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.6
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",
@@ -81,7 +81,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "66 pairs"
+    "detail": "67 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

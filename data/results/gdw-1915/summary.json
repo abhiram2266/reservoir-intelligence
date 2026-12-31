@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1915",
  "name": "Malaprabha",
- "updated": "2026-12-23T09:10:07",
+ "updated": "2026-12-30T23:44:26",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 7.4
+   "seconds": 4.6
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 13.8
+   "seconds": 2.9
   },
   "catchment": {
    "status": "ok",

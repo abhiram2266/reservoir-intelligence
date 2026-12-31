@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-9875",
  "name": "Itiadoh",
- "updated": "2026-12-29T19:34:57",
+ "updated": "2026-12-31T01:36:20",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.0
+   "seconds": 3.7
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.1
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",

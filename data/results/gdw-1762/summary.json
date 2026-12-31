@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1762",
  "name": "Paricha",
- "updated": "2026-12-23T08:08:30",
+ "updated": "2026-12-30T22:42:26",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 7.7
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 11.8
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",

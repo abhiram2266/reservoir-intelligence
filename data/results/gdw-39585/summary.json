@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-39585",
  "name": "Katepurna",
- "updated": "2026-12-23T10:32:55",
+ "updated": "2026-12-31T01:03:06",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 6.6
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 10.6
+   "seconds": 2.1
   },
   "catchment": {
    "status": "ok",
@@ -94,7 +94,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "191.9 MCM"
+    "detail": "97.67 MCM"
    },
    {
     "data": "River discharge (gauge)",

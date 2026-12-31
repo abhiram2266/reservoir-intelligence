@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-26557",
  "name": "Madduvalasa Dam",
- "updated": "2026-12-19T01:48:48",
+ "updated": "2026-12-30T23:59:04",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 198,
-    "pairs": 118,
+    "levels": 200,
+    "pairs": 120,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530365603,
-      "points": 198
+      "points": 200
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.5
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
@@ -79,7 +79,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "118 pairs"
+    "detail": "120 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -94,7 +94,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "394.5 MCM"
+    "detail": "95.51 MCM"
    },
    {
     "data": "River discharge (gauge)",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1905",
  "name": "Yerrakalva",
- "updated": "2026-12-29T22:40:52",
+ "updated": "2026-12-30T23:36:24",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
    "status": "ok",
    "info": {
     "levels": 3324,
-    "pairs": 379,
+    "pairs": 380,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -37,7 +37,8 @@
       "points": 3274
      }
     }
-   }
+   },
+   "seconds": 3.7
   },
   "storage": {
    "status": "ok",
@@ -48,7 +49,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 7.7
+   "seconds": 2.9
   },
   "catchment": {
    "status": "ok",
@@ -84,7 +85,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "379 pairs"
+    "detail": "380 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

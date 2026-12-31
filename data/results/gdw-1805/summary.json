@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1805",
  "name": "Gumti",
- "updated": "2026-12-26T13:43:29",
+ "updated": "2026-12-30T22:51:28",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 6.8
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 16.5
+   "seconds": 2.9
   },
   "catchment": {
    "status": "ok",

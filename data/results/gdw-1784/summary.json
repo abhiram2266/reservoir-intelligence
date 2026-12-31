@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1784",
  "name": "Gangau",
- "updated": "2026-12-18T20:46:28",
+ "updated": "2026-12-30T22:45:30",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 93,
-    "pairs": 123,
+    "levels": 94,
+    "pairs": 126,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4520160353,
-      "points": 93
+      "points": 94
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 5.2
+   "seconds": 4.3
   },
   "storage": {
    "status": "ok",
@@ -79,7 +79,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "123 pairs"
+    "detail": "126 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -89,12 +89,12 @@
    {
     "data": "Catchment (HydroBASINS)",
     "status": "available",
-    "detail": "19,535 km\u00b2"
+    "detail": "19,536 km\u00b2"
    },
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "120.0 MCM"
+    "detail": "56.47 MCM"
    },
    {
     "data": "River discharge (gauge)",

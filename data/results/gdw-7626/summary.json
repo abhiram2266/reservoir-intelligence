@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7626",
  "name": "Dam near Pali",
- "updated": "2026-12-23T09:02:08",
+ "updated": "2026-12-31T01:23:52",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 8.6
+   "seconds": 3.8
   },
   "storage": {
    "status": "ok",
@@ -43,7 +43,7 @@
     "eras": [],
     "comparisons": 0
    },
-   "seconds": 25.0
+   "seconds": 0.0
   },
   "catchment": {
    "status": "ok",

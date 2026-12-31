@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1804",
  "name": "Halali",
- "updated": "2026-12-16T02:51:02",
+ "updated": "2026-12-30T22:50:47",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 262,
+    "levels": 263,
     "pairs": 167,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4520075483,
-      "points": 134
+      "points": 135
      },
      "DAHITI": {
       "status": "ok",
@@ -38,7 +38,7 @@
      }
     }
    },
-   "seconds": 14.2
+   "seconds": 5.1
   },
   "storage": {
    "status": "ok",
@@ -48,7 +48,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.4
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",

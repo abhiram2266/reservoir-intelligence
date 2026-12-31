@@ -94,6 +94,16 @@ def _with_official_names(cat: pd.DataFrame) -> pd.DataFrame:
         if str(cat.at[i, "display_name"]).startswith("Unnamed"):
             cat.at[i, "display_name"] = official + str(cat.at[i, "display_name"])[len("Unnamed dam"):]
         cat.at[i, "search_text"] = f"{cat.at[i, 'search_text']} {' '.join(names).lower()}"
+    # Names proved by an official station: same place, same full level, same capacity (data/official/dam_names.csv holds the proof)
+    from .config import ROOT as _root
+    f = _root / "data" / "official" / "dam_names.csv"
+    if f.exists():
+        proved = pd.read_csv(f).set_index("gdw_id").name.to_dict()
+        for i in cat.index[cat.gdw_id.isin(list(proved)) & cat.display_name.astype(str).str.startswith("Unnamed")]:
+            nm = proved[int(cat.at[i, "gdw_id"])]
+            cat.at[i, "display_name"] = nm + str(cat.at[i, "display_name"])[len("Unnamed dam"):]
+            cat.at[i, "alt_name"] = nm if pd.isna(cat.at[i, "alt_name"]) else f"{cat.at[i, 'alt_name']} {nm}"
+            cat.at[i, "search_text"] = f"{cat.at[i, 'search_text']} {nm.lower()}"
     # OpenStreetMap names for dams the catalogue leaves unnamed (scripts/build_osm_layers.py)
     import json, os
     from .config import ROOT

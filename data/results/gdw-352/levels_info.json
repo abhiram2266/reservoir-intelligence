@@ -14,9 +14,9 @@
   "CEA official": {
    "status": "ok",
    "name": "ALMATTI",
-   "points": 3470,
+   "points": 3472,
    "first": "2016-10-01",
-   "last": "2026-12-21",
+   "last": "2026-12-23",
    "frl_m": 519.62,
    "mddl_m": 505.97
   },
@@ -33,7 +33,7 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3470
+   "points": 3472
   },
   {
    "source": "CWC weekly bulletin",
@@ -60,5 +60,5 @@
    "points": 87
   }
  ],
- "updated": "2026-12-23T10:20:43"
+ "updated": "2026-12-31T00:46:24"
 }

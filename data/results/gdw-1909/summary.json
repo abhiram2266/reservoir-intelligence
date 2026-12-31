@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1909",
  "name": "Buggavagu",
- "updated": "2026-12-23T12:53:22",
+ "updated": "2026-12-30T23:37:16",
  "steps": {
   "water": {
    "status": "ok",
@@ -17,7 +17,7 @@
    "status": "ok",
    "info": {
     "levels": 80,
-    "pairs": 43,
+    "pairs": 44,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 7.4
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 12.9
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",
@@ -81,7 +81,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "43 pairs"
+    "detail": "44 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

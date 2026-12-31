@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-9474",
  "name": "Pagara",
- "updated": "2026-12-23T10:59:55",
+ "updated": "2026-12-31T01:35:46",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 7.4
+   "seconds": 4.2
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 11.0
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",
@@ -96,7 +96,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "256.2 MCM"
+    "detail": "120.485 MCM"
    },
    {
     "data": "River discharge (gauge)",

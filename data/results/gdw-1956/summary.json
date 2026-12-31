@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1956",
  "name": "Parambikulam",
- "updated": "2026-12-30T08:52:50",
+ "updated": "2026-12-30T23:54:13",
  "steps": {
   "water": {
    "status": "ok",
@@ -38,7 +38,8 @@
       "frl_m": 556.26
      }
     }
-   }
+   },
+   "seconds": 3.7
   },
   "storage": {
    "status": "ok",
@@ -49,7 +50,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 22.4
+   "seconds": 2.8
   },
   "catchment": {
    "status": "ok",

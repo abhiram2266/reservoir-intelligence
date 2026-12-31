@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1838",
  "name": "Totladoh",
- "updated": "2026-12-30T09:55:07",
+ "updated": "2026-12-30T23:06:52",
  "steps": {
   "water": {
    "status": "ok",
@@ -38,7 +38,8 @@
       "frl_m": 490.0
      }
     }
-   }
+   },
+   "seconds": 4.1
   },
   "storage": {
    "status": "ok",
@@ -49,7 +50,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 22.4
+   "seconds": 2.9
   },
   "catchment": {
    "status": "ok",

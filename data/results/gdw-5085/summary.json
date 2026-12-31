@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-5085",
  "name": "Vir Baji Pasalkar",
- "updated": "2026-12-29T19:34:21",
+ "updated": "2026-12-31T01:05:31",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 3.9
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.2
+   "seconds": 2.5
   },
   "catchment": {
    "status": "ok",

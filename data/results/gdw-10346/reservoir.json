@@ -1,6 +1,6 @@
 {
  "id": "gdw-10346",
- "name": "Dam near Dargamitta",
+ "name": "Nellore Tank",
  "lon": 79.964068,
  "lat": 14.446825,
  "country": "India",
@@ -9,12 +9,12 @@
  "attrs": {
   "dam_name": null,
   "res_name": null,
-  "alt_name": null,
+  "alt_name": "Nellore Tank",
   "admin_unit": "Andhra Pradesh",
   "near_city": null,
   "year_dam": null,
   "area_skm": 13.453,
-  "cap_mcm": 245.6,
+  "cap_mcm": 23.7,
   "catch_skm": 37.0,
   "elev_masl": 19.0,
   "depth_m": 18.3,
@@ -23,7 +23,8 @@
   "dis_avg_ls": 345.0,
   "grand_id": 0,
   "hylak_id": 179024,
-  "hybas_l12": 4121585360
+  "hybas_l12": 4121585360,
+  "cap_source": "Andhra Pradesh reservoir list (design capacity)"
  },
  "polygon": {
   "type": "Polygon",

@@ -11,9 +11,9 @@
   "CEA official": {
    "status": "ok",
    "name": "IDUKKI",
-   "points": 3542,
+   "points": 3543,
    "first": "2016-10-01",
-   "last": "2026-12-22",
+   "last": "2026-12-23",
    "frl_m": 732.35,
    "mddl_m": 694.94
   },
@@ -30,7 +30,7 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3542
+   "points": 3543
   },
   {
    "source": "CWC weekly bulletin",
@@ -49,5 +49,5 @@
    "points": 68
   }
  ],
- "updated": "2026-12-24T04:13:59"
+ "updated": "2026-12-30T23:55:12"
 }

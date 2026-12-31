@@ -13,7 +13,7 @@
  "satellite_check": {
   "model_only_mcm": 23.3,
   "satellite_mcm": 14.4,
-  "seen_share": 0.879
+  "seen_share": 0.876
  },
  "dead_zone": {
   "dead0_mcm": 8.73,

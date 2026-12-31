@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-326",
  "name": "Rihand (Govind Ballabah Pant)",
- "updated": "2026-12-23T09:50:42",
+ "updated": "2026-12-31T00:03:47",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3690,
+    "levels": 3693,
     "pairs": 618,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4520104473,
-      "points": 121
+      "points": 122
      },
      "DAHITI": {
       "status": "ok",
@@ -33,9 +33,9 @@
      "CEA official": {
       "status": "ok",
       "name": "RIHAND",
-      "points": 3506,
+      "points": 3508,
       "first": "2016-10-01",
-      "last": "2026-12-21",
+      "last": "2026-12-23",
       "frl_m": 268.22,
       "mddl_m": 252.98
      },
@@ -49,7 +49,7 @@
      }
     }
    },
-   "seconds": 24.9
+   "seconds": 10.7
   },
   "storage": {
    "status": "ok",
@@ -61,7 +61,7 @@
     ],
     "comparisons": 2
    },
-   "seconds": 27.6
+   "seconds": 6.0
   },
   "catchment": {
    "status": "ok",

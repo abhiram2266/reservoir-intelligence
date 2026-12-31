@@ -502,3 +502,4 @@ date,sensor,area_km2,area_visible_km2,clear_frac,usable,zone_km2,threshold_occ,p
 2026-12-06,L8,15.163,14.248,0.906,True,17.923,76.0,,False
 2026-12-14,L9,15.146,13.115,0.829,True,17.923,74.0,,False
 2026-12-21,L9,15.899,15.899,1.0,True,17.923,73.0,,False
+2026-12-28,S2,15.671,15.135,0.956,True,17.923,73.0,,False

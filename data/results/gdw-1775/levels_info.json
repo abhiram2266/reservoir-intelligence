@@ -3,13 +3,13 @@
   "SWOT": {
    "status": "ok",
    "lake_id": 4520007673,
-   "points": 188
+   "points": 189
   },
   "DAHITI": {
    "status": "ok",
    "dahiti_id": 13037,
    "target": "Shahjad, Reservoir",
-   "points": 671
+   "points": 673
   },
   "CEA official": {
    "status": "not in CEA daily hydro reports"
@@ -22,16 +22,16 @@
   {
    "source": "DAHITI",
    "role": "reference datum",
-   "points": 671
+   "points": 673
   },
   {
    "source": "SWOT",
    "role": "aligned",
-   "offset_m": 0.752,
-   "agreement_m": 0.216,
-   "common_days": 49,
-   "points": 188
+   "offset_m": 0.731,
+   "agreement_m": 0.199,
+   "common_days": 51,
+   "points": 189
   }
  ],
- "updated": "2026-12-15T23:10:44"
+ "updated": "2026-12-30T22:43:50"
 }

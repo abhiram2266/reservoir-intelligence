@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1759",
  "name": "Maudaha",
- "updated": "2026-12-24T03:54:07",
+ "updated": "2026-12-30T22:41:56",
  "steps": {
   "water": {
    "status": "ok",
@@ -17,7 +17,7 @@
    "status": "ok",
    "info": {
     "levels": 378,
-    "pairs": 274,
+    "pairs": 273,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 7.7
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 11.0
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",
@@ -84,7 +84,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "274 pairs"
+    "detail": "273 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

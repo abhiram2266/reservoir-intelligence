@@ -4376,5 +4376,22 @@
   },
   "from_hidden_km2": null,
   "to_hidden_km2": 9.02
+ },
+ {
+  "from_date": "2026-12-10",
+  "to_date": "2026-12-27",
+  "from_sensor": "L9",
+  "to_sensor": "S2",
+  "days": 17,
+  "from_km2": 15.2,
+  "to_km2": 14.9,
+  "change_km2": -0.3,
+  "change_pct": -2.0,
+  "exposed_km2": 0.02,
+  "flooded_km2": 0.0,
+  "from_hidden": null,
+  "to_hidden": null,
+  "from_hidden_km2": 0.0,
+  "to_hidden_km2": 0.0
  }
 ]

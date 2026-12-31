@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1885",
  "name": "Jalaput",
- "updated": "2026-12-23T08:49:11",
+ "updated": "2026-12-30T23:28:44",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3619,
+    "levels": 3621,
     "pairs": 470,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530362263,
-      "points": 112
+      "points": 113
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -30,9 +30,9 @@
      "CEA official": {
       "status": "ok",
       "name": "MACHKUND",
-      "points": 3512,
+      "points": 3514,
       "first": "2016-10-03",
-      "last": "2026-12-21",
+      "last": "2026-12-23",
       "frl_m": 838.2,
       "mddl_m": 513.59
      },
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 26.6
+   "seconds": 7.5
   },
   "storage": {
    "status": "ok",
@@ -57,7 +57,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 24.9
+   "seconds": 5.4
   },
   "catchment": {
    "status": "ok",

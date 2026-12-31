@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7621",
  "name": "Ghaghar Reservoir",
- "updated": "2026-12-25T19:14:42",
+ "updated": "2026-12-31T01:23:00",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 7.8
+   "seconds": 4.5
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 12.4
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",
@@ -96,7 +96,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "199.3 MCM"
+    "detail": "129.41 MCM"
    },
    {
     "data": "River discharge (gauge)",

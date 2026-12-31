@@ -3,7 +3,7 @@
   "SWOT": {
    "status": "ok",
    "lake_id": 4530362263,
-   "points": 112
+   "points": 113
   },
   "DAHITI": {
    "status": "no DAHITI target for this reservoir"
@@ -11,9 +11,9 @@
   "CEA official": {
    "status": "ok",
    "name": "MACHKUND",
-   "points": 3512,
+   "points": 3514,
    "first": "2016-10-03",
-   "last": "2026-12-21",
+   "last": "2026-12-23",
    "frl_m": 838.2,
    "mddl_m": 513.59
   },
@@ -30,7 +30,7 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3512
+   "points": 3514
   },
   {
    "source": "CWC weekly bulletin",
@@ -43,11 +43,11 @@
   {
    "source": "SWOT",
    "role": "aligned",
-   "offset_m": -12.079,
-   "agreement_m": 0.102,
-   "common_days": 112,
-   "points": 112
+   "offset_m": -12.078,
+   "agreement_m": 0.104,
+   "common_days": 113,
+   "points": 113
   }
  ],
- "updated": "2026-12-23T08:48:46"
+ "updated": "2026-12-30T23:28:39"
 }

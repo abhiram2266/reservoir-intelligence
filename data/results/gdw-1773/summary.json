@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1773",
  "name": "Jirgo",
- "updated": "2026-12-15T20:22:49",
+ "updated": "2026-12-30T22:43:34",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 6.5
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
@@ -48,7 +48,7 @@
     "eras": [],
     "comparisons": 0
    },
-   "seconds": 4.8
+   "seconds": 0.0
   },
   "catchment": {
    "status": "ok",

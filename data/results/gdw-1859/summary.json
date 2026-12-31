@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1859",
  "name": "Madhuban",
- "updated": "2026-12-20T10:54:57",
+ "updated": "2026-12-30T23:16:00",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 101,
-    "pairs": 77,
+    "levels": 102,
+    "pairs": 78,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4540022953,
-      "points": 101
+      "points": 102
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 6.8
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 9.0
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",
@@ -81,7 +81,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "77 pairs"
+    "detail": "78 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -96,7 +96,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "567.0 MCM"
+    "detail": "524.857 MCM"
    },
    {
     "data": "River discharge (gauge)",

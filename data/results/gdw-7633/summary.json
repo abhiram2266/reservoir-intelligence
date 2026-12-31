@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7633",
  "name": "Dam near Kamthi",
- "updated": "2026-12-18T22:42:35",
+ "updated": "2026-12-31T01:25:12",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.8
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.5
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",
@@ -94,7 +94,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "324.5 MCM"
+    "detail": "180.98 MCM"
    },
    {
     "data": "River discharge (gauge)",

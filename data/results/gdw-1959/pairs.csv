@@ -280,4 +280,5 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2026-11-23,41.526,S2,1.0,722.04,CEA official,0
 2026-12-03,40.719,S2,0.901,721.96,CEA official,0
 2026-12-05,40.695,L9,0.925,721.62,CEA official,0
+2026-12-13,39.489,L8,0.878,721.27,CEA official,0
 2026-12-21,40.449,L9,1.0,720.86,CEA official,0

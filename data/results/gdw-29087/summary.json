@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-29087",
  "name": "Dam near Mirjapur",
- "updated": "2026-12-12T15:39:16",
+ "updated": "2026-12-31T00:01:17",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 48,
+    "levels": 49,
     "pairs": 58,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530192653,
-      "points": 48
+      "points": 49
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 62.6
+   "seconds": 3.7
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 19.6
+   "seconds": 0.0
   },
   "catchment": {
    "status": "ok",

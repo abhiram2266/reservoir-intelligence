@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7628",
- "name": "Unnamed dam",
- "updated": "2026-12-20T11:13:01",
+ "name": "Panam Dam",
+ "updated": "2026-12-31T01:39:41",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 5.1
+   "seconds": 4.3
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.5
+   "seconds": 7.2
   },
   "catchment": {
    "status": "ok",
@@ -63,6 +63,12 @@
      "satellite"
     ]
    },
+   "seconds": 0.0
+  },
+  "sediment": {
+   "status": "error",
+   "reason": "AttributeError: 'Run' object has no attribute 'step_sediment'",
+   "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\pipeline.py\", line 380, in run\n    info = getattr(self, f\"step_{name}\")()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'Run' object has no attribute 'step_sediment'\n",
    "seconds": 0.0
   }
  },
@@ -96,7 +102,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "334.6 MCM"
+    "detail": "578.185 MCM"
    },
    {
     "data": "River discharge (gauge)",

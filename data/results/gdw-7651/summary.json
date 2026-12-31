@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7651",
  "name": "Satiguda Dam",
- "updated": "2026-12-29T19:34:43",
+ "updated": "2026-12-31T01:29:32",
  "steps": {
   "water": {
    "status": "ok",
@@ -38,7 +38,7 @@
      }
     }
    },
-   "seconds": 5.0
+   "seconds": 5.5
   },
   "storage": {
    "status": "ok",
@@ -48,7 +48,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.3
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",

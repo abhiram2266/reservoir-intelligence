@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-347",
  "name": "Singur",
- "updated": "2026-12-24T04:26:13",
+ "updated": "2026-12-31T00:39:06",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 7.3
+   "seconds": 4.5
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 11.4
+   "seconds": 2.5
   },
   "catchment": {
    "status": "ok",
@@ -99,7 +99,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "850.2 MCM"
+    "detail": "847.0 MCM"
    },
    {
     "data": "River discharge (gauge)",

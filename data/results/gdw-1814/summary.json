@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1814",
  "name": "Chandil",
- "updated": "2026-12-18T21:12:28",
+ "updated": "2026-12-30T22:57:40",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 64,
+    "levels": 65,
     "pairs": 54,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530662143,
-      "points": 64
+      "points": 65
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 5.3
+   "seconds": 3.8
   },
   "storage": {
    "status": "ok",

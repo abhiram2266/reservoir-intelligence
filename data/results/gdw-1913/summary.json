@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1913",
  "name": "Narayanapura",
- "updated": "2026-12-23T09:05:22",
+ "updated": "2026-12-30T23:41:45",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 870,
+    "levels": 871,
     "pairs": 375,
     "sources": {
      "SWOT": {
@@ -28,7 +28,7 @@
       "status": "ok",
       "dahiti_id": 40381,
       "target": "Narayanapura, Reservoir",
-      "points": 121
+      "points": 122
      },
      "CEA official": {
       "status": "not in CEA daily hydro reports"
@@ -43,7 +43,7 @@
      }
     }
    },
-   "seconds": 11.3
+   "seconds": 5.9
   },
   "storage": {
    "status": "ok",
@@ -54,7 +54,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 14.2
+   "seconds": 2.9
   },
   "catchment": {
    "status": "ok",

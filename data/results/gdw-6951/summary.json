@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-6951",
  "name": "Indirasagar",
- "updated": "2026-12-24T14:33:04",
+ "updated": "2026-12-31T01:11:23",
  "steps": {
   "water": {
    "status": "ok",
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 26.9
+   "seconds": 8.2
   },
   "storage": {
    "status": "ok",
@@ -57,7 +57,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 5.1
+   "seconds": 0.9
   },
   "catchment": {
    "status": "ok",
@@ -108,7 +108,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "9750.0 MCM"
+    "detail": "12220.0 MCM"
    },
    {
     "data": "River discharge (gauge)",

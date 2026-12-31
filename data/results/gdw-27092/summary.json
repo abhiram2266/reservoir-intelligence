@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-27092",
  "name": "Dam near Thadoli",
- "updated": "2026-12-23T09:31:11",
+ "updated": "2026-12-31T01:37:40",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 441,
-    "pairs": 441,
+    "levels": 442,
+    "pairs": 442,
     "sources": {
      "SWOT": {
       "status": "no SWOT prior lake found for this reservoir"
@@ -41,17 +41,17 @@
       "a0_km2": 0.211,
       "dem_error_m": 2.0,
       "status": "ok",
-      "images": 441,
+      "images": 442,
       "range_m": [
        251.0,
        255.62
       ],
       "measured_above_m": 250,
-      "points": 441
+      "points": 442
      }
     }
    },
-   "seconds": 121.7
+   "seconds": 0.5
   },
   "storage": {
    "status": "ok",
@@ -62,7 +62,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.4
+   "seconds": 0.4
   },
   "catchment": {
    "status": "ok",
@@ -98,7 +98,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "441 pairs"
+    "detail": "442 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -113,7 +113,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "308.4 MCM"
+    "detail": "27.75 MCM"
    },
    {
     "data": "River discharge (gauge)",

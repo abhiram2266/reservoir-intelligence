@@ -18,14 +18,16 @@
   "catch_skm": 542.0,
   "elev_masl": 345.0,
   "depth_m": 18.0,
-  "dam_hgt_m": null,
+  "dam_hgt_m": 27.96,
   "main_use": null,
   "dis_avg_ls": 3265.0,
   "grand_id": 0,
   "hylak_id": 15624,
   "hybas_l12": 4121551970,
   "cap_source": "National Register of Specified Dams 2025",
-  "year_source": "National Register of Specified Dams 2025"
+  "year_source": "National Register of Specified Dams 2025",
+  "dam_type": "earthen",
+  "dam_hgt_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

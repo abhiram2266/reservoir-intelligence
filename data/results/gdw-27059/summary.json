@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-27059",
  "name": "Dam near Baga Ka Khera",
- "updated": "2026-12-23T09:27:23",
+ "updated": "2026-12-30T23:59:36",
  "steps": {
   "water": {
    "status": "ok",
@@ -17,7 +17,7 @@
    "status": "ok",
    "info": {
     "levels": 50,
-    "pairs": 48,
+    "pairs": 49,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 7.6
+   "seconds": 3.8
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 0.2
+   "seconds": 0.0
   },
   "catchment": {
    "status": "ok",
@@ -81,7 +81,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "48 pairs"
+    "detail": "49 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -96,7 +96,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "207.6 MCM"
+    "detail": "55.75 MCM"
    },
    {
     "data": "River discharge (gauge)",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7392",
  "name": "Tuirial",
- "updated": "2026-12-25T00:10:06",
+ "updated": "2026-12-31T01:19:52",
  "steps": {
   "water": {
    "status": "ok",
@@ -38,7 +38,7 @@
      }
     }
    },
-   "seconds": 1.5
+   "seconds": 0.2
   },
   "storage": {
    "status": "ok",
@@ -48,7 +48,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 0.2
+   "seconds": 0.0
   },
   "catchment": {
    "status": "ok",

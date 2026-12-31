@@ -11,9 +11,9 @@
   "CEA official": {
    "status": "ok",
    "name": "PONG",
-   "points": 3536,
+   "points": 3538,
    "first": "2016-10-01",
-   "last": "2026-12-21",
+   "last": "2026-12-23",
    "frl_m": 426.72,
    "mddl_m": 384.05
   },
@@ -30,7 +30,7 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3536
+   "points": 3538
   },
   {
    "source": "CWC weekly bulletin",
@@ -49,5 +49,5 @@
    "points": 108
   }
  ],
- "updated": "2026-12-23T09:34:20"
+ "updated": "2026-12-31T00:02:01"
 }

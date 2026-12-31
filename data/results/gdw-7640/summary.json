@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7640",
  "name": "Tansa Dam",
- "updated": "2026-12-20T11:13:36",
+ "updated": "2026-12-31T01:27:41",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 82,
-    "pairs": 107,
+    "levels": 83,
+    "pairs": 109,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4540026163,
-      "points": 82
+      "points": 83
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.9
+   "seconds": 3.7
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.5
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",
@@ -81,7 +81,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "107 pairs"
+    "detail": "109 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

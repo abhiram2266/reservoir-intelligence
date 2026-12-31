@@ -14,9 +14,9 @@
   "CEA official": {
    "status": "ok",
    "name": "RENGALI",
-   "points": 3530,
+   "points": 3536,
    "first": "2016-10-01",
-   "last": "2026-12-17",
+   "last": "2026-12-23",
    "frl_m": 123.44,
    "mddl_m": 109.72
   },
@@ -33,7 +33,7 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3530
+   "points": 3536
   },
   {
    "source": "CWC weekly bulletin",
@@ -60,5 +60,5 @@
    "points": 43
   }
  ],
- "updated": "2026-12-18T22:38:21"
+ "updated": "2026-12-31T01:22:28"
 }

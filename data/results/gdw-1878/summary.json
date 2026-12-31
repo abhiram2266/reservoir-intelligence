@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1878",
  "name": "Thokarwadi",
- "updated": "2026-12-23T08:42:56",
+ "updated": "2026-12-30T23:24:20",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 438,
-    "pairs": 282,
+    "levels": 439,
+    "pairs": 283,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530182123,
-      "points": 94
+      "points": 95
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 7.4
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 11.6
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",
@@ -84,7 +84,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "282 pairs"
+    "detail": "283 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

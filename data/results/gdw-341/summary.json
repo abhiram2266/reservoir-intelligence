@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-341",
  "name": "Sriram Sagar",
- "updated": "2026-12-30T08:52:51",
+ "updated": "2026-12-31T00:29:02",
  "steps": {
   "water": {
    "status": "ok",
@@ -38,7 +38,8 @@
       "frl_m": 332.54
      }
     }
-   }
+   },
+   "seconds": 4.5
   },
   "storage": {
    "status": "ok",
@@ -49,7 +50,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 22.4
+   "seconds": 2.6
   },
   "catchment": {
    "status": "ok",

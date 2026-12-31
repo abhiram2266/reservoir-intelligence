@@ -2,6 +2,7 @@
  "year_built": 1993.0,
  "rate_mcm_yr": 4.905369316035411,
  "original_mcm": 1960.6,
+ "original_source": null,
  "anchor": null,
  "kind": "modelled",
  "rate_lo_mcm_yr": 0.5910849588380445,
@@ -10,11 +11,11 @@
  "held_out": false,
  "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); typical error about 48%",
  "dead_zone": {
-  "dead0_mcm": 50.43,
-  "dead_loss_mcm": 13.69,
+  "dead0_mcm": 50.39,
+  "dead_loss_mcm": 13.68,
   "dead_fill": 0.27,
   "dead_lo_mcm": 2.44,
-  "dead_hi_mcm": 26.91,
+  "dead_hi_mcm": 26.89,
   "dead_tier": "low",
   "dead_typical_error_pct": 34.2
  },

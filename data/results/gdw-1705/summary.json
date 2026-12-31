@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1705",
  "name": "Ramganga",
- "updated": "2026-12-23T07:54:15",
+ "updated": "2026-12-30T22:37:26",
  "steps": {
   "water": {
    "status": "error",
@@ -12,7 +12,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3619,
+    "levels": 3621,
     "pairs": 650,
     "sources": {
      "SWOT": {
@@ -29,9 +29,9 @@
      "CEA official": {
       "status": "ok",
       "name": "RAM GANGA",
-      "points": 3479,
+      "points": 3481,
       "first": "2016-10-01",
-      "last": "2026-12-21",
+      "last": "2026-12-23",
       "frl_m": 366.0,
       "mddl_m": 323.0
      },
@@ -45,7 +45,7 @@
      }
     }
    },
-   "seconds": 26.9
+   "seconds": 9.0
   },
   "storage": {
    "status": "ok",
@@ -56,7 +56,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 25.7
+   "seconds": 5.6
   },
   "catchment": {
    "status": "error",

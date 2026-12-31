@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-39582",
  "name": "Rajiv Sagar Dam",
- "updated": "2026-12-18T22:29:26",
+ "updated": "2026-12-31T01:02:22",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 111,
-    "pairs": 66,
+    "levels": 112,
+    "pairs": 68,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530494762,
-      "points": 111
+      "points": 112
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.8
+   "seconds": 4.3
   },
   "storage": {
    "status": "ok",
@@ -81,7 +81,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "66 pairs"
+    "detail": "68 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

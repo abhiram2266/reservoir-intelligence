@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1846",
  "name": "Hatnur",
- "updated": "2026-12-30T10:04:23",
+ "updated": "2026-12-30T23:11:58",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
    "status": "ok",
    "info": {
     "levels": 672,
-    "pairs": 406,
+    "pairs": 407,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -38,7 +38,8 @@
       "frl_m": 214.0
      }
     }
-   }
+   },
+   "seconds": 4.3
   },
   "storage": {
    "status": "ok",
@@ -49,7 +50,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 22.4
+   "seconds": 3.0
   },
   "catchment": {
    "status": "ok",
@@ -85,7 +86,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "406 pairs"
+    "detail": "407 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

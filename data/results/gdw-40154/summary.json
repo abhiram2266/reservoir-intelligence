@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-40154",
  "name": "Dam near Gomewakdi",
- "updated": "2026-12-23T10:34:16",
+ "updated": "2026-12-31T01:04:22",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 7.1
+   "seconds": 4.5
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 0.1
+   "seconds": 0.0
   },
   "catchment": {
    "status": "ok",
@@ -94,7 +94,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "1120.7 MCM"
+    "detail": "344.8 MCM"
    },
    {
     "data": "River discharge (gauge)",

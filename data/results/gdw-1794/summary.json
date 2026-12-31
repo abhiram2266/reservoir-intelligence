@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1794",
  "name": "Konar",
- "updated": "2026-12-18T20:49:49",
+ "updated": "2026-12-30T22:47:17",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 5.3
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.9
+   "seconds": 2.8
   },
   "catchment": {
    "status": "ok",
@@ -100,7 +100,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "350.3 MCM"
+    "detail": "221.47 MCM"
    },
    {
     "data": "River discharge (gauge)",

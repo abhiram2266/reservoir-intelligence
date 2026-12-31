@@ -9,14 +9,14 @@
    "status": "ok",
    "dahiti_id": 13028,
    "target": "Gandhi Sagar, Reservoir",
-   "points": 784
+   "points": 785
   },
   "CEA official": {
    "status": "ok",
    "name": "GANDHI SAGAR",
-   "points": 3530,
+   "points": 3532,
    "first": "2016-10-01",
-   "last": "2026-12-21",
+   "last": "2026-12-23",
    "frl_m": 399.9,
    "mddl_m": 381.0
   },
@@ -33,15 +33,15 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3530
+   "points": 3532
   },
   {
    "source": "DAHITI",
    "role": "aligned",
-   "offset_m": -0.842,
-   "agreement_m": 0.2,
-   "common_days": 465,
-   "points": 784
+   "offset_m": -0.843,
+   "agreement_m": 0.199,
+   "common_days": 466,
+   "points": 785
   },
   {
    "source": "CWC weekly bulletin",
@@ -60,5 +60,5 @@
    "points": 83
   }
  ],
- "updated": "2026-12-23T09:45:09"
+ "updated": "2026-12-31T00:03:05"
 }

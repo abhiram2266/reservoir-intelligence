@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1873",
  "name": "Majalgaon",
- "updated": "2026-12-29T22:24:24",
+ "updated": "2026-12-30T23:22:52",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
    "status": "ok",
    "info": {
     "levels": 206,
-    "pairs": 133,
+    "pairs": 134,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -38,7 +38,8 @@
       "frl_m": 431.8
      }
     }
-   }
+   },
+   "seconds": 4.5
   },
   "storage": {
    "status": "ok",
@@ -48,7 +49,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.1
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",
@@ -82,7 +83,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "133 pairs"
+    "detail": "134 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1868",
  "name": "Mula",
- "updated": "2026-12-23T08:40:59",
+ "updated": "2026-12-30T23:21:18",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 8.1
+   "seconds": 4.3
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 15.0
+   "seconds": 2.9
   },
   "catchment": {
    "status": "ok",

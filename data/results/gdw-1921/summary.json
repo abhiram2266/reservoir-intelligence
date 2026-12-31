@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1921",
  "name": "Supa",
- "updated": "2026-12-23T09:14:53",
+ "updated": "2026-12-30T23:46:02",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3618,
+    "levels": 3620,
     "pairs": 469,
     "sources": {
      "SWOT": {
@@ -30,9 +30,9 @@
      "CEA official": {
       "status": "ok",
       "name": "KALINDI SUPA",
-      "points": 3511,
+      "points": 3513,
       "first": "2016-10-01",
-      "last": "2026-12-21",
+      "last": "2026-12-23",
       "frl_m": 563.88,
       "mddl_m": 513.52
      },
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 23.2
+   "seconds": 8.5
   },
   "storage": {
    "status": "ok",
@@ -57,7 +57,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 24.9
+   "seconds": 5.7
   },
   "catchment": {
    "status": "ok",

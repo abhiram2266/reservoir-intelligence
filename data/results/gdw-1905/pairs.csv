@@ -378,3 +378,4 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2026-12-07,19.316,L9,0.935,82.75,State gauge (Andhra Pradesh),0
 2026-12-10,20.342,S2,1.0,82.75,State gauge (Andhra Pradesh),0
 2026-12-23,20.021,L9,1.0,82.729,State gauge (Andhra Pradesh),0
+2026-12-30,19.607,S2,0.93,82.668,State gauge (Andhra Pradesh),1

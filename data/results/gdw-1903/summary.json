@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1903",
  "name": "Palair (Paleru Reservoir)",
- "updated": "2026-12-12T15:00:37",
+ "updated": "2026-12-30T23:36:09",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 55.0
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 20.3
+   "seconds": 2.2
   },
   "catchment": {
    "status": "ok",
@@ -89,7 +89,7 @@
    {
     "data": "Catchment (HydroBASINS)",
     "status": "available",
-    "detail": "1,796 km\u00b2"
+    "detail": "1,773 km\u00b2"
    },
    {
     "data": "Official capacity (Global Dam Watch)",

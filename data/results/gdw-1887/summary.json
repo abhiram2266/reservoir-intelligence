@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1887",
  "name": "Ramappa",
- "updated": "2026-12-23T09:13:44",
+ "updated": "2026-12-30T23:29:32",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 8.6
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 29.2
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",
@@ -94,7 +94,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "152.9 MCM"
+    "detail": "82.477 MCM"
    },
    {
     "data": "River discharge (gauge)",

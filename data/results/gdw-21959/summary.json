@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-21959",
  "name": "Yeleru",
- "updated": "2026-12-29T22:59:15",
+ "updated": "2026-12-30T23:57:41",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
    "status": "ok",
    "info": {
     "levels": 4134,
-    "pairs": 557,
+    "pairs": 559,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -42,7 +42,8 @@
       "points": 4128
      }
     }
-   }
+   },
+   "seconds": 4.3
   },
   "storage": {
    "status": "ok",
@@ -53,7 +54,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 7.7
+   "seconds": 2.8
   },
   "catchment": {
    "status": "ok",
@@ -89,7 +90,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "557 pairs"
+    "detail": "559 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

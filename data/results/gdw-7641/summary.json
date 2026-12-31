@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7641",
  "name": "Bhatsa Dam",
- "updated": "2026-12-20T11:14:13",
+ "updated": "2026-12-31T01:28:05",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 624,
-    "pairs": 597,
+    "levels": 625,
+    "pairs": 599,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4540028623,
-      "points": 57
+      "points": 58
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 6.4
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 8.2
+   "seconds": 2.8
   },
   "catchment": {
    "status": "ok",
@@ -87,7 +87,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "597 pairs"
+    "detail": "599 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -102,7 +102,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "264.7 MCM"
+    "detail": "976.1 MCM"
    },
    {
     "data": "River discharge (gauge)",

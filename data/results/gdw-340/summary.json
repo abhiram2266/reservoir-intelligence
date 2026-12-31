@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-340",
  "name": "Upper Indrawati",
- "updated": "2026-12-23T10:08:05",
+ "updated": "2026-12-31T00:24:28",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3809,
+    "levels": 3811,
     "pairs": 486,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530365123,
-      "points": 82
+      "points": 83
      },
      "DAHITI": {
       "status": "ok",
@@ -33,9 +33,9 @@
      "CEA official": {
       "status": "ok",
       "name": "INDRAVATI",
-      "points": 3524,
+      "points": 3526,
       "first": "2016-10-03",
-      "last": "2026-12-21",
+      "last": "2026-12-23",
       "frl_m": 641.84,
       "mddl_m": 625.0
      },
@@ -49,7 +49,7 @@
      }
     }
    },
-   "seconds": 28.7
+   "seconds": 8.6
   },
   "storage": {
    "status": "ok",
@@ -60,7 +60,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 29.1
+   "seconds": 5.5
   },
   "catchment": {
    "status": "ok",

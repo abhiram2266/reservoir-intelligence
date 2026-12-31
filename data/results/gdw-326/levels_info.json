@@ -3,7 +3,7 @@
   "SWOT": {
    "status": "ok",
    "lake_id": 4520104473,
-   "points": 121
+   "points": 122
   },
   "DAHITI": {
    "status": "ok",
@@ -14,9 +14,9 @@
   "CEA official": {
    "status": "ok",
    "name": "RIHAND",
-   "points": 3506,
+   "points": 3508,
    "first": "2016-10-01",
-   "last": "2026-12-21",
+   "last": "2026-12-23",
    "frl_m": 268.22,
    "mddl_m": 252.98
   },
@@ -33,7 +33,7 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3506
+   "points": 3508
   },
   {
    "source": "CWC weekly bulletin",
@@ -57,8 +57,8 @@
    "offset_m": -3.568,
    "agreement_m": 0.163,
    "common_days": 121,
-   "points": 121
+   "points": 122
   }
  ],
- "updated": "2026-12-23T09:50:14"
+ "updated": "2026-12-31T00:03:41"
 }

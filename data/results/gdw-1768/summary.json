@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1768",
  "name": "Dhekwan",
- "updated": "2026-12-15T19:16:23",
+ "updated": "2026-12-30T22:42:41",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 190,
-    "pairs": 104,
+    "levels": 191,
+    "pairs": 105,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4520009983,
-      "points": 190
+      "points": 191
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 7.5
+   "seconds": 4.1
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.8
+   "seconds": 2.6
   },
   "catchment": {
    "status": "ok",
@@ -79,7 +79,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "104 pairs"
+    "detail": "105 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

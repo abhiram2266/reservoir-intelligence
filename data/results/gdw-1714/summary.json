@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1714",
  "name": "Nanak Sagar",
- "updated": "2026-12-23T07:56:29",
+ "updated": "2026-12-30T22:38:17",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 6.8
+   "seconds": 4.2
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 10.7
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",

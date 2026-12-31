@@ -118,7 +118,7 @@ gdw_id,nrld_id,register_name,match,year,year_source,cap_mcm,cap_reason,gdw_cap_m
 1901,TL47MH0044,Musi Project,high,1963.0,GDW,137.1,gdw,137.1,126.0,0.9762,
 1902,TL47MH0027,Wyra Project,high,1930.0,GDW,70.0,gdw,70.0,71.358,0.8503,
 1903,TL47MH0025,Palair,high,1928.0,GDW,72.5,gdw,72.5,72.453,0.1004,
-1905,AP01MH0076,Yerrakalva,high,2004.0,register,125.44,estimated,69.3,125.44,0.9137,
+1905,AP01MH0076,Yerrakalva,high,2004.0,register,125.44,impossible,69.3,125.44,0.9137,
 1908,TL47MH0033,Dindi Project,high,1943.0,GDW,59.1,gdw,59.1,69.125,0.9924,
 1909,AP01HH0019,Buggavagu,name,1961.0,GDW,96.4,gdw,96.4,97.97,0.6358,
 1910,MH09HH0067,Radhanagari,high,1954.0,GDW,236.8,gdw,236.8,236.79,0.929,
@@ -327,7 +327,7 @@ gdw_id,nrld_id,register_name,match,year,year_source,cap_mcm,cap_reason,gdw_cap_m
 7657,AP01HH0057,Donkarai (S.H.E.S),checked by hand,1983.0,register,467.22,estimated,381.3,467.22,0.8035,
 7658,MH09HH1141,Kanher,location_storage,1989.0,register,286.0,estimated,267.2,286.0,0.9499,
 7659,MH09HH1542,Warana,location_storage,1998.0,register,974.18,estimated,446.4,974.18,0.8,
-7660,AP01MH0150,Velugodu Balancing Reservoir,location_storage,1996.0,register,479.97,estimated,363.1,479.97,0.9973,
+7660,AP01MH0150,Velugodu Balancing Reservoir,location_storage,1996.0,register,479.97,impossible,363.1,479.97,0.9973,
 7663,AP01MH0058,Mylavaram Reservoir,location_storage,1983.0,register,283.0,estimated,222.7,283.0,0.8975,
 7664,,Kanigiri Reservoir,design list,,GDW,97.69,does not fit the lake,,,0.9971,Andhra Pradesh reservoir list (design capacity)
 7665,AP01MH0018,Bhairavanitippa,checked by hand,1961.0,register,74.311,estimated,200.2,74.311,0.879,
@@ -632,6 +632,7 @@ gdw_id,nrld_id,register_name,match,year,year_source,cap_mcm,cap_reason,gdw_cap_m
 10304,KA06MH0087,H.B.Halli Pickup,location_storage,1972.0,register,56.63,estimated,47.4,56.63,0.875,
 10307,KA06MH0122,Prakruthi Tank,location_storage,1979.0,register,7.15,estimated,18.6,7.15,0.9301,
 10327,KA268MH0245,Dharma Reservoir,location_storage,1964.0,register,23.04,estimated,44.1,23.04,0.9653,
+10346,,Nellore Tank,design list,,GDW,23.7,does not fit the lake,,,0.9999,Andhra Pradesh reservoir list (design capacity)
 10350,KA06MH0071,Sangenahalli Tank,location_storage,1952.0,register,11.53,estimated,33.5,11.53,0.8933,
 10356,AP01MH0011,Upper Pennar,location_storage,1958.0,register,51.282,estimated,35.4,51.282,0.8698,
 10358,KA06LH0217,Sheelavanthanakoppa D.Kere,location_storage,1992.0,GDW,8.62,too large,18.1,8.62,,

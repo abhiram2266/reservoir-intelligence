@@ -24,9 +24,9 @@
   "grand_id": 4928,
   "hylak_id": 1427699,
   "hybas_l12": 4120946210,
+  "cap_source": "National Register of Specified Dams 2025",
   "dam_type": "masonry",
-  "dam_hgt_source": "National Register of Specified Dams 2025",
-  "cap_source": "National Register of Specified Dams 2025"
+  "dam_hgt_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

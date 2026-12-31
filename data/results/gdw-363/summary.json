@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-363",
  "name": "Linganamakki",
- "updated": "2026-12-23T10:31:21",
+ "updated": "2026-12-31T00:58:54",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3628,
+    "levels": 3630,
     "pairs": 408,
     "sources": {
      "SWOT": {
@@ -30,9 +30,9 @@
      "CEA official": {
       "status": "ok",
       "name": "SHARAVATHY",
-      "points": 3525,
+      "points": 3527,
       "first": "2016-10-01",
-      "last": "2026-12-21",
+      "last": "2026-12-23",
       "frl_m": 554.43,
       "mddl_m": 522.73
      },
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 23.7
+   "seconds": 7.7
   },
   "storage": {
    "status": "ok",
@@ -57,7 +57,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 25.1
+   "seconds": 5.5
   },
   "catchment": {
    "status": "ok",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1789",
  "name": "Jai Samand",
- "updated": "2026-12-20T10:41:13",
+ "updated": "2026-12-30T22:46:33",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 370,
-    "pairs": 259,
+    "levels": 371,
+    "pairs": 260,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4540084393,
-      "points": 160
+      "points": 161
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 5.2
+   "seconds": 4.1
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.1
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",
@@ -84,7 +84,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "259 pairs"
+    "detail": "260 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

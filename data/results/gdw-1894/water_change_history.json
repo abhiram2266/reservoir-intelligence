@@ -28,5 +28,48 @@
   "to_hidden": null,
   "from_hidden_km2": null,
   "to_hidden_km2": 0.0
+ },
+ {
+  "from_date": "2026-12-21",
+  "to_date": "2026-12-28",
+  "from_sensor": "S2",
+  "to_sensor": "S2",
+  "days": 7,
+  "from_km2": 12.5,
+  "to_km2": 12.6,
+  "change_km2": 0.1,
+  "change_pct": 0.8,
+  "exposed_km2": 0.0,
+  "flooded_km2": 0.0,
+  "from_hidden": null,
+  "to_hidden": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      76.95700193655712,
+      17.463526124806464
+     ],
+     [
+      76.95719018881057,
+      17.463524272012084
+     ],
+     [
+      76.95718825824879,
+      17.463343595400765
+     ],
+     [
+      76.95700000618075,
+      17.46334544817478
+     ],
+     [
+      76.95700193655712,
+      17.463526124806464
+     ]
+    ]
+   ]
+  },
+  "from_hidden_km2": 0.0,
+  "to_hidden_km2": 0.0
  }
 ]

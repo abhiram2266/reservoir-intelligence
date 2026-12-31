@@ -21,10 +21,10 @@
   "level_lo_m": 445.62,
   "level_hi_m": 513.59,
   "live_mcm": 6242.9,
-  "live_p05_mcm": 5955.0,
-  "live_p95_mcm": 6527.3,
-  "measured_mcm": 5196.0,
-  "extended_mcm": 1046.9,
+  "live_p05_mcm": 5949.2,
+  "live_p95_mcm": 6544.8,
+  "measured_mcm": 5195.7,
+  "extended_mcm": 1047.1,
   "measured_share": 0.832,
   "observed_levels_m": [
    458.66,
@@ -34,7 +34,7 @@
    2017,
    2026
   ],
-  "pairs": 857
+  "pairs": 858
  },
  "comparison": {
   "survey_live_now_mcm": 6061.3,
@@ -58,9 +58,9 @@
   },
   "source": "power-law shape to the riverbed (exponent 4.9)",
   "bottom_level_m": 290.59,
-  "dead_mcm": 1029.6,
+  "dead_mcm": 1029.5,
   "live_below_seen_mcm": 623.8,
-  "satellite_gross_mcm": 7272.5,
+  "satellite_gross_mcm": 7272.4,
   "gross_comparison": {
    "survey_gross_now_mcm": 7358.6,
    "survey_year": 2022,

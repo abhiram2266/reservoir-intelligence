@@ -546,6 +546,7 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2026-10-23,44.193,S2,1.0,83.238,State gauge (Andhra Pradesh),0
 2026-10-26,44.602,S2,1.0,83.338,State gauge (Andhra Pradesh),0
 2026-11-06,47.386,L8,0.991,85.509,State gauge (Andhra Pradesh),0
+2026-11-10,48.065,S2,1.0,85.807,State gauge (Andhra Pradesh),0
 2026-11-12,47.896,S2,1.0,85.868,CWC weekly bulletin,0
 2026-11-13,48.196,L8,1.0,85.877,State gauge (Andhra Pradesh),0
 2026-11-14,47.974,L9,1.0,85.838,State gauge (Andhra Pradesh),0
@@ -556,3 +557,4 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2026-12-08,47.815,L8,1.0,85.704,State gauge (Andhra Pradesh),0
 2026-12-10,47.8,S2,1.0,85.704,CWC weekly bulletin,0
 2026-12-23,47.797,L9,1.0,85.338,State gauge (Andhra Pradesh),0
+2026-12-30,46.585,S2,0.978,85.039,State gauge (Andhra Pradesh),1

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1808",
  "name": "Kadana",
- "updated": "2026-12-20T10:51:02",
+ "updated": "2026-12-30T22:56:50",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 698,
-    "pairs": 407,
+    "levels": 699,
+    "pairs": 408,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4540095363,
-      "points": 133
+      "points": 134
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 8.1
+   "seconds": 4.3
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 9.3
+   "seconds": 2.7
   },
   "catchment": {
    "status": "ok",
@@ -85,7 +85,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "407 pairs"
+    "detail": "408 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

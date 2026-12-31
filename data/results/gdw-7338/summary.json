@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7338",
  "name": "Hipparagi Barrage",
- "updated": "2026-12-23T10:48:29",
+ "updated": "2026-12-31T01:19:03",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 479,
-    "pairs": 479,
+    "levels": 481,
+    "pairs": 481,
     "sources": {
      "SWOT": {
       "status": "no SWOT prior lake found for this reservoir"
@@ -37,17 +37,17 @@
       "a0_km2": 19.15,
       "dem_error_m": 2.0,
       "status": "ok",
-      "images": 479,
+      "images": 481,
       "range_m": [
        517.86,
        528.25
       ],
       "measured_above_m": 517,
-      "points": 479
+      "points": 481
      }
     }
    },
-   "seconds": 0.8
+   "seconds": 0.2
   },
   "storage": {
    "status": "ok",
@@ -58,7 +58,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.5
+   "seconds": 0.5
   },
   "catchment": {
    "status": "ok",
@@ -94,7 +94,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "479 pairs"
+    "detail": "481 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

@@ -23,7 +23,8 @@
   "dis_avg_ls": 144401.0,
   "grand_id": 4780,
   "hylak_id": 1534,
-  "hybas_l12": 4121120560
+  "hybas_l12": 4121120560,
+  "dam_type": "masonry"
  },
  "polygon": {
   "type": "Polygon",

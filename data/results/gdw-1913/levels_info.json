@@ -9,7 +9,7 @@
    "status": "ok",
    "dahiti_id": 40381,
    "target": "Narayanapura, Reservoir",
-   "points": 121
+   "points": 122
   },
   "CEA official": {
    "status": "not in CEA daily hydro reports"
@@ -43,8 +43,8 @@
    "offset_m": -0.52,
    "agreement_m": 0.083,
    "common_days": 47,
-   "points": 121
+   "points": 122
   }
  ],
- "updated": "2026-12-23T09:05:08"
+ "updated": "2026-12-30T23:41:42"
 }

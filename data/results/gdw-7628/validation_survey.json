@@ -1,5 +1,22 @@
 {
- "survey": null,
+ "survey": {
+  "name": "Panam Panam",
+  "state": "Gujarat",
+  "gross": {
+   "year_built": 1977,
+   "year_survey": 2021,
+   "initial_mcm": 735.8,
+   "loss_mcm": 75.0,
+   "loss_pct": 10.19
+  },
+  "live": {
+   "year_built": 1977,
+   "year_survey": 2021,
+   "initial_mcm": 679.2,
+   "loss_mcm": 55.85,
+   "loss_pct": 8.22
+  }
+ },
  "deep": {
   "check_L1": {
    "levels_m": [

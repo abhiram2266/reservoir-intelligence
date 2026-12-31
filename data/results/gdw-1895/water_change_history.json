@@ -24,5 +24,22 @@
   "change_pct": 1.4,
   "exposed_km2": 0.01,
   "flooded_km2": 0.12
+ },
+ {
+  "from_date": "2026-12-10",
+  "to_date": "2026-12-29",
+  "from_sensor": "L9",
+  "to_sensor": "S2",
+  "days": 19,
+  "from_km2": 97.0,
+  "to_km2": 92.2,
+  "change_km2": -4.8,
+  "change_pct": -4.9,
+  "exposed_km2": 0.32,
+  "flooded_km2": 0.0,
+  "from_hidden": null,
+  "to_hidden": null,
+  "from_hidden_km2": 0.0,
+  "to_hidden_km2": 0.0
  }
 ]

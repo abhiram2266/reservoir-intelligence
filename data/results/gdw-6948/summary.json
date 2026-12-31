@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-6948",
  "name": "Bhama Asakhed",
- "updated": "2026-12-23T10:35:39",
+ "updated": "2026-12-31T01:06:31",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 281,
-    "pairs": 174,
+    "levels": 282,
+    "pairs": 175,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530179183,
-      "points": 107
+      "points": 108
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 7.8
+   "seconds": 4.2
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 0.2
+   "seconds": 0.0
   },
   "catchment": {
    "status": "ok",
@@ -84,7 +84,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "174 pairs"
+    "detail": "175 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

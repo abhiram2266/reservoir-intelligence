@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1940",
  "name": "Hemavathy",
- "updated": "2026-12-23T09:23:00",
+ "updated": "2026-12-30T23:50:49",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 8.0
+   "seconds": 4.6
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 16.3
+   "seconds": 2.8
   },
   "catchment": {
    "status": "ok",

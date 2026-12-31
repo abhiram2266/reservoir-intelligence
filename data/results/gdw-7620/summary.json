@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7620",
- "name": "Dam near Sirsi",
- "updated": "2026-12-18T22:39:04",
+ "name": "Meja Dam",
+ "updated": "2026-12-31T01:40:29",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 250,
+    "levels": 252,
     "pairs": 204,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4520103033,
-      "points": 250
+      "points": 252
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.4
+   "seconds": 4.1
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.3
+   "seconds": 2.2
   },
   "catchment": {
    "status": "ok",
@@ -61,6 +61,12 @@
    "info": {
     "lines": []
    },
+   "seconds": 0.0
+  },
+  "sediment": {
+   "status": "error",
+   "reason": "AttributeError: 'Run' object has no attribute 'step_sediment'",
+   "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\abhik\\Desktop\\ASCII\\reservoir-intelligence\\ris\\pipeline.py\", line 380, in run\n    info = getattr(self, f\"step_{name}\")()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'Run' object has no attribute 'step_sediment'\n",
    "seconds": 0.0
   }
  },
@@ -94,7 +100,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "322.9 MCM"
+    "detail": "303.12 MCM"
    },
    {
     "data": "River discharge (gauge)",

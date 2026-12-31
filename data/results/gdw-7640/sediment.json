@@ -2,6 +2,7 @@
  "year_built": 1892.0,
  "rate_mcm_yr": 0.2713091095411257,
  "original_mcm": 248.3,
+ "original_source": null,
  "anchor": null,
  "kind": "modelled",
  "rate_lo_mcm_yr": 0.03269208157707348,

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1780",
  "name": "Rajghat",
- "updated": "2026-12-29T19:32:18",
+ "updated": "2026-12-30T22:44:39",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.0
+   "seconds": 4.2
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.6
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",

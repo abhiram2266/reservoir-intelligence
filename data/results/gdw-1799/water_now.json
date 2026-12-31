@@ -26345,5 +26345,9 @@
    ]
   ]
  },
- "hidden": null
+ "hidden": null,
+ "seen_share": 0.997,
+ "skipped": [
+  "2026-12-27 S2: only 25.51 of 33.2 km2 seen"
+ ]
 }

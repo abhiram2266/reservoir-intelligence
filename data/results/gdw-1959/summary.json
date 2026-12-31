@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1959",
  "name": "Idukki",
- "updated": "2026-12-24T04:14:21",
+ "updated": "2026-12-30T23:55:17",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3644,
-    "pairs": 282,
+    "levels": 3645,
+    "pairs": 283,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -30,9 +30,9 @@
      "CEA official": {
       "status": "ok",
       "name": "IDUKKI",
-      "points": 3542,
+      "points": 3543,
       "first": "2016-10-01",
-      "last": "2026-12-22",
+      "last": "2026-12-23",
       "frl_m": 732.35,
       "mddl_m": 694.94
      },
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 23.3
+   "seconds": 7.8
   },
   "storage": {
    "status": "ok",
@@ -56,7 +56,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 22.3
+   "seconds": 4.9
   },
   "catchment": {
    "status": "ok",
@@ -90,7 +90,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "282 pairs"
+    "detail": "283 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

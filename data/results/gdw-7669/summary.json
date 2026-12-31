@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7669",
  "name": "Sathanur Dam",
- "updated": "2026-12-29T22:19:34",
+ "updated": "2026-12-31T01:34:24",
  "steps": {
   "water": {
    "status": "ok",
@@ -41,7 +41,8 @@
       "frl_m": 222.2
      }
     }
-   }
+   },
+   "seconds": 4.9
   },
   "storage": {
    "status": "ok",
@@ -52,7 +53,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 7.8
+   "seconds": 2.9
   },
   "catchment": {
    "status": "ok",

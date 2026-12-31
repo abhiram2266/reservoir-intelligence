@@ -667,3 +667,4 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2026-12-06,46.822,S2,0.995,624.878639386421,ICESat-2 laser + water frequency,0
 2026-12-08,46.453,S2,1.0,624.772776154277,ICESat-2 laser + water frequency,0
 2026-12-18,43.18,S2,1.0,623.7947206421072,ICESat-2 laser + water frequency,0
+2026-12-28,40.033,S2,0.949,622.9087183186584,ICESat-2 laser + water frequency,0

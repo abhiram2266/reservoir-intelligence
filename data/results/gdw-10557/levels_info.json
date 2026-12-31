@@ -20,13 +20,13 @@
    "a0_km2": 4.094,
    "dem_error_m": 2.0,
    "status": "ok",
-   "images": 411,
+   "images": 413,
    "range_m": [
     85.0,
     97.13
    ],
    "measured_above_m": 81,
-   "points": 411
+   "points": 413
   }
  },
  "alignment": [
@@ -36,6 +36,6 @@
    "points": 14
   }
  ],
- "updated": "2026-12-15T14:54:51",
+ "updated": "2026-12-30T22:32:29",
  "terrain_only": true
 }

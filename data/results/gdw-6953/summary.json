@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-6953",
  "name": "Niradevghar",
- "updated": "2026-12-23T10:39:02",
+ "updated": "2026-12-31T01:12:13",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 459,
-    "pairs": 309,
+    "levels": 460,
+    "pairs": 311,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530179573,
-      "points": 105
+      "points": 106
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 7.6
+   "seconds": 4.7
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "catchment": {
    "status": "ok",
@@ -84,7 +84,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "309 pairs"
+    "detail": "311 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

@@ -2,6 +2,7 @@
  "year_built": 1920.0,
  "rate_mcm_yr": 0.24068829657873994,
  "original_mcm": 157.0,
+ "original_source": null,
  "anchor": null,
  "kind": "modelled",
  "rate_lo_mcm_yr": 0.029002348795834593,
@@ -14,7 +15,7 @@
   "dead_loss_mcm": 19.14,
   "dead_fill": 0.44,
   "dead_lo_mcm": 3.41,
-  "dead_hi_mcm": 37.63,
+  "dead_hi_mcm": 37.62,
   "dead_tier": "low",
   "dead_typical_error_pct": 34.2
  },

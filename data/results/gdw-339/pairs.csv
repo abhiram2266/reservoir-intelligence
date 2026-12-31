@@ -375,4 +375,6 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2026-11-25,290.452,L8,0.887,461.54200000000003,SWOT,0
 2026-11-29,302.114,S2,0.947,461.50600000000003,SWOT,2
 2026-12-01,304.762,S2,1.0,461.38,CWC weekly bulletin,2
+2026-12-03,278.229,L9,0.857,461.38,CWC weekly bulletin,0
 2026-12-04,300.994,S2,0.987,461.38,CWC weekly bulletin,1
+2026-12-11,272.709,L8,0.882,461.19,CWC weekly bulletin,1

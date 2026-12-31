@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1666",
  "name": "Bhakra Dam (Govind)",
- "updated": "2026-12-30T10:08:58",
+ "updated": "2026-12-30T22:33:59",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
    "status": "ok",
    "info": {
     "levels": 3646,
-    "pairs": 881,
+    "pairs": 882,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -47,7 +47,8 @@
       "frl_m": 512.06
      }
     }
-   }
+   },
+   "seconds": 9.2
   },
   "storage": {
    "status": "ok",
@@ -58,7 +59,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 10.6
+   "seconds": 5.6
   },
   "catchment": {
    "status": "ok",
@@ -94,7 +95,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "881 pairs"
+    "detail": "882 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

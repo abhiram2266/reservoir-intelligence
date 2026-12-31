@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1851",
  "name": "Tandula",
- "updated": "2026-12-29T20:30:27",
+ "updated": "2026-12-30T23:13:06",
  "steps": {
   "water": {
    "status": "ok",
@@ -44,7 +44,7 @@
      }
     }
    },
-   "seconds": 5.0
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
@@ -54,7 +54,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 8.1
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",

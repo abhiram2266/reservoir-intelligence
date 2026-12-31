@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7639",
  "name": "Lake Mukni",
- "updated": "2026-12-18T22:44:20",
+ "updated": "2026-12-31T01:27:21",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.7
+   "seconds": 4.1
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.5
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",
@@ -91,7 +91,7 @@
    {
     "data": "Catchment (HydroBASINS)",
     "status": "available",
-    "detail": "191 km\u00b2"
+    "detail": "192 km\u00b2"
    },
    {
     "data": "Official capacity (Global Dam Watch)",

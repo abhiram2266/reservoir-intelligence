@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7663",
  "name": "Mylavaram Dam",
- "updated": "2026-12-29T22:15:08",
+ "updated": "2026-12-31T01:33:05",
  "steps": {
   "water": {
    "status": "ok",
@@ -15,17 +15,19 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 106,
-    "pairs": 68,
+    "levels": 177,
+    "pairs": 101,
     "sources": {
      "SWOT": {
-      "status": "no SWOT prior lake found for this reservoir"
+      "status": "ok",
+      "lake_id": 4530746533,
+      "points": 69
      },
      "DAHITI": {
       "status": "ok",
       "dahiti_id": 23849,
       "target": "Tatireddy Narshima Reddy, Reservoir",
-      "points": 106
+      "points": 108
      },
      "CEA official": {
       "status": "not in CEA daily hydro reports"
@@ -34,7 +36,8 @@
       "status": "not in CWC weekly bulletins"
      }
     }
-   }
+   },
+   "seconds": 5.3
   },
   "storage": {
    "status": "ok",
@@ -44,7 +47,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.4
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",
@@ -73,12 +76,12 @@
    {
     "data": "Water levels",
     "status": "available",
-    "detail": "SWOT: no SWOT prior lake found for this reservoir, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
+    "detail": "SWOT: ok, DAHITI: ok, CEA official: not in CEA daily hydro reports, CWC weekly bulletin: not in CWC weekly bulletins"
    },
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "68 pairs"
+    "detail": "101 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

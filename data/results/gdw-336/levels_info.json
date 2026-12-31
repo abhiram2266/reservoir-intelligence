@@ -14,9 +14,9 @@
   "CEA official": {
    "status": "ok",
    "name": "HIRAKUD",
-   "points": 3426,
+   "points": 3432,
    "first": "2016-10-08",
-   "last": "2026-12-17",
+   "last": "2026-12-23",
    "frl_m": 192.02,
    "mddl_m": 179.83
   },
@@ -40,7 +40,7 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3426
+   "points": 3432
   },
   {
    "source": "Satellite shoreline",
@@ -75,5 +75,5 @@
    "points": 147
   }
  ],
- "updated": "2026-12-19T01:51:14"
+ "updated": "2026-12-31T00:16:26"
 }

@@ -11,9 +11,9 @@
   "CEA official": {
    "status": "ok",
    "name": "SHARAVATHY",
-   "points": 3525,
+   "points": 3527,
    "first": "2016-10-01",
-   "last": "2026-12-21",
+   "last": "2026-12-23",
    "frl_m": 554.43,
    "mddl_m": 522.73
   },
@@ -30,7 +30,7 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3525
+   "points": 3527
   },
   {
    "source": "CWC weekly bulletin",
@@ -49,5 +49,5 @@
    "points": 69
   }
  ],
- "updated": "2026-12-23T10:30:56"
+ "updated": "2026-12-31T00:58:49"
 }

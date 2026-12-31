@@ -13,10 +13,10 @@
  "satellite": {
   "level_lo_m": 243.84,
   "level_hi_m": 269.75,
-  "live_mcm": 5687.9,
-  "live_p05_mcm": 5575.4,
+  "live_mcm": 5688.0,
+  "live_p05_mcm": 5575.5,
   "live_p95_mcm": 5801.1,
-  "measured_mcm": 5660.9,
+  "measured_mcm": 5661.0,
   "extended_mcm": 27.0,
   "measured_share": 0.995,
   "observed_levels_m": [
@@ -40,11 +40,11 @@
    "best_shift_m": 1.1,
    "rmse_at_best_shift_km2": 59.27
   },
-  "source": "power-law shape to the riverbed (exponent 702.3)",
+  "source": "power-law shape to the riverbed (exponent 699.9)",
   "bottom_level_m": 127.75,
   "dead_mcm": 0.5,
   "live_below_seen_mcm": 1.7,
-  "satellite_gross_mcm": 5688.4,
+  "satellite_gross_mcm": 5688.5,
   "gross_comparison": {
    "survey_gross_now_mcm": 5831.7,
    "survey_year": 2021,

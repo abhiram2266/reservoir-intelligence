@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1914",
  "name": "Hidkal",
- "updated": "2026-12-23T09:07:19",
+ "updated": "2026-12-30T23:42:33",
  "steps": {
   "water": {
    "status": "ok",
@@ -17,7 +17,7 @@
    "status": "ok",
    "info": {
     "levels": 665,
-    "pairs": 331,
+    "pairs": 332,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 7.3
+   "seconds": 3.8
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 13.3
+   "seconds": 2.9
   },
   "catchment": {
    "status": "ok",
@@ -87,7 +87,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "331 pairs"
+    "detail": "332 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

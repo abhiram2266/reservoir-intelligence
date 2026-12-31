@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7656",
  "name": "Dam near Sarni Old",
- "updated": "2026-12-23T10:55:50",
+ "updated": "2026-12-31T01:29:47",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 8.4
+   "seconds": 4.2
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 10.5
+   "seconds": 2.2
   },
   "catchment": {
    "status": "ok",
@@ -94,7 +94,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "327.0 MCM"
+    "detail": "121.188 MCM"
    },
    {
     "data": "River discharge (gauge)",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7277",
  "name": "Madikheda",
- "updated": "2026-12-23T10:42:18",
+ "updated": "2026-12-31T01:15:16",
  "steps": {
   "water": {
    "status": "ok",
@@ -17,7 +17,7 @@
    "status": "ok",
    "info": {
     "levels": 332,
-    "pairs": 272,
+    "pairs": 274,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 6.9
+   "seconds": 4.3
   },
   "storage": {
    "status": "ok",
@@ -84,7 +84,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "272 pairs"
+    "detail": "274 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

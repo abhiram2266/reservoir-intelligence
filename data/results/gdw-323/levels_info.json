@@ -14,9 +14,9 @@
   "CEA official": {
    "status": "ok",
    "name": "R.P. SAGAR",
-   "points": 3499,
+   "points": 3501,
    "first": "2016-10-01",
-   "last": "2026-12-21",
+   "last": "2026-12-23",
    "frl_m": 352.81,
    "mddl_m": 343.81
   },
@@ -33,7 +33,7 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3499
+   "points": 3501
   },
   {
    "source": "CWC weekly bulletin",
@@ -60,5 +60,5 @@
    "points": 83
   }
  ],
- "updated": "2026-12-23T09:37:11"
+ "updated": "2026-12-31T00:02:30"
 }

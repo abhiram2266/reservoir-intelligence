@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1815",
  "name": "Kolar",
- "updated": "2026-12-29T19:32:41",
+ "updated": "2026-12-30T23:01:31",
  "steps": {
   "water": {
    "status": "ok",
@@ -17,7 +17,7 @@
    "status": "ok",
    "info": {
     "levels": 491,
-    "pairs": 384,
+    "pairs": 385,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.7
+   "seconds": 4.4
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.4
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",
@@ -84,7 +84,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "384 pairs"
+    "detail": "385 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

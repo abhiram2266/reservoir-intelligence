@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1687",
  "name": "Tehri",
- "updated": "2026-12-23T07:52:12",
+ "updated": "2026-12-30T22:34:30",
  "steps": {
   "water": {
    "status": "error",
@@ -12,7 +12,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3601,
+    "levels": 3603,
     "pairs": 612,
     "sources": {
      "SWOT": {
@@ -26,9 +26,9 @@
      "CEA official": {
       "status": "ok",
       "name": "TEHRI",
-      "points": 3491,
+      "points": 3493,
       "first": "2016-10-01",
-      "last": "2026-12-21",
+      "last": "2026-12-23",
       "frl_m": 829.79,
       "mddl_m": 740.04
      },
@@ -42,7 +42,7 @@
      }
     }
    },
-   "seconds": 25.4
+   "seconds": 7.9
   },
   "storage": {
    "status": "ok",
@@ -53,7 +53,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 48.3
+   "seconds": 5.4
   },
   "catchment": {
    "status": "ok",

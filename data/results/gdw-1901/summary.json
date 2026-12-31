@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1901",
  "name": "Musi",
- "updated": "2026-12-18T21:32:02",
+ "updated": "2026-12-30T23:35:28",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 6.4
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.5
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",

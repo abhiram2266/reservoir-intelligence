@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-39584",
  "name": "Manar",
- "updated": "2026-12-30T08:56:40",
+ "updated": "2026-12-31T01:02:48",
  "steps": {
   "water": {
    "status": "ok",
@@ -38,7 +38,8 @@
       "frl_m": 393.89
      }
     }
-   }
+   },
+   "seconds": 4.3
   },
   "storage": {
    "status": "ok",
@@ -48,7 +49,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.2
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",

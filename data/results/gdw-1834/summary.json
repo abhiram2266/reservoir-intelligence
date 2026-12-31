@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1834",
  "name": "Bhadar",
- "updated": "2026-12-18T21:17:03",
+ "updated": "2026-12-30T23:05:12",
  "steps": {
   "water": {
    "status": "ok",
@@ -17,7 +17,7 @@
    "status": "ok",
    "info": {
     "levels": 718,
-    "pairs": 562,
+    "pairs": 563,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 5.7
+   "seconds": 4.2
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 3.0
+   "seconds": 2.9
   },
   "catchment": {
    "status": "ok",
@@ -87,7 +87,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "562 pairs"
+    "detail": "563 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

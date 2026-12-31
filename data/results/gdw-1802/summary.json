@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1802",
  "name": "Mahi (Mahi Bajaj Sagar Reservoir)",
- "updated": "2026-12-23T08:19:48",
+ "updated": "2026-12-30T22:49:56",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 7.5
+   "seconds": 3.8
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 14.5
+   "seconds": 2.8
   },
   "catchment": {
    "status": "ok",
@@ -100,7 +100,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "419.1 MCM"
+    "detail": "2180.41 MCM"
    },
    {
     "data": "River discharge (gauge)",

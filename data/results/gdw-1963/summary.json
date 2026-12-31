@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1963",
  "name": "Kallada",
- "updated": "2026-12-24T04:16:10",
+ "updated": "2026-12-30T23:56:22",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 7.2
+   "seconds": 4.1
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 13.6
+   "seconds": 2.9
   },
   "catchment": {
    "status": "ok",
@@ -141,7 +141,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "505.0 MCM"
+    "detail": "504.92 MCM"
    },
    {
     "data": "River discharge (gauge)",

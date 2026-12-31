@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1816",
  "name": "Kangsabati Kumari",
- "updated": "2026-12-30T09:42:39",
+ "updated": "2026-12-30T23:02:53",
  "steps": {
   "water": {
    "status": "ok",
@@ -38,7 +38,8 @@
       "frl_m": 134.14
      }
     }
-   }
+   },
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
@@ -49,7 +50,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 27.5
+   "seconds": 2.9
   },
   "catchment": {
    "status": "ok",

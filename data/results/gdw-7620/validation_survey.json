@@ -1,5 +1,22 @@
 {
- "survey": null,
+ "survey": {
+  "name": "Meja Belan",
+  "state": "Uttar Pradesh",
+  "gross": {
+   "year_built": 1974,
+   "year_survey": 2018,
+   "initial_mcm": 302.99,
+   "loss_mcm": null,
+   "loss_pct": null
+  },
+  "live": {
+   "year_built": 1974,
+   "year_survey": 2018,
+   "initial_mcm": 300.725,
+   "loss_mcm": 42.36,
+   "loss_pct": 14.09
+  }
+ },
  "deep": {
   "check_L1": {
    "levels_m": [

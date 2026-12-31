@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-336",
  "name": "Hirakud",
- "updated": "2026-12-19T01:51:21",
+ "updated": "2026-12-31T00:16:32",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3942,
+    "levels": 3948,
     "pairs": 741,
     "sources": {
      "SWOT": {
@@ -33,9 +33,9 @@
      "CEA official": {
       "status": "ok",
       "name": "HIRAKUD",
-      "points": 3426,
+      "points": 3432,
       "first": "2016-10-08",
-      "last": "2026-12-17",
+      "last": "2026-12-23",
       "frl_m": 192.02,
       "mddl_m": 179.83
      },
@@ -56,7 +56,7 @@
      }
     }
    },
-   "seconds": 9.5
+   "seconds": 9.2
   },
   "storage": {
    "status": "ok",
@@ -69,7 +69,7 @@
     ],
     "comparisons": 3
    },
-   "seconds": 6.6
+   "seconds": 6.5
   },
   "catchment": {
    "status": "ok",
@@ -120,7 +120,7 @@
    {
     "data": "Catchment (HydroBASINS)",
     "status": "available",
-    "detail": "85,175 km\u00b2"
+    "detail": "85,189 km\u00b2"
    },
    {
     "data": "Official capacity (Global Dam Watch)",

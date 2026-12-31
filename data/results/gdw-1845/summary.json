@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1845",
  "name": "Ramiala",
- "updated": "2026-12-23T08:29:41",
+ "updated": "2026-12-30T23:09:55",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 112,
-    "pairs": 94,
+    "levels": 113,
+    "pairs": 95,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530622483,
-      "points": 112
+      "points": 113
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 7.6
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 10.8
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",
@@ -79,7 +79,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "94 pairs"
+    "detail": "95 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

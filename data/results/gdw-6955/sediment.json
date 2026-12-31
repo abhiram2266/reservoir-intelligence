@@ -2,6 +2,7 @@
  "year_built": 2007.0,
  "rate_mcm_yr": 0.9526271452815319,
  "original_mcm": 150.1,
+ "original_source": null,
  "anchor": null,
  "kind": "modelled",
  "rate_lo_mcm_yr": 0.11478923210043444,
@@ -10,10 +11,10 @@
  "held_out": true,
  "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment), with this dam's own survey left out; typical error about 48%",
  "dead_zone": {
-  "dead0_mcm": 60.98,
+  "dead0_mcm": 60.99,
   "dead_loss_mcm": 17.36,
   "dead_fill": 0.28,
-  "dead_lo_mcm": 3.09,
+  "dead_lo_mcm": 3.1,
   "dead_hi_mcm": 34.12,
   "dead_tier": "low",
   "dead_typical_error_pct": 34.2

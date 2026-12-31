@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1894",
  "name": "Bennithora",
- "updated": "2026-12-29T22:30:31",
+ "updated": "2026-12-30T23:32:50",
  "steps": {
   "water": {
    "status": "ok",
@@ -38,7 +38,8 @@
       "frl_m": 438.89
      }
     }
-   }
+   },
+   "seconds": 3.8
   },
   "storage": {
    "status": "ok",
@@ -48,7 +49,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.1
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",

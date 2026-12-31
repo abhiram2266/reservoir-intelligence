@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7667",
  "name": "Sarvepalli Reservoir",
- "updated": "2026-12-29T19:34:51",
+ "updated": "2026-12-31T01:34:08",
  "steps": {
   "water": {
    "status": "ok",
@@ -53,7 +53,7 @@
      }
     }
    },
-   "seconds": 3.8
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
@@ -63,7 +63,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.4
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",
@@ -112,7 +112,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "187.2 MCM"
+    "detail": "49.27 MCM"
    },
    {
     "data": "River discharge (gauge)",

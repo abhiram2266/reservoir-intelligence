@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-38988",
  "name": "Dam near Udliya Kheri",
- "updated": "2026-12-23T10:32:07",
+ "updated": "2026-12-31T01:01:50",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 6.7
+   "seconds": 3.8
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 0.1
+   "seconds": 0.0
   },
   "catchment": {
    "status": "ok",

@@ -410,3 +410,5 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2026-12-06,5.81,L8,1.0,93.07632588344887,Terrain shoreline (Copernicus DEM + NASADEM),0
 2026-12-08,5.516,S2,0.926,91.13559569943808,Terrain shoreline (Copernicus DEM + NASADEM),0
 2026-12-13,6.006,S2,0.999,94.19657290946317,Terrain shoreline (Copernicus DEM + NASADEM),0
+2026-12-14,5.72,L9,1.0,92.20021180879365,Terrain shoreline (Copernicus DEM + NASADEM),0
+2026-12-28,5.595,S2,1.0,91.57383569767606,Terrain shoreline (Copernicus DEM + NASADEM),0

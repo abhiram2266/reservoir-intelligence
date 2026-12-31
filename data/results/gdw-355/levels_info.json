@@ -3,20 +3,20 @@
   "SWOT": {
    "status": "ok",
    "lake_id": 4530154843,
-   "points": 125
+   "points": 126
   },
   "DAHITI": {
    "status": "ok",
    "dahiti_id": 38968,
    "target": "Krishna, River",
-   "points": 107
+   "points": 109
   },
   "CEA official": {
    "status": "ok",
    "name": "SRISAILAM",
-   "points": 3499,
+   "points": 3505,
    "first": "2016-10-01",
-   "last": "2026-12-17",
+   "last": "2026-12-23",
    "frl_m": 269.75,
    "mddl_m": 243.84
   },
@@ -33,7 +33,7 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3499
+   "points": 3505
   },
   {
    "source": "CWC weekly bulletin",
@@ -46,19 +46,19 @@
   {
    "source": "SWOT",
    "role": "aligned",
-   "offset_m": -0.223,
-   "agreement_m": 0.287,
-   "common_days": 125,
-   "points": 125
+   "offset_m": -0.24,
+   "agreement_m": 0.305,
+   "common_days": 126,
+   "points": 126
   },
   {
    "source": "DAHITI",
    "role": "aligned",
-   "offset_m": 0.074,
-   "agreement_m": 0.12,
-   "common_days": 104,
-   "points": 107
+   "offset_m": 0.072,
+   "agreement_m": 0.123,
+   "common_days": 106,
+   "points": 109
   }
  ],
- "updated": "2026-12-18T22:26:22"
+ "updated": "2026-12-31T00:54:16"
 }

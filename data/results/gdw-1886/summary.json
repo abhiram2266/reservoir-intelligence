@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1886",
  "name": "Lower Manair",
- "updated": "2026-12-24T04:01:32",
+ "updated": "2026-12-30T23:29:13",
  "steps": {
   "water": {
    "status": "ok",
@@ -43,7 +43,7 @@
      }
     }
    },
-   "seconds": 8.9
+   "seconds": 4.9
   },
   "storage": {
    "status": "ok",
@@ -54,7 +54,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 13.6
+   "seconds": 2.9
   },
   "catchment": {
    "status": "ok",

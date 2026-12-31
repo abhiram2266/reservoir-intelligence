@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-355",
  "name": "Srisailam (Srisailam Reservoir)",
- "updated": "2026-12-18T22:26:28",
+ "updated": "2026-12-31T00:54:21",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,26 +16,26 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3607,
+    "levels": 3613,
     "pairs": 409,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530154843,
-      "points": 125
+      "points": 126
      },
      "DAHITI": {
       "status": "ok",
       "dahiti_id": 38968,
       "target": "Krishna, River",
-      "points": 107
+      "points": 109
      },
      "CEA official": {
       "status": "ok",
       "name": "SRISAILAM",
-      "points": 3499,
+      "points": 3505,
       "first": "2016-10-01",
-      "last": "2026-12-17",
+      "last": "2026-12-23",
       "frl_m": 269.75,
       "mddl_m": 243.84
      },
@@ -49,7 +49,7 @@
      }
     }
    },
-   "seconds": 9.5
+   "seconds": 9.1
   },
   "storage": {
    "status": "ok",
@@ -60,7 +60,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 5.6
+   "seconds": 5.5
   },
   "catchment": {
    "status": "ok",

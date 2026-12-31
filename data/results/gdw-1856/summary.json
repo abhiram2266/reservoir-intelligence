@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1856",
  "name": "Girna",
- "updated": "2026-12-29T19:32:42",
+ "updated": "2026-12-30T23:15:21",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.2
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 8.0
+   "seconds": 2.9
   },
   "catchment": {
    "status": "ok",

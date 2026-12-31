@@ -3,7 +3,7 @@
   "SWOT": {
    "status": "ok",
    "lake_id": 4530179553,
-   "points": 109
+   "points": 110
   },
   "DAHITI": {
    "status": "no DAHITI target for this reservoir"
@@ -32,8 +32,8 @@
    "offset_m": -0.368,
    "agreement_m": 0.093,
    "common_days": 39,
-   "points": 109
+   "points": 110
   }
  ],
- "updated": "2026-12-23T08:50:01"
+ "updated": "2026-12-30T23:29:56"
 }

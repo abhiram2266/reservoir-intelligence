@@ -3,7 +3,7 @@
   "SWOT": {
    "status": "ok",
    "lake_id": 4530365123,
-   "points": 82
+   "points": 83
   },
   "DAHITI": {
    "status": "ok",
@@ -14,9 +14,9 @@
   "CEA official": {
    "status": "ok",
    "name": "INDRAVATI",
-   "points": 3524,
+   "points": 3526,
    "first": "2016-10-03",
-   "last": "2026-12-21",
+   "last": "2026-12-23",
    "frl_m": 641.84,
    "mddl_m": 625.0
   },
@@ -33,7 +33,7 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3524
+   "points": 3526
   },
   {
    "source": "CWC weekly bulletin",
@@ -55,10 +55,10 @@
    "source": "SWOT",
    "role": "aligned",
    "offset_m": -0.823,
-   "agreement_m": 0.206,
-   "common_days": 82,
-   "points": 82
+   "agreement_m": 0.205,
+   "common_days": 83,
+   "points": 83
   }
  ],
- "updated": "2026-12-23T10:07:36"
+ "updated": "2026-12-31T00:24:23"
 }

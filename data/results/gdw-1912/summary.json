@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1912",
  "name": "Jurala",
- "updated": "2026-12-24T04:07:33",
+ "updated": "2026-12-30T23:39:22",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 6.9
+   "seconds": 4.0
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 11.0
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",
@@ -94,7 +94,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "338.1 MCM"
+    "detail": "273.44 MCM"
    },
    {
     "data": "River discharge (gauge)",

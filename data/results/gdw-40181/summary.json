@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-40181",
  "name": "Machagora lake",
- "updated": "2026-12-18T22:33:34",
+ "updated": "2026-12-31T01:05:08",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 668,
-    "pairs": 668,
+    "levels": 669,
+    "pairs": 669,
     "sources": {
      "SWOT": {
       "status": "no SWOT prior lake found for this reservoir"
@@ -45,11 +45,11 @@
        52.0
       ],
       "images_outside_range": 207,
-      "points": 668
+      "points": 669
      }
     }
    },
-   "seconds": 205.9
+   "seconds": 0.3
   },
   "storage": {
    "status": "ok",
@@ -95,7 +95,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "668 pairs"
+    "detail": "669 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -110,7 +110,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "999.2 MCM"
+    "detail": "577.86 MCM"
    },
    {
     "data": "River discharge (gauge)",

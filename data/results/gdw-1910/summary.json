@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1910",
  "name": "Radhanagari",
- "updated": "2026-12-23T08:57:31",
+ "updated": "2026-12-30T23:37:48",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 7.6
+   "seconds": 4.6
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 11.5
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",

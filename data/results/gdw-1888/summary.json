@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1888",
  "name": "Bhatghar",
- "updated": "2026-12-23T08:50:13",
+ "updated": "2026-12-30T23:29:59",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 459,
-    "pairs": 307,
+    "levels": 460,
+    "pairs": 309,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530179553,
-      "points": 109
+      "points": 110
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 7.7
+   "seconds": 4.1
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 11.5
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",
@@ -84,7 +84,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "307 pairs"
+    "detail": "309 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

@@ -795,3 +795,4 @@ date,sensor,area_km2,area_visible_km2,clear_frac,zone_km2,threshold_occ,perm_det
 2026-12-11,S2,56.767,56.767,1.0,83.731,82.0,1.0,True,False
 2026-12-12,L9,57.218,57.218,1.0,83.731,81.0,1.0,True,False
 2026-12-21,S2,56.358,56.358,1.0,83.731,82.0,1.0,True,False
+2026-12-28,S2,55.866,55.866,0.993,83.715,82.0,1.0,True,False

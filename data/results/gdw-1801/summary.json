@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1801",
  "name": "Panchet Hill (Panchet Hill Reservoir)",
- "updated": "2026-12-29T22:28:16",
+ "updated": "2026-12-30T22:49:34",
  "steps": {
   "water": {
    "status": "ok",
@@ -41,7 +41,8 @@
       "frl_m": 124.97
      }
     }
-   }
+   },
+   "seconds": 5.1
   },
   "storage": {
    "status": "ok",
@@ -53,7 +54,7 @@
     ],
     "comparisons": 2
    },
-   "seconds": 8.1
+   "seconds": 3.3
   },
   "catchment": {
    "status": "ok",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7659",
  "name": "Chandoli Dam",
- "updated": "2026-12-23T10:57:46",
+ "updated": "2026-12-31T01:32:31",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 113,
-    "pairs": 67,
+    "levels": 114,
+    "pairs": 69,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530184953,
-      "points": 113
+      "points": 114
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 6.8
+   "seconds": 4.5
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 10.7
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",
@@ -81,7 +81,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "67 pairs"
+    "detail": "69 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -96,7 +96,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "446.4 MCM"
+    "detail": "974.18 MCM"
    },
    {
     "data": "River discharge (gauge)",

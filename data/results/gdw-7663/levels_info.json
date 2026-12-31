@@ -1,13 +1,15 @@
 {
  "sources": {
   "SWOT": {
-   "status": "no SWOT prior lake found for this reservoir"
+   "status": "ok",
+   "lake_id": 4530746533,
+   "points": 69
   },
   "DAHITI": {
    "status": "ok",
    "dahiti_id": 23849,
    "target": "Tatireddy Narshima Reddy, Reservoir",
-   "points": 106
+   "points": 108
   },
   "CEA official": {
    "status": "not in CEA daily hydro reports"
@@ -20,8 +22,16 @@
   {
    "source": "DAHITI",
    "role": "reference datum",
-   "points": 106
+   "points": 108
+  },
+  {
+   "source": "SWOT",
+   "role": "aligned",
+   "offset_m": -13.487,
+   "agreement_m": 2.499,
+   "common_days": 6,
+   "points": 69
   }
  ],
- "updated": "2026-12-12T07:33:32"
+ "updated": "2026-12-31T01:33:03"
 }

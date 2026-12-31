@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7623",
  "name": "Dharoi Dam",
- "updated": "2026-12-20T11:11:47",
+ "updated": "2026-12-31T01:23:43",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 7.1
+   "seconds": 4.1
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 9.3
+   "seconds": 2.9
   },
   "catchment": {
    "status": "ok",
@@ -102,7 +102,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "270.8 MCM"
+    "detail": "813.14 MCM"
    },
    {
     "data": "River discharge (gauge)",

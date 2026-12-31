@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7646",
  "name": "Shirota  Lake",
- "updated": "2026-12-23T10:53:35",
+ "updated": "2026-12-31T01:28:40",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 6.6
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
@@ -43,7 +43,7 @@
     "eras": [],
     "comparisons": 0
    },
-   "seconds": 0.1
+   "seconds": 0.0
   },
   "catchment": {
    "status": "ok",
@@ -94,7 +94,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "181.0 MCM"
+    "detail": "198.15 MCM"
    },
    {
     "data": "River discharge (gauge)",

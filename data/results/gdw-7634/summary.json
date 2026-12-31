@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7634",
  "name": "Dam near Kumbitola",
- "updated": "2026-12-18T22:43:00",
+ "updated": "2026-12-31T01:25:36",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 101,
-    "pairs": 65,
+    "levels": 102,
+    "pairs": 66,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530461293,
-      "points": 101
+      "points": 102
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.0
+   "seconds": 4.2
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.4
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",
@@ -81,7 +81,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "65 pairs"
+    "detail": "66 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -96,7 +96,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "520.6 MCM"
+    "detail": "171.1 MCM"
    },
    {
     "data": "River discharge (gauge)",

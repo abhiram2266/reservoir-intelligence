@@ -26,7 +26,7 @@
    "area_diff_pct": -17.3,
    "area_rmse_km2": 2.97,
    "best_shift_m": 1.4,
-   "rmse_at_best_shift_km2": 0.78
+   "rmse_at_best_shift_km2": 0.77
   }
  }
 }

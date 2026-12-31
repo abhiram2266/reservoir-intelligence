@@ -1,6 +1,6 @@
 {
  "id": "gdw-7620",
- "name": "Dam near Sirsi",
+ "name": "Meja Dam",
  "lon": 82.402113,
  "lat": 24.864554,
  "country": "India",
@@ -9,7 +9,7 @@
  "attrs": {
   "dam_name": null,
   "res_name": null,
-  "alt_name": null,
+  "alt_name": "Meja Dam",
   "admin_unit": "Uttar Pradesh",
   "near_city": null,
   "year_dam": 1989.0,
@@ -24,10 +24,10 @@
   "grand_id": 0,
   "hylak_id": 15497,
   "hybas_l12": 4121504520,
-  "dam_type": "earthen",
-  "dam_hgt_source": "National Register of Specified Dams 2025",
   "cap_source": "National Register of Specified Dams 2025",
-  "year_source": "National Register of Specified Dams 2025"
+  "year_source": "National Register of Specified Dams 2025",
+  "dam_type": "earthen",
+  "dam_hgt_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

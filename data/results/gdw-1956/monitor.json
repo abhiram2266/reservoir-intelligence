@@ -1,13 +1,17 @@
 {
- "checked": "2026-12-26T21:45:02",
+ "checked": "2026-12-31T02:53:51",
  "status": "ok",
- "latest_scene": "2026-12-23",
- "new_images": 0,
- "new_usable": 0,
- "message": "No new image since the last check",
+ "latest_scene": "2026-12-28",
+ "new_images": 2,
+ "new_usable": 2,
+ "message": "2 new images, 2 clear enough to measure",
  "levels": {
   "levels": "ok",
   "storage": "ok"
  },
- "updated": "2026-12-24T07:11:52"
+ "updated": "2026-12-31T02:53:51",
+ "levels_checked": "2026-12-31T02:54:07",
+ "silt": "ok",
+ "silt_updated": "2026-12-31T02:54:07",
+ "newest_data": "2026-12-08"
 }

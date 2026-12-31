@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-327",
  "name": "Bansagar Dam (Bansagar Lake)",
- "updated": "2026-12-18T21:50:43",
+ "updated": "2026-12-31T00:04:52",
  "steps": {
   "water": {
    "status": "ok",
@@ -43,7 +43,7 @@
      }
     }
    },
-   "seconds": 6.4
+   "seconds": 7.4
   },
   "storage": {
    "status": "ok",
@@ -54,7 +54,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.9
+   "seconds": 3.0
   },
   "catchment": {
    "status": "ok",
@@ -98,7 +98,7 @@
    {
     "data": "Catchment (HydroBASINS)",
     "status": "available",
-    "detail": "18,749 km\u00b2"
+    "detail": "18,750 km\u00b2"
    },
    {
     "data": "Official capacity (Global Dam Watch)",

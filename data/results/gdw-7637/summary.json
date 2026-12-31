@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-7637",
  "name": "Karanjwan Dam",
- "updated": "2026-12-29T19:34:36",
+ "updated": "2026-12-31T01:26:56",
  "steps": {
   "water": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.3
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",

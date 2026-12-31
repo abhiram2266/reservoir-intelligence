@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-10557",
  "name": "Neyyar Dam",
- "updated": "2026-12-15T17:05:03",
+ "updated": "2026-12-30T22:32:39",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 425,
-    "pairs": 411,
+    "levels": 427,
+    "pairs": 413,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -39,17 +39,17 @@
       "a0_km2": 4.094,
       "dem_error_m": 2.0,
       "status": "ok",
-      "images": 411,
+      "images": 413,
       "range_m": [
        85.0,
        97.13
       ],
       "measured_above_m": 81,
-      "points": 411
+      "points": 413
      }
     }
    },
-   "seconds": 4.2
+   "seconds": 5.7
   },
   "storage": {
    "status": "ok",
@@ -61,7 +61,7 @@
     ],
     "comparisons": 2
    },
-   "seconds": 25.5
+   "seconds": 9.6
   },
   "catchment": {
    "status": "ok",
@@ -137,7 +137,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "411 pairs"
+    "detail": "413 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",
@@ -152,7 +152,7 @@
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "72.9 MCM"
+    "detail": "97.35 MCM"
    },
    {
     "data": "River discharge (gauge)",

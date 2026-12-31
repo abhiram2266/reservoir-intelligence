@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1756",
  "name": "Harsi",
- "updated": "2026-12-23T08:04:30",
+ "updated": "2026-12-30T22:41:03",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 8.1
+   "seconds": 3.8
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 11.1
+   "seconds": 2.3
   },
   "catchment": {
    "status": "ok",

@@ -9,7 +9,7 @@
    "status": "ok",
    "dahiti_id": 41062,
    "target": "Tungabhadra, Reservoir",
-   "points": 180
+   "points": 181
   },
   "CEA official": {
    "status": "not in CEA daily hydro reports"
@@ -35,7 +35,7 @@
    "offset_m": -0.69,
    "agreement_m": 0.227,
    "common_days": 77,
-   "points": 180
+   "points": 181
   },
   {
    "source": "SWOT",
@@ -46,5 +46,5 @@
    "points": 146
   }
  ],
- "updated": "2026-12-23T10:25:25"
+ "updated": "2026-12-31T00:56:18"
 }

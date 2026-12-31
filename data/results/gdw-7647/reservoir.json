@@ -18,14 +18,16 @@
   "catch_skm": 116.0,
   "elev_masl": 606.0,
   "depth_m": 18.6,
-  "dam_hgt_m": null,
+  "dam_hgt_m": 15.04,
   "main_use": null,
   "dis_avg_ls": 8378.0,
   "grand_id": 0,
   "hylak_id": 15664,
   "hybas_l12": 4121563610,
   "cap_source": "National Register of Specified Dams 2025",
-  "year_source": "National Register of Specified Dams 2025"
+  "year_source": "National Register of Specified Dams 2025",
+  "dam_type": "masonry",
+  "dam_hgt_source": "National Register of Specified Dams 2025"
  },
  "polygon": {
   "type": "Polygon",

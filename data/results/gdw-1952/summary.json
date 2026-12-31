@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1952",
  "name": "Bhavanisagar",
- "updated": "2026-12-24T04:11:51",
+ "updated": "2026-12-30T23:53:50",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 6.4
+   "seconds": 3.6
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 12.9
+   "seconds": 2.8
   },
   "catchment": {
    "status": "ok",

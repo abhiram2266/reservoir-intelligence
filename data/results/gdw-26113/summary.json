@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-26113",
  "name": "Cumbhum Dam",
- "updated": "2026-12-18T21:38:08",
+ "updated": "2026-12-30T23:58:40",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 105,
+    "levels": 106,
     "pairs": 59,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4530314642,
-      "points": 105
+      "points": 106
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.0
+   "seconds": 4.2
   },
   "storage": {
    "status": "ok",
@@ -91,12 +91,12 @@
    {
     "data": "Catchment (HydroBASINS)",
     "status": "available",
-    "detail": "1,008 km\u00b2"
+    "detail": "997 km\u00b2"
    },
    {
     "data": "Official capacity (Global Dam Watch)",
     "status": "available",
-    "detail": "429.0 MCM"
+    "detail": "83.6 MCM"
    },
    {
     "data": "River discharge (gauge)",

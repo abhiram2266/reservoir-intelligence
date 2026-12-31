@@ -11,9 +11,9 @@
   "CEA official": {
    "status": "ok",
    "name": "METTUR",
-   "points": 3513,
+   "points": 3514,
    "first": "2016-10-01",
-   "last": "2026-12-22",
+   "last": "2026-12-23",
    "frl_m": 240.79,
    "mddl_m": 211.23
   },
@@ -37,7 +37,7 @@
   {
    "source": "CEA official",
    "role": "reference datum",
-   "points": 3513
+   "points": 3514
   },
   {
    "source": "Satellite shoreline",
@@ -64,5 +64,5 @@
    "points": 128
   }
  ],
- "updated": "2026-12-24T04:30:44"
+ "updated": "2026-12-31T01:01:03"
 }

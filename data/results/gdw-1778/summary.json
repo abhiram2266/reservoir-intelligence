@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1778",
  "name": "Sirsi",
- "updated": "2026-12-30T12:12:42",
+ "updated": "2026-12-30T22:44:13",
  "steps": {
   "water": {
    "status": "ok",
@@ -38,7 +38,8 @@
       "frl_m": 217.93
      }
     }
-   }
+   },
+   "seconds": 4.1
   },
   "storage": {
    "status": "ok",
@@ -48,7 +49,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 7.4
+   "seconds": 2.4
   },
   "catchment": {
    "status": "ok",
