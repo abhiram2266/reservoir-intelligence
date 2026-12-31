@@ -70,6 +70,22 @@ def lighter(o):
     return [lighter(v) for v in o] if isinstance(o, list) and o and isinstance(o[0], (dict, list)) else o
 
 
+def slim(page):
+    """The survey-style sheet: pictures as WebP, and drawn lines without points closer than 0.8 units."""
+    def line(m):
+        keep, last = [], None
+        for seg in re.findall(r"[MLZ][^MLZ\s]*", m[1]):
+            if seg[0] != "L": keep.append(seg); last = seg[1:]; continue
+            x, y = map(float, seg[1:].split(","))
+            if last:
+                a, b = map(float, last.split(","))
+                if abs(x - a) + abs(y - b) < .8: continue
+            keep.append(seg); last = seg[1:]
+        return ' d="' + "".join(keep) + '"'
+    page = re.sub(r' d="((?:\s*[MLZ](?:-?[\d.]+,-?[\d.]+)?)+)"', line, page)
+    return re.sub(r"data:image/png;base64,[A-Za-z0-9+/=]+", lambda m: shrink({"url": m[0]}, 1200, 60)["url"], page)
+
+
 def share(pages):
     """The 3D pages carry the same terrain: keep each long block once."""
     blocks = []
@@ -83,12 +99,13 @@ def share(pages):
 def put(p, data):
     s = data if isinstance(data, str) else json.dumps(data, separators=(",", ":"), ensure_ascii=False)
     s = PRIVATE.sub("[file]", s)
-    if LEAK.search(s.encode()): raise RuntimeError(f"personal text left in {p.name}: {LEAK.search(s.encode())[0]}")
+    words = re.sub(r"[A-Za-z0-9+/]{200,}={0,2}", "", s).encode()               # packed pictures are random letters, not text
+    if LEAK.search(words): raise RuntimeError(f"personal text left in {p.name}: {LEAK.search(words)[0]}")
     p.parent.mkdir(parents=True, exist_ok=True); p.write_bytes(gzip.compress(s.encode(), 9, mtime=0))
 
 
 def dam(job):
-    rid, out = job; out = Path(out) / "d" / rid
+    rid, out = job; out = Path(out) / "d" / rid; out.mkdir(parents=True, exist_ok=True)
     try:
         from ris import scene, store
         from server import api as A
@@ -103,7 +120,7 @@ def dam(job):
         for k in ("pairs", "series"): core["storage"][k] = tidy(core["storage"].get(k), 3)
         if core["monitor"].get("change"): core["monitor"]["change"].pop("to_geojson", None)          # the page falls back to today's outline
         wn, folder = core["geo"].get("water_now") or {}, store.folder(rid)
-        if core["geo"].get("photo"): (out).mkdir(parents=True, exist_ok=True); (out / "hero.webp").write_bytes(webp(folder / "basin3d_photo.jpg", 1100, 58))
+        if core["geo"].get("photo"): (out / "hero.webp").write_bytes(webp(folder / "basin3d_photo.jpg", 960, 50))
         ph = folder / "photos" / f"{wn.get('date')}_{wn.get('sensor')}.png"
         if wn and ph.exists() and ph.with_suffix(".json").exists():
             try: src = A._faded_photo(rid, ph)
@@ -130,7 +147,7 @@ def dam(job):
             if c.get("available") is not None: C[m] = tidy(lighter(c))
         put(out / "compare.gz", C)
         page = lambda mode: A.view3d(NS(path_params={"rid": rid, "mode": mode}, query_params={})).body.decode()  # noqa: E731
-        put(out / "three.gz", share({m: coarse(page(m)) for m in ("bed", "timeline")})); put(out / "sheet.gz", {"blocks": [], "sheet": page("sheet")})
+        put(out / "three.gz", share({m: coarse(page(m)) for m in ("bed", "timeline")})); put(out / "sheet.gz", {"blocks": [], "sheet": slim(page("sheet"))})
         return rid, None
     except Exception as e:  # noqa: BLE001
         return rid, f"{type(e).__name__}: {str(e)[:200]}"
