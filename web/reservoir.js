@@ -314,8 +314,12 @@ async function changeBlock(box, rid) {
   const [D, G] = await Promise.all([api(`/api/r/${rid}/monitor`, { fresh: true }).catch(() => null), api(`/api/r/${rid}/geo`).catch(() => null)]);
   if (!G || !G.water_now) { box.append(h('<p class="muted">The water has not been outlined on a clear image yet.</p>')); return; }
   const st = (D && D.state) || {};
-  box.append(h(`<div class="seg periods" role="group" aria-label="Compare today with">${BACK.map(([m, t]) =>
-    `<button class="${m === 0 ? 'on' : ''}" data-m="${m}" aria-pressed="${m === 0}">${t}</button>`).join('')}</div>`));
+  // online copy: only the comparisons that were packed, and the day photos only where both days have one
+  const back = window.RIS_ONLINE && D ? BACK.filter(([m]) => (m ? (D.packed || []).includes(m) : D.change)) : BACK;
+  if (!back.length) { box.append(h('<p class="muted">There is no earlier clear photo of this lake to compare with yet.</p>')); return; }
+  const start = back[0][0];
+  box.append(h(`<div class="seg periods" role="group" aria-label="Compare today with">${back.map(([m, t]) =>
+    `<button class="${m === start ? 'on' : ''}" data-m="${m}" aria-pressed="${m === start}">${t}</button>`).join('')}</div>`));
   const story = h('<p class="story" aria-live="polite"></p>'); box.append(story);
   const wrap = h(`<div class="cmpgrid">
     <div class="map cmpmap" id="cmapA" role="img" aria-label="The lake on the earlier date"><span class="cmptag" id="ctagA"></span></div>
@@ -406,7 +410,8 @@ async function changeBlock(box, rid) {
     tell(c); draw(c);
   };
   box.querySelector('.periods').onclick = (e) => { const b = e.target.closest('button[data-m]'); if (b) pick(+b.dataset.m, b); };
-  if (D && D.change) { tell(D.change); draw(D.change); } else pick(1, box.querySelector('.periods button[data-m="1"]'));
+  if (D && D.change) { tell(D.change); draw(D.change); } else { const m = start || 1, b = box.querySelector(`.periods button[data-m="${m}"]`); if (b) pick(m, b); else tell(null); }
+  if (window.RIS_ONLINE) { if (!(D && D.day_photos)) box.querySelector('.tog').remove(); box.querySelector('#mnow').remove(); return; }
   box.querySelector('#mnow').onclick = async (e) => {
     e.target.disabled = true; const msg = box.querySelector('#mmsg'); msg.textContent = 'Looking…';
     await post(`/api/r/${rid}/jobs/monitor`);
@@ -460,6 +465,7 @@ async function mapBlock(box, rid, R) {
   const RV = await api(`/api/r/${rid}/rivers`).catch(() => ({ available: false, features: [] }));
   const opts = [['water', 'Water today', !!G.water_now], ['rivers', 'Rivers', RV.features.length > 0], ['catch', 'Catchment', !!G.catchment], ['inlets', 'River inlets', G.inlets.length > 0],
     ['wall', 'Dam wall', !!G.dam_wall], ['ups', 'Dams upstream', G.upstream.length > 0], ['depth', 'Depth', R.has.depth_info], ['laser', 'Laser heights', true]];
+  if (window.RIS_ONLINE && !(await api(`/api/r/${rid}/laser`).catch(() => ({}))).available) opts.find((o) => o[0] === 'laser')[2] = false;
   const on = { water: !!G.water_now, rivers: RV.features.length > 0, catch: false, inlets: RV.features.length === 0, wall: true, ups: false, depth: false, laser: false };
   const mapWrap = h(`<div class="mapwrap"><div class="map" style="height:620px"></div><div class="chips" role="group" aria-label="Show on the map">${opts.filter((o) => o[2]).map(([k, t]) =>
     `<button data-k="${k}" aria-pressed="${on[k]}">${t}</button>`).join('')}</div></div>`);
@@ -470,7 +476,7 @@ async function mapBlock(box, rid, R) {
   if (!G.water_now) jobs.push(['water_now', "Outline today's water"]);
   if (!G.catchment) jobs.push(['catchment', 'Find the catchment']);
   if (!G.dam_wall) jobs.push(['dam_wall', 'Find the dam wall']);
-  if (jobs.length) {
+  if (jobs.length && !window.RIS_ONLINE) {
     const jb = h(`<p class="srcline">Missing: ${jobs.map(([k, t]) => `<button class="linkbtn" data-job="${k}">${t}</button>`).join(', ')} <span id="ojmsg"></span></p>`);
     box.append(jb);
     jb.onclick = async (e) => {
@@ -498,7 +504,7 @@ async function mapBlock(box, rid, R) {
       if (dayPh === null) { dayPh = {};      // ask once; the map is drawn now and again when the photo is ready
         api(`/api/r/${rid}/photo?sensor=${G.water_now.sensor}&date=${G.water_now.date}`, { fresh: true })
           .then((x) => { if (x && x.url) { dayPh = x; draw(); } }).catch(() => {}); }
-      if (dayPh && dayPh.url) { S.dph = { type: 'image', url: `${dayPh.url}?fade=1`, coordinates: dayPh.coordinates };
+      if (dayPh && dayPh.url) { S.dph = { type: 'image', url: dayPh.faded || `${dayPh.url}?fade=1`, coordinates: dayPh.coordinates };
         L.push({ id: 'dph', type: 'raster', source: 'dph', paint: { 'raster-fade-duration': 0 } }); } }
     if (on.water && G.water_now) { S.water = { type: 'geojson', data: G.water_now.geojson };
       L.push({ id: 'wf', type: 'fill', source: 'water', paint: { 'fill-color': C.water, 'fill-opacity': on.depth || (dayPh && dayPh.url) ? 0 : 0.28 } },
@@ -723,10 +729,10 @@ async function sediment(el, rid, R) {
   try { first = await api(`/api/r/${rid}/sediment`); } catch (e) {
     el.append(h(`<div class="empty"><h2>No sediment picture yet</h2><p>${esc(e.message)}.</p></div>`)); return; }
   const M = first.meta, hasMeas = R.has.bed_change;
-  let style = 'heat', year = M.now_year;
+  let style = 'heat', year = M.now_year, ready = false;      // ready: the map has loaded (a button may be pressed before)
   const intro = h('<div></div>'); el.append(intro);
   const top = h('<div style="margin:22px 0 14px;display:flex;gap:16px;align-items:center;flex-wrap:wrap"></div>'); el.append(top);
-  top.append(seg([['heat', 'Heat surface'], ['cells', 'Raised cells'], ...(hasMeas ? [['measured', 'Measured change']] : [])], style, (v) => { style = v; draw(); }));
+  top.append(seg([['heat', 'Heat surface'], ['cells', 'Raised cells'], ...(hasMeas ? [['measured', 'Measured change']] : [])], style, (v) => { style = v; if (ready) draw(); }));
   top.append(h(`<a class="btn ghost" style="text-decoration:none" href="/view/${rid}/sheet" target="_blank" rel="noopener" title="Capacity table at every level, curves, new zero level, loss and useful life">Open survey-style sheet</a>`));
   const wrap = h(`<div class="split"><div class="map" id="smap"></div><div class="ctl" id="sctl"></div></div>`); el.append(wrap);
   el.append(h(`<p class="small muted">${attribution}</p>`));
@@ -775,7 +781,7 @@ async function sediment(el, rid, R) {
       ${legendBar(pal, 'thin', 'thickest', 'silt depth')}`;
     ctl.querySelector('#yr').addEventListener('change', (e) => { year = +e.target.value; draw(); });
   };
-  draw();
+  ready = true; draw();
   const yrs = first.series.map((s) => s.year);
   const now = M.now_year;
   const ser = [{ name: 'Lost to silt', type: 'line', showSymbol: false, data: first.series.map((s) => [s.year, s.loss_mcm]), lineStyle: { color: C.silt, width: 1.6 }, itemStyle: { color: C.silt }, areaStyle: fade(C.silt, 0.18),

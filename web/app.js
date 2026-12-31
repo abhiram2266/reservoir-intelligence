@@ -1,5 +1,6 @@
 // Router, search box, and the two top-level pages (accuracy home, all reservoirs).
 import { api, post, forget, esc, fmt, h, disposeCharts } from './lib.js';
+import { disposeMaps } from './map.js';
 import { home, allReservoirs } from './home.js';
 import { reservoirPage } from './reservoir.js';
 import { intro } from './intro.js';
@@ -8,7 +9,7 @@ import { story } from './story.js';
 const app = document.getElementById('app');
 
 async function route() {
-  disposeCharts();
+  disposeCharts(); disposeMaps();
   const [, a, rid, section] = location.hash.split('/');
   document.querySelectorAll('.links a').forEach((x) => x.classList.toggle('on', x.getAttribute('href') === `#/${a || ''}`));
   app.innerHTML = '';

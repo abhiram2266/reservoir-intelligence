@@ -28,13 +28,18 @@ function style() {
 
 export const attribution = ATTRIBUTION;
 
+// Maps of the page on screen. A browser allows about 16 at once, so those of the page before are closed on every page change.
+const open = new Set();
+export function disposeMaps() { for (const m of open) { m._closed = true; try { m.remove(); } catch { /* already gone */ } } open.clear(); }
+
 export function map3d(el, { bounds, exaggeration = 1.5, pitch = 60, bearing = -20, buttons = [] }) {
   el.style.position = 'relative';
   const map = new maplibregl.Map({ container: el, style: style(), bounds, fitBoundsOptions: { padding: 30 },
     pitch, bearing, maxPitch: 80, attributionControl: false, cooperativeGestures: true });
+  open.add(map);
   map.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: ATTRIBUTION }));
   map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }));
-  map.on('load', () => map.setTerrain({ source: 'dem', exaggeration }));
+  map.on('style.load', () => map.setTerrain({ source: 'dem', exaggeration }));
   if (buttons.length) {
     const box = document.createElement('div'); box.className = 'mapbtns';
     for (const [label, b] of buttons) {
@@ -44,11 +49,13 @@ export function map3d(el, { bounds, exaggeration = 1.5, pitch = 60, bearing = -2
     }
     el.appendChild(box);
   }
-  return new Promise((resolve) => map.on('load', () => resolve(map)));
+  // our own layers can go on as soon as the style is in: waiting for 'load' waits for every background tile
+  return new Promise((resolve) => map.once('style.load', () => resolve(map)));
 }
 
 // add or replace a layer group: sources {id: src}, layers [...] (placed below the place labels)
 export function setLayers(map, group, sources, layers) {
+  if (map._closed) return;                       // the visitor has moved on to another page
   for (const l of map.getStyle().layers) if (l.id.startsWith(group + ':')) map.removeLayer(l.id);
   for (const s of Object.keys(map.getStyle().sources)) if (s.startsWith(group + ':')) map.removeSource(s);
   for (const [id, s] of Object.entries(sources)) map.addSource(`${group}:${id}`, s);
@@ -56,6 +63,7 @@ export function setLayers(map, group, sources, layers) {
 }
 
 export function popups(map, layerId, html) {
+  if (map._closed) return;
   map._pops = map._pops || new Set();
   if (map._pops.has(layerId)) return;
   map._pops.add(layerId);
@@ -66,6 +74,7 @@ export function popups(map, layerId, html) {
 
 /** A card that follows the mouse while it is over a layer (hover, not click). */
 export function hovers(map, layerId, html) {
+  if (map._closed) return;
   map._hov = map._hov || new Set();
   if (map._hov.has(layerId)) return;
   map._hov.add(layerId);

@@ -55,6 +55,35 @@ def coarse(page):
     return re.sub(r'"([A-Za-z0-9+/]{2000,}={0,2})"', one, page)
 
 
+def pack_shapes(o):
+    """Outlines as whole-number steps of 0.00001 degree: a third of the size. shim.js turns them back."""
+    if isinstance(o, dict):
+        if "coordinates" in o and o.get("type") in ("Polygon", "MultiPolygon", "LineString", "MultiLineString"): return {**o, "coordinates": {"~": steps(o["coordinates"])}}
+        return {k: pack_shapes(v) for k, v in o.items()}
+    return [pack_shapes(v) for v in o] if isinstance(o, list) else o
+
+
+def steps(c):
+    if not c or not isinstance(c[0][0], (int, float)): return [steps(x) for x in c]
+    out, px, py = [], 0, 0
+    for q in c:
+        x, y = round(q[0] * 1e5), round(q[1] * 1e5); out += [x - px, y - py]; px, py = x, y
+    return out
+
+
+def look_back(rid, now, months):
+    """The change since about `months` earlier, from the saved shoreline nearest that day (within the app's own limit)."""
+    from datetime import date as D
+    import pandas as pd
+    from ris import monitor, store
+    target = (pd.Timestamp(now["date"]) - pd.DateOffset(months=months)).date(); best = None
+    for f in store.folder(rid).glob("outline_*_*.json"):
+        d = f.stem.split("_")[1]; gap = abs((D.fromisoformat(d) - target).days)
+        if d < now["date"] and gap <= monitor.BACK_WINDOW_DAYS and (best is None or gap < best[0]): best = (gap, f.stem)
+    old = store.read_json(rid, best[1]) if best else None
+    return {"available": True, "months": months, "target_date": str(target), **monitor.compare(old, now), "from_geojson": old["geojson"]} if old and old.get("geojson") else None
+
+
 def lighter(o):
     """Shorelines drawn from 10 m pixels: drop corners that move the line by less than about 1/1500 of the lake's width (at least 8 m)."""
     from shapely.geometry import mapping, shape
@@ -96,9 +125,16 @@ def share(pages):
     return {"blocks": blocks, **{k: re.sub(r'"([A-Za-z0-9+/]{2000,}={0,2})"', one, v) for k, v in pages.items()}}
 
 
+def hide(o):
+    """Folder paths of this computer out of every text, before packing (inside packed text it would eat a quote)."""
+    if isinstance(o, dict): return {k: hide(v) for k, v in o.items()}
+    if isinstance(o, list): return [hide(v) for v in o]
+    return PRIVATE.sub("[file]", o) if isinstance(o, str) and "Users" in o else o
+
+
 def put(p, data):
-    s = data if isinstance(data, str) else json.dumps(data, separators=(",", ":"), ensure_ascii=False)
-    s = PRIVATE.sub("[file]", s)
+    s = json.dumps(pack_shapes(hide(data)), separators=(",", ":"), ensure_ascii=False)
+    json.loads(s)                                                               # never publish a file the page cannot read
     words = re.sub(r"[A-Za-z0-9+/]{200,}={0,2}", "", s).encode()               # packed pictures are random letters, not text
     if LEAK.search(words): raise RuntimeError(f"personal text left in {p.name}: {LEAK.search(words)[0]}")
     p.parent.mkdir(parents=True, exist_ok=True); p.write_bytes(gzip.compress(s.encode(), 9, mtime=0))
@@ -126,7 +162,24 @@ def dam(job):
             try: src = A._faded_photo(rid, ph)
             except Exception: src = ph  # noqa: BLE001
             (out / "now.webp").write_bytes(webp(src, 1000, 55))
-            core["photo"] = {"url": f"/d/{rid}/now.webp", "coordinates": json.loads(ph.with_suffix(".json").read_text())["corners"], "date": wn["date"], "sensor": wn["sensor"]}
+        C = {}                                                                  # what changed, against each earlier period
+        for m in (1, 3, 6, 12, 24, 30) if wn.get("geojson") else ():
+            c = call(A.compare_one, rid=rid, months=m)
+            if not c.get("available"):
+                c = look_back(rid, store.read_json(rid, "water_now"), m)
+                if c: c.update(A._levels_on(rid, c)); c = A._clean(c)
+            if c: c.pop("to_geojson", None); C[m] = tidy(lighter(c))
+        put(out / "compare.gz", C); core["monitor"]["packed"] = list(C); core["photos"] = {}
+        if (out / "now.webp").exists():
+            days = {(wn["date"], wn["sensor"])} | {(c["from_date"], c["from_sensor"]) for c in [*C.values(), core["monitor"].get("change") or {}] if c.get("from_date")}
+            for d, s in days:
+                f = folder / "photos" / f"{d}_{s}.png"
+                if f.exists() and f.with_suffix(".json").exists():
+                    (out / f"day_{d}.webp").write_bytes(webp(f, 640, 42))
+                    core["photos"][f"{d}_{s}"] = {"url": f"/d/{rid}/day_{d}.webp", "coordinates": json.loads(f.with_suffix(".json").read_text())["corners"], "date": d, "sensor": s}
+            k = f"{wn['date']}_{wn['sensor']}"
+            if k in core["photos"]: core["photos"][k]["faded"] = f"/d/{rid}/now.webp"
+        core["monitor"]["day_photos"] = len(core["photos"]) > 1
         core["geo"], core["monitor"], core["head"] = tidy(lighter(core["geo"])), tidy(lighter(core["monitor"])), core["head"]
         put(out / "core.gz", core)
         if store.exists(rid, "depth_info"): put(out / "depth.gz", (lambda d: shrink(d, 900) if d.get("url") else d)(tidy(call(A.depth_overlay, rid=rid))))
@@ -140,12 +193,6 @@ def dam(job):
                 same = [f["geometry"] for f in c["cells"]["features"]] == [f["geometry"] for f in S["cells"]["features"]]
                 S["years"][y] = {"loss_mcm": h["loss_mcm"], "heat": shrink(h["overlay"], 700), "cells": [f["properties"]["t"] for f in c["cells"]["features"]] if same else c["cells"]}
             put(out / "silt.gz", S)
-        C = {}
-        for m in (12, 24):
-            c = call(A.compare_one, rid=rid, months=m)
-            if c.get("available"): c.pop("to_geojson", None)
-            if c.get("available") is not None: C[m] = tidy(lighter(c))
-        put(out / "compare.gz", C)
         page = lambda mode: A.view3d(NS(path_params={"rid": rid, "mode": mode}, query_params={})).body.decode()  # noqa: E731
         put(out / "three.gz", share({m: coarse(page(m)) for m in ("bed", "timeline")})); put(out / "sheet.gz", {"blocks": [], "sheet": slim(page("sheet"))})
         return rid, None
@@ -164,16 +211,19 @@ def main():
     from server import api as A
     for p in ("static", "d"): shutil.rmtree(out / p, ignore_errors=True)          # keeps .vercel (the project link)
     out.mkdir(parents=True, exist_ok=True); shutil.copytree(ROOT / "web", out / "static")
-    ids = only or store.processed_ids(); day = f"{date.today():%d %b %Y}"
+    ids = only or [r for r in store.processed_ids() if store.exists(r, "water_now")]          # nothing to show without an outline; day = f"{date.today():%d %b %Y}"
     h = (ROOT / "web/index.html").read_text(encoding="utf-8")
     (out / "index.html").write_text(swap(h, "</head>", '<script src="/shim.js"></script>\n</head>'), encoding="utf-8"); (out / "static/index.html").unlink()
-    (out / "shim.js").write_text((HERE / "shim.js").read_text(encoding="utf-8").replace("__SAVED__", day), encoding="utf-8"); shutil.copy(HERE / "view.html", out / "view.html")
+    (out / "shim.js").write_text((HERE / "shim.js").read_text(encoding="utf-8").replace("__SAVED__", f"{date.today():%d %b %Y}"), encoding="utf-8"); shutil.copy(HERE / "view.html", out / "view.html")
     f = out / "static/reservoir.js"; f.write_text(swap(f.read_text(encoding="utf-8"), "New photos are looked for every ${D ? D.every_hours : 5} hours; last look", "This online copy is saved data; last look"), encoding="utf-8")
     keep = "max-age=0, must-revalidate"
     (out / "vercel.json").write_text(json.dumps({"rewrites": [{"source": "/api/r/:rid/hero-photo", "destination": "/d/:rid/hero.webp"}, {"source": "/view/:rid/:mode", "destination": "/view.html"}],
                                                  "headers": [{"source": "/(.*)", "headers": [{"key": "X-Content-Type-Options", "value": "nosniff"}, {"key": "Cache-Control", "value": keep}]}]}, indent=1))
-    for name, fn in (("benchmark", A.benchmark), ("reservoirs", A.reservoirs), ("live/india", A.live_india), ("india/dams", A.india_dams)): put(out / "d" / f"{name}.gz", call(fn))
-    R = call(A.reservoirs); done = {r for r in ids if store.exists(r, "summary")}
+    for name, fn in (("benchmark", A.benchmark), ("reservoirs", A.reservoirs), ("live/india", A.live_india), ("india/dams", A.india_dams)): 
+        j = call(fn)
+        if name == "reservoirs": j = [r for r in j if r["rid"] in ids]
+        put(out / "d" / f"{name}.gz", j)
+    R = [r for r in call(A.reservoirs) if r["rid"] in ids]; done = {r for r in ids if store.exists(r, "summary")}
     put(out / "d/search.gz", [{"gdw_id": int(r["rid"][4:]) if r["rid"].startswith("gdw-") else None, "rid": r["rid"], "name": r["name"], "river": r["river"], "state": r["state"], "cap_mcm": r["cap_mcm"], "analysed": r["rid"] in done} for r in R])
     t = time.time(); bad = []
     with ProcessPoolExecutor(5) as ex:

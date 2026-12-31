@@ -9,9 +9,12 @@
     if (b[0] !== 0x1f) return new TextDecoder().decode(b);          // already unpacked by the browser
     return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
   };
-  window.unzipSaved = unzip;
+  window.unzipSaved = unzip; window.RIS_ONLINE = true;
+  const ring = (a) => { if (typeof a[0] !== 'number') return a.map(ring); const o = []; let x = 0, y = 0;
+    for (let i = 0; i < a.length; i += 2) { x += a[i]; y += a[i + 1]; o.push([x / 1e5, y / 1e5]); } return o; };
+  const shapes = (k, v) => (v && typeof v === 'object' && v['~'] ? ring(v['~']) : v);      // see pack_shapes in build.py
   const pack = (url) => {
-    if (!packs.has(url)) { const p = unzip(url).then(JSON.parse); packs.set(url, p); p.catch(() => packs.delete(url)); if (packs.size > 24) packs.delete(packs.keys().next().value); }
+    if (!packs.has(url)) { const p = unzip(url).then((t) => JSON.parse(t, shapes)); packs.set(url, p); p.catch(() => packs.delete(url)); if (packs.size > 24) packs.delete(packs.keys().next().value); }
     return packs.get(url).then((j) => structuredClone(j));
   };
   const reply = (j, status = 200) => new Response(JSON.stringify(j), { status, headers: { 'content-type': 'application/json' } });
@@ -30,6 +33,7 @@
     const m = p.match(/^\/api\/r\/([\w-]+)(?:\/(.*))?$/);
     if (!m) { try { return reply(await pack(`/d${p.replace('/api', '')}.gz`)); } catch { return reply({ error: only }, 404); } }
     const [, rid, tail = ''] = m, d = `/d/${rid}`;
+    if (tail === 'hero-photo') return real(`${d}/hero.webp`);
     if (tail.startsWith('jobs/')) return reply({ state: 'failed', message: only });
     if (tail === 'job') return reply({ state: 'failed', message: only });
     try {
@@ -46,7 +50,7 @@
       const c = tail.match(/^compare\/(\d+)$/);
       if (c) return reply((await pack(`${d}/compare.gz`))[c[1]] || { available: null, months: +c[1] });
       const C = await pack(`${d}/core.gz`);
-      if (tail === 'photo') { const ph = C.photo; return ph && ph.date === Q.get('date') && ph.sensor === Q.get('sensor') ? reply(ph) : reply({ error: 'not in this copy' }, 404); }
+      if (tail === 'photo') { const ph = (C.photos || {})[`${Q.get('date')}_${Q.get('sensor')}`]; return ph ? reply(ph) : reply({ error: 'not in this copy' }, 404); }
       const j = C[tail || 'head'];
       return j ? reply(j, j.error ? 404 : 200) : reply({ error: 'not in this copy' }, 404);
     } catch { return reply({ error: 'This dam is not in the online copy' }, 404); }
