@@ -386,7 +386,7 @@ def build(res) -> str | None:
     if dz.get("dead_tier"):
         rows.insert(7, ("Bottom-part reliability", f"{dz['dead_tier']} (typical error about {dz.get('dead_typical_error_pct')}%)"))
     block = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows)
-    stamp = ("MODEL ESTIMATE — no boat survey used. "
+    stamp = ("MODEL ESTIMATE — made without a boat survey of this dam. The silt model learned from surveys of other dams. "
              + ("This dam's sonar survey is shown only as a check." if ck else "Check with a sonar survey before design use."))
     return PAGE.format(name=html.escape(res.name or rid), d1=d1, d2=d2, table=table, block=block, stamp=stamp,
                        curves=curves, summary=summary)
@@ -424,7 +424,7 @@ table{{border-collapse:collapse;width:100%;background:var(--paper)}} th,td{{bord
 @media (max-width:760px){{.curves{{grid-template-columns:1fr}}}}
 @media print{{body{{background:#fff}} main{{padding:0}} .sheet{{break-inside:avoid}}}}
 </style></head><body><main>
-<header><div><h1>{name}</h1><p>Survey-style sheet produced by RIS from satellite data and models — no boat survey</p></div><div class="stamp">{stamp}</div></header>
+<header><div><h1>{name}</h1><p>Survey-style sheet produced by RIS from satellite data and models</p></div><div class="stamp">{stamp}</div></header>
 {d1}{d2}
 <div class="side"><table class="block"><caption>Title block</caption>{block}</table></div>
 <div class="side">{curves}{summary}</div>

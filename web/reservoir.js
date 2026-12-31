@@ -643,7 +643,7 @@ async function threeD(el, rid, R) {
       ? `<iframe class="viewer" src="/view/${rid}/bed?h=620" style="height:630px" title="3D model of the reservoir bed"></iframe>
          <p class="small muted">The reservoir drained: its floor coloured by height (blue deep, red shallow), set in the real land around it (dark, open terrain data; high ground flattened so the bed stays readable). Heights are stretched so the shape shows. Drag to turn, scroll to zoom, hover for heights, tick Water surface to flood it.
          ${tag('Satellite')}shallow zone measured from images and levels; deep part modelled.</p>`
-      : `<div class="note"><b>Modelled.</b> Past and future beds are today's bed with the modelled silt taken away or added; the totals come from the survey-free silt model (no boat survey used).</div>
+      : `<div class="note"><b>Modelled.</b> Past and future beds are today's bed with the modelled silt taken away or added; the totals come from our silt model, which learned from boat surveys of other dams; this dam's own survey is not used.</div>
          <iframe class="viewer" src="/view/${rid}/timeline?h=880" style="height:890px" title="The bed as built, today and in future years"></iframe>`;
   };
   const bar = h('<div style="margin:24px 0 16px"></div>');
