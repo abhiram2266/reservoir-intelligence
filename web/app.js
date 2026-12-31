@@ -34,11 +34,10 @@ let polling = false;
 const openDam = () => { const [, a, rid] = location.hash.split('/'); return a === 'r' && rid ? rid : null; };
 function showSync(S) {
   const t = S.finished ? new Date(S.finished * 1000).toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' }) : '';
-  pill.hidden = false;
+  pill.hidden = S.state === 'saved';               // online copy: nothing to show in the bar
   pill.classList.toggle('busy', S.state === 'running');
   pill.textContent = S.state === 'running' ? `Updating to the latest data: ${S.done} of ${S.total} dams`
     : S.state === 'failed' ? 'Could not update just now; showing the last saved data'
-    : S.state === 'saved' ? `Saved copy, ${S.saved_on}`
     : S.state === 'done' ? `Latest data, checked ${t}` : '';
   pill.title = S.message || '';
 }
