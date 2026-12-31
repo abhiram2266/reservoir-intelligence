@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-27093",
  "name": "Doyang HEP Dam",
- "updated": "2026-12-31T00:00:57",
+ "updated": "2026-12-31T09:02:58",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.1
+   "seconds": 3.9
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 0.1
+   "seconds": 0.0
   },
   "catchment": {
    "status": "ok",

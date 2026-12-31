@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1915",
  "name": "Malaprabha",
- "updated": "2026-12-30T23:44:26",
+ "updated": "2026-12-31T09:01:17",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 666,
-    "pairs": 320,
+    "levels": 664,
+    "pairs": 319,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.6
+   "seconds": 6.5
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.9
+   "seconds": 6.7
   },
   "catchment": {
    "status": "ok",
@@ -85,7 +85,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "320 pairs"
+    "detail": "319 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

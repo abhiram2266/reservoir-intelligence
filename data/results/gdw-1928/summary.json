@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1928",
  "name": "Somasila",
- "updated": "2026-12-30T23:47:00",
+ "updated": "2026-12-31T09:01:37",
  "steps": {
   "water": {
    "status": "ok",
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 5.1
+   "seconds": 6.7
   },
   "storage": {
    "status": "ok",
@@ -57,7 +57,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 3.0
+   "seconds": 4.6
   },
   "catchment": {
    "status": "ok",

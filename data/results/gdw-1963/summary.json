@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1963",
  "name": "Kallada",
- "updated": "2026-12-30T23:56:22",
+ "updated": "2026-12-31T09:02:21",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 652,
+    "levels": 650,
     "pairs": 251,
     "sources": {
      "SWOT": {
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.1
+   "seconds": 7.1
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.9
+   "seconds": 6.1
   },
   "catchment": {
    "status": "ok",

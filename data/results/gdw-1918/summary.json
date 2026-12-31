@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1918",
  "name": "Gajuladinne",
- "updated": "2026-12-30T23:44:52",
+ "updated": "2026-12-31T09:01:21",
  "steps": {
   "water": {
    "status": "ok",
@@ -15,7 +15,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 4121,
+    "levels": 4118,
     "pairs": 736,
     "sources": {
      "SWOT": {
@@ -38,7 +38,7 @@
      }
     }
    },
-   "seconds": 3.7
+   "seconds": 6.2
   },
   "storage": {
    "status": "ok",
@@ -49,7 +49,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.9
+   "seconds": 11.5
   },
   "catchment": {
    "status": "ok",

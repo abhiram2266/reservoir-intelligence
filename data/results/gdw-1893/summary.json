@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1893",
  "name": "Mhaswad",
- "updated": "2026-12-30T23:32:22",
+ "updated": "2026-12-31T09:00:19",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 3.8
+   "seconds": 5.8
   },
   "storage": {
    "status": "ok",

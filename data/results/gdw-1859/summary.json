@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1859",
  "name": "Madhuban",
- "updated": "2026-12-30T23:16:00",
+ "updated": "2026-12-31T08:58:23",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.0
+   "seconds": 6.3
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.3
+   "seconds": 4.3
   },
   "catchment": {
    "status": "ok",

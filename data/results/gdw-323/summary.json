@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-323",
  "name": "Rana Pratap Sagar (Rana Pratap)",
- "updated": "2026-12-31T00:02:36",
+ "updated": "2026-12-31T09:03:34",
  "steps": {
   "water": {
    "status": "ok",
@@ -49,7 +49,7 @@
      }
     }
    },
-   "seconds": 8.6
+   "seconds": 22.7
   },
   "storage": {
    "status": "ok",
@@ -60,7 +60,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 5.4
+   "seconds": 16.2
   },
   "catchment": {
    "status": "ok",

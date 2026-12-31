@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1850",
  "name": "Kharkhara Tank",
- "updated": "2026-12-30T23:12:40",
+ "updated": "2026-12-31T08:57:56",
  "steps": {
   "water": {
    "status": "ok",
@@ -39,7 +39,7 @@
      }
     }
    },
-   "seconds": 4.1
+   "seconds": 6.7
   },
   "storage": {
    "status": "ok",
@@ -49,7 +49,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.4
+   "seconds": 5.3
   },
   "catchment": {
    "status": "ok",

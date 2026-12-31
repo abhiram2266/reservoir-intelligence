@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1921",
  "name": "Supa",
- "updated": "2026-12-30T23:46:02",
+ "updated": "2026-12-31T09:01:42",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3620,
+    "levels": 3619,
     "pairs": 469,
     "sources": {
      "SWOT": {
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 8.5
+   "seconds": 21.2
   },
   "storage": {
    "status": "ok",
@@ -57,7 +57,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 5.7
+   "seconds": 10.8
   },
   "catchment": {
    "status": "ok",

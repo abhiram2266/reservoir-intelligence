@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1858",
  "name": "Sondur",
- "updated": "2026-12-30T23:15:41",
+ "updated": "2026-12-31T08:58:27",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 1811,
+    "levels": 1810,
     "pairs": 252,
     "sources": {
      "SWOT": {
@@ -44,7 +44,7 @@
      }
     }
    },
-   "seconds": 4.1
+   "seconds": 10.1
   },
   "storage": {
    "status": "ok",
@@ -55,7 +55,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.7
+   "seconds": 4.4
   },
   "catchment": {
    "status": "ok",

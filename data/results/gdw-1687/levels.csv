@@ -8,7 +8,6 @@ date,level_m,level_unc_m,source,offset_m
 2015-05-28,753.15,0.01,CWC weekly bulletin,-0.05000000000006821
 2015-06-04,750.9,0.01,CWC weekly bulletin,-0.05000000000006821
 2015-06-11,744.8499999999999,0.01,CWC weekly bulletin,-0.05000000000006821
-2015-06-18,741.55,0.01,CWC weekly bulletin,-0.05000000000006821
 2015-06-25,743.1999999999999,0.01,CWC weekly bulletin,-0.05000000000006821
 2015-07-02,751.0999999999999,0.01,CWC weekly bulletin,-0.05000000000006821
 2015-07-09,757.3499999999999,0.01,CWC weekly bulletin,-0.05000000000006821
@@ -1305,7 +1304,6 @@ date,level_m,level_unc_m,source,offset_m
 2020-07-14,740.04,0.01,CEA official,0.0
 2020-07-15,740.04,0.01,CEA official,0.0
 2020-07-16,740.04,0.01,CEA official,0.0
-2020-07-17,770.65,0.01,CEA official,0.0
 2020-07-18,740.04,0.01,CEA official,0.0
 2020-07-19,740.04,0.01,CEA official,0.0
 2020-07-20,740.04,0.01,CEA official,0.0
@@ -1329,8 +1327,6 @@ date,level_m,level_unc_m,source,offset_m
 2020-08-08,800.75,0.01,CEA official,0.0
 2020-08-09,800.75,0.01,CEA official,0.0
 2020-08-10,800.75,0.01,CEA official,0.0
-2020-08-11,807.25,0.01,CEA official,0.0
-2020-08-12,807.25,0.01,CEA official,0.0
 2020-08-13,800.75,0.01,CEA official,0.0
 2020-08-14,800.75,0.01,CEA official,0.0
 2020-08-15,800.75,0.01,CEA official,0.0
@@ -2867,7 +2863,6 @@ date,level_m,level_unc_m,source,offset_m
 2024-12-13,819.84,0.01,CEA official,0.0
 2024-12-14,819.51,0.01,CEA official,0.0
 2024-12-15,819.23,0.01,CEA official,0.0
-2024-12-16,827.15,0.01,CEA official,0.0
 2024-12-17,818.47,0.01,CEA official,0.0
 2024-12-18,818.07,0.01,CEA official,0.0
 2024-12-19,817.72,0.01,CEA official,0.0

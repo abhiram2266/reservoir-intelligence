@@ -8,7 +8,6 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2016-04-12,55.277,L8,1.0,641.24,CWC weekly bulletin,1
 2016-10-21,80.834,L8,1.0,648.25,CWC weekly bulletin,2
 2016-11-22,69.645,L8,1.0,644.96,CWC weekly bulletin,2
-2016-12-08,70.091,L8,0.986,631.55,CWC weekly bulletin,0
 2016-12-24,69.933,L8,1.0,645.02,CWC weekly bulletin,2
 2017-01-09,69.927,L8,1.0,644.59,CWC weekly bulletin,2
 2017-02-06,63.506,S2,1.0,643.13,CWC weekly bulletin,2

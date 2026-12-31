@@ -281,7 +281,6 @@ date,level_m,level_unc_m,source,offset_m
 2020-12-03,112.24,0.01,CWC weekly bulletin,0.0
 2020-12-17,110.52,0.01,CWC weekly bulletin,0.0
 2020-12-24,110.14,0.01,CWC weekly bulletin,0.0
-2020-12-31,94.51,0.01,CWC weekly bulletin,0.0
 2021-01-07,109.49,0.01,CWC weekly bulletin,0.0
 2021-01-13,109.64,0.01,CWC weekly bulletin,0.0
 2021-01-20,110.98,0.01,CWC weekly bulletin,0.0
@@ -531,7 +530,6 @@ date,level_m,level_unc_m,source,offset_m
 2025-05-15,97.877,0.01,CWC weekly bulletin,0.0
 2025-05-22,96.728,0.01,CWC weekly bulletin,0.0
 2025-05-29,98.6,0.01,CWC weekly bulletin,0.0
-2025-06-03,109.517,1.196,SWOT,-0.3890000000000029
 2025-06-05,99.529,0.01,CWC weekly bulletin,0.0
 2025-06-09,99.38900000000001,0.003,SWOT,-0.3890000000000029
 2025-06-12,99.56,0.01,CWC weekly bulletin,0.0

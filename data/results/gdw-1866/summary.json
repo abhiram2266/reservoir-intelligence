@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1866",
  "name": "Yeldari",
- "updated": "2026-12-30T23:20:04",
+ "updated": "2026-12-31T08:58:55",
  "steps": {
   "water": {
    "status": "ok",
@@ -43,7 +43,7 @@
      }
     }
    },
-   "seconds": 5.5
+   "seconds": 13.9
   },
   "storage": {
    "status": "ok",
@@ -54,7 +54,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.9
+   "seconds": 4.1
   },
   "catchment": {
    "status": "ok",

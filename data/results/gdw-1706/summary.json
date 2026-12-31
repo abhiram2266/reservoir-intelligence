@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1706",
  "name": "Tumaria",
- "updated": "2026-12-30T22:37:43",
+ "updated": "2026-12-31T08:50:38",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 96,
-    "pairs": 65,
+    "levels": 95,
+    "pairs": 63,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.3
+   "seconds": 65.6
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.3
+   "seconds": 7.5
   },
   "catchment": {
    "status": "ok",
@@ -79,7 +79,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "65 pairs"
+    "detail": "63 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

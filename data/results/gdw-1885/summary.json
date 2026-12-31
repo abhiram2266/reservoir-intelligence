@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1885",
  "name": "Jalaput",
- "updated": "2026-12-30T23:28:44",
+ "updated": "2026-12-31T09:00:05",
  "steps": {
   "water": {
    "status": "ok",
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 7.5
+   "seconds": 33.9
   },
   "storage": {
    "status": "ok",
@@ -57,7 +57,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 5.4
+   "seconds": 9.7
   },
   "catchment": {
    "status": "ok",

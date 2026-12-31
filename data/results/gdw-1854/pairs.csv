@@ -127,7 +127,7 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2025-04-21,11.11,S2,1.0,398.27,State gauge (CG WRD),0
 2025-04-24,10.812,S2,1.0,398.09,CWC weekly bulletin,0
 2025-05-02,10.174,L8,0.979,397.36,State gauge (CG WRD),0
-2025-05-04,10.07,S2,1.0,347.3,State gauge (CG WRD),0
+2025-05-04,10.07,S2,1.0,397.3,State gauge (CG WRD),1
 2025-05-10,9.728,L9,0.986,397.4375,SWOT,0
 2025-05-11,9.755,S2,1.0,397.05,State gauge (CG WRD),0
 2025-05-19,9.363,S2,0.992,396.71,State gauge (CG WRD),0

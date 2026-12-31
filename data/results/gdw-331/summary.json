@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-331",
  "name": "Bango (Bango Reservoir)",
- "updated": "2026-12-31T00:06:15",
+ "updated": "2026-12-31T09:04:01",
  "steps": {
   "water": {
    "status": "ok",
@@ -47,7 +47,7 @@
      }
     }
    },
-   "seconds": 5.4
+   "seconds": 7.4
   },
   "storage": {
    "status": "ok",

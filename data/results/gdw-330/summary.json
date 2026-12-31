@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-330",
  "name": "Bargi",
- "updated": "2026-12-31T00:05:49",
+ "updated": "2026-12-31T09:03:55",
  "steps": {
   "water": {
    "status": "ok",
@@ -43,7 +43,7 @@
      }
     }
    },
-   "seconds": 6.0
+   "seconds": 9.2
   },
   "storage": {
    "status": "ok",
@@ -54,7 +54,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.9
+   "seconds": 4.3
   },
   "catchment": {
    "status": "ok",

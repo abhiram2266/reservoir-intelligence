@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-27062",
  "name": "Dam near Bheempura",
- "updated": "2026-12-30T23:59:59",
+ "updated": "2026-12-31T09:02:54",
  "steps": {
   "water": {
    "status": "ok",
@@ -34,7 +34,7 @@
      }
     }
    },
-   "seconds": 4.7
+   "seconds": 4.8
   },
   "storage": {
    "status": "ok",
@@ -44,7 +44,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "catchment": {
    "status": "ok",

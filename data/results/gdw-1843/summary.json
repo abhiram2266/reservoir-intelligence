@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1843",
  "name": "Kodar",
- "updated": "2026-12-30T23:09:23",
+ "updated": "2026-12-31T08:57:47",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 1590,
+    "levels": 1588,
     "pairs": 205,
     "sources": {
      "SWOT": {
@@ -39,7 +39,7 @@
      }
     }
    },
-   "seconds": 3.6
+   "seconds": 6.3
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 3.0
+   "seconds": 6.8
   },
   "catchment": {
    "status": "ok",

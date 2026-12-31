@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-26725",
  "name": "Dam near Kandari",
- "updated": "2026-12-30T23:59:20",
+ "updated": "2026-12-31T09:02:51",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.0
+   "seconds": 4.4
   },
   "storage": {
    "status": "ok",

@@ -18,15 +18,6 @@
   }
  },
  "deep": {
-  "check_L1": {
-   "levels_m": [
-    437.72,
-    439.14
-   ],
-   "area_diff_pct": -12.7,
-   "area_rmse_km2": 2.75,
-   "best_shift_m": 0.9,
-   "rmse_at_best_shift_km2": 0.29
-  }
+  "check_L1": null
  }
 }

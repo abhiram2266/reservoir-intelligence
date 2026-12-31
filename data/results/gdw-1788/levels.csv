@@ -137,7 +137,6 @@ date,level_m,level_unc_m,source,offset_m
 2016-04-13,365.05,0.01,CWC weekly bulletin,0.0
 2016-04-15,365.049,0.007,DAHITI,-1.0880000000000223
 2016-04-21,364.89,0.01,CWC weekly bulletin,0.0
-2016-04-28,346.75,0.01,CWC weekly bulletin,0.0
 2016-05-05,364.63,0.01,CWC weekly bulletin,0.0
 2016-05-12,364.57,0.01,CWC weekly bulletin,0.0
 2016-05-16,364.55,0.01,CWC weekly bulletin,0.0
@@ -589,7 +588,6 @@ date,level_m,level_unc_m,source,offset_m
 2024-12-12,369.67,0.01,CWC weekly bulletin,0.0
 2024-12-19,369.49,0.01,CWC weekly bulletin,0.0
 2024-12-26,369.33,0.01,CWC weekly bulletin,0.0
-2025-01-01,357.243,4.555,SWOT,-0.6680000000000064
 2025-01-02,369.15,0.01,CWC weekly bulletin,0.0
 2025-01-09,368.97,0.01,CWC weekly bulletin,0.0
 2025-01-16,368.8,0.01,CWC weekly bulletin,0.0

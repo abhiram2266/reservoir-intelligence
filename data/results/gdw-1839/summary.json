@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1839",
  "name": "Ramtek",
- "updated": "2026-12-30T23:07:13",
+ "updated": "2026-12-31T08:57:27",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 3.9
+   "seconds": 7.6
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.4
+   "seconds": 2.5
   },
   "catchment": {
    "status": "ok",

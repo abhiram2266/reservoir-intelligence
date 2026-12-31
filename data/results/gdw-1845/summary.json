@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1845",
  "name": "Ramiala",
- "updated": "2026-12-30T23:09:55",
+ "updated": "2026-12-31T08:57:43",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 3.9
+   "seconds": 6.2
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.3
+   "seconds": 3.1
   },
   "catchment": {
    "status": "ok",

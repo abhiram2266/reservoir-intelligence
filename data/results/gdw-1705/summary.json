@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1705",
  "name": "Ramganga",
- "updated": "2026-12-30T22:37:26",
+ "updated": "2026-12-31T08:50:26",
  "steps": {
   "water": {
    "status": "error",
@@ -12,7 +12,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3621,
+    "levels": 3618,
     "pairs": 650,
     "sources": {
      "SWOT": {
@@ -45,7 +45,7 @@
      }
     }
    },
-   "seconds": 9.0
+   "seconds": 83.3
   },
   "storage": {
    "status": "ok",
@@ -56,7 +56,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 5.6
+   "seconds": 19.7
   },
   "catchment": {
    "status": "error",

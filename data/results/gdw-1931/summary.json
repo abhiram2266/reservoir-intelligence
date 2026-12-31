@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1931",
  "name": "Vani Vilasa Sagar",
- "updated": "2026-12-30T23:47:42",
+ "updated": "2026-12-31T09:01:46",
  "steps": {
   "water": {
    "status": "ok",
@@ -42,7 +42,7 @@
      }
     }
    },
-   "seconds": 5.1
+   "seconds": 7.5
   },
   "storage": {
    "status": "ok",
@@ -53,7 +53,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.7
+   "seconds": 12.0
   },
   "catchment": {
    "status": "ok",

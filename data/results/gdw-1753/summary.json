@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1753",
  "name": "Bisalpur",
- "updated": "2026-12-30T22:40:44",
+ "updated": "2026-12-31T08:52:06",
  "steps": {
   "water": {
    "status": "error",
@@ -39,7 +39,7 @@
      }
     }
    },
-   "seconds": 5.3
+   "seconds": 50.7
   },
   "storage": {
    "status": "ok",
@@ -49,7 +49,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.5
+   "seconds": 6.5
   },
   "catchment": {
    "status": "ok",

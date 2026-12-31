@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1911",
  "name": "Kalamwadi",
- "updated": "2026-12-30T23:38:13",
+ "updated": "2026-12-31T09:01:03",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 99,
+    "levels": 97,
     "pairs": 60,
     "sources": {
      "SWOT": {
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 3.8
+   "seconds": 9.8
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.3
+   "seconds": 4.6
   },
   "catchment": {
    "status": "ok",

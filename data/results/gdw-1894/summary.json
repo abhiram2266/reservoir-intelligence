@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1894",
  "name": "Bennithora",
- "updated": "2026-12-30T23:32:50",
+ "updated": "2026-12-31T09:00:25",
  "steps": {
   "water": {
    "status": "ok",
@@ -15,8 +15,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 219,
-    "pairs": 104,
+    "levels": 218,
+    "pairs": 102,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -39,7 +39,7 @@
      }
     }
    },
-   "seconds": 3.8
+   "seconds": 7.9
   },
   "storage": {
    "status": "ok",
@@ -49,7 +49,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.3
+   "seconds": 3.2
   },
   "catchment": {
    "status": "ok",
@@ -83,7 +83,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "104 pairs"
+    "detail": "102 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

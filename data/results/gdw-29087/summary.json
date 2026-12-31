@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-29087",
  "name": "Dam near Mirjapur",
- "updated": "2026-12-31T00:01:17",
+ "updated": "2026-12-31T09:02:59",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 3.7
+   "seconds": 4.6
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "catchment": {
    "status": "ok",

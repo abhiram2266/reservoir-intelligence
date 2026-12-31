@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1914",
  "name": "Hidkal",
- "updated": "2026-12-30T23:42:33",
+ "updated": "2026-12-31T09:01:13",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 665,
+    "levels": 664,
     "pairs": 332,
     "sources": {
      "SWOT": {
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 3.8
+   "seconds": 5.2
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.9
+   "seconds": 4.7
   },
   "catchment": {
    "status": "ok",

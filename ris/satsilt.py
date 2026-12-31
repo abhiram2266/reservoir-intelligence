@@ -44,9 +44,9 @@ def pairs(rid: str) -> pd.DataFrame | None:
     """Level/area pairs on the dam's own gauge scale. SWOT-only dams with found levels are lowered by the national gap (hidden-gauge
     test: usable space within 3.6 %); None when their highest heights do not meet the official full level."""
     p = store.read_df(rid, "pairs", ["date"])
-    if p is None or not len(p) or rid not in _found() or set(p.level_source) != {"SWOT"}:
+    if p is None or not len(p) or rid not in _found() or (set(p.level_source) != {"SWOT"} and rid not in _own_gap()):
         return p
-    p = p.assign(level_m=p.level_m - SWOT_GAP_M)
+    p = p.assign(level_m=p.level_m - _own_gap().get(rid, SWOT_GAP_M))
     return p if -3 <= p.level_m.quantile(.99) - _found()[rid][0] <= .7 else None
 
 
@@ -76,6 +76,14 @@ def measured(rid: str, live0: float | None) -> dict | None:
     if not c or len(top) < 3 or live0 / (frl - lo) > top.median() or (c["measured_share"] or 0) < MIN_COVER:
         return None
     return {"live_mcm": c["live_mcm"], "year": (c["years"][0] + c["years"][1]) / 2, "seen_share": c["measured_share"]}
+
+
+@lru_cache(1)
+def _own_gap() -> dict[str, float]:
+    """Dams whose own satellite-minus-gauge gap was measured on days with an official reading (used instead of SWOT_GAP_M)."""
+    p = ROOT / "data" / "official" / "found_levels.csv"
+    d = pd.read_csv(p) if p.exists() else pd.DataFrame()
+    return d.dropna(subset=["gap_m"]).set_index("rid").gap_m.astype(float).to_dict() if "gap_m" in d else {}
 
 
 @lru_cache(1)

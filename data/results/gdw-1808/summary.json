@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1808",
  "name": "Kadana",
- "updated": "2026-12-30T22:56:50",
+ "updated": "2026-12-31T08:56:31",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.3
+   "seconds": 15.4
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.7
+   "seconds": 8.2
   },
   "catchment": {
    "status": "ok",

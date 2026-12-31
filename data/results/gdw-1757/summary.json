@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1757",
  "name": "Hemawas",
- "updated": "2026-12-30T22:41:23",
+ "updated": "2026-12-31T08:52:43",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 3.6
+   "seconds": 39.1
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.2
+   "seconds": 6.7
   },
   "catchment": {
    "status": "ok",

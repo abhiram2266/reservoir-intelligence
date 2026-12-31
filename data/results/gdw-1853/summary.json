@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1853",
  "name": "Murumsilli",
- "updated": "2026-12-30T23:14:24",
+ "updated": "2026-12-31T08:58:06",
  "steps": {
   "water": {
    "status": "ok",
@@ -39,7 +39,7 @@
      }
     }
    },
-   "seconds": 4.0
+   "seconds": 5.1
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.8
+   "seconds": 4.6
   },
   "catchment": {
    "status": "ok",

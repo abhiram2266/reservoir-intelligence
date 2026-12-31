@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1813",
  "name": "Barna",
- "updated": "2026-12-30T22:57:13",
+ "updated": "2026-12-31T08:56:56",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 828,
-    "pairs": 479,
+    "levels": 826,
+    "pairs": 478,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -43,7 +43,7 @@
      }
     }
    },
-   "seconds": 5.3
+   "seconds": 23.6
   },
   "storage": {
    "status": "ok",
@@ -54,7 +54,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.9
+   "seconds": 9.0
   },
   "catchment": {
    "status": "ok",
@@ -88,7 +88,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "479 pairs"
+    "detail": "478 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

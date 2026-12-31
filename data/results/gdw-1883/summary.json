@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1883",
  "name": "Mulshi Lake",
- "updated": "2026-12-30T23:27:51",
+ "updated": "2026-12-31T08:59:52",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3547,
+    "levels": 3546,
     "pairs": 497,
     "sources": {
      "SWOT": {
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 7.7
+   "seconds": 31.9
   },
   "storage": {
    "status": "ok",
@@ -56,7 +56,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 4.8
+   "seconds": 6.2
   },
   "catchment": {
    "status": "ok",

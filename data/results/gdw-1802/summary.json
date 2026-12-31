@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1802",
  "name": "Mahi (Mahi Bajaj Sagar Reservoir)",
- "updated": "2026-12-30T22:49:56",
+ "updated": "2026-12-31T08:56:07",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 659,
+    "levels": 658,
     "pairs": 644,
     "sources": {
      "SWOT": {
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 3.8
+   "seconds": 11.5
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.8
+   "seconds": 24.9
   },
   "catchment": {
    "status": "ok",

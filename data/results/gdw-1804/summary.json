@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1804",
  "name": "Halali",
- "updated": "2026-12-30T22:50:47",
+ "updated": "2026-12-31T08:55:56",
  "steps": {
   "water": {
    "status": "ok",
@@ -38,7 +38,7 @@
      }
     }
    },
-   "seconds": 5.1
+   "seconds": 12.2
   },
   "storage": {
    "status": "ok",
@@ -48,7 +48,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.4
+   "seconds": 9.9
   },
   "catchment": {
    "status": "ok",

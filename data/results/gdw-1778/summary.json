@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1778",
  "name": "Sirsi",
- "updated": "2026-12-30T22:44:13",
+ "updated": "2026-12-31T08:54:12",
  "steps": {
   "water": {
    "status": "ok",
@@ -15,13 +15,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 469,
-    "pairs": 284,
+    "levels": 470,
+    "pairs": 285,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4520098833,
-      "points": 194
+      "points": 195
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -39,7 +39,7 @@
      }
     }
    },
-   "seconds": 4.1
+   "seconds": 17.2
   },
   "storage": {
    "status": "ok",
@@ -49,7 +49,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.4
+   "seconds": 7.8
   },
   "catchment": {
    "status": "ok",
@@ -83,7 +83,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "284 pairs"
+    "detail": "285 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

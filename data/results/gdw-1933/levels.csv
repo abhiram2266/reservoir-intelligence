@@ -237,7 +237,6 @@ date,level_m,level_unc_m,source,offset_m
 2024-04-04,575.82,0.01,CWC weekly bulletin,0.0
 2024-04-12,575.18,0.01,CWC weekly bulletin,0.0
 2024-04-18,574.74,0.01,CWC weekly bulletin,0.0
-2024-04-19,587.269,0.189,SWOT,1.8480000000000132
 2024-04-25,574.7,0.01,CWC weekly bulletin,0.0
 2024-05-02,574.3,0.01,CWC weekly bulletin,0.0
 2024-05-09,573.8,0.01,CWC weekly bulletin,0.0
@@ -278,7 +277,6 @@ date,level_m,level_unc_m,source,offset_m
 2024-11-28,592.17,0.01,CWC weekly bulletin,0.0
 2024-12-04,593.7909999999999,0.2,SWOT,1.8480000000000132
 2024-12-05,592.0,0.01,CWC weekly bulletin,0.0
-2024-12-08,584.442,0.296,SWOT,1.8480000000000132
 2024-12-12,591.14,0.01,CWC weekly bulletin,0.0
 2024-12-19,591.77,0.01,CWC weekly bulletin,0.0
 2024-12-26,591.35,0.01,CWC weekly bulletin,0.0
@@ -324,12 +322,10 @@ date,level_m,level_unc_m,source,offset_m
 2025-07-17,587.52,0.01,CWC weekly bulletin,0.0
 2025-07-22,589.903,0.119,SWOT,1.8480000000000132
 2025-07-24,588.26,0.01,CWC weekly bulletin,0.0
-2025-07-25,581.3220000000001,0.358,SWOT,1.8480000000000132
 2025-07-31,590.45,0.01,CWC weekly bulletin,0.0
 2025-08-07,590.76,0.01,CWC weekly bulletin,0.0
 2025-08-12,593.52,0.066,SWOT,1.8480000000000132
 2025-08-14,590.86,0.01,CWC weekly bulletin,0.0
-2025-08-15,581.608,0.314,SWOT,1.8480000000000132
 2025-08-26,592.65,0.01,CWC weekly bulletin,0.0
 2025-08-28,593.25,0.01,CWC weekly bulletin,0.0
 2025-09-02,588.127,0.175,SWOT,1.8480000000000132
@@ -337,7 +333,6 @@ date,level_m,level_unc_m,source,offset_m
 2025-09-11,594.06,0.01,CWC weekly bulletin,0.0
 2025-09-18,594.0,0.01,CWC weekly bulletin,0.0
 2025-09-25,594.0,0.01,CWC weekly bulletin,0.0
-2025-09-26,587.815,0.25,SWOT,1.8480000000000132
 2025-10-07,594.24,0.01,CWC weekly bulletin,0.0
 2025-10-09,594.14,0.01,CWC weekly bulletin,0.0
 2025-10-16,593.76,0.01,CWC weekly bulletin,0.0
@@ -384,7 +379,6 @@ date,level_m,level_unc_m,source,offset_m
 2026-06-04,575.58,0.01,CWC weekly bulletin,0.0
 2026-06-11,575.28,0.01,CWC weekly bulletin,0.0
 2026-06-18,574.96,0.01,CWC weekly bulletin,0.0
-2026-06-21,587.047,0.163,SWOT,1.8480000000000132
 2026-06-24,572.242,0.127,SWOT,1.8480000000000132
 2026-06-25,574.28,0.01,CWC weekly bulletin,0.0
 2026-07-02,574.29,0.01,CWC weekly bulletin,0.0

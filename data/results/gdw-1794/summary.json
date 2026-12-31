@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1794",
  "name": "Konar",
- "updated": "2026-12-30T22:47:17",
+ "updated": "2026-12-31T08:55:26",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.0
+   "seconds": 18.6
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.8
+   "seconds": 10.7
   },
   "catchment": {
    "status": "ok",

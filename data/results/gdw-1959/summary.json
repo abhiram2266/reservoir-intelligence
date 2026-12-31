@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1959",
  "name": "Idukki",
- "updated": "2026-12-30T23:55:17",
+ "updated": "2026-12-31T09:02:37",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3645,
+    "levels": 3644,
     "pairs": 283,
     "sources": {
      "SWOT": {
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 7.8
+   "seconds": 25.8
   },
   "storage": {
    "status": "ok",
@@ -56,7 +56,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 4.9
+   "seconds": 6.1
   },
   "catchment": {
    "status": "ok",

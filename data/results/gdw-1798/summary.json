@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1798",
  "name": "Maithon (Maithon Reservoir)",
- "updated": "2026-12-30T22:48:20",
+ "updated": "2026-12-31T08:55:31",
  "steps": {
   "water": {
    "status": "ok",
@@ -15,7 +15,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 2260,
+    "levels": 2257,
     "pairs": 466,
     "sources": {
      "SWOT": {
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 4.9
+   "seconds": 17.4
   },
   "storage": {
    "status": "ok",
@@ -57,7 +57,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.8
+   "seconds": 14.1
   },
   "catchment": {
    "status": "ok",

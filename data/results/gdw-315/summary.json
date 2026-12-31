@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-315",
  "name": "Pong Dam (Beas)",
- "updated": "2026-12-31T00:02:07",
+ "updated": "2026-12-31T09:03:24",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 3639,
+    "levels": 3638,
     "pairs": 521,
     "sources": {
      "SWOT": {
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 7.7
+   "seconds": 14.4
   },
   "storage": {
    "status": "ok",
@@ -57,7 +57,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 5.4
+   "seconds": 15.3
   },
   "catchment": {
    "status": "ok",

@@ -19,6 +19,7 @@
    "points": 1532
   }
  },
+ "impossible_readings_dropped": 2,
  "alignment": [
   {
    "source": "State gauge (CG WRD)",
@@ -34,5 +35,5 @@
    "points": 79
   }
  ],
- "updated": "2026-12-30T23:09:20"
+ "updated": "2026-12-31T08:57:40"
 }

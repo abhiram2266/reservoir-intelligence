@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1902",
  "name": "Wyra",
- "updated": "2026-12-30T23:35:46",
+ "updated": "2026-12-31T09:00:34",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 3.7
+   "seconds": 5.5
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.4
+   "seconds": 2.5
   },
   "catchment": {
    "status": "ok",

@@ -443,7 +443,6 @@ date,level_m,level_unc_m,source,offset_m
 2015-05-21,137.467,0.01,CWC weekly bulletin,-0.002999999999985903
 2015-05-28,137.17700000000002,0.01,CWC weekly bulletin,-0.002999999999985903
 2015-06-04,136.80700000000002,0.01,CWC weekly bulletin,-0.002999999999985903
-2015-06-07,150.876,0.01,Government gauge (NWDP),0.0
 2015-06-11,136.27700000000002,0.01,CWC weekly bulletin,-0.002999999999985903
 2015-06-15,136.166,0.01,Government gauge (NWDP),0.0
 2015-06-16,136.197,0.01,Government gauge (NWDP),0.0
@@ -641,7 +640,6 @@ date,level_m,level_unc_m,source,offset_m
 2016-07-09,138.687,0.01,Government gauge (NWDP),0.0
 2016-07-10,138.757,0.01,Government gauge (NWDP),0.0
 2016-07-11,138.867,0.01,Government gauge (NWDP),0.0
-2016-07-12,146.68699999999998,0.028,DAHITI,-0.7330000000000041
 2016-07-13,135.99,0.01,Government gauge (NWDP),0.0
 2016-07-14,139.137,0.01,CWC weekly bulletin,-0.002999999999985903
 2016-07-15,136.111,0.01,Government gauge (NWDP),0.0
@@ -792,7 +790,6 @@ date,level_m,level_unc_m,source,offset_m
 2017-06-05,138.428,0.01,Government gauge (NWDP),0.0
 2017-06-06,138.37,0.01,Government gauge (NWDP),0.0
 2017-06-07,138.279,0.01,Government gauge (NWDP),0.0
-2017-06-08,122.79700000000001,0.01,CWC weekly bulletin,-0.002999999999985903
 2017-06-09,138.474,0.01,Government gauge (NWDP),0.0
 2017-06-10,138.169,0.01,Government gauge (NWDP),0.0
 2017-06-11,137.998,0.01,Government gauge (NWDP),0.0

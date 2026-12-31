@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1952",
  "name": "Bhavanisagar",
- "updated": "2026-12-30T23:53:50",
+ "updated": "2026-12-31T09:02:08",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 615,
-    "pairs": 302,
+    "levels": 613,
+    "pairs": 301,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 3.6
+   "seconds": 6.0
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.8
+   "seconds": 3.6
   },
   "catchment": {
    "status": "ok",
@@ -87,7 +87,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "302 pairs"
+    "detail": "301 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

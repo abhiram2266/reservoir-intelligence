@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1788",
  "name": "Tilaiya",
- "updated": "2026-12-30T22:46:15",
+ "updated": "2026-12-31T08:55:07",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 721,
+    "levels": 719,
     "pairs": 350,
     "sources": {
      "SWOT": {
@@ -43,7 +43,7 @@
      }
     }
    },
-   "seconds": 4.7
+   "seconds": 23.6
   },
   "storage": {
    "status": "ok",
@@ -54,7 +54,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.9
+   "seconds": 11.6
   },
   "catchment": {
    "status": "ok",

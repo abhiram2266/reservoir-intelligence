@@ -122,7 +122,7 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2024-11-01,218.353,S2,1.0,370.89,CWC weekly bulletin,0
 2024-11-06,218.189,S2,1.0,370.89,CWC weekly bulletin,1
 2024-11-12,217.929,L8,0.997,370.85,CWC weekly bulletin,2
-2024-11-16,217.891,S2,1.0,379.91949999999997,SWOT,1
+2024-11-16,217.891,S2,1.0,370.85,CWC weekly bulletin,2
 2024-11-21,217.618,S2,1.0,370.65,CWC weekly bulletin,0
 2024-11-26,216.827,S2,1.0,370.5,CWC weekly bulletin,2
 2024-11-28,215.972,L8,0.992,370.5,CWC weekly bulletin,0
@@ -175,7 +175,6 @@ date,area_km2,sensor,clear_frac,level_m,level_source,gap_days
 2025-12-31,213.566,S2,1.0,370.0,CWC weekly bulletin,1
 2026-01-15,210.702,S2,1.0,370.00750000000005,SWOT,0
 2026-01-20,209.955,S2,1.0,369.5,CWC weekly bulletin,2
-2026-01-26,208.853,L9,0.999,362.2735,SWOT,1
 2026-02-14,206.821,S2,1.0,369.3,CWC weekly bulletin,2
 2026-02-24,198.256,S2,1.0,368.45,CWC weekly bulletin,2
 2026-03-11,189.39,S2,1.0,367.65,CWC weekly bulletin,1

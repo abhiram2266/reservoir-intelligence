@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1946",
  "name": "Krisharaja Sagar (Khrishnaraja)",
- "updated": "2026-12-30T23:52:16",
+ "updated": "2026-12-31T09:02:01",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 662,
+    "levels": 660,
     "pairs": 270,
     "sources": {
      "SWOT": {
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.4
+   "seconds": 9.0
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.4
+   "seconds": 2.7
   },
   "catchment": {
    "status": "ok",

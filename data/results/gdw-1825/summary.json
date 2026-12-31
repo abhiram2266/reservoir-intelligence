@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1825",
  "name": "Kharung",
- "updated": "2026-12-30T23:04:20",
+ "updated": "2026-12-31T08:57:11",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 1511,
+    "levels": 1510,
     "pairs": 220,
     "sources": {
      "SWOT": {
@@ -39,7 +39,7 @@
      }
     }
    },
-   "seconds": 3.9
+   "seconds": 5.6
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.7
+   "seconds": 3.1
   },
   "catchment": {
    "status": "ok",

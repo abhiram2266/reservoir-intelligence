@@ -1,19 +1,19 @@
 {
  "year_built": 1992.0,
- "rate_mcm_yr": 4.020177494849183,
+ "rate_mcm_yr": 4.1142946576369175,
  "original_mcm": 2172.0,
  "original_source": null,
  "anchor": null,
  "kind": "modelled",
- "rate_lo_mcm_yr": 1.0028486716811151,
- "rate_hi_mcm_yr": 9.61172630253154,
+ "rate_lo_mcm_yr": 1.0184401513321366,
+ "rate_hi_mcm_yr": 9.686155797320358,
  "range_kind": "90% range of the model's tested errors",
  "held_out": false,
  "source": "silt model trained on 438 CWC sonar surveys (age, capacity, catchment); corrected by the usable space satellites measure today (typical error 35% on 33 checked dams, early result)",
  "satellite_check": {
   "model_only_mcm": 189.0,
-  "satellite_mcm": 98.7,
-  "seen_share": 0.824
+  "satellite_mcm": 106.8,
+  "seen_share": 0.827
  },
  "dead_zone": {
   "dead0_mcm": 221.98,
@@ -34,13 +34,13 @@
   78.24108,
   24.51309
  ],
- "dead_share": 0.661,
+ "dead_share": 0.646,
  "dead_share_source": "dead-zone model",
  "mddl_depth_m": 11.6,
  "now_year": 2026,
- "loss_now_mcm": 136.7,
- "loss_now_lo_mcm": 34.1,
- "loss_now_hi_mcm": 326.8,
+ "loss_now_mcm": 139.9,
+ "loss_now_lo_mcm": 34.6,
+ "loss_now_hi_mcm": 329.3,
  "method": "survey-free placement learned from laser-measured bed rise on 71 lakes + dead/live split from the dead-zone model; volume from the survey-free silt model (the dam's own survey is only a check)",
  "loss_max_mcm": 726.7
 }

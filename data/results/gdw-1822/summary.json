@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1822",
  "name": "Upper Wain Ganga (Bhimgarh Reservoir)",
- "updated": "2026-12-30T23:03:52",
+ "updated": "2026-12-31T08:57:14",
  "steps": {
   "water": {
    "status": "ok",
@@ -42,7 +42,7 @@
      }
     }
    },
-   "seconds": 5.1
+   "seconds": 8.8
   },
   "storage": {
    "status": "ok",
@@ -52,7 +52,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.5
+   "seconds": 3.0
   },
   "catchment": {
    "status": "ok",

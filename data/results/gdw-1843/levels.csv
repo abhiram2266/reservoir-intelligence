@@ -1391,7 +1391,6 @@ date,level_m,level_unc_m,source,offset_m
 2025-05-28,287.71049999999997,0.014,SWOT,-3.482500000000016
 2025-05-29,287.67,0.01,State gauge (CG WRD),0.0
 2025-05-30,287.67,0.01,State gauge (CG WRD),0.0
-2025-05-31,303.3705,0.106,SWOT,-3.482500000000016
 2025-06-01,287.88,0.01,State gauge (CG WRD),0.0
 2025-06-02,287.88,0.01,State gauge (CG WRD),0.0
 2025-06-03,287.88,0.01,State gauge (CG WRD),0.0
@@ -1469,7 +1468,6 @@ date,level_m,level_unc_m,source,offset_m
 2025-08-19,292.3,0.01,State gauge (CG WRD),0.0
 2025-08-20,292.24,0.01,State gauge (CG WRD),0.0
 2025-08-21,292.18,0.01,State gauge (CG WRD),0.0
-2025-08-22,305.9885,0.081,SWOT,-3.482500000000016
 2025-08-23,292.09,0.01,State gauge (CG WRD),0.0
 2025-08-24,292.02,0.01,State gauge (CG WRD),0.0
 2025-08-25,291.96,0.01,State gauge (CG WRD),0.0

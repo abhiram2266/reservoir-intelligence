@@ -20,6 +20,7 @@
    "frl_m": 438.89
   }
  },
+ "impossible_readings_dropped": 1,
  "alignment": [
   {
    "source": "SWOT",
@@ -41,5 +42,5 @@
    "shift_m": -1.265
   }
  ],
- "updated": "2026-12-30T23:32:47"
+ "updated": "2026-12-31T09:00:22"
 }

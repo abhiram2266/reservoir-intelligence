@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1781",
  "name": "Kanheinalla",
- "updated": "2026-12-30T22:44:50",
+ "updated": "2026-12-31T08:54:31",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,13 +16,13 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 145,
-    "pairs": 80,
+    "levels": 146,
+    "pairs": 81,
     "sources": {
      "SWOT": {
       "status": "ok",
       "lake_id": 4520103113,
-      "points": 145
+      "points": 146
      },
      "DAHITI": {
       "status": "no DAHITI target for this reservoir"
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.3
+   "seconds": 27.7
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.4
+   "seconds": 10.1
   },
   "catchment": {
    "status": "ok",
@@ -79,7 +79,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "80 pairs"
+    "detail": "81 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-26037",
  "name": "Chitravathi Balancing Reservoir Dam",
- "updated": "2026-12-30T23:58:09",
+ "updated": "2026-12-31T09:02:48",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 3.8
+   "seconds": 4.8
   },
   "storage": {
    "status": "ok",

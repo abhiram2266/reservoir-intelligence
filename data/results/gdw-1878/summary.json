@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1878",
  "name": "Thokarwadi",
- "updated": "2026-12-30T23:24:20",
+ "updated": "2026-12-31T08:59:13",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 439,
+    "levels": 438,
     "pairs": 283,
     "sources": {
      "SWOT": {
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 3.9
+   "seconds": 7.7
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.4
+   "seconds": 3.0
   },
   "catchment": {
    "status": "ok",

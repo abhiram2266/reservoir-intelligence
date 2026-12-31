@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1890",
  "name": "Dhom",
- "updated": "2026-12-30T23:31:04",
+ "updated": "2026-12-31T09:00:08",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.2
+   "seconds": 6.7
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.7
+   "seconds": 8.9
   },
   "catchment": {
    "status": "ok",

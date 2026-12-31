@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-27068",
  "name": "Dam near Purani Arwar",
- "updated": "2026-12-31T00:00:14",
+ "updated": "2026-12-31T09:02:55",
  "steps": {
   "water": {
    "status": "ok",
@@ -50,7 +50,7 @@
      }
     }
    },
-   "seconds": 0.7
+   "seconds": 1.8
   },
   "storage": {
    "status": "ok",
@@ -63,7 +63,7 @@
     ],
     "comparisons": 3
    },
-   "seconds": 1.6
+   "seconds": 3.8
   },
   "catchment": {
    "status": "ok",

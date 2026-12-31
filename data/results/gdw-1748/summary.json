@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1748",
  "name": "Tigra",
- "updated": "2026-12-30T22:39:32",
+ "updated": "2026-12-31T08:51:59",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.5
+   "seconds": 60.7
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.3
+   "seconds": 6.2
   },
   "catchment": {
    "status": "ok",

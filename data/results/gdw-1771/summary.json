@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1771",
  "name": "Matatila",
- "updated": "2026-12-30T22:43:18",
+ "updated": "2026-12-31T08:53:43",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 700,
-    "pairs": 435,
+    "levels": 698,
+    "pairs": 433,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.2
+   "seconds": 25.0
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.9
+   "seconds": 22.0
   },
   "catchment": {
    "status": "ok",
@@ -87,7 +87,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "435 pairs"
+    "detail": "433 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

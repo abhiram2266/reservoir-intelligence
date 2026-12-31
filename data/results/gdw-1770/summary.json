@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1770",
  "name": "Urmil",
- "updated": "2026-12-30T22:31:05",
+ "updated": "2026-12-31T08:53:22",
  "steps": {
   "water": {
    "status": "ok",
@@ -34,7 +34,7 @@
      }
     }
    },
-   "seconds": 7.7
+   "seconds": 17.8
   },
   "storage": {
    "status": "ok",
@@ -44,7 +44,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.5
+   "seconds": 11.5
   },
   "catchment": {
    "status": "ok",

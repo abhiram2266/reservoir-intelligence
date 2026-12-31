@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1847",
  "name": "Lower Wunna",
- "updated": "2026-12-30T23:12:26",
+ "updated": "2026-12-31T08:57:55",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 3.9
+   "seconds": 6.9
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.4
+   "seconds": 3.1
   },
   "catchment": {
    "status": "ok",

@@ -3,13 +3,13 @@
  "deep": {
   "check_L1": {
    "levels_m": [
-    601.35,
+    601.1,
     608.8
    ],
-   "area_diff_pct": -14.5,
-   "area_rmse_km2": 2.26,
-   "best_shift_m": 5.4,
-   "rmse_at_best_shift_km2": 1.49
+   "area_diff_pct": -11.7,
+   "area_rmse_km2": 2.05,
+   "best_shift_m": 3.8,
+   "rmse_at_best_shift_km2": 1.65
   }
  }
 }

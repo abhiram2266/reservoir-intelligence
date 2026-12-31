@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1846",
  "name": "Hatnur",
- "updated": "2026-12-30T23:11:58",
+ "updated": "2026-12-31T08:57:50",
  "steps": {
   "water": {
    "status": "ok",
@@ -15,7 +15,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 672,
+    "levels": 670,
     "pairs": 407,
     "sources": {
      "SWOT": {
@@ -39,7 +39,7 @@
      }
     }
    },
-   "seconds": 4.3
+   "seconds": 6.8
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 3.0
+   "seconds": 6.2
   },
   "catchment": {
    "status": "ok",

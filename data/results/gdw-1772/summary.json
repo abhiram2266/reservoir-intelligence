@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1772",
  "name": "Rajsamand",
- "updated": "2026-12-30T22:43:26",
+ "updated": "2026-12-31T08:53:26",
  "steps": {
   "water": {
    "status": "ok",
@@ -34,7 +34,7 @@
      }
     }
    },
-   "seconds": 3.8
+   "seconds": 19.0
   },
   "storage": {
    "status": "ok",
@@ -44,7 +44,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.3
+   "seconds": 10.3
   },
   "catchment": {
    "status": "ok",

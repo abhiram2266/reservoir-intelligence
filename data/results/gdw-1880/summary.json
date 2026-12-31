@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1880",
  "name": "Upper Kolab",
- "updated": "2026-12-30T23:25:44",
+ "updated": "2026-12-31T08:59:32",
  "steps": {
   "water": {
    "status": "ok",
@@ -46,7 +46,7 @@
      }
     }
    },
-   "seconds": 7.6
+   "seconds": 15.4
   },
   "storage": {
    "status": "ok",
@@ -57,7 +57,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 5.5
+   "seconds": 11.9
   },
   "catchment": {
    "status": "ok",

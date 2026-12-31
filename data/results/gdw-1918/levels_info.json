@@ -19,6 +19,7 @@
    "points": 4119
   }
  },
+ "impossible_readings_dropped": 3,
  "alignment": [
   {
    "source": "State gauge (Andhra Pradesh)",
@@ -34,5 +35,5 @@
    "points": 83
   }
  ],
- "updated": "2026-12-30T23:44:49"
+ "updated": "2026-12-31T09:01:10"
 }

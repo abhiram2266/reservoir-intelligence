@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1913",
  "name": "Narayanapura",
- "updated": "2026-12-30T23:41:45",
+ "updated": "2026-12-31T09:01:08",
  "steps": {
   "water": {
    "status": "ok",
@@ -43,7 +43,7 @@
      }
     }
    },
-   "seconds": 5.9
+   "seconds": 7.4
   },
   "storage": {
    "status": "ok",
@@ -54,7 +54,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.9
+   "seconds": 2.8
   },
   "catchment": {
    "status": "ok",

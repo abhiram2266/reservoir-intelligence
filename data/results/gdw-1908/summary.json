@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1908",
  "name": "Dindi",
- "updated": "2026-12-30T23:36:43",
+ "updated": "2026-12-31T09:00:46",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.0
+   "seconds": 8.1
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.5
+   "seconds": 2.7
   },
   "catchment": {
    "status": "ok",

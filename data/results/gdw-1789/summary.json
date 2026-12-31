@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1789",
  "name": "Jai Samand",
- "updated": "2026-12-30T22:46:33",
+ "updated": "2026-12-31T08:54:55",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.1
+   "seconds": 10.8
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.3
+   "seconds": 11.9
   },
   "catchment": {
    "status": "ok",

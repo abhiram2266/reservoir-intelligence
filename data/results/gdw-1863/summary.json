@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1863",
  "name": "Alwandi",
- "updated": "2026-12-30T23:17:42",
+ "updated": "2026-12-31T08:58:40",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 3.9
+   "seconds": 6.9
   },
   "storage": {
    "status": "ok",

@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1881",
  "name": "Ghod",
- "updated": "2026-12-30T23:26:27",
+ "updated": "2026-12-31T08:59:20",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 3.8
+   "seconds": 4.5
   },
   "storage": {
    "status": "ok",

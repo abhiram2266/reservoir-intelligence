@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1784",
  "name": "Gangau",
- "updated": "2026-12-30T22:45:30",
+ "updated": "2026-12-31T08:54:31",
  "steps": {
   "water": {
    "status": "ok",
@@ -35,7 +35,7 @@
      }
     }
    },
-   "seconds": 4.3
+   "seconds": 19.3
   },
   "storage": {
    "status": "ok",
@@ -45,7 +45,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.4
+   "seconds": 11.7
   },
   "catchment": {
    "status": "ok",

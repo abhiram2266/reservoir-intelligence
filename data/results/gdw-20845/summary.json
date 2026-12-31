@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-20845",
  "name": "Gondli Tank",
- "updated": "2026-12-30T23:57:05",
+ "updated": "2026-12-31T09:02:26",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,7 +16,7 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 1569,
+    "levels": 1568,
     "pairs": 290,
     "sources": {
      "SWOT": {
@@ -39,7 +39,7 @@
      }
     }
    },
-   "seconds": 3.8
+   "seconds": 9.4
   },
   "storage": {
    "status": "ok",
@@ -49,7 +49,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.5
+   "seconds": 2.7
   },
   "catchment": {
    "status": "ok",

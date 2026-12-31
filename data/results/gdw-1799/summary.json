@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1799",
  "name": "Tenughat",
- "updated": "2026-12-30T22:48:58",
+ "updated": "2026-12-31T08:55:42",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 3.8
+   "seconds": 11.8
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.8
+   "seconds": 14.6
   },
   "catchment": {
    "status": "ok",

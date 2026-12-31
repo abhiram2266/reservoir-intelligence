@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1805",
  "name": "Gumti",
- "updated": "2026-12-30T22:51:28",
+ "updated": "2026-12-31T08:56:22",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 646,
-    "pairs": 456,
+    "levels": 645,
+    "pairs": 454,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 3.9
+   "seconds": 17.7
   },
   "storage": {
    "status": "ok",
@@ -51,7 +51,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 2.9
+   "seconds": 20.9
   },
   "catchment": {
    "status": "ok",
@@ -85,7 +85,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "456 pairs"
+    "detail": "454 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

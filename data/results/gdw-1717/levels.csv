@@ -209,7 +209,6 @@ date,level_m,level_unc_m,source,offset_m
 2023-11-09,189.37,0.01,CWC weekly bulletin,0.0
 2023-11-16,189.6,0.01,CWC weekly bulletin,0.0
 2023-11-23,189.65,0.01,CWC weekly bulletin,0.0
-2023-11-24,180.613,0.151,SWOT,-1.0120000000000005
 2023-11-25,189.489,0.001,SWOT,-1.0120000000000005
 2023-11-30,189.51,0.01,CWC weekly bulletin,0.0
 2023-12-07,189.39,0.01,CWC weekly bulletin,0.0
@@ -293,7 +292,6 @@ date,level_m,level_unc_m,source,offset_m
 2025-02-27,186.52,0.01,CWC weekly bulletin,0.0
 2025-03-06,187.61,0.01,CWC weekly bulletin,0.0
 2025-03-13,188.64,0.01,CWC weekly bulletin,0.0
-2025-03-18,154.635,0.058,SWOT,-1.0120000000000005
 2025-03-20,189.04,0.01,CWC weekly bulletin,0.0
 2025-03-27,189.02,0.01,CWC weekly bulletin,0.0
 2025-04-03,189.01,0.01,CWC weekly bulletin,0.0
@@ -315,7 +313,6 @@ date,level_m,level_unc_m,source,offset_m
 2025-06-12,186.02,0.01,CWC weekly bulletin,0.0
 2025-06-19,186.75,0.01,CWC weekly bulletin,0.0
 2025-06-26,186.78,0.01,CWC weekly bulletin,0.0
-2025-06-30,200.723,0.099,SWOT,-1.0120000000000005
 2025-07-03,186.84,0.01,CWC weekly bulletin,0.0
 2025-07-11,186.69,0.01,CWC weekly bulletin,0.0
 2025-07-17,186.25,0.01,CWC weekly bulletin,0.0

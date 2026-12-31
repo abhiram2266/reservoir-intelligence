@@ -36,6 +36,7 @@
    "rmse_m": 1.28
   }
  },
+ "impossible_readings_dropped": 1,
  "alignment": [
   {
    "source": "CEA official",
@@ -75,5 +76,5 @@
    "points": 147
   }
  ],
- "updated": "2026-12-31T00:16:26"
+ "updated": "2026-12-31T09:04:19"
 }

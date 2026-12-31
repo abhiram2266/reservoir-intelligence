@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1840",
  "name": "Salandi",
- "updated": "2026-12-30T23:08:03",
+ "updated": "2026-12-31T08:57:33",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.3
+   "seconds": 9.3
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.4
+   "seconds": 2.5
   },
   "catchment": {
    "status": "ok",

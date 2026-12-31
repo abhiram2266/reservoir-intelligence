@@ -1,0 +1,45 @@
+rid,name,mh_name,km,name_score,dead,live,gross,changes,ours,ratio
+gdw-1838,Totladoh,Totladoh,0.9,100,150.0,1016.93,1166.93,1,1241.0,1.063
+gdw-1839,Ramtek,Khindsi,2.2,15,0.0,103.0,103.0,1,105.0,1.019
+gdw-1841,Upper Wardha,Upper Wardha,0.7,100,114.22,564.05,678.27,1,790.0,1.165
+gdw-1846,Hatnur,Upper Tapi Hatnur,0.5,100,133.0,255.0,388.0,1,388.0,1.0
+gdw-1856,Girna,Girna,3.5,100,84.9,523.55,608.45,1,609.0,1.001
+gdw-1861,Arunawati,Arunavati,5.2,89,28.72,169.67,198.39,1,200.0,1.008
+gdw-1862,Gangapur,Gangapur,1.6,100,0.68,159.42,160.1,1,215.8,1.348
+gdw-1865,Isapur,Isapur,7.3,100,315.0,964.0,1279.0,1,1254.0,0.98
+gdw-1866,Yeldari,Yeldari,0.2,100,124.67,809.77,934.44,1,934.3,1.0
+gdw-1867,Siddheshwar,Siddeshwar,0.1,95,169.89,80.96,250.85,1,250.8,1.0
+gdw-1868,Mula,Mula,8.4,100,127.42,608.81,736.23,1,736.3,1.0
+gdw-1870,Pimpalgaon Joga,Pimpalgaon Joge,4.8,93,125.19,110.15,235.34,1,273.5,1.162
+gdw-1871,Manikdoh,Manikdoh,4.2,100,19.81,288.1,307.91,1,308.1,1.001
+gdw-1873,Majalgaon,Majalgaon,1.5,100,142.3,311.34,453.64,1,453.6,1.0
+gdw-1881,Ghod,Ghod (Chinchani),0.5,100,61.5,154.8,216.3,1,216.3,1.0
+gdw-1882,Manjara,Manjara,5.0,100,47.13,176.96,224.09,1,251.9,1.124
+gdw-1883,Mulshi Lake,Mulshi Tata,5.0,100,230.0,522.76,752.76,1,752.76,1.0
+gdw-1888,Bhatghar,Bhatghar,3.0,100,7.08,665.57,672.65,1,672.7,1.0
+gdw-1889,Vir Baji Pasalkar,Veer,10.6,100,12.09,266.4,278.49,1,278.3,0.999
+gdw-1890,Dhom,Dhom,2.3,100,51.27,331.05,382.32,1,382.3,1.0
+gdw-1895,Koyna,Koyna,0.2,100,145.14,2835.54,2980.68,1,2800.0,0.939
+gdw-1910,Radhanagari,Radhanagari H E P,5.5,100,16.82,219.97,236.79,1,236.8,1.0
+gdw-1911,Kalamwadi,Dudhaganga,1.1,32,40.01,679.11,719.12,1,664.0,0.923
+gdw-26725,Dam near Kandari,Waghur,0.1,31,76.79,248.21,325.0,1,622.6,1.916
+gdw-339,Jayakwadi Stage 1 (Jayakwadi),Paithan (Jayakwadi),0.2,100,738.11,2170.93,2909.04,1,2910.0,1.0
+gdw-345,Ujani,Bhima (Ujjani),0.2,20,1802.81,1517.2,3320.01,1,3140.0,0.946
+gdw-39584,Manar,Lower Manar,0.5,100,8.71,138.21,146.92,1,146.921,1.0
+gdw-39585,Katepurna,Katepurna,0.2,100,11.32,86.35,97.67,1,97.67,1.0
+gdw-40143,Urmodi Project,Urmodi,3.0,100,8.87,273.27,282.14,1,277.9,0.985
+gdw-5085,Vir Baji Pasalkar,Warasgaon,0.4,31,12.23,363.13,375.36,1,375.36,1.0
+gdw-6948,Bhama Asakhed,Bhama Askhed,0.2,96,13.37,217.1,230.47,1,230.5,1.0
+gdw-6953,Niradevghar,Nira Deoghar,0.1,100,5.26,332.13,337.39,1,337.4,1.0
+gdw-6955,Sina Kolegaon,Sina kolegaon,0.5,100,61.14,89.35,150.49,2,150.1,0.997
+gdw-7633,Dam near Kamthi,Kamthi Khairy,0.1,100,39.0,141.98,180.98,1,180.98,1.0
+gdw-7637,Karanjwan Dam,Karanjwan,1.6,100,9.34,152.09,161.43,1,161.43,1.0
+gdw-7639,Lake Mukni,Mukane,1.6,73,9.18,204.98,214.16,1,237.1,1.107
+gdw-7640,Tansa Dam,Tansa,0.6,100,12.08,172.52,184.6,1,248.3,1.345
+gdw-7641,Bhatsa Dam,Bhatsa,0.4,100,34.0,942.1,976.1,1,976.1,1.0
+gdw-7643,Baravi Dam,Barvi,0.3,91,1.64,338.84,340.48,1,340.48,1.0
+gdw-7646,Shirota  Lake,Shirawta Tata,2.6,60,0.87,197.28,198.15,1,198.15,1.0
+gdw-7647,Pavana Dam,Pawana,0.2,83,31.16,240.97,272.11,2,305.26,1.122
+gdw-7658,KANHER,Kanher,5.0,100,14.32,271.68,286.0,1,286.0,1.0
+gdw-7659,Chandoli Dam,Warna,2.9,31,194.84,779.35,974.19,1,974.18,1.0
+gdw-9875,Itiadoh,Itiadoh,0.3,100,63.71,317.87,381.59,1,381.59,1.0

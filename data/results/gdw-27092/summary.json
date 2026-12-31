@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-27092",
  "name": "Dam near Thadoli",
- "updated": "2026-12-31T01:37:40",
+ "updated": "2026-12-31T09:02:54",
  "steps": {
   "water": {
    "status": "ok",
@@ -51,7 +51,7 @@
      }
     }
    },
-   "seconds": 0.5
+   "seconds": 0.8
   },
   "storage": {
    "status": "ok",
@@ -62,7 +62,7 @@
     ],
     "comparisons": 1
    },
-   "seconds": 0.4
+   "seconds": 1.8
   },
   "catchment": {
    "status": "ok",

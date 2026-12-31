@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1780",
  "name": "Rajghat",
- "updated": "2026-12-30T22:44:39",
+ "updated": "2026-12-31T08:54:19",
  "steps": {
   "water": {
    "status": "ok",
@@ -16,8 +16,8 @@
   "levels": {
    "status": "ok",
    "info": {
-    "levels": 361,
-    "pairs": 217,
+    "levels": 358,
+    "pairs": 216,
     "sources": {
      "SWOT": {
       "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.2
+   "seconds": 21.1
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.4
+   "seconds": 6.3
   },
   "catchment": {
    "status": "ok",
@@ -84,7 +84,7 @@
    {
     "data": "Image-level pairs for storage curves",
     "status": "available",
-    "detail": "217 pairs"
+    "detail": "216 pairs"
    },
    {
     "data": "Rainfall (CHIRPS / ERA5-Land)",

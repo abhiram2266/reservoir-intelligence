@@ -1,7 +1,7 @@
 {
  "reservoir_id": "gdw-1888",
  "name": "Bhatghar",
- "updated": "2026-12-30T23:29:59",
+ "updated": "2026-12-31T08:59:58",
  "steps": {
   "water": {
    "status": "ok",
@@ -40,7 +40,7 @@
      }
     }
    },
-   "seconds": 4.1
+   "seconds": 7.5
   },
   "storage": {
    "status": "ok",
@@ -50,7 +50,7 @@
     ],
     "comparisons": 0
    },
-   "seconds": 2.4
+   "seconds": 3.1
   },
   "catchment": {
    "status": "ok",
