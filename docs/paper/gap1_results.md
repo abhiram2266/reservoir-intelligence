@@ -823,3 +823,9 @@ So: satellite heights WITH official levels stay in the app; levels estimated fro
 - Fourth impossible starting capacity: gdw-10346 is Nellore Tank. GDW gives 245.6 MCM; 13.5 km2 x (20.79 - 15.81 m) is 67 MCM at most, Andhra's design figure is 0.837 TMC = 23.7 MCM. Corrected, same two-proof rule; no survey, no recorded build year, so still no silt answer.
 - Names proved by official stations (`data/official/dam_names.csv`): Panam, Meja, Nellore Tank.
 - With its real name, Panam was linked to its CWC survey (1977-2021, 735.8 MCM at the start, 75.0 MCM lost): an 82nd check dam, never compared before. Survey-free model, held-out fold: 55.4 MCM, -26 %. The other 81 dams are unchanged at 38.1 %; with Panam the median is 38.0 %. That is one more dam in the check, NOT an improvement of the method.
+
+## Volume of the depth maps: RULE (2026-12-31, written before the test)
+- Fault: the always-wet part of a map is a power-law shape whose exponent comes from the slope of the area curve at its lowest end. That slope is unstable: after Sardar Sarovar's boundary repair the exponent went 4.4 -> 2.0 and the map 8,742 -> 12,627 MCM (design 9,500). 33 of 217 maps hold over 15 % more than the dam was built for.
+- Rule: everything above the lowest seen level stays as measured. Below it the exponent is set so that the whole map holds our own survey-free capacity today (starting capacity minus our silt answer), limited to 1-8. No starting capacity, one marked too large, or no silt answer: the old way stays.
+- Test, once: map volume against the survey's capacity, dams with both, held-out silt answer for the survey year. Adopted only if the median and the mean log miss both fall and no more dams than before are over 25 % off.
+- The map's volume is then no longer an independent measurement and must be labelled so. `_deep_profile`, used for the independent satellite check, is not changed.
