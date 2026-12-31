@@ -888,3 +888,13 @@ Why 51 of 117 maps could not reach the capacity answer: two faults, found withou
 - Found in the app: (1) the same-slice method read Chhattisgarh's level / stored-water tables; (2) lowest usable levels not published by CEA were worked out from the stored-water figures in the CWC weekly bulletins (`gap1_mddl_est.csv`). Both switched off in `ris/satsilt.py`; officially published levels stay.
 - Effect: dams with the satellite correction 71 -> 26 (of 770 with a silt answer). Scores printed above this section include those records and no longer describe the app.
 - STILL THERE: the base silt model is trained on CWC survey records of other dams (438 surveys; a dam's own is held out). All 770 answers rest on it, 26 of them corrected by satellites. The national-yield fallback in `ris/scene.py` also comes from those surveys, and sigma / nu / tau were set after surveys had been opened.
+- User's ruling the same day: surveys may train the model (and check it), but no survey may be an input once the model is built. The silt model stays; stored-water records stay out.
+
+## Published lowest levels in place of the ones worked out from stored water: RULE (2026-12-31, written before scoring)
+- Lowest level = CEA-published, else CWC's published dead storage level (RSMS list), else none. Match: within 5 km, full level within 0.6 m, lowest level 0-150 m below full. `low_level_fix.csv` (also CWC levels) goes first.
+- Check without surveys: 13 app dams have both published levels; 12 agree within 10 % of the depth, median difference 0. The odd one, Srisailam, keeps CEA's.
+- Applied because it is the only official source for these dams, not because of a score. Everything else is unchanged. Scored once on all surveyed dams and reported whatever it shows.
+
+**RESULT (run once).** 62 app dams have a CWC level. Satellite correction: 26 -> 51 dams (71 with stored-water records). 82 surveyed dams, silt median: 38.0 % with stored-water records, 43.5 % without, **40.0 %** with published levels
+(mean log .572 / .640 / .612; within 10 %: 13 / 14 / 15; within 25 %: 29 / 26 / 29). Capacity median error 5.4 / 6.4 / 6.0 %, within 10 %: 60 / 53 / 56. The 23 surveyed dams corrected: 30.8 %, model alone 44.9 %.
+Seven surveyed dams change against the clean version: Barna, Tandula, Bhatghar, Mani, Sathanur better; Majalgaon (4 -> 7 %) and Sriram Sagar (-40 -> -55 %) worse. These surveys had been opened before, so this is a check, not a locked test.

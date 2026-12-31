@@ -24,8 +24,12 @@ _F = np.exp(np.linspace(np.log(.002), np.log(.95), 800))
 def _mddl() -> dict[str, float]:
     """Officially published lowest usable levels. Levels worked out from the bulletins' stored-water figures (gap1_mddl_est.csv)
     are not read: no stored-water record may enter an answer (user's rule, 2026-12-31)."""
-    f = ROOT / "data" / "official" / "low_level_fix.csv"
-    return {r.rid: float(r.low_m) for r in pd.read_csv(f).itertuples() if r.low_m == r.low_m} if f.exists() else {}
+    out: dict[str, float] = {}
+    for name in ("published_low.csv", "low_level_fix.csv"):          # CWC's list (scripts/published_low.py), then hand-checked levels
+        f = ROOT / "data" / "official" / name
+        if f.exists():
+            out.update({r.rid: float(r.low_m) for r in pd.read_csv(f).itertuples() if r.low_m == r.low_m})
+    return out
 
 
 SWOT_GAP_M = 0.47      # SWOT heights stand this far above the dams' own gauges (median of 116 dams, scripts/gap1/zero_gap.py)
