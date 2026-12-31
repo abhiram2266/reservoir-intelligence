@@ -10,14 +10,6 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const PAGE = `
 <div class="home">
-  <nav class="rail" aria-label="Sections">
-    <a href="#s-intro" data-for="s-intro"><i>I.</i><span>Intro</span></a>
-    <a href="#s-why" data-for="s-why"><i>II.</i><span>Why</span></a>
-    <a href="#s-how" data-for="s-how"><i>III.</i><span>How</span></a>
-    <a href="#s-proof" data-for="s-proof"><i>IV.</i><span>Coverage</span></a>
-    <a href="#s-open" data-for="s-open"><i>V.</i><span>Open</span></a>
-  </nav>
-
   <section id="s-intro" class="h-hero">
     <figure class="shot" data-hero>
       <img class="ph" alt="" decoding="async"><img class="dp" alt="" decoding="async">
@@ -178,18 +170,6 @@ export async function story(app) {
   };
   ribbons.forEach((r) => shape(r, 0.4));
 
-  // the rail marks the section in view
-  const rail = [...page.querySelectorAll('.rail a')];
-  const io = new IntersectionObserver((es) => es.forEach((e) => {
-    if (e.isIntersecting) rail.forEach((a) => a.classList.toggle('on', a.dataset.for === e.target.id));
-  }), { rootMargin: '-45% 0px -45% 0px' });
-  page.querySelectorAll('section[id]').forEach((s) => io.observe(s));
-  kills.push(() => io.disconnect());
-  rail.forEach((a) => a.addEventListener('click', (e) => {
-    e.preventDefault();
-    document.getElementById(a.dataset.for)?.scrollIntoView({ behavior: still ? 'auto' : 'smooth' });
-  }));
-
   // statement: one span per word; hero: one masked letter per glyph
   const statement = page.querySelector('.statement');
   statement.innerHTML = statement.textContent.trim().split(/\s+/).map((w) => `<span>${w}</span>`).join(' ');
@@ -206,8 +186,7 @@ export async function story(app) {
   // ---------------------------------------------------------------- hero: one entrance, then the lines part as you scroll
   const intro = tw(G.timeline({ delay: 0.1 }));
   intro.from(page.querySelectorAll('.stack i'), { yPercent: 110, duration: 1.1, ease: 'expo.out', stagger: 0.028 })
-    .from(page.querySelectorAll('.h-hero .aside > *'), { opacity: 0, y: 16, duration: 0.8, ease: 'power2.out', stagger: 0.1 }, '-=0.6')
-    .from(page.querySelector('.rail'), { opacity: 0, x: -16, duration: 0.8, ease: 'power2.out' }, '<');
+    .from(page.querySelectorAll('.h-hero .aside > *'), { opacity: 0, y: 16, duration: 0.8, ease: 'power2.out', stagger: 0.1 }, '-=0.6');
   if (hero) {
     intro.from(fig, { opacity: 0, scale: 1.04, duration: 1.4, ease: 'power2.out' }, 0)
       .fromTo(fig.querySelector('.dp'), { clipPath: 'inset(0 0 100% 0)' }, { clipPath: 'inset(0 0 0% 0)', duration: 2.2, ease: 'power2.inOut' }, 0.9)

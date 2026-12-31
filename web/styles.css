@@ -318,25 +318,13 @@ body.is-intro .bar { position: fixed; left: 0; right: 0; background: transparent
 @property --fill { syntax: '<percentage>'; inherits: false; initial-value: 0%; }
 body.is-home main { max-width: none; padding: 0; }
 body.is-home .bar { position: fixed; left: 0; right: 0; background: linear-gradient(#000 40%, rgba(0,0,0,0)); backdrop-filter: none; border-bottom-color: transparent; }
-.home { --pad: 86px; --gut: 4vw; --disp: 800 1rem/1 "Archivo", system-ui, sans-serif; overflow-x: clip; }
+.home { --pad: 32px; --gut: 4vw; --disp: 800 1rem/1 "Archivo", system-ui, sans-serif; overflow-x: clip; }
 .home section { position: relative; padding: 0 var(--gut) 0 var(--pad); }
 .home .kicker { color: var(--water); font-size: .95rem; font-weight: 600; margin: 0 0 14px; }
 .home .say { font-size: clamp(1.4rem, 2.2vw, 2.2rem); font-weight: 500; font-stretch: 85%; letter-spacing: -.02em; line-height: 1.15; color: #f4f6f8; margin: 0; max-width: 22ch; }
 .home .sub { color: var(--mist); font-size: clamp(1rem, 1.2vw, 1.2rem); line-height: 1.55; max-width: 40ch; margin: 0; }
 .home .sub a { color: var(--ink); }
 .home .lead { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; }
-
-/* section rail */
-.home .rail { position: fixed; z-index: 20; left: 0; top: 0; bottom: 0; width: 46px; padding-top: 64px;
-  display: flex; flex-direction: column; border-right: 1px solid var(--rule); background: #000; }
-.home .rail a { writing-mode: vertical-rl; display: flex; gap: 8px; align-items: center; padding: 16px 0; text-decoration: none;
-  color: var(--faint); font-size: .72rem; font-weight: 600; letter-spacing: .02em; border-bottom: 1px solid var(--rule);
-  border-left: 2px solid transparent; transition: color .3s, border-color .3s; }
-.home .rail a i { font-style: normal; }
-.home .rail a span { display: none; }
-.home .rail a.on { color: var(--ink); border-left-color: var(--water); }
-.home .rail a.on span { display: inline; }
-.home .rail a:hover { color: var(--ink); }
 
 /* hero: four words over a real reservoir; its measured bed washes over the photo on arrival */
 .h-hero { height: 100vh; min-height: 640px; padding-top: 70px !important; display: flex; flex-direction: column; justify-content: center; gap: 4vh; }
@@ -439,7 +427,7 @@ body.is-home .bar { position: fixed; left: 0; right: 0; background: linear-gradi
 .home.static .fig b { --fill: 100%; }
 
 @media (max-width: 900px) {
-  .home { --pad: 58px; }
+  .home { --pad: 16px; }
   .home .shot { width: 100vw; opacity: .45; }
   .h-hero .aside { flex-direction: column; align-items: flex-start; max-width: none; }
   .h-wall { grid-template-columns: 1fr; } .h-wall .lead { position: static; margin-bottom: 4vh; }
